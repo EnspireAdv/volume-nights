@@ -17,7 +17,6 @@ spothopper https://parkstreettavern.com/columbus-park-street-tavern-events | Par
 squarespace https://www.hillgarten.com/events | Hillgarten Beer & Wine Garden | bar | 40.0362,-83.1572 | 6/6 | 12-30 18:30 Bingo! @  | http://Www.HillGarten.com/
 squarespace https://www.understorycbus.com/public-events | Understory | bar | 40.0144,-83.014 | 1/1 | 12-31 20:00 New Year's Eve Under the Midnight Sun Party @ Understory | http://www.understorycbus.com/
 tribe https://columbuscatholic.org | The Museum of Catholic Art and History | museum | 39.9626,-82.9936 | 9/10 | 12-29 19:00 St. Francis de Sales Catechist Formation – St. Brigid of Kil @ St. Brigid of Kildare | https://www.catholicmuseum.org/
-tribe https://gardenassembly.org | Garden Assembly Church | community | 39.9301,-83.0996 | 22/24 | 01-04 18:30 Pursuit Nights @ Garden Assembly – Northland | https://gardencitychurch.tv
 tribe https://kingartscomplex.com | King Arts Complex | arts | 39.9702,-82.9793 | 1/20 | 12-26 16:00 Umoja Opening Ceremony – Kwanzaa 2026 @ The King Arts Complex | http://www.kingartscomplex.com/
 tribe https://ohiobrewingcolumbus.com | Ohio Brewing Company | brewery | 39.9816,-82.9933 | 12/12 | 12-29 19:30 Tuesday Night Trivia at Ohio Brewing Company @ Ohio Brewing Company | https://ohiobrewingcolumbus.com/
 tribe https://stonewallcolumbus.org | Stonewall Columbus | community | 39.986,-83.0051 | 11/14 | 12-27 18:00 Fears for Queers Bookclub at Clintonville Books @ Clintonville Books | http://www.stonewallcolumbus.org/

@@ -393,3 +393,4 @@ events for MONTH
 upcoming events at .*
 \d+ (days|weeks|hours|months) ago
 save my spot
+Title of the Event

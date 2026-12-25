@@ -1,7 +1,6 @@
 squarespace https://www.emmasteaspot.com/events | Emma's Tea Spot | cafe | 39.3393,-76.5726 | 7/7 | 12-30 19:00 Tea Leaf Reading Workshop @ Emma's Tea Spot | http://www.emmasteaspot.com/
 squarespace https://www.nolandbaltimore.com/events | No Land Beyond | bar | 39.3113,-76.6184 | 60/73 | 12-24 17:00 CLOSED FOR HOLIDAY REASONS @ No Land Beyond | http://nolandbaltimore.com/
 weekly https://www.nolandbaltimore.com/ https://www.nolandbaltimore.com/events | No Land Beyond | bar | 39.3113,-76.6184 | 13/13 | 12-24 18:00 Riichi Mahjong @  | http://nolandbaltimore.com/
-written https://www.blackfriars.org/ https://www.blackfriars.org/2627-bt-concert-series https://www.blackfriars.org/imagination-station-live-event-registration | Blackfriars Theatre | theater | 39.3127,-76.5658 | 1/1 | 12-31 16:00 26-27 BT Concert Series @  | http://www.blackfriars.org/
 written https://www.bodegaandvino.com/ https://www.bodegaandvino.com/support-for-communities | Bodega and Vino | restaurant | 39.2731,-76.5911 | 7/7 | 12-24 18:00 Closing early for Christmas Eve @  | http://Www.bodegaandvino.com/
 written https://www.expbluca.com/ | BLÜ CĀ | restaurant | 39.2639,-76.6074 | 15/16 | 12-25 19:00 Live DJ on Fridays & Saturdays - Stay until the end for a sp @  | http://www.expbluca.com/
 written https://www.hucksamericancraft.com/ | Huck's American Craft | bar | 39.2828,-76.5651 | 13/13 | 12-29 19:00 Industry Night @  | http://www.hucksamericancraft.com/

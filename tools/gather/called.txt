@@ -820,3 +820,414 @@ fort-worth/https://thedockbookshop.com | Dock Open Mic - Weekly | Dock Open Mic 
 fort-worth/https://www.fortworthstockyards.org/events/stockyards-championship-rodeo | .* | = | Cowtown Coliseum
 fort-worth/https://www.fortworthstockyards.org/events/midland-new-years-eve | .* | Midland Stages Tour | Billy Bob's Texas
 fort-worth/https://www.fortworthstockyards.org/events | (Eli Young Band|Toadies|Bellamy Brothers|Lee Brice|Aaron Watson|Ted Nugent|Damn Quails) | = | Billy Bob's Texas
+houston/https://asiasociety.org | / https://asiasociety.org/(?!texas/).* | - | -
+san-francisco/https://asiasociety.org | / https://asiasociety.org/(?!northern-california/).* | - | -
+houston/https://www.9pmpresents.com | (\d+ in chat|UWD) | - | -
+houston/https://www.visithoustontexas.com | (.* en|.*Nochevieja.*|Chromatic Forest.*) | - | -
+houston/https://www.visithoustontexas.com | @ The Water Works en Buffalo Bayou | = | The Water Works, Buffalo Bayou Park
+houston/choral-performances-in-the-cistern | .* | Choral Performances in the Cistern | Buffalo Bayou Park Cistern
+houston/buffalo-bayou-park-wellness-walk | .* | = | Buffalo Bayou Park
+houston/https://www.thekbchouston.com | (Zeta Phi.*|.*Early Childhood.*) | - | -
+houston/https://www.txrxlabs.org | HEAA Meeting | - | -
+houston/https://watercolorhouston.org | (\d+ registrants|Classroom Etiquette|Spaces left|Artwork by.*) | - | -
+houston/https://www.watercolorhouston.org/event- | (Marge Ragam|Mohammad Bhatti|Katherine Rodgers|Classroom Etiquette|Spaces left) | - | -
+houston/https://inprinthouston.org | (Fiction|Poetry|Nonfiction)/In-Person.* | - | -
+houston/https://inprinthouston.org | Inprint Emily St. John Mandel Reading | Inprint presents Emily St. John Mandel | =
+houston/https://houston-dance-center.gymdesk.com | Casino Stars on2 team | - | -
+houston/https://houston-dance-center.gymdesk.com | Salsa on(\d) intermedio/ advance | Salsa on\1, intermediate and advanced | =
+houston/https://www.pavonhtx.com | Taco Tuesday | - | -
+houston/https://etoilecuisine.com | .* | New Year's Eve dinner | =
+houston/https://www.visithoustontexas.com/event/cocktail-class-at-hifi | .* | Cocktail Class at HiFi: Sober Sips | =
+houston/https://events.rice.edu/event/446254 | .* | - | -
+houston/https://www.notsuoh.com | Zoo Open Mic : All Genre Open Mic | Zoo Open Mic: All Genre Open Mic | Notsuoh
+houston/https://www.discoverygreen.com | @ Skating Rink, Discovery Green | = | Discovery Green
+houston/https://downtownhouston.org/do/happy-hour-on-main | .* | - | -
+houston/https://houstonsports.org/event/2026-kinders-texas-bowl | .* | = | NRG Stadium
+houston/https://www.comicpalooza.com | .* | - | -
+houston/https://eddiestavernsocialclub.com | APA Masters League | - | -
+houston/https://www.facebook.com/events/1155635927100568 | .* | Fuqua After Dark | Fast Eddie's, Fuqua
+houston/https://www.facebook.com/events/1670979118041334 | .* | Uno Game Night | Fast Eddie's, Embassy Oaks
+houston/http://cafepita.weebly.com | .* | = | Cafe Pita
+houston/https://lov3htx.com | Reverse HH.* | - | -
+houston/https://lov3htx.com | (Not Your Grandma's|Free) Bingo | - | -
+houston/burning-bowl-ceremony | .* | = | Unity of Houston
+houston/https://www.junghouston.org | @ 5200 Montrose.* | = | The Jung Center
+houston/holidays-at-the-marquis | .* | = | Marriott Marquis Houston
+houston/https://www.childrensmuseumhouston.org | .* | - | -
+houston/https://astronomyhouston.org | STEM In the Park | - | -
+houston/https://astronomyhouston.org | Kleb Woods Outreach | Stargazing with the Houston Astronomical Society | Kleb Woods Nature Preserve
+houston/https://astronomyhouston.org | (John Paul Landing|Burnett Bayland Park|Memorial Park) | Stargazing with the Houston Astronomical Society | \1
+houston/kristina-forest | Kristina Forest | The Unrequited Love Department, with Kristina Forest | =
+houston/tigest-girma | Tigest Girma | Infernal Vow, with Tigest Girma | =
+houston/wayetu-moore | .* | Author Talk: Habila, with Wayétu Moore | =
+houston/jumata-emil | .* | Author Talk: That Girl Won't Die, with Jumata Emill | =
+houston/nicole-dennis-benn | .* | Author Talk: Black Gold, with Nicole Dennis-Benn | =
+houston/arriel-vinson | .* | Author Talk: If This World Were Mine, with Arriel Vinson | =
+houston/nikki-payne | .* | Author Talk: The Pro and the Con, with Nikki Payne | =
+houston/ronald-lee-robertson | .* | Author Talk: Goliath, with Ronald Lee Robertson | =
+houston/robin-d-g-kelley | .* | Making a Killing, with Robin D.G. Kelley | =
+houston/https://phoenixow.com | (Steak Night Thursdays) | - | -
+houston/https://www.phoenixow.com | (Steak Night Thursdays|Live standup comedy) | - | -
+houston/https://www.cmhouston.org | .* | - | -
+san-antonio/https://nightsky.jpl.nasa.gov/events/122348 | .* | Wednesday Astronomy | Raymond Rimkus Park
+san-antonio/https://pridecentersa.org | (Trans Allies|Living Positive Meeting) | - | -
+san-antonio/https://antonianwildgamedinner.com | .* | - | -
+san-antonio/https://jccsanantonio.org | Movie Synopsis | - | -
+san-antonio/https://dancelife.studio | Bollywood Juniors | - | -
+san-antonio/https://eddiestavernsocialclub.com | UPA League | - | -
+san-antonio/https://www.facebook.com/events/1155635927100568 | .* | - | -
+san-antonio/https://www.facebook.com/events/1670979118041334 | .* | Uno Game Night | Eddie's Tavern, Embassy Oaks
+houston/https://www.facebook.com/events/1670979118041334 | .* | - | -
+san-antonio/https://fiascosportsbar.com | Shuffleboard League | - | -
+san-antonio/https://www.sa.gov | The Saga | San Antonio: The Saga | Main Plaza
+san-antonio/https://atpearl.com/events/sternewirth-sessions | .* | Sternewirth Sessions | Hotel Emma
+san-antonio/https://atpearl.com/events/live-holiday-piano | .* | Live Grand Piano | Hotel Emma
+san-antonio/https://atpearl.com/events/old-97s | .* | Old 97's | Stable Hall
+san-antonio/https://atpearl.com/events/bob-schneider-band | .* | Bob Schneider & Band | Stable Hall
+san-antonio/https://atpearl.com/events/new-years-eve-with-the-texases | .* | New Year's Eve with The Texases | Stable Hall
+san-antonio/https://gruenehall.com | Live Music | - | -
+san-antonio/celebrate-new-year | Celebrate New Year's with The Temptations | The Temptations | H-E-B Performance Hall
+san-antonio/https://www.thesanantonioriverwalk.com | (ABA Night|Mexican Heritage Night|.*Ticket Package) | - | -
+san-antonio/https://www.visitsanantonio.com | (ABA Night|Mexican Heritage Night|.*Ticket Package) | - | -
+san-antonio/https://www.thesanantonioriverwalk.com | Spurs vs.* | = | Frost Bank Center
+san-antonio/https://www.visitsanantonio.com | Spurs vs.* | = | Frost Bank Center
+san-antonio/https://saparks.org | Greller Gallery @ SAVS | - | -
+san-antonio/https://saparks.org | Restoration | = | Greller Gallery
+san-antonio/https://www.sasds.org/event-details/swing-shift-dj-night | .* | Swing Shift DJ Night | =
+san-antonio/https://www.mivaquitatx.com | DJ Night At Malafama | DJ Night at Malafama | =
+san-antonio/https://events.trinity.edu | .* vs TBD | - | -
+san-antonio/https://www.bluestarartscomplex.com | Molting - Chabriely Rivera Roldan Solo.* | Molting: Chabriely Rivera Roldan | The Upstairs Studios at Blue Star
+san-antonio/https://www.bluestarartscomplex.com | D. REAMS.* | D. Reams: a solo exhibition by Dallas Reams | The Upstairs Studios at Blue Star
+san-antonio/event/happy-at-ten | .* | - | -
+san-antonio/event/first-friday/13267 | .* | First Friday | Tenfold Rooftop
+san-antonio/https://wetmorebeachhouse.com | 49ers NATION | - | -
+san-antonio/https://azteccornerbar.com | Alamo Bowl Game Day.* | - | -
+san-antonio/https://www.paintingwithatwist.com | NEW ART! (.*) | \1 | =
+san-antonio/event/study-hall/13270 | .* | - | -
+san-antonio/https://thecarver.org | Financial Literacy Summit | - | -
+nashville/https://events.vanderbilt.edu | @ (?!Ingram Hall|.*Turner.*|Choral Hall|Sarratt Cinema|Special Collections.*|Memorial Gym.*|.*Stadium.*).* | - | -
+nashville/https://www.puckettsrestaurant.com/columbia | .* | - | -
+nashville/https://musicrow.com | .* | - | -
+nashville/https://www.stgeorgesnashville.org | .* | - | -
+nashville/https://asiancajunlive.com | square version | - | -
+nashville/mahjong-for-the-mission | .* | - | -
+nashville/https://cobranashville.com | (?:Venue|Front Bar): (.*) | \1 | =
+nashville/charrestaurant.com | Live Music | - | -
+nashville/https://broadcastbrew.com | .* | - | -
+nashville/karaoke-party-every-friday | .* | Ultimate Karaoke Party | The Green Light
+nashville/https://toast.app/r/hot-ticket | .* | A Lucky Affair: New Year's Eve | Hot Ticket
+nashville/https://www.belcourt.org | Post-screening discussion | - | -
+nashville/ | @ 2811 Dogwood Pl | = | The Porch
+nashville/ | (Porch Year.*Cohort|.*Affinity Group.*) | - | -
+nashville/https://theluckynutnashville.com | Trivia Night | Trivia Tuesdays | =
+nashville/jbjs | Bikini Bull Riding | - | -
+nashville/https://www.nashvillesocial.org | (.*) @ (.*) | \1, with Nashville Social | \2
+nashville/https://www.nashvillesocial.org | (Happy Hour|Live Music): (.*) | \1 with Nashville Social | \2
+# San Jose, read house by house on 2026-12-25
+san-jose/https://bacds.org | @ (Christ Church East Bay|Albany\b.*|Hillside Club|Berkeley Fellowship.*) | - | -
+san-francisco/https://bacds.org | @ (First Unitarian Church.*|All Saints Episcopal.*|St\. Mark's Episcopal.*|First United Methodist.*) | - | -
+bacds.org | (Peninsula|San Jose|Berkeley) English ?: (.*) | \1 English Country Dance: \2 | =
+sjpl.bibliocommons.com | (Volunteer Away Your Fines.*|3D Printeen|3D Printing One-on-One.*|One on One Tech Mentor|1 on 1 Tech Assistance|Career & Employment Pathways|TeenHQ.*|STEAM Sunday.*|Excel (and|&) Word Basics) | - | -
+sccl.bibliocommons.com | (Hybrid AdvancED.*|Growing Readers.*) | - | -
+sccl.bibliocommons.com | Create CU--Pattern Play.* | Create CU: Pattern Play | =
+events.scu.edu | (CAH Student Coffeehouse|Find Your Space in the Library|BVA Café|Nourish Nights) | - | -
+events.scu.edu | / .*sinatra-series-rooted.* | The Sinatra Series: Rooted | =
+events.scu.edu | / .*2027-carmody-lecture.* | 2027 Carmody Lecture: The Beginnings of Things | =
+events.scu.edu | / .*rush-hour-series-richard-roper.* | Rush Hour Series: Richard Roper | =
+events.stanford.edu | NeURO Fellowship.* | - | -
+events.stanford.edu | / .*the-sound-of-the-soul.* | The Sound of the Soul: The Bond of Poetry and Mysticism with Persian Classical Music | Stanford University
+san-jose/https://events.stanford.edu | @ In person at Stanford | = | Stanford University
+events.sjsu.edu | / .*beethoven-center-scholar-series-dr-nicholas-chong.* | Beethoven Center Scholar Series: Dr. Nicholas Chong | =
+eastwestmusicanddance.com | (Saratoga High School|East West Performing Company) | - | -
+eastwestmusicanddance.com | Performing Company Showcase | East West Performing Company Showcase | Saratoga High School
+getdowndancestudios.com | wear deodorant | - | -
+thefairgrounds.org | (Happening Now|Ring in the new year) | - | -
+thefairgrounds.org | .* | = | Santa Clara County Fairgrounds
+san-jose/ | @ 344 Tully R(oa)?d | = | Santa Clara County Fairgrounds
+arabamericanculturalcenter.org | .* | = | Arab American Cultural Center
+sbgs.org | Tateuchi Hall | Virgile Barthe, Guitar Foundation of America Winner in Concert | Tateuchi Hall, Mountain View
+ncmac.net | .*Rock Band | - | -
+IsMyRotaryClub.org | .* | - | -
+germaniaverein.org | .*Gemischter Chor.* | - | -
+jlohr.com | Wine Star Awards.* | - | -
+guildtheatre.com | (.*Scharrard|.*Sharrard) from Little | \1 from Little Feat | =
+events.scu.edu | / .*sinatra-series-creating-momentum.* | Creating Momentum Through Dance | =
+events.scu.edu | / .*sinatra-series-music-and-dance-jam.* | Music and Dance Jam for All Movers | =
+# Baltimore, read house by house on 2026-12-25
+baltimore/https://baltimore.org | @ 1350 Lancaster St(reet)? | = | Keystone Korner
+baltimore/https://baltimore.org | SOOHAN Holiday Party.* | Soohan Holiday Party | Metro
+baltimore/https://baltimore.org | Story Makers with Common Tone | - | -
+baltimore/https://baltimore.org | Garvey Ghost .*True Vine | Garvey Ghost, Fasimbas Dub Sound | True Vine Record Shop
+nightsky.jpl.nasa.gov | Soldiers Delight Star Party | = | Soldiers Delight, Owings Mills
+theatreproject.org | (h?ow to purchase|How to purchase) | - | -
+conradscrabs.com | (.*) \(Bar\) | \1 | =
+chesapeakechamber.org | .* | - | -
+gormleygallery.com | Reception | - | -
+nextstopcomedy.com | Next Stop | Next Stop Comedy | =
+jerkatnite.com | Carryout only | - | -
+events.jhu.edu/form | .* | - | -
+calendar.prattlibrary.org | (Stories Together|Digital Drop-In|Microsoft .*|.*\bTech Help\b.*) | - | -
+calendar.prattlibrary.org | @ (Light Street|Northwood|Hamilton|Hampden|Herring Run|Patterson Park|Walbrook|Orleans Street|Southeast Anchor|Govans|Waverly|Canton|Edmondson|Forest Park|Reisterstown Road|Roland Park|Washington Village|Pennsylvania Avenue|Clifton|Cherry Hill|Brooklyn) | = | \1 Library
+calendar.prattlibrary.org | Ivan Leshinsky | Ivan Leshinsky: Getting There | =
+micheleblu.yoga | COMMUNITY Kemetic Yoga.* | Community Kemetic Yoga | =
+micheleblu.yoga | Kemetic Yoga @.* | Kemetic Yoga | =
+morsbergers.com | Music fans & players | - | -
+zenwest-baltimore.com | (Retirement Party|Jeopardy Bar Trivia) | - | -
+operabaltimore.org | (University Baptist Church|The Engineers Club.*) | - | -
+doordiemystery.com | Dead Write at Perrys.* | Dead Write, a murder mystery dinner | Perry's Restaurant
+racerscafeparkville.com | NEW YEARS OUTFIT.* | New Years Outfit | =
+events.towson.edu | @ Recital Hall | = | Recital Hall, Towson University
+samirashuruk.com | Travel Freedom.* | - | -
+silvercanon.com | @ Silver Canon/.* | = | Silver Canon
+mddancesport.com | Admit One | - | -
+kitchenklassifieds.com | Dreamgirls \|\s?Immersive Dinner | Dreamgirls Immersive Dinner | =
+kitchenklassifieds.com | Immersive Din[nm]er\| ?(.*) | Immersive Dinner: \1 | =
+shotgun.live | (Vault ?99|Keep Hush.*) | - | -
+halobaltimore.com | Vault ?99 | Vault99 | =
+halobaltimore.com | NYE halo | NYE Halo | =
+# Detroit, read house by house on 2026-12-25
+musichall.org | @ 350 Madison.* | = | Music Hall
+detroit/ | @ 215 W | = | 215 West
+detroit/ | @ 8295 Oakland St | = | The Schvitz
+detroit/ | @ Cannons - Bar | = | Cannons
+detroit/ | @ Ann Arbor Mahjong Club Home | = | The Founders Lounge, Ann Arbor
+detroit/ | Shadow The Talisman,Repose,Autumn Affect | Shadow The Talisman, Repose, Autumn Affect | =
+detroit/ | Tv Nye | TV NYE | TV Lounge
+ewarren.org | Restorin.* | - | -
+visitdetroit.com | New Year's Eve in The Wine Grotto | = | The Wine Grotto
+christiansciencegpf.org | .* | - | -
+detroithistorical.org | Lecture: : (.*) | Lecture: \1 | =
+detroit/https://1066.blackbaudhosting.com | Dossin Great Lakes Museum | - | -
+elwoodgrill.com | .*\bGame | - | -
+detroit/ | (.*\S) @ Detroit Shipping Co.* | \1 | =
+meandyoueast.com | .*Birthday Celebration | - | -
+mosaicdetroit.org | Empower Hour.* | - | -
+ticketleap.events/tickets/newdodgelounge | Penarth The Walk Talkers The Mansion | Penarth, The Walk Talkers, The Mansion | =
+rooseveltlanes | .*bumper bowl.* | - | -
+detroit/ | Pee-wee bumper bowl.* | - | -
+detroit/ | #\S+ | - | -
+sphinxmusic.org | .* | - | -
+sugarhousedetroit.com | (Tequila Tuesday|Whiskey Wednesday) | - | -
+detroit/ | Cumdry.* | - | -
+detroit/ | @ Max M\. and Marjorie S\. Fisher.* | = | Max M. Fisher Music Center
+paintingwithatwist.com | Kwanza - (.*) | Kwanzaa: \1 | =
+byrdscigarlounge.com | Live Music Saturday's | Live Music Saturdays | =
+# Charlotte, read house by house on 2026-12-25
+abarigamebar.com | Zoo Keeper | - | -
+cmlibrary.bibliocommons.com | (Getting Started with .*|School Age Program|Rookie Science.*|Paws to Read|Imagine & Dragons D&D.*) | - | -
+cmlibrary.bibliocommons.com | \[In-Person\] (.*) | \1 | =
+cmlibrary.bibliocommons.com | (.*) \(in person\) | \1 | =
+cmlibrary.bibliocommons.com | @ Allegra Westbrooks Regional.* | = | Allegra Westbrooks Library
+cmlibrary.bibliocommons.com | @ SouthPark Regional | = | SouthPark Regional Library
+artsandscience.org | (Paint with Me) @ (.*) | \1 | \2
+heistbrewery.com | HBBA: (.*) | \1 | Heist Brewery and Barrel Arts
+heistbrewery.com | NoDa: (.*) | \1 | Heist Brewery, NoDa
+folksociety.org | BLUEGRASS JAM: .* | Bluegrass Jam | =
+boplex.com | Sports | - | -
+campusevents.charlotte.edu | (CGLL.*|Run, Toby, Run|Polar Plunge|Lift & Learn.*) | - | -
+charlotte/ | @ Costa Del Sol Restuarant.* | = | Costa Del Sol Restaurant & Grill
+elsewhereclt.com | Elsewhere Cocktail Bar | - | -
+frenchysclt.com | (.*\S) @ Frenchy's | \1 | =
+gilde1546.com | (.*\S) @ Gilde | \1 | =
+themarqueenc | Merry Christmas.* | - | -
+marquee-saturday-with-dj-styles | Merry Christmas.* | - | -
+mckoys.net | Swag Giveaways | - | -
+avidxchangemusicfactory.com | .*Main GA.* | - | -
+oasisshriners.org | Oasis Headquarters.* | - | -
+opentapclt.com | Daniel Sarjeant.* | Daniel Sarjeant | =
+peppervine.com | (Monday Martinis|Tuesday Wine Bottles|Wednesday Wine Flights) | - | -
+charlotte/ | Calendar GoogleCal | - | -
+charlotte/ | NBA Monthly Meeting | - | -
+charlotte/ | (Comedy Open Mic|Neighborhood Karaoke) FREE | \1 | =
+charlotte/ | @ Spring Valley High School | - | -
+charlotte/ | NYE Year's Eve 2026 | New Year's Eve 2026 | =
+charlotte/ | (Track Exclusive|Event \(.* Track\)|Banquet) | - | -
+# Columbus, read house by house on 2026-12-25
+charlotte/ | ' ?eing torn asunder' | "Being torn asunder": Cesarean Section in Victorian Literature | =
+davidson.edu | @ Sloan.* | = | Sloan Music Center, Davidson
+davidson.edu | @ VAC 117.* | = | Semans Lecture Hall, Davidson
+charlotte/ | / .*hip-hop-nutcracker-2\?gad_source.* | - | -
+experiencecolumbus.com | @ 1739 N High St | = | Ohio Union
+experiencecolumbus.com | Cazuela's North Campus Karaoke Sunday | Karaoke Sunday | Cazuela's
+experiencecolumbus.com | New Year's Eve at Dave & Buster's | New Year's Eve | Dave & Buster's
+experiencecolumbus.com | Tuesday Trivia @ The Double Eagle | Tuesday Trivia | The Double Eagle
+experiencecolumbus.com | (Jeopardy! Bar League is now.*|ELLA Summer Networking Mixer|It's Jackets Time.*|.*Trailblazer Honors.*) | - | -
+experiencecolumbus.com | (.*\S) (at|@) (Fado Irish Pub|Donerick's|Rambling House|Traditions|Ginger Rabbit) | \1 | =
+experiencecolumbus.com | Drunk PowerPoint.* | Drunk PowerPoint | =
+experiencecolumbus.com | @ Departs from the (.*) | = | \1
+columbus/ | @ 5819 Chantry Dr.* | = | Otherworld
+columbus/ | (Installation of Officers.*|.*Shrine Club Meeting) | - | -
+columbus/ | @ Lemons and Limes Boutique.* | Mahjong 101 | Lemons and Limes Boutique
+bigscioty.com | Roscommon Sessions; Caller: Gaye Fifer | Contra Dance with Roscommon Sessions | =
+bigscioty.com | Not Contra But Square Dancing.* | Square Dancing | =
+columbusfolkmusicsociety.org | Next Event: (.*) | \1 | =
+gahanna.gov | (Kindertots|Kinderdance|DramaKids.*|Sporties for Shorties) | - | -
+hankstexasstylebbq.com | Hank's will be.* | - | -
+germaniacolumbus.org | Royal Shoot.* | - | -
+tickets.capa.com | @ Lincoln Theatre and CAPA | = | Lincoln Theatre
+nataliesgrandview.com | @ I Like It Like That | = | Natalie's Grandview
+columbusjazz.org | @ Natalie's Music Hall.* | = | Natalie's Music Hall & Kitchen
+columbuscatholic.org | .*Catechist Formation | - | -
+drive-inmovies.com | (.*) St\d | \1 | =
+soul2goohio.com | First Fridays = (.*) | First Fridays: \1 | =
+understorycbus.com | Want to make.* | - | -
+universe.com | The Fillmore | - | -
+# Indianapolis, read house by house on 2026-12-25
+alexandercolemandance.com | ACDC Rising Stars.* | - | -
+turntableindy.com | @ Artist Tech Pack | = | Turntable
+events.butler.edu | .*DEI Learning Day | - | -
+indianapoliszoo.com | (Meet a reindeer|Chimpanzee Chat|Ray Feed|Dolphin Presentation) | - | -
+indianapoliszoo.com | .* | = | Indianapolis Zoo
+dancekal.app.getcuebox.com | winter | Winter | =
+indianapolis/ | @ Eugene and Marilyn Glick Eye.* | = | Glick Eye Institute
+unitedskates.com/indy | FUN, (.*) | \1 | =
+events.iu.edu/iukartgallery | @ Indiana Pork Tent.* | = | Indiana State Museum
+indycdandvinyl.com | Emo Nite @ The 808 | Emo Nite with Sell Out Boy | =
+internationaldistrict.com | Programa H\.E\.L\.P.* | - | -
+kankanindy.com | \+\d+ more | - | -
+mashcraft.com | MashCraft( Fishers)? Trivia | Trivia | =
+mashcraft.com | Singo at MashCraft.* | Singo | =
+news.uindy.edu | / .*the-music-of-weather-report.* | The Music of Weather Report | =
+news.uindy.edu | / .*molto-piano-dances.* | Molto Piano: Dances and Other Favorites | =
+sunkingbrewing.com | FIshers:? (.*) | \1 | Sun King, Fishers
+sunkingbrewing.com | (Fishers|Indianapolis|Carmel|Westfield):? (.*) | \2 | Sun King, \1
+sunkingbrewing.com | Live Music: DOn Clark | Live Music: Don Clark | =
+indianapolis/ | Colts vs\.? .* | - | -
+volumedance.com | .* | - | -
+indianapolis/ | Medicated Mind @.* | Medicated Mind | Whiskey Business - Lawrence
+indianapolis/ | Coaching with Joe Connelly | - | -
+# Jacksonville, read house by house on 2026-12-25
+events.jacksonville.gov | @ 465 11th Ave.* | = | St. Paul's by-the-Sea
+cafesanmarco.com | @ Bar | = | Cafe San Marco
+visitjacksonville.com | The city goes all out for New Year's Eve | Early Bird New Year's Eve | Legacy
+jcajax.org | (Soccer 101.*|Basketball 101.*|Junior Gymnastics.*|JCA Fencing Academy.*) | - | -
+jcajax.org | @ David A\. & Linda B\. Stein.* | = | Jewish Community Alliance
+javiolobolo.com | .*\(\d+-\d+ Years\) | - | -
+matthewsrestaurant.com | San marco's best kept secret | - | -
+go.steelpony.com | Creativity is how.* | Art of Becoming | =
+yellowhouseart.org | School Board Meetings | - | -
+kickersjax.com | (.*) - FREE | \1 | =
+paintingwithatwist.com | HOLIDAY SPECIAL \$10 OFF (.*) | \1 | =
+paintingwithatwist.com | (.*) - \$\d+ OFF | \1 | =
+paintingwithatwist.com | COMP DRINKS 21\+ (.*) | \1 | =
+paintingwithatwist.com | Happy New Year (.*?) (Fam Fun|\$5 Off).* | \1 | =
+gracenote.beer | Silent book club.* | Silent Book Club | =
+burlockandbarrel.com | Cowford Business Club.* | - | -
+burlockandbarrel.com | (.*\S) at Burlock & Barrel | \1 | =
+floridatheatre.com | .*Ticket Drawing | - | -
+smccjax.org | (Season English ESL Classes|Divorce Care) | - | -
+# Louisville and Memphis, read house by house on 2026-12-25
+211clover.com | One night only | - | -
+actorstheatre.org | (Broadway singalong.*|Curtain up!.*|.*Scene Study Begins) | - | -
+kyshakespeare.com | Louisa May.* | = | Actors Theatre
+copperandkings.com | Continue reading.* | New Year's Eve on the Rooftop: Mirror Mirror | =
+sippinsantawhiskeyrow.com | (Now Open through.*|Food availability.*) | - | -
+fallscitybeer.com | Unwind after work.* | - | -
+kydanceevents.com | Donuts.* | - | -
+kydanceevents.com | OUR Last weekly Sunday dance | Our last weekly Sunday dance | =
+louisville-astro.org | Event Status | - | -
+louisville-astro.org | LAS General Meeting | Louisville Astronomical Society meeting | Epiphany Catholic Church
+capacitycontemporary.com | (Events and Openings|Grand Opening|Public opening reception) | - | -
+capacitycontemporary.com | Naomi Choi \| I Am a Vessel | Naomi Choi: I Am a Vessel | =
+sportsdromespeedway.com | .*Banquet | - | -
+ovwrestling.com | .*@ La Porte | - | -
+thecafetogo.com | Prime Rib Fridays | - | -
+varanese.com | (Service Industry Sunday|Martini Mondays) | - | -
+vintagefiremuseum.org | .*for Members | - | -
+cornerlouisville.com | Wine Mondays | - | -
+thebaycigarlounge.com | Here's To You and 2027.* | Here's To You and 2027 | =
+thebaycigarlounge.com | Soul Sessions; (.*) | Soul Sessions, hosted by Chrisette Michele | =
+louisvillecomedy.com | Boe Blast - .* | Boe Blast | =
+jewishlouisville.org | @ Trager Family JCC.* | = | Trager Family JCC
+dbsbistro.com | Comedy show downstairs | Comedy show | =
+memphis/ | @ FedEx Forum | - | -
+hitonecafe.com | .*Dildo.* | - | -
+magnoliamay.com | House cash prizes.* | - | -
+memphissymphony.org | (Halloran Centre|Robert Moody) | - | -
+wiseacrebrew.com | (Medal Mondays.*|.*Happy Hour|.*'Appy Hour|Sunday Snackdown) | - | -
+thepumpingstationmemphis.com | Tacos!.* | - | -
+drusbar.com | (.*) \(\d\) | \1 | =
+drusbar.com | .* | = | DRUS Bar
+movingartsacademyofdance.com | Ballet .* | - | -
+# Oklahoma City and El Paso, read house by house on 2026-12-25
+nightsky.jpl.nasa.gov | @ 2020 Remington Place | = | Science Museum Oklahoma
+downtownokc.com | @ Acm@uco | = | ACM@UCO
+cheyannemarie.com | 26th Annual United Way Gala | - | -
+coopaleworks.com | OKC | - | -
+glenthomasart.com | Five Classes | - | -
+cityofdelcity.gov | (Total Wellness.*|.*Neighborhood Watch) | - | -
+thelmagaylordacademy.com | .* | - | -
+visitokc.com | KARAOKE is back.* | Karaoke | =
+visitokc.com | Weekly Trivia Night | - | -
+visitokc.com | @ Skirvin, a Hilton Hotel | = | The Skirvin Hilton
+visitokc.com | (.*?),? [@a]t? the Dock | \1 | =
+visitokc.com | (.*) @ The Dock | \1 | =
+okcciviccenter.evenue.net | Have A Promo Code.* | - | -
+oklahoma-city/ | Bingo @ S&[Bb]'?[Ss] Auto Alley | Bingo | S&B's Burger Joint
+gobms.org | TX Jam Session | - | -
+visitelpaso.com | @ All tours meet at San Jacinto.* | = | San Jacinto Plaza
+events.elpasotexas.gov | Reintroduction of.* | - | -
+events.elpasotexas.gov | @ El Paso Downtown Artist.* | = | Downtown Artist and Farmers Market
+elpasolive.com | Free Holiday Movies.* | = | Plaza Theatre
+elpasolive.com | The Rink Presents: (.*) | \1 | The Rink
+elpasolive.com | Jewel Box Series.* | = | Philanthropy Theatre
+plazaclassic.com | (Frozen|Die Hard) | - | -
+el-paso/ | @ Farmers Market at Ardovino's | = | Ardovino's Desert Crossing
+marginnotesbookbar.com | (.*) \(NO BOOK\) | \1 | =
+txculinary.com | Cook & Cork \| (.*) | Cook & Cork: \1 | =
+visitelpaso.com | Gabriel Iglesias( - .*)? | Gabriel Iglesias: The 1976 Tour | =
+versoelpaso.com | Wednesday Trivia Nights | - | -
+versoelpaso.com | Live Music Every Friday | Live Music | Verso
+# Tucson and Little Rock, read house by house on 2026-12-25
+nightsky.jpl.nasa.gov | Star Party at Agua Caliente Park | Stargazing | Agua Caliente Park
+nightsky.jpl.nasa.gov | Star Party at Juan Santa Cruz.* | Stargazing at Tucson Mountain Park | Juan Santa Cruz Picnic Area
+tucson/ | @ Jacome Plaza | = | Jácome Plaza
+downtowntucson.org | Downtown Pep Rally.* | Downtown Pep Rally | =
+events.humanitix.com/secrt-j-zz | .* | The Secrt J@zz Series | The Lounge at ATC
+events.humanitix.com/afterglow | .* | Afterglow with Morani Sanders | The Lounge at ATC
+downtowntucson.org | the Secrt J@zz.* | The Secrt J@zz Series | The Lounge at ATC
+livetheatreworkshop.org | Full Semester.* | - | -
+buttonbrewhouse.com | New Hours.* | - | -
+dragoonbrewing.com | (at ease cookz|Ahmi Bakes.*) | - | -
+thefrozencactus.com | (10 days before christmas|Steelers fan club.*) | - | -
+thefrozencactus.com | karaoke and taco tuesdays | Karaoke and Taco Tuesdays | =
+thefrozencactus.com | wendingo crossing | Wendingo Crossing | =
+southernazwatercolorguild.com | Fiesta Sonora.* | Fiesta Sonora Point Show | Southern Arizona Watercolor Guild
+yoga4alltucson.org | Next Sound Healing | Sound Healing | =
+pima.bibliocommons.com | (Microsoft Word.*|Curso de computaci.*|Snack Time|Create Club) | - | -
+tucson/ | College of Pharmacy Campus Tour | - | -
+tucson/ | Kade Findley @ Fuku | Kade Findley | =
+coronettucson.com | @ Dining Room, Coronet.* | = | Coronet Restaurant
+resy.com/cities/tucson-az | @ Dining Room, Coronet.* | = | Coronet Restaurant
+thetapandbottle.com | (.*) at T&B (Downtown|North) | \1 | =
+pueblovidabrewing.com | Wednesday Team Trivia Night | Team Trivia | Pueblo Vida Brewing
+brandylion.bar | Greek Love.* | - | -
+downtowntucson.org | Knights of (Karaoke|Comedy): .* | Knights of \1 | Brandylion
+downtowntucson.org | DJ Psoas at Brandylion | DJ Psoas | Brandylion
+downtowntucson.org | Rhythm & Poetry Open Mic | Rhythm & Poetry | Brandylion
+downtowntucson.org | .*Bears, Beets, Bonus Questions.* | Bears, Beets, Bonus Questions | Plaza Stage, Hotel Congress
+downtowntucson.org | Manifest the Magic.* | Manifest the Magic | Club Congress
+downtowntucson.org | Santa Pachita.* | Santa Pachita | Plaza Stage, Hotel Congress
+hotelcongress.com | GWD Presents: Jeopardy Bar League | - | -
+centralarkansaslibrarysystemcals.libnet.info | @ Ron Robinson Theater | = | Central Arkansas Library
+centralarkansaslibrarysystemcals.libnet.info | @ Ron Robinson Theater Library | = | Ron Robinson Theater
+centralarkansaslibrarysystemcals.libnet.info | Cals & Lrsd.* | - | -
+centralarkansaslibrarysystemcals.libnet.info | (.*) \(((19|20)\d\d), (NR|G|PG|PG-13|R)\) | \1 (\2) | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-stetson.* | Little Rock vs Stetson, men's basketball | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-fgcu.* | Little Rock vs FGCU, men's basketball | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-west-g.* | Little Rock vs West Georgia, men | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-eastern.* | Little Rock vs Eastern Kentucky, men | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-tarleton.* | Little Rock vs Tarleton State, men | =
+events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-north-a.* | Little Rock vs North Alabama, men | =
+events.ualr.edu | / .*/\d+-womens-basketball-little-rock-vs-eastern.* | Little Rock vs Eastern Kentucky, women | =
+events.ualr.edu | / .*/\d+-womens-basketball-little-rock-vs-central.* | Little Rock vs Central Arkansas, women | =
+gallery26.com | .*Annual Holiday Show | - | -
+arkansassymphony.org | @ ASO Stella Boyle.* | = | Stella Boyle Smith Music Center
+# Odds and ends in cities read earlier, 2026-12-25
+stonebrewing.com | Food Pop-?[Uu]p.* | - | -
+miami.mangos.com | Best Miami Food.* | - | -
+events.vanderbilt.edu | / .*tien-hsin-cindy-wu-and-michael-nicolas.* | Tien-Hsin Cindy Wu and Michael Nicolas | =
+detroit/https://tsdmaac.org | @ Tsdmaac | = | The Sanctuary (TSDMAAC)
+stoopstorytelling.com | Begin Again.* | = | Pikesville Armory
+conventionforce.com | Ring in 2027.* | - | -
+visitdetroit.com | Candlelight: Tribute to Queen.* | = | Christ Church Detroit

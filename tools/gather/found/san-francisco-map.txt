@@ -1,5 +1,5 @@
 carried https://www.waltdisney.org/calendar | The Walt Disney Family Museum | museum | 37.8013,-122.4586 | 4/44 | 12-24 16:00 Early Closure @  | http://www.waltdisney.org/
-communico https://berkeleypubliclibrary.libnet.info | Sf Folk Music Club | music | 37.7655,-122.448 | 38/215 | 12-28 18:30 Monday Evening Storytime @Central CCR @ Central Library | http://www.sffmc.org
+communico https://berkeleypubliclibrary.libnet.info | Berkeley Public Library | library | 37.7655,-122.448 | 38/215 | 12-28 18:30 Monday Evening Storytime @Central CCR @ Central Library | http://www.sffmc.org
 ical https://womensaudiomission.org/events/?ical=1#https://womensaudiomission.org/ | Women's Audio Mission | theater | 37.7633,-122.4107 | 2/3 | 01-26 18:30 Women's Audio Mission - Spring Academy 2027 (Los Angeles) @ 211 W Avenue 33, 211 West Avenue 33, Los | http://www.womensaudiomission.org
 listing https://bearracuda.com https://bearracuda.com/ https://bearracuda.com/events/sd/ https://bearracuda.com/events/abp/ | Bearracuda San Francisco | club | 37.7689,-122.4193 | 3/3 | 12-31 21:00 Denver NYE @ Bearracuda | https://bearracuda.com
 listing https://chandler-gallery.com/ https://chandler-gallery.com/events/ | Chandler Gallery | gallery | 37.7855,-122.4222 | 3/3 | 01-07 17:00 SF First Thursday Art Walk @ 1111 Geary Boulevard | https://chandler-gallery.com/

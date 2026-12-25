@@ -621,3 +621,94 @@ fort-worth | https://atheneumcider.com/ | out | .*
 fort-worth | https://atheneumcider.com/ | Wed | 18:00 | Fort Worth Game Night | Atheneum Cider
 fort-worth | https://atheneumcider.com/ | Thu | 18:00 | Tabletop Game Night | Atheneum Cider
 fort-worth | https://atheneumcider.com/ | Fri | 19:00 | Music Bingo | Atheneum Cider
+# San Jose, from their own pages on 2026-12-25
+san-jose | https://splashsj.com/ | Sat | 22:00 | Saturgays | Splash Video Dance Bar
+san-jose | https://www.hopandvinesj.com/location | out | .*
+san-jose | https://theoldwagonsaloon.com/events/ | out | .*
+san-jose | https://theoldwagonsaloon.com/events/ | Wed | 20:30-23:00 | Country Karaoke | The Old Wagon Saloon & Grill
+san-jose | https://theoldwagonsaloon.com/events/ | Thu | 20:00-23:00 | DJ Shivers, Beginner Line Dance | The Old Wagon Saloon & Grill | $10
+san-jose | https://theoldwagonsaloon.com/events/ | 2026-12-31 | 20:00-23:00 | DJ Shivers | The Old Wagon Saloon & Grill
+san-jose | https://theoldwagonsaloon.com/events/ | Fri | 21:00-00:30 | Country Clubbing Friday | The Old Wagon Saloon & Grill | $5
+san-jose | https://theoldwagonsaloon.com/events/ | Sat | 20:00-00:00 | Country Stepping Saturday with Johnny | The Old Wagon Saloon & Grill | $10
+san-jose | https://theoldwagonsaloon.com/events/ | 2026-12-27 2027-01-03 | 16:00-19:30 | Sunday Funday: Country Swing & Line Dancing | The Old Wagon Saloon & Grill | $10
+san-jose | https://www.encantosj.com/ | out | .*
+san-jose | https://www.encantosj.com/ | Fri | 21:00 | Live DJ Music | Encanto
+san-jose | https://www.encantosj.com/ | Sat | 22:00 | DJ | Encanto
+# more bars, from their own pages on 2026-12-25
+los-angeles | https://www.enclavela.com/events | out | .*
+los-angeles | https://www.enclavela.com/events | Wed | 18:45 | Run Club | The Enclave
+los-angeles | https://www.enclavela.com/events | Fri | 17:30 | Live Music | The Enclave
+los-angeles | https://www.enclavela.com/events | Sat | 18:30 | Live Music | The Enclave
+los-angeles | https://www.eatdrink33.com/event | out | .*
+los-angeles | https://www.eatdrink33.com/event | Mon | 20:30 | Trivia | 33 Taps, Culver City
+los-angeles | https://www.eatdrink33.com/event | Tue | 20:00 | Trivia | 33 Taps, DTLA
+los-angeles | https://www.eatdrink33.com/event | Wed | 20:00 | Trivia | 33 Taps, Silver Lake
+los-angeles | https://www.eatdrink33.com/event | Thu | 20:30 | Trivia | 33 Taps, West Hollywood
+los-angeles | https://www.eatdrink33.com/event | Thu | 21:00-00:00 | Karaoke | 33 Taps, Silver Lake
+los-angeles | https://www.inkwelltavern.com/ | out | .*
+los-angeles | https://www.inkwelltavern.com/ | Mon | 20:00 | Karaoke | Inkwell Tavern
+los-angeles | https://www.inkwelltavern.com/ | Tue | 20:00 | Nerdology: A Pop Culture Trivia Game Show | Inkwell Tavern
+los-angeles | https://www.thecantiki.com/weekly-events | out | .*
+los-angeles | https://www.thecantiki.com/weekly-events | Sun | 20:00 | Trivia | The Cantiki
+los-angeles | https://www.thecantiki.com/weekly-events | Mon | 20:30 | Comedy Open Mic | The Cantiki
+los-angeles | https://www.thecantiki.com/weekly-events | 3rd Thu | 20:00 | Trivia with a Twist | The Cantiki
+los-angeles | https://www.thebarkleyrestaurant.com/events/ | out | .*
+baltimore | https://maxs.com/weekly-events/ | out | (Karaoke|Karaoke Night|Stand Up Comedy|Open Mic|Trivia|Trivia Night)
+baltimore | https://maxs.com/weekly-events/ | Wed | 21:00-23:00 | Stand Up Comedy Open Mic | Max's Taphouse
+baltimore | https://maxs.com/weekly-events/ | Thu | 20:00-22:00 | Trivia | Max's Taphouse
+baltimore | https://maxs.com/weekly-events/ | Fri Sat | 21:30-01:00 | Karaoke | Max's Taphouse
+baltimore | https://maxs.com/weekly-events/ | Sat | 20:00-21:00 | Stand Up Comedy Showcase | Max's Taphouse
+baltimore | https://powerplantlive.com/Events-and-Entertainment | out | (Craft Night|Karaoke|Karaoke Night|Live Music)
+baltimore | https://powerplantlive.com/Events-and-Entertainment | Thu | 20:00-00:00 | Karaoke | Rally's Corner Bar
+baltimore | https://powerplantlive.com/Events-and-Entertainment | Fri | 20:30-00:00 | Karaoke Night | Luckie's Tavern
+detroit | https://www.thirdstreetdetroit.com | out | .*
+detroit | https://www.commonpub.com/events | out | .*
+detroit | https://www.commonpub.com/events | Wed | 19:00-21:00 | Trivia | Common Pub
+detroit | https://www.commonpub.com/events | 1st 2nd 3rd Sat | 20:00-22:00 | Un-Common Karaoke | Common Pub
+detroit | https://www.commonpub.com/events | last Thu | 18:30-21:00 | Jazz Night with Keshtkar & Co | Common Pub
+indianapolis | https://www.sunkingbrewing.com/event-calendar | out | (Hambone's Trivia|Trivia Night|Trivia|Bingo|Live music)
+columbus | https://bossygrrls.com/events-1 | out | .*
+indianapolis | https://10thstreetpub.com/events/ | out | .*
+indianapolis | https://10thstreetpub.com/events/ | Mon | 18:30 | Poker tournament | 10th Street Pub | Free
+indianapolis | https://10thstreetpub.com/events/ | Tue | 17:00-18:00 | Bingo | 10th Street Pub | Free
+jacksonville | https://solunecoffee.com/ | out | .*
+jacksonville | https://solunecoffee.com/ | Fri | 18:00 | Art Jam | Solune Coffee
+jacksonville | https://solunecoffee.com/ | Fri | 20:00 | Rhythm & Muse | Solune Coffee
+jacksonville | https://solunecoffee.com/ | 2026-12-27 | 20:00-22:00 | Terrytown, The Portrait, Jaguardini | Solune Coffee
+jacksonville | https://solunecoffee.com/ | 2026-12-31 | 19:00 | Sober New Year's Party | Solune Coffee
+jacksonville | https://solunecoffee.com/ | 2027-01-06 | 20:00 | Figure Study | Solune Coffee
+jacksonville | https://www.mvpsjax.com/ | out | .*
+jacksonville | https://www.mvpsjax.com/ | Wed | 19:00-21:00 | Bingo | MVP's Sports Grille
+jacksonville | https://www.mvpsjax.com/ | Thu | 21:00-01:00 | Karaoke | MVP's Sports Grille
+jacksonville | https://www.mvpsjax.com/ | Fri | 19:00-21:00 | Trivia | MVP's Sports Grille
+jacksonville | https://www.mvpsjax.com/ | Fri | 21:00-01:00 | DJ night | MVP's Sports Grille
+jacksonville | https://www.mvpsjax.com/ | Sun Mon | 19:00 | Poker | MVP's Sports Grille
+el-paso | https://www.versoelpaso.com | out | Live Music
+el-paso | https://www.versoelpaso.com | Fri | 21:00 | Live Music | Verso
+oklahoma-city | https://cookiesonwestern.com/ | out | .*
+oklahoma-city | https://cookiesonwestern.com/ | daily | 21:00 | Karaoke | Cookie's on Western | Free
+el-paso | https://thekingsx.com/ | out | .*
+el-paso | https://thekingsx.com/ | Mon Sat | 21:00 | Karaoke | King's X Bar
+el-paso | https://thekingsx.com/ | Tue | 20:00 | Pool Tournament | King's X Bar
+el-paso | https://thekingsx.com/ | Fri | 21:00 | Live Music | King's X Bar
+tucson | https://www.bumstedsaz.com/ | out | .*
+tucson | https://www.bumstedsaz.com/ | Fri Sat | 21:00-01:00 | Karaoke | Bumsted's
+tucson | https://www.bumstedsaz.com/ | Sun | 16:00-22:00 | Karaoke | Bumsted's
+tucson | https://www.bumstedsaz.com/ | Thu | 19:00-21:00 | Trivia | Bumsted's
+tucson | http://brandylion.bar/ | out | Live music
+little-rock | https://www.paperheartsbooks.com/ | out | .*
+little-rock | https://www.paperheartsbooks.com/ | 3rd Wed | 18:30 | Spooky Stories | Paper Hearts Bookstore
+little-rock | https://www.paperheartsbooks.com/ | last Mon | 18:30 | Silent Book Club | Pettaway Coffee
+little-rock | https://www.paperheartsbooks.com/ | 3rd Tue | 19:00 | Books on Tap | Lost Forty Brewing
+el-paso | https://elpasobiergarten.com/daily-and-events | out | .*
+el-paso | https://elpasobiergarten.com/daily-and-events | Tue | 19:00 | Karaoke | El Paso Biergarten
+el-paso | https://elpasobiergarten.com/daily-and-events | Fri Sat | 20:00-00:00 | Live Music | El Paso Biergarten
+baltimore | https://www.salsa-now.net/ | out | .*
+san-francisco | https://jaxvineyards.com/events/ | out | .*
+detroit | https://www.hatchart.org/ | out | .*
+detroit | https://www.hatchart.org/ | 2026-12-31 | 18:00-00:00 | New Year's Eve Figure Drawing | Hatch Headquarters | $10
+detroit | https://www.hatchart.org/ | last Wed | 19:00-22:00 | Wednesday Night Cartooning | Hatch Headquarters
+detroit | https://www.hatchart.org/ | 2nd Tue | 18:30-21:30 | Figure Drawing | Hatch Headquarters
+detroit | https://www.hatchart.org/ | last Mon | 18:30-21:30 | Figure Drawing | Hatch Headquarters
+el-paso | https://neepcollective.com/trivia | out | .*
+el-paso | https://neepcollective.com/trivia | Wed | 19:00 | Trivia | NEEP Collective
