@@ -73,6 +73,8 @@ def same(a, b):
     if not both - USUALLY and (head(x[4], v1) != head(y[4], v2) or both and both <= WEAK and x[3].lower() != y[3].lower()):
         return False  # quizzes at two sports bars: what they have in common, every bar has
     t, v, near = len(both), len(v1 & v2), abs(x[8] - y[8])
+    if not v and "$" in x[5] + y[5] and x[5].startswith("Free") != y[5].startswith("Free"):
+        return False  # two silent discos on New Year's Eve, one free, one for $25
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 - USUALLY and house(x[7]) and house(x[7]) == house(y[7]):
         return True  # three museums of one university tell of the same evening
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 and not t1 & USUALLY:
