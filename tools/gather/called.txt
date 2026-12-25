@@ -1258,3 +1258,20 @@ arlington.org/event/test-your-mic | .* | - | =
 pinkyswearnyc.com | Friday Night With Human Records | Dance Party with Pray for Christian | =
 lushwineandspirits.com | New Year's Eve | - | =
 mivaquitatx.com | DJ Night at Malafama | - | =
+txculinary.com/service-page/cook-cork-arrivedeci-2026 | Cook & Cork | Cook & Cork: Arrivederci 2026 | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-passione-italiana | Cook & Cork | Cook & Cork: Passione Italiana | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-a-night-in-argentina | Cook & Cork | Cook & Cork: A Night in Argentina | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-a-taste-of-greece | Cook & Cork | Cook & Cork: A Taste of Greece | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-cucina-toscana | Cook & Cork | Cook & Cork: Cucina Toscana | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-seoul-kitchen | Cook & Cork | Cook & Cork: Seoul Kitchen | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-an-evening-in-spain | Cook & Cork | Cook & Cork: An Evening in Spain | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-sicilian-night | Cook & Cork | Cook & Cork: Sicilian Night | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-steak-bourbon | Cook & Cork | Cook & Cork: Steak & Bourbon | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-the-golden-table-1 | Cook & Cork | Cook & Cork: The Golden Table | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-the-art-of-sushi-1 | Cook & Cork | Cook & Cork: The Art of Sushi | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-eatalian-gnocchi-9 | Cook & Cork | Cook & Cork: Eatalian Gnocchi | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-the-brazilian-table-1 | Cook & Cork | Cook & Cork: The Brazilian Table | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-the-whiskey-edit | Cook & Cork | Cook & Cork: The Whiskey Edit | Texas Culinary Institute
+txculinary.com/service-page/cook-cork-peruvian-soul | Cook & Cork | Cook & Cork: Peruvian Soul | Texas Culinary Institute
+hattiloo.org | This show features .* | - | =
+hattiloo.org | Meet us at Culture Box for Open Mic Night | - | =

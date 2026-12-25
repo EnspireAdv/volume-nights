@@ -819,3 +819,80 @@ jacksonville | https://www.hoptinger.com/happenings-5points | out | .*
 jacksonville | https://www.hoptinger.com/happenings-5points | Wed | 19:30 | Trivia Night | Hoptinger, 5 Points
 jacksonville | https://www.hoptinger.com/happenings-5points | Thu | 22:00 | Nick Fresh | Hoptinger, 5 Points
 jacksonville | https://www.hoptinger.com/happenings-5points | Fri Sat | 22:00 | Live Music and Rotating DJs | Hoptinger, 5 Points
+jacksonville | https://stringssportsbrewery.com/events/ | out | .*
+jacksonville | https://stringssportsbrewery.com/events/ | Tue | 18:00-19:30 | Bingo | Strings Sports Brewery, Jax Beach
+jacksonville | https://stringssportsbrewery.com/events/ | Fri Sat | 19:30-22:30 | Brews & Beats Live Music | Strings Sports Brewery, Jax Beach
+jacksonville | https://www.forescoregolf.com/happenings | out | .*
+jacksonville | https://www.forescoregolf.com/happenings | Thu | 19:30 | Trivia Night | Fore Score Golf Tavern, Gate Parkway
+jacksonville | http://moondogpiehouse.com/ | out | .*
+jacksonville | http://moondogpiehouse.com/ | Tue | 19:00 | Trivia | Moon Dog Pie House
+indianapolis | https://www.empirestreetindy.com/Events | Thu | 22:00 | Throwback Thursday: 90s & 2000s Patio Party | Empire Street Bar and Grill
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | out | .*
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Tue | 18:30 | Euchre | The Tailgate
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Wed | 21:00 | Karaoke | The Tailgate
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Thu | 19:30 | Trivia | The Tailgate
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Fri | 22:00 | Karaoke | The Tailgate
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Sat | 21:00 | Karaoke | The Tailgate
+indianapolis | https://www.thetailgatebarandgrill.com/events-and-entertainment | Sun | 18:30 | Pokeno | The Tailgate
+indianapolis | https://www.justwingnit.com/event-list | out | .*
+indianapolis | https://www.justwingnit.com/event-list | Tue | 21:00 | DJ Rated R | Just Wing'n It
+indianapolis | https://www.justwingnit.com/event-list | Thu | 20:30 | Karaoke Night | Just Wing'n It
+indianapolis | https://www.justwingnit.com/event-list | Fri | 22:00 | Flashback Friday with DJ Rated R | Just Wing'n It
+baltimore | https://www.mobtownballroom.com/ | out | .*
+baltimore | https://www.mobtownballroom.com/ | Mon Fri | 20:00 | Swing Dancing with a Beginner Lesson | Mobtown Ballroom
+baltimore | https://www.mothersgrille.com/events | out | .*
+baltimore | https://www.mothersgrille.com/events | Tue | 19:30 | Trivia | Mother's Peninsula Grille, Arnold
+baltimore | https://www.mothersgrille.com/events | Thu | 19:00 | Live Jams of Grateful Dead & Related Songs | Mother's Peninsula Grille, Arnold
+charlotte | https://snugrock.com/ | out | .*[Kk]araoke.*|.*KARAOKE.*
+charlotte | https://snugrock.com/ | Thu | 21:00-02:00 | Bone Snugs N Harmony Karaoke Party | Snug Harbor
+charlotte | https://snugrock.com/ | Sun | 18:00-02:00 | Bone Snugs N Harmony Karaoke Party | Snug Harbor
+charlotte | https://snugrock.com/ | 2026-12-26 | 21:00 | Off the Wall: Best of the 80s + New Jack Swing | Snug Harbor
+charlotte | https://snugrock.com/ | 2026-12-31 | 21:00-02:00 | Bone Snugs N Harmony New Year's Eve Karaoke Party | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-02 | 21:00 | Frute with Ranford Almond & Peach Candy Nut Boys | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-08 | 21:00 | Little Mountain Kart Club with Redwood Sleeper | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-09 | 21:00 | Shoegaze Fest with Catchbliss, Bluegill, Scrlett | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-15 | 21:00 | Featherpocket with Anna Kim & Pickety Split | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-16 | 21:00 | CLT Breaks Presents Enter the Chamber | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-20 | 21:00 | Boy A/C with Warp Street, Wilde Green, Lovergrrl | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-22 | 21:00 | I Hate Dave with Reveri3, Horse Island | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-23 | 21:00 | Ellie K with LaureNicole & Y'all're | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-26 | 20:00 | Major with Sophia | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-27 | 21:00 | Ray Gun Sally with 77 Lies | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-01-30 | 21:00 | Never Easy with Postdrome | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-02-05 | 21:00 | Offspec with Infinxty & Vitals US | Snug Harbor
+charlotte | https://snugrock.com/ | 2027-02-06 | 21:00 | Liam St. John with Izzy Mahoubi | Snug Harbor
+jacksonville | https://www.thecasbahcafe.com/events | out | .*
+jacksonville | https://www.thecasbahcafe.com/events | Tue | 20:00 | Trivia Nation with Rance Adams | Casbah Cafe
+jacksonville | https://www.thecasbahcafe.com/events | Wed | 20:00 | Flamenco Live Music with Goliath Flores | Casbah Cafe
+jacksonville | https://www.thecasbahcafe.com/events | Thu Fri Sat | 21:30 | Cabaret Belly Dancing | Casbah Cafe
+jacksonville | https://www.thecasbahcafe.com/events | Sun | 21:00-00:00 | Live Jazz | Casbah Cafe
+jacksonville | https://outreachbingo.com/ | out | .*
+jacksonville | https://outreachbingo.com/ | Wed Fri Sat | 18:30 | Bingo | Outreach of America Bingo, Orange Park
+jacksonville | https://outreachbingo.com/ | Sun | 17:30 | Bingo | Outreach of America Bingo, Orange Park
+jacksonville | https://www.latindancejax.com/events | out | .*
+jacksonville | https://monarchballroomdance.com/ | out | .*
+jacksonville | https://monarchballroomdance.com/ | Mon | 19:00 | Rueda de Casino | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | Tue | 18:00 | Salsa Tuesdays | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | Wed | 18:00 | Line Dancing | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | Wed | 19:00 | Country Swing | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | Thu | 18:00 | Bachata Thursdays | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | Sun | 17:00 | West Coast Swing | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | 1st Sat | 20:00-01:00 | Latin Dance Social | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | 2nd 4th Fri | 18:00-20:00 | Ballroom Fusion Dance Party | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | 2nd 4th Sat | 18:00-23:00 | Country Dance Social | Monarch Ballroom
+jacksonville | https://monarchballroomdance.com/ | 3rd Sat | 18:00-22:00 | Family Country Dance Social | Monarch Ballroom
+jacksonville | https://bedlamlive.com/ | out | .*
+jacksonville | https://bedlamlive.com/ | Tue | 18:30-21:30 | Thunder Buddies Open Jam Sesh | Bedlam Live, Atlantic Beach
+jacksonville | https://bedlamlive.com/ | Sun | 15:00-18:00 | Sunday Funday Music | Bedlam Live, Atlantic Beach
+jacksonville | https://bedlamlive.com/ | Sun | 20:00 | Stand Up Comedy | Bedlam Live, Atlantic Beach
+oklahoma-city | https://luckysbingomwc.com/ | out | .*
+oklahoma-city | https://luckysbingomwc.com/ | Mon Tue Wed Thu Fri Sat | 18:00 | Bingo | Lucky's Bingo, Midwest City
+san-jose | https://www.oflahertyspub.com/calendar-1 | out | .*
+san-jose | https://www.oflahertyspub.com/calendar-1 | Sun Mon | 21:00 | Karaoke | O'Flaherty's Irish Pub
+san-jose | https://www.oflahertyspub.com/calendar-1 | Tue | 18:30 | Live Irish Seisiún | O'Flaherty's Irish Pub
+san-jose | https://www.oflahertyspub.com/calendar-1 | Wed | 20:00-22:00 | Trivia | O'Flaherty's Irish Pub
+louisville | https://www.litcigarbarandlounge.com/ | out | .*
+louisville | https://www.litcigarbarandlounge.com/ | Mon Wed | 18:00-22:00 | Poker Night | Lit Cigar Bar and Lounge
+louisville | https://www.litcigarbarandlounge.com/ | Thu | 20:00-00:00 | Karaoke Thursdays | Lit Cigar Bar and Lounge
+louisville | https://www.litcigarbarandlounge.com/ | Sat | 16:00-21:00 | Poker Night | Lit Cigar Bar and Lounge
+louisville | https://www.litcigarbarandlounge.com/ | Sat | 22:00-02:00 | DJ in the House | Lit Cigar Bar and Lounge
