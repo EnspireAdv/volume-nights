@@ -8,7 +8,7 @@
 1 of 3: new-york listing https://www.wolfhoundnyc.com/ https://www.wolfhoundnyc.com/calendar/1/wol | +3 Sun 01-03 9:00 Industry NYE @ The Wolfhound https://www.wolfhoundnyc.com/calendar/2026/12/31/industry-nye
 1 of 50: san-francisco tribe https://madroneartbar.com | -2 Wed 12-30 9:30 Nu Noize New Year's @ Madrone Art Bar https://madroneartbar.com/event/nu-noize-2027-01-01/
 
-== titles that name another day: 29
+== titles that name another day: 28
 baltimore Mon 12-28 7:00 Christmas Movie Night: Friday After Next @ Rally's Corner Bar https://powerplantlive.com/events-and-entertainment/events/christmas-movie-night-friday-after-next
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/first-friday-now-then-forever-february-2027
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/sowa-first-friday-now-then-forever-january-2027
@@ -23,7 +23,6 @@ fort-worth Thu 01-14 7:00 First Jason: Ari Lehman from Friday the 13th @ The Rai
 houston Fri 01-08 6:30 First Fridays: This Is How We Roll @ Well Done Cooking Classes https://welldonecc.com/public-classes/first-fridays-this-is-how-we-roll-a-sushi-experience-11/
 houston Fri 01-08 7:30 First Fridays Presents Laura Cesarco Eglin @ Inprint House https://inprinthouston.org/event/first-fridays-presents-laura-cesarco-eglin/
 memphis Fri 01-08 7:00 Music Box: Featuring Saturday Sunset @ Hattiloo Culture Box https://hattiloo.org
-memphis Fri 01-08 7:30 This show features Saturday Sunset @ Hattiloo Theatre https://hattiloo.org
 miami Wed 01-27 5:00 Fabric Thursdays @ Miami Beach Regional Library https://mdpls.org/event/18286034
 miami Wed 12-30 5:00 Friday Afternoon Magic @ Hialeah Gardens Branch https://mdpls.org/event/17471920
 new-york Sun 01-03 3:00 1st and 3rd Sundays Open Mic @ Brooklyn Music Kitchen https://brooklynmusickitchen.com/event/inspiredwordnyc-presents-1st-and-3rd-sundays-open-mic-music-poetry-come
