@@ -35,9 +35,7 @@ spothopper https://sixbyrd.com/phoenix-arcadia-six-byrd-cider-co-events | Six By
 spothopper https://theplayabarandgrill.com/phoenix-the-playa-ii-bar-and-grill-events | The Playa II Bar and Grill | bar | 33.5818,-112.012 | 2/2 | 12-26 19:00 Drag Queen Bingo @  | http://theplayabarandgrill.com/
 spothopper https://www.offtherecordphx.com/events/ | Off The Record | club | 33.4578,-112.0748 | 1/1 | 12-31 22:00 Pop into 2027 @  | https://offtherecordphx.com/
 squarespace https://www.apizm.com/events-calendar | Brill Gallery & Studio | gallery | 33.4579,-112.0608 | 1/2 | 01-15 18:00 From the Ground Up - Andrew Raub Solo Show - Opening Night @ Brill Gallery & Studio | https://www.apizm.com/brill-gallery-and-studio-about
-tribe https://aamesaaz.org | The Alano Club of Mesa | theater | 33.4125,-111.8272 | 2/4 | 01-09 16:30 Bringing The Big Book To Life! @ Mid City | http://aamesaaz.org
 tribe https://asukerr.com | ASU Kerr | theater | 33.5262,-111.9279 | 8/12 | 01-23 19:30 Blue Bayou: A Linda Ronstadt Tribute @  | https://asukerr.com/
-tribe https://azcombatsports.com | Arizona Combat Sports | bar | 33.4066,-111.9096 | 59/88 | 12-24 16:30 Kids Classes @ Arizona Combat Sports | http://www.azcombatsports.com/
 tribe https://calvaryphx.com | Calvary Bookstore | books | 33.6008,-112.1185 | 30/133 | 12-25 19:00 Friday Night Prayer @  | https://www.calvarybookstore.com
 tribe https://crybabyphx.com | Cry Baby | bar | 33.4573,-112.0729 | 1/2 | 12-31 21:00 2027 Money Drop @ CryBaby @ Crybaby | https://crybabyphx.com/
 tribe https://greenwoodbrews.com | Greenwood Brewing | brewery | 33.4586,-112.0678 | 13/13 | 12-29 19:00 Tuesday Trivia Night @ Greenwood Brewing | http://www.greenwoodbrews.com/
@@ -76,10 +74,8 @@ written https://barrelandbushelphoenix.com/ https://barrelandbushelphoenix.com/e
 written https://bonfirektap.com/ https://bonfirektap.com/events | Bonfire Craft Kitchen and Tap House | bar | 33.3341,-111.9653 | 12/12 | 12-29 18:30 Trivia @  | http://www.bonfirektap.com/
 written https://bouldersonsouthern.com/ | Boulders on Southern | bar | 33.3935,-111.8535 | 62/68 | 12-24 18:15 See the full schedule @  | http://www.bouldersonsouthern.com/
 written https://burstofbutterflies.com/ https://peoriaaz.burstofbutterflies.com/events/ https://chandleraz.burstofbutterflies.com/events/ | Burst Of Butterflies Create And Paint Studio | arts | 33.3483,-111.9088 | 31/49 | 12-27 18:30 Wine & Wheel Clay Wheel-Throwing Night (Adults BYOB) @ Burst Of Butterflies Create & Paint Stud | https://www.burstofbutterflies.com
-written https://caraalveyacting.com/ https://caraalveyacting.com/calendar/ | Cara Alvey's Actors Workshop | theater | 33.3943,-111.9328 | 8/8 | 01-06 19:00 Inquire Now @  | http://www.caraalveyacting.com/
 written https://club-contact.com/ https://club-contact.com/events/ | Club Contact | club | 33.4512,-112.0845 | 16/16 | 12-24 19:00 Not Available @  | http://www.club-contact.com/
 written https://cofdance.com/ https://cofdance.com/events/ https://cofdance.com/events/27winter-concert/ | Conservatory Of Dance | dance | 33.61,-111.9772 | 1/1 | 01-09 18:00 2027 Winter Concert @  | http://cofdance.com/
-written https://doremischool.com/ https://doremischool.com/calendar https://doremischool.com/show-choir | Do Re Mi School of the Arts | theater | 33.5756,-111.9074 | 1/1 | 01-12 17:15 show choir class @  | http://www.doremischool.com/
 written https://elks2148.com/ https://elks2148.com/events/ https://elks2148.com/charity-ball/ https://elks2148.com/programs/ | Elks Lodge 2148 | bar | 33.4735,-111.9449 | 12/12 | 01-30 17:30 Volunteer @  | http://www.elks2148.com/
 written https://fuzzyssportsgrill.com/ https://fuzzyssportsgrill.com/events/ | Fuzzy's Sports Grill | bar | 33.6113,-112.2395 | 77/77 | 12-28 18:00 Team Trivia @  | https://fuzzyssportsgrill.com/
 written https://hailmaryssportsbar.com/ https://hailmaryssportsbar.com/events https://hailmaryssportsbar.com/host | Hail Mary's Sports Bar | bar | 33.5099,-112.1884 | 18/18 | 12-29 19:00 Ahhhh Hail Bingo @  | http://www.hailmaryssportsbar.com/

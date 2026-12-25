@@ -390,3 +390,6 @@ event (overview|details?|info(rmation)?)
 explore specials
 events for MONTH
 (get|buy|find) ?tickets
+upcoming events at .*
+\d+ (days|weeks|hours|months) ago
+save my spot

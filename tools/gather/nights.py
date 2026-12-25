@@ -29,6 +29,7 @@ DATA = HERE.parent.parent / "data"
 KEEP = 4  # days that the last good answer of a calendar still counts
 MANY = {"civic", "state", "university", "library", "electronic", "tickets", "mics"}  # calendars that name a place with every event
 READ = {"written", "page", "listing"}  # readers of pages made for people, where the others get lists made for programs
+TOLD = {"written", "weekly"}  # readers of plain text, for whom "every Tuesday" is a date
 REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
            "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
            "fort-worth": "Texas", "el-paso": "Texas"}
@@ -199,7 +200,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
         tape.save(out / "tape.json.gz")
     by, lines = defaultdict(list), defaultdict(list)
     for n, (place, name, kind, finds, line) in enumerate(answers):
-        by[place[0]] += [(*f, "civic" if kind in MANY else "place", (jobs[n][1][0] in READ, n)) for f in finds]
+        by[place[0]] += [(*f, "civic" if kind in MANY else "place", (jobs[n][1][0] in READ, n, jobs[n][1][0] in TOLD)) for f in finds]
         lines[place[0]].append(line)
 
     air = json.loads((DATA / "weather.json").read_text()) if (DATA / "weather.json").exists() else {}
@@ -210,7 +211,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
         source = dict(name="", kind="tickets", lat=place[4], lon=place[5], many=True, towns=towns[key])
         seats = [(*f, "tickets") for f in (sift(e, place, source, first, nights, why) for e in sold.get(key, [])) if f]
         hand = by_hand(cities, key, first, nights)
-        finds = pick.join(by[key] + seats + hand, place[1])
+        finds = pick.join(pick.by_its_calendar(by[key]) + seats + hand, place[1])
         seen = set()
         if before and (before / f"{key}.json").exists():
             seen = {(e[3], e[4]) for e in json.loads((before / f"{key}.json").read_text())}

@@ -55,7 +55,6 @@ written https://casualchessclub.com/ https://casualchessclub.com/events/ https:/
 written https://corduroylv.com/ https://corduroylv.com/events/boozy-bingo/ https://corduroylv.com/events/friday-night-sound-check/ https://corduroylv.com/events/saturday-night-stereo-club/ | Corduroy | bar | 36.1689,-115.1401 | 9/9 | 12-31 20:00 Boozy Bingo @ Downtown Las Vegas | http://corduroylv.com/
 written https://dinoslv.com/ | Dinos Lounge | bar | 36.1875,-115.1339 | 21/21 | 12-24 22:00 KARAOKE @  | http://www.dinoslv.com
 written https://dustlasvegas.com/ | Dust Las Vegas | club | 36.1214,-115.1449 | 1/1 | 01-29 21:00 LOAD Las Vegas @  | http://dustlasvegas.com/
-written https://evolvedancecenter.com/ https://evolvedancecenter.com/events https://evolvedancecenter.com/classes https://evolvedancecenter.com/schedule | Evolve Dance Center | dance | 36.0786,-115.2418 | 3/3 | 01-02 16:15 Acro (5-7yrs) @  | http://www.evolvedancecenter.com/
 written https://jackpotbarlv.com/ | Jackpot Bar and Grill | bar | 36.1105,-115.2079 | 2/2 | 01-07 18:30 Film Industry Night @  | http://jackpotbarlv.com
 written https://lvphil.org/ https://lvphil.org/events/ https://lvphil.org/support/ https://lvphil.org/education/ | Las Vegas Philharmonic Guild | theater | 36.145,-115.2617 | 1/1 | 01-16 19:30 Rei Hotoda Conducts Brahms @  | http://www.lvphil.com
 written https://mangotangonightclub.com/ https://mangotangonightclub.com/events-2/ | Mango Tango Nightclub Club Nocturno Las Vegas | club | 36.1488,-115.2086 | 8/8 | 12-24 22:00 CHRISTMAS EVE PARTY @  | https://mangotangonightclub.com/

@@ -100,3 +100,4 @@ written https://www.tinroofbistro.com/ https://www.tinroofbistro.com/visit/ | Ti
 written https://www.votanala.com/ https://www.votanala.com/events | Votana | restaurant | 34.0494,-118.2507 | 4/4 | 12-24 17:00 Christmas Eve Prix Fixe @  | https://www.votanala.com/
 written https://www.wallst.pizza/ https://www.wallst.pizza/events | Wall ST Pizza | restaurant | 33.9978,-118.4218 | 18/22 | 12-30 17:00 Wine & Slice @  | https://wallst.pizza/
 written https://www.wirtshausla.com/ | Wirtshaus | restaurant | 34.0776,-118.3442 | 18/18 | 12-30 20:00 Wirtshaus' Trivia @  | http://www.WirtshausLA.com/
+squarespace https://lezinque.com/community | Zinqué | restaurant | 34.0803,-118.3846 | 5/6 | 01-11 18:00 mahjong mondays   west hollywood @  | https://www.lezinque.com

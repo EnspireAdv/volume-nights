@@ -121,6 +121,23 @@ def one_page(x, y):
     return x[7] == y[7] and x[3].lower() == y[3].lower()
 
 
+# The kinds of nights that a house has every week.
+HABITS = [re.compile(x, re.I) for x in (r"\b(trivia|quiz\w*)\b", r"karaoke", r"\bopen[- ]?(mic|stage)", r"bingo", r"\bjam\b", r"\bdjs?\b", r"\blive\b|\bmusic(ians)?\b", r"poker", r"line danc", r"salsa|bachata", r"\bswing\b")]
+
+
+def by_its_calendar(finds):
+    """What the calendars of one city hold, without the weekly nights that were read out of a house's text, where the house's own dated calendar
+    has that kind of night on other weekdays or at another hour: "Karaoke" on Wednesdays at 8 and Fridays at 10, not on five evenings at 8."""
+    dated = defaultdict(lambda: defaultdict(set))
+    of = lambda row: [(h, n) for n, x in enumerate(HABITS) if (h := house(row[7])) and x.search(row[3])]
+    for row, *_, which in finds:
+        for habit in () if which[2] else of(row):
+            dated[habit][row[0]].add(row[8])
+    known = {habit: {(day % 7, at) for day, hours in days.items() for at in hours} for habit, days in dated.items() if len(days) > 2}
+    return [f for f in finds if not f[-1][2] or not (told := [known[x] for x in of(f[0]) if x in known])
+            or any(day == f[0][0] % 7 and abs(at - f[0][8]) < 0.6 for k in told for day, at in k)]
+
+
 def join(finds, city=""):
     """finds: [(row, good, kind, source kind, (read from a page, which calendar))] of one city, the last part only where there is one.
     Gives back (row, good, kind, source kind) without doubles, an early and a late show as one."""

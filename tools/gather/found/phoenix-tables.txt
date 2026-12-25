@@ -5,7 +5,6 @@ spothopper https://lamoreitalian.com/phoenix-biltmore-paradise-valley-l-amore-it
 spothopper https://tacoguild.com/events | Taco Guild | restaurant | 33.4878,-112.0656 | 1/1 | 01-15 21:30 Latin Fever Night: Salsa & Bachata @  | http://tacoguild.com/
 spothopper https://tommyvscottsdale.com/events | Tommy V's Urban Kitchen & Bar Scottsdale | restaurant | 33.4947,-111.9242 | 2/2 | 12-31 17:00 🥂 CELEBRATE NEW YEAR'S EVE 2027! @  | http://tommyvscottsdale.com/
 spothopper https://vabeneaz.com/events | Va Bene Italian Restaurant - Martini & Wine Bar | restaurant | 33.3038,-111.9809 | 16/16 | 12-26 20:30 Aaron Nelson Project @  | http://www.vabeneaz.com/
-squarespace https://lezinque.com/community | Zinqué | restaurant | 33.5045,-111.9318 | 5/6 | 01-11 18:00 mahjong mondays   west hollywood @  | https://www.lezinque.com
 squarespace https://www.lathaphx.com/events | Latha | restaurant | 33.4496,-112.0655 | 1/2 | 12-26 18:00 Vibe @ Latha Kaaptivate @ Latha Restaurant and Bar | http://Lathaphx.com/
 tribe https://wildhorsepass.com | Aroma Coffee & Pasticceria - Wild Horse Pass | cafe | 33.2778,-111.9713 | 3/13 | 01-09 16:30 8 Second Saturdays Rodeo @ Buck-N Rodeo Grounds | http://www.wildhorsepass.com
 wix https://www.japanesefriendshipgarden.org/events-workshops | Japanese Friendship Garden | restaurant | 33.4368,-112.0771 | 1/12 | 01-07 17:00 Shinrin-yoku Workshop @ Phoenix | http://www.japanesefriendshipgarden.org

@@ -448,3 +448,176 @@ houston | https://www.axelradhouston.com/calendar | Tue | 20:00 | Open Mic with 
 houston | https://www.axelradhouston.com/calendar | Wed | 19:00-22:00 | Jazz Wednesdays | Axelrad | Free
 houston | https://www.axelradhouston.com/calendar | Sun | 20:00-23:00 | Punchline Sundays: comedy open mic | Axelrad | Free
 houston | https://www.axelradhouston.com/calendar | last Sat | 19:00 | Glitch Garden | Axelrad
+
+jacksonville | https://kavaandcompany.com/events/ | out | .*
+jacksonville | https://kavaandcompany.com/events/ | Mon | 19:00 | Pool Tournament | Kava & Company, Jax Beach
+jacksonville | https://kavaandcompany.com/events/ | Tue | 20:00 | 8-Ball Pool Tournament | Kava & Company, San Marco
+jacksonville | https://kavaandcompany.com/events/ | Tue | 20:00 | Bingo Night | Kava & Company, Mandarin
+jacksonville | https://kavaandcompany.com/events/ | Wed | 21:00 | Musicians Only Open Mic | Kava & Company, San Marco
+jacksonville | https://kavaandcompany.com/events/ | Thu | 20:00 | Trivia Night with Christian | Kava & Company, Mandarin
+jacksonville | https://kavaandcompany.com/events/ | Thu | 20:00 | Open Mic Jam Session | Kava & Company, Jax Beach
+jacksonville | https://kavaandcompany.com/events/ | Fri | 20:00 | Friday Live Music | Kava & Company, San Marco
+jacksonville | https://www.2ndbaybrewing.com/events | out | .*(Mahjong|Trivia|Poker).*
+jacksonville | https://www.2ndbaybrewing.com/events | Mon | 19:00 | Trivia Night | 2nd Bay Brewing
+jacksonville | https://www.2ndbaybrewing.com/events | Tue | 17:30 | Mahjong open play | 2nd Bay Brewing
+jacksonville | https://www.2ndbaybrewing.com/events | Wed | 18:30 | High Stax Poker | 2nd Bay Brewing
+jacksonville | https://thesoutherngrilljax.com/events/ | out | .*
+jacksonville | https://thesoutherngrilljax.com/events/ | Mon Fri | 18:30-21:30 | Live music | The Southern Grill
+jacksonville | https://thesoutherngrilljax.com/events/ | Tue | 19:00 | Trivia | The Southern Grill
+jacksonville | https://thesoutherngrilljax.com/live-music/ | Wed | 18:30-21:30 | Open Mic Night | The Southern Grill
+fort-worth | https://tumbleweedsfw.com/ | out | .*
+fort-worth | https://tumbleweedsfw.com/live-music.html | Fri | 21:00-01:00 | Live music | Tumbleweeds Sports Bar
+fort-worth | https://tumbleweedsfw.com/music-bingo.html | Sat | 16:30 | Music bingo | Tumbleweeds Sports Bar
+
+boston | https://www.lorettaslastcall.com/ | out | .*
+boston | https://www.lorettaslastcall.com/events | Mon | 20:00-23:00 | Partner swing dancing: lessons and open floor | Loretta's Last Call
+boston | https://www.lorettaslastcall.com/events | Wed | 20:00-23:00 | Live band line dancing | Loretta's Last Call
+boston | https://www.lorettaslastcall.com/events | Sun | 20:00-23:00 | Line dancing: lessons and open floor | Loretta's Last Call
+boston | https://www.bostonswingcentral.org | out | .*
+boston | https://www.bostonswingcentral.org | 2026-12-31 | 21:00-00:30 | New Year's Eve swing dance with Justin Meyer & Band | Epic Ballroom, Cambridge | $35
+boston | https://www.bostonswingcentral.org | 2027-01-01 | 20:00-23:45 | New Year DJ Jam: swing lesson and dancing | Epic Ballroom, Cambridge | $11 to $13
+
+los-angeles | https://rokkawhiskeybar.com/events/ | out | .*
+los-angeles | https://rokkawhiskeybar.com/events/ | Tue | 19:00-22:00 | Live band | Rokka Grill & Whiskey Bar, Bellflower
+los-angeles | https://rokkawhiskeybar.com/events/ | Fri | 20:00-23:00 | Live DJ | Rokka Grill & Whiskey Bar, Bellflower
+los-angeles | https://rokkawhiskeybar.com/events/ | Sat | 20:00-23:00 | Live band | Rokka Grill & Whiskey Bar, Bellflower
+los-angeles | https://rokkawhiskeybar.com/events/ | Sun | 11:00-14:00 | Brunch saxophonist | Rokka Grill & Whiskey Bar, Bellflower
+los-angeles | https://www.sixsevenfive.com/live-music/ | out | .*
+los-angeles | https://www.sixsevenfive.com/live-music/ | Thu | 19:00-22:00 | Noche Latina | Sixsevenfive Lounge
+los-angeles | https://www.sixsevenfive.com/live-music/ | Fri | 19:00 | The Friday Band | Sixsevenfive Lounge
+los-angeles | https://www.sixsevenfive.com/live-music/ | Sat | 19:00-00:00 | The Saturday Band, then a DJ | Sixsevenfive Lounge
+los-angeles | https://www.sixsevenfive.com/live-music/ | Sun | 16:00-22:00 | Soulfood Sunday: band at 4, jazz at 7 | Sixsevenfive Lounge
+los-angeles | https://www.lonellssoulfood.com/entertainment | out | .*
+los-angeles | https://www.lonellssoulfood.com/entertainment | Fri | 18:00-21:00 | Live jazz | Lonell's Soul Food Cuisine
+los-angeles | https://www.lonellssoulfood.com/entertainment | Sat | 18:00-21:00 | Karaoke with DJ Goddess Divine | Lonell's Soul Food Cuisine
+los-angeles | https://www.lonellssoulfood.com/entertainment | 3rd Thu | 19:00-21:00 | Comedy Night | Lonell's Soul Food Cuisine
+los-angeles | https://www.thenilebar.com/events | out | .*
+los-angeles | https://www.thenilebar.com/events | Mon | 19:00-01:00 | Talent Night with a live DJ | The Nile Restaurant and Bar
+los-angeles | https://www.thenilebar.com/events | Tue | 19:00-01:00 | Live DJ | The Nile Restaurant and Bar
+los-angeles | https://www.thenilebar.com/events | Wed | 19:00-01:00 | Karaoke Night | The Nile Restaurant and Bar
+los-angeles | https://www.thenilebar.com/events | Thu | 20:00-23:00 | Live band | The Nile Restaurant and Bar
+los-angeles | https://www.thenilebar.com/events | Fri Sat | 20:00-02:00 | Rotating DJs | The Nile Restaurant and Bar
+los-angeles | https://www.thenilebar.com/events | Sun | 19:00-01:00 | Ladies Night with DJs | The Nile Restaurant and Bar
+
+philadelphia | https://ploughstars.com/events/ | out | Live DJ|Quizzo|Trad Ceol Session
+philadelphia | https://ploughstars.com/events/ | Sun | 16:00-20:00 | Trad Ceol Session | The Plough & The Stars
+philadelphia | https://ploughstars.com/events/ | Mon | 19:30 | Quizzo | The Plough & The Stars
+philadelphia | https://ploughstars.com/events/ | Tue | 19:00-22:00 | Trad Ceol Session | The Plough & The Stars
+philadelphia | https://ploughstars.com/events/ | Fri Sat | 22:00-02:00 | Live DJ | The Plough & The Stars
+
+philadelphia | https://malelani.cafe/events | out | .*
+philadelphia | https://malelani.cafe/events | Thu | 18:30-21:30 | Open Mic with Rusty & Jan | Malelani Cafe
+philadelphia | https://malelani.cafe/events | 1st Mon | 18:30-21:30 | Musical Monday Open Mic | Malelani Cafe
+philadelphia | https://malelani.cafe/events | 2nd 4th Mon | 18:00-21:00 | Jazz Night with Bill Schenk | Malelani Cafe
+philadelphia | https://malelani.cafe/events | 3rd Mon | 17:00-20:00 | Knit Night in Mount Airy | Malelani Cafe
+philadelphia | https://malelani.cafe/events | 2nd Sat | 21:00-23:00 | Sweet Stanzas Poetry Open Mic | Malelani Cafe
+columbus | https://theatticcomedyclub.com/comedy-shows-columbus | out | Comedy open mic|Twofer Tuesday.*
+columbus | https://theatticcomedyclub.com/comedy-shows-columbus | Tue | 20:00 | Twofer Tuesday: free comedy show | The Attic Comedy Club | Free
+columbus | https://theatticcomedyclub.com/comedy-shows-columbus | Wed | 19:00 | Comedy open mic | The Attic Comedy Club | Free
+los-angeles | https://www.thewoodshollywood.com/ | out | .*
+los-angeles | https://www.thewoodshollywood.com/ | Mon | 21:30 | Karaoke with Alex Montilla | The Woods, Hollywood
+los-angeles | https://www.thewoodshollywood.com/ | 1st 3rd 4th 5th Tue | 20:00 | Comedy open mic | The Woods, Hollywood
+los-angeles | https://www.thewoodshollywood.com/ | 2nd Tue | 20:00 | Campfire Comedy with Trinna Tracy | The Woods, Hollywood
+los-angeles | https://www.thewoodshollywood.com/ | Wed | 20:00 | Best Coast Trivia | The Woods, Hollywood
+los-angeles | https://tinyshidive.com/events_calendar/ | out | .*
+los-angeles | https://tinyshidive.com/events_calendar/ | Tue | 20:00-21:30 | Bingo with Roxy Wood | Tiny's Hi-Dive
+los-angeles | https://tinyshidive.com/events_calendar/ | Wed | 20:30-23:30 | Live band karaoke | Tiny's Hi-Dive
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | out | .*
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Mon | 19:00-21:00 | Noble Trivia | Flanagan's Ale House
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Tue | 21:00-00:00 | Karaoke with Fuzzy | Flanagan's Ale House
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Wed | 19:00-21:00 | Trivia with Turned | Flanagan's Ale House
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Thu | 19:00-22:00 | Pint Night | Flanagan's Ale House
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Thu | 20:00-22:00 | Trivia with Pat | Flanagan's Ale House
+louisville | https://flanagansalehouse.com/louisville-flanagan-s-ale-house-events | Thu | 20:00-22:30 | Open mic with Katie Didit | Flanagan's Ale House
+louisville | https://hunterstationpizza.com/events/ | out | (?i)(trivia|live music|kids eat).*
+louisville | https://hunterstationpizza.com/events/ | Mon | 19:00 | Trivia Night | Hunter Station Pizza
+louisville | https://hunterstationpizza.com/events/ | Fri | 19:00-21:00 | Live music | Hunter Station Pizza
+
+miami | https://aztecasouthbeach.com/weekly-happenings/ | out | .*
+miami | https://aztecasouthbeach.com/weekly-happenings/ | Wed | 20:00-23:00 | Rockstar Karaoke | Azteca South Beach
+miami | https://aztecasouthbeach.com/weekly-happenings/ | Fri Sat | 20:00-23:00 | Live music, then Fiesta Latina | Azteca South Beach
+atlanta | https://www.255tapaslounge.com/255-live/ | out | .*
+atlanta | https://www.255tapaslounge.com/255-live/ | Thu | 20:00 | 255 Live: R&B, neo-soul and jazz bands | 255 Tapas Lounge
+miami | https://mojitos.com/events/ | out | .*
+miami | https://mojitos.com/events/ | Wed | 20:00-00:00 | Salsa Night & Cuban Cabaret | Mojitos Calle 8
+miami | https://mojitos.com/events/ | Fri | 19:00-00:00 | DJ Mago | Mojitos Calle 8
+miami | https://mojitos.com/events/ | Sat | 22:00-01:00 | Grupo Ahi Na Ma, live band | Mojitos Calle 8
+miami | https://mojitos.com/events/ | Sun | 19:30-22:30 | Sunday live music dinner | Mojitos Calle 8
+miami | https://www.happywinecalleocho.com/live-music | out | .*
+miami | https://www.happywinecalleocho.com/live-music | Tue Wed Thu Fri Sat | 19:00 | Live music | Happy Wine Calle Ocho
+miami | https://www.happywinecalleocho.com/live-music | Sun | 16:00-19:00 | Live music | Happy Wine Calle Ocho
+miami | https://www.happywinecalleocho.com/live-music | Thu | 19:30 | Flamenco | Happy Wine Calle Ocho
+miami | https://www.happywinecalleocho.com/live-music | Tue | 19:00-21:00 | Wine tasting | Happy Wine Calle Ocho | Free
+
+las-vegas | https://www.kennydavidsen.com/ | out | .*
+las-vegas | https://www.kennydavidsen.com/ | daily | 20:00 | Piano bar | Don't Tell Mama, Neonopolis
+las-vegas | https://www.kennydavidsen.com/ | Fri | 20:45-00:45 | Kenny Davidsen's Bow Tie Cabaret | Piazza Lounge, Tuscany Suites
+
+miami | https://www.eliaontheriver.com/weekly-events | out | .*
+miami | https://www.eliaontheriver.com/weekly-events | Mon | 19:00 | Viva Salsa Mondays | Elia
+miami | https://www.eliaontheriver.com/weekly-events | Thu | 20:00 | Bella Notte Thursdays | Elia
+miami | https://www.eliaontheriver.com/weekly-events | Fri | 17:00 | Dolce Vita Fridays: live band, then a DJ at 8 | Elia
+miami | https://www.eliaontheriver.com/weekly-events | Sat | 20:00 | Saturdays on the River | Elia
+miami | https://klandestinolounge.com/ | out | .*
+miami | https://klandestinolounge.com/ | Thu Fri Sat | 19:00 | Live music | Klandestino Lounge
+
+miami | https://cubatarestaurant.com/ | out | .*
+miami | https://cubatarestaurant.com/ | Fri Sat Sun | 21:00 | AfroMore: live music and DJ | Cubata
+
+philadelphia | https://pasionyarteflamenco.org/performances/upcoming-events/ | out | .*
+philadelphia | https://pasionyarteflamenco.org/performances/upcoming-events/ | 2027-01-24 | 17:00-20:00 | Juerga: A Flamenco Jam Session | Overbrook Garage Studio | Free
+
+dallas | https://www.irishgoodbyepub.com/events | out | .*
+dallas | https://www.irishgoodbyepub.com/events | Mon | 20:00-00:00 | Karaoke | The Irish Goodbye
+dallas | https://www.irishgoodbyepub.com/events | Tue | 20:00 | Trivia | The Irish Goodbye
+dallas | https://www.irishgoodbyepub.com/events | Sun | 18:00 | Trivia | The Irish Goodbye
+dallas | https://www.thegoatdallas.com/gigs.html | out | .*
+dallas | https://www.thegoatdallas.com/gigs.html | Tue | 21:00 | Acoustic Delta Blues with Aaron Burton | The Goat
+dallas | https://www.thegoatdallas.com/gigs.html | Wed | 21:00 | Karaoke | The Goat
+dallas | https://www.thegoatdallas.com/gigs.html | Thu | 21:00 | Pete Barbeck Blues Jam | The Goat
+dallas | https://www.thegoatdallas.com/gigs.html | Fri Sat | 22:00 | Live bands | The Goat
+dallas | https://www.thegoatdallas.com/gigs.html | Sun | 21:30 | Karaoke | The Goat
+dallas | https://www.halcyoncoffeebar.com/dallas | out | .*
+dallas | https://www.halcyoncoffeebar.com/dallas | Fri | 20:30 | Movie Night | Halcyon
+dallas | https://www.halcyoncoffeebar.com/dallas | Sat | 20:30 | Trivia | Halcyon
+dallas | https://sueellensdallas.com/ | out | .*
+dallas | https://sueellensdallas.com/ | Tue | 22:30 | Karaoke | Sue Ellen's
+dallas | https://sueellensdallas.com/ | Wed | 20:00 | Live DJ | Sue Ellen's
+dallas | https://sueellensdallas.com/ | Thu | 21:00 | Drag Revue | Sue Ellen's
+dallas | https://sueellensdallas.com/ | Fri | 22:00 | DJ & Dance | Sue Ellen's
+dallas | https://sueellensdallas.com/ | Sat | 21:00 | DJs All Night | Sue Ellen's
+dallas | https://sueellensdallas.com/ | Sun | 15:00 | Sunday Funday | Sue Ellen's
+dallas | https://www.balconyclub.com | out | .*
+dallas | https://www.balconyclub.com | Tue | 20:00-00:00 | Balcony's Blues Jam | Balcony Club
+dallas | https://www.balconyclub.com | Wed | 18:45-19:45 | Jazzy Happy Hour with Luckey | Balcony Club
+dallas | https://www.balconyclub.com | Wed | 20:15-00:00 | Elite Jazz Jam | Balcony Club
+dallas | https://www.balconyclub.com | 2026-12-26 | 18:30-21:30 | Kasual Ts | Balcony Club | $10 before 8, $20 after
+dallas | https://www.balconyclub.com | 2026-12-26 2027-01-15 | 22:00-01:00 | The Promise Band | Balcony Club
+dallas | https://www.balconyclub.com | 2026-12-27 2027-01-03 2027-01-10 | 20:00-00:00 | Jonathan Fisher Jazz Quartet | Balcony Club
+dallas | https://www.balconyclub.com | 2026-12-28 | 20:00-00:00 | Manic Monday Jazz with Eric Willis | Balcony Club
+dallas | https://www.balconyclub.com | 2026-12-31 | 18:00-20:30 | Luckey & his Jazz Quintet | Balcony Club | $25
+dallas | https://www.balconyclub.com | 2026-12-31 | 21:00-01:00 | New Year's Eve with Platinum The Band | Balcony Club | $25
+dallas | https://www.balconyclub.com | 2027-01-01 | 18:30-21:30 | Mike Morgan & The Crawl | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-01 | 22:00-01:00 | Frank Hasty & Da' Merge | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-02 | 18:30-21:30 | Nick Snyder, Junior Clark & Blues House Band | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-02 | 22:00-01:00 | Zoe Pilling | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-04 2027-01-11 | 20:00-00:00 | Funky Good-Time Mondays with Kwinton Gray | Balcony Club
+dallas | https://www.balconyclub.com | 2027-01-07 2027-01-14 | 18:30-21:30 | James May & The Road Lizards | Balcony Club
+dallas | https://www.balconyclub.com | 2027-01-07 | 22:00-01:00 | William Foley Trio | Balcony Club
+dallas | https://www.balconyclub.com | 2027-01-08 | 18:30-21:30 | Cheap, Fast, and Easy | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-08 | 22:00-01:00 | Gabe Meadows & Lush Life | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-09 | 18:30-21:30 | Corey Breedlove | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-09 | 22:00-01:00 | Platinum The Band | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-14 | 22:00-01:00 | Olsa Papandili | Balcony Club
+dallas | https://www.balconyclub.com | 2027-01-15 | 18:30-21:30 | Stefanie Pepping and the Sassafras Swing Set | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-16 | 18:30-21:30 | Graceland Ninjaz | Balcony Club | $15
+dallas | https://www.balconyclub.com | 2027-01-16 | 22:00-01:00 | CT Davis Powerhouse Blues Band | Balcony Club | $15
+
+fort-worth | https://www.rabbitholefwtx.com/happenings | out | .*
+fort-worth | https://www.rabbitholefwtx.com/happenings | Wed | 19:00-21:00 | Music Bingo | The Rabbit Hole Pub | Free
+fort-worth | https://www.rabbitholefwtx.com/happenings | Thu | 21:00-01:00 | Karaoke | The Rabbit Hole Pub | Free
+fort-worth | https://www.rabbitholefwtx.com/happenings | Sun | 14:00-16:00 | Bingo | The Rabbit Hole Pub
+fort-worth | https://atheneumcider.com/ | out | .*
+fort-worth | https://atheneumcider.com/ | Wed | 18:00 | Fort Worth Game Night | Atheneum Cider
+fort-worth | https://atheneumcider.com/ | Thu | 18:00 | Tabletop Game Night | Atheneum Cider
+fort-worth | https://atheneumcider.com/ | Fri | 19:00 | Music Bingo | Atheneum Cider

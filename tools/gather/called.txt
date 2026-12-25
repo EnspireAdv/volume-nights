@@ -561,3 +561,262 @@ dcbu.org | Jam At Farm Brewery|Jam at The Farm Brewery.* | Bluegrass jam | The F
 dcbu.org | Takoma Park Bluegrass Jam.* | Takoma Park Bluegrass Jam | School of Musical Traditions
 washington/ | @ District Eagle | - | -
 dcbu.org | Get Yer Lonesome On.* | Get Yer Lonesome On Bluegrass Jam | Hell's Bottom, Takoma Park VFW
+boston/https://www.princerestaurant.com | (New Years Eve Show)! (.*?) Headlines.* | \1: \2 | =
+boston/https://www.princerestaurant.com | (.*?) Headlines( at Giggles)? | \1 | =
+boston/https://www.princerestaurant.com | @ 517 Broadway | = | Giggles Comedy Club, Saugus
+boston/https://posh.vip | (?i)(bok nero and breakbomb|nye w/ mob b2b mileshigh|sc4r b2b isa) | - | -
+boston/ | @ 100 Stuart St|bsmnt | = | BSMNT
+boston/https://www.meetboston.com/event/coit-observatory | .* | Public Open Night at the Coit Observatory | Boston University
+boston/https://calendar.mit.edu | (Men's|Women's|Rifle)\b.* | - | -
+boston/https://calendar.mit.edu | \d+\.\w+ .*|Nuts and Bolts of.*|Conscious Leadership.*|.*Beyond the Abstract.*|.*Internship.*|Exploring Health Careers.*|The Table | - | -
+boston/https://calendar.mit.edu | a little steamy | Romantasy book club: a little steamy | =
+boston/https://calendar.mit.edu | @ (.+), \1 | = | MIT, \1
+boston/https://calendar.mit.edu | @ (Building .*|[A-Z]?\d+-\d+.*) | = | MIT, \1
+boston/https://www.acarts.org | .* | - | -
+boston/https://bbu.org/event/jp-bluegrass-jam | .* | = | The Hamilton, Brookline
+boston/https://bbu.org/event/rhumbline | .* | Weekly Bluegrass Jam | Rhumb Line, Gloucester
+boston/https://bostonarts.org/support | .* | - | -
+boston/https://boylstonchess.org | Round Times|Boylston CC website | - | -
+boston/https://www.bostonsculptors.com | Sowa | SoWa First Friday | =
+boston/https://www.meetboston.com/event/sunday-night-trivia-at-noir | .* | - | -
+boston/ | @ Christopher Kimball's Milk | = | Milk Street Cooking School
+boston/https://www.eventbrite.com/e/intensive-pizza | .* | Intensive: Pizza, From Italy to New York | =
+boston/https://www.eventbrite.com/e/in-person-class-mediterranean-mezze | .* | Mediterranean Mezze with Laura Jarvis | =
+boston/https://www.eventbrite.com/e/culinary-retreat-new-england | .* | Culinary Retreat: New England Winter Cooking | =
+boston/ | Tours at City Winery|.*VIP\+ Pick Up Party | - | -
+boston/https://murdermysterydinnerboston.com | See \d+ dates | Murder Mystery Dinner | =
+boston/http://www.drawdownbrewing.com | RPDR Watch Party | RuPaul's Drag Race Watch Party | =
+boston/http://www.drawdownbrewing.com | (Fleet (@|v) .*|Unrivaled) | Watch party: \1 | =
+boston/https://events.bc.edu | Legal History Roundtable.*|.*Mandatory.*|.*Involvement Fair|Public Interest Community Dinner|Access MBA.*|Manresa Experience.* | - | -
+boston/https://follenfolknights.ticketspice.com/vienna-teng | .* | Vienna Teng | =
+boston/https://friartuckscomics.com | Play Group | Magic play group | =
+boston/https://gabhall.com | Event details for .* | - | -
+boston/https://gabhall.com | (Time to be announced|Big screens) (.*) | \2 | =
+boston/https://gabhall.com | (.*?) Doors · Show | \1 | =
+boston/https://avenueticket.com | Get (Joshua Tree) | \1 | Great American Beer Hall
+boston/ | @ Haymarket Lounge | = | Haymarket Lounge at City Winery
+boston/https://hillel.harvard.edu | .*Services|Shiur.* | - | -
+boston/https://grubstreet.org | @ In-Person: Seaport | = | GrubStreet, Seaport
+boston/https://bpl.bibliocommons.com | Silver Tech|Friends of the .* | - | -
+boston/https://bpl.bibliocommons.com | @ (Hyde Park|Parker Hill) | = | \1 Library
+boston/https://medfordhistorical.org | Charlotte and William Bloomberg.* | - | -
+boston/https://events.tufts.edu | 2027 Rev\. Dr\. Martin Luther King, Jr | \g<0>. Celebration | Tufts University
+boston/https://www.hpaa-mac.org | Our next 2nd Thursday Poetry Reading is | 2nd Thursday Poetry Reading | =
+boston/https://newimpressionsprintstudio.com | Supply List | - | -
+boston/https://postunderground.com | Open Fridays.* | - | -
+boston/https://www.meetboston.com/event/taco-tuesday | .* | - | -
+boston/https://www.brattlebookshop.com/events/2027/1/28/after5boston | .* | - | -
+boston/https://www.ultimatetango.com | (.*) | Tango class: \1 | =
+boston/https://www.unboundvisualarts.org | Suggested Donations | - | -
+boston/https://www.wusongroad.com | five minute walk.* | - | -
+boston/ | @ Dani's | = | Dani's Queer Bar
+boston/https://harvardsquare.com/event/third-thursdays-with-dave-bryant | .* | Third Thursdays with Dave Bryant and Friends | =
+boston/https://harvardsquare.com/event/premiere-class | .* | Premiere Class: Iconic Wines of Europe | =
+philadelphia/https://www.visitpa.com | @ 33 E Laurel St | = | Punch Line Philly
+philadelphia/https://www.inliquid.org | @ 12@12: On Ritual | = | InLiquid Gallery
+philadelphia/https://oldacademyplayers.org | East Falls Town Watch|Set Strike.* | - | -
+philadelphia/https://oldacademyplayers.org | Club Night — (.*) | \1 | =
+philadelphia/https://oldacademyplayers.org | @ Theater | = | Old Academy Players
+philadelphia/https://www.eventbrite.com/e/chpl-learning | .* | Learning How to Play American Mah Jongg | =
+philadelphia/https://deathofthefoxbrewing.com | (Open Mic Night|Trivia Night|Karaoke Night) (.*) | \2: \1 | =
+philadelphia/https://now.temple.edu/events/2027-01-07/local-news | .* | - | -
+philadelphia/https://ulife.vpul.upenn.edu | @ (?!Kelly Writers).* | - | -
+philadelphia/https://pennathletics.com/sports/pcc | .* | - | -
+philadelphia/https://www.leahsteindanceco.org | HollowCenter.*|Rent Party | - | -
+philadelphia/https://longwoodgardens.org | The Winter Shop | - | -
+philadelphia/https://lowermerionhistory.org/event/in-collaboration | .* | Sixteen Going on Seventeen: On Tour | =
+philadelphia/https://www.musictheatrephilly.com/adult-classes | .* | - | -
+philadelphia/https://www.oldbaldycwrt.org | Final Drafts.*|Meade's Birthday | - | -
+philadelphia/https://philadanco.org | .*University.* | - | -
+philadelphia/http://oldpine.org | .* | - | -
+philadelphia/https://www.pudgespub.com | Pasta Night.*|Buck a Shuck | - | -
+philadelphia/https://www.sciencehistory.org | Drop-in | Drop-in museum tour | =
+philadelphia/https://ssjnc.org | .*ESL Class.* | - | -
+philadelphia/https://now.temple.edu | Temple Music Prep | - | -
+philadelphia/https://now.temple.edu | @ Temple Dance Department | = | Temple University, Boyer College
+philadelphia/https://www.phillyncrowd.com | SideQuest Theater | The N Crowd: comedy improv | SideQuest Theater
+philadelphia/https://rodephshalom.org | Pre-Oneg|Introduction to Judaism | - | -
+philadelphia/https://www.charandstave.com | Upcoming Events.* | - | -
+philadelphia/https://www.charandstave.com | dungeons\.n\.drafts\.phl | Dungeons & Drafts | =
+philadelphia/https://www.cavsrittenhouse.com | On our screens | - | -
+philadelphia/https://www.arsnovaworkshop.org | @ Ars Nova Workshop | = | Solar Myth
+philadelphia/https://velvetwhipphilly.com | @ Velvet Whip.* | = | Velvet Whip Arts & Social Club
+atlanta/https://www.undergroundatlanta.com | Underground Atlanta's calendar | - | -
+atlanta/ | @ 529( Bar)? | = | 529
+atlanta/https://nightsky.jpl.nasa.gov | AAC Monthly Meeting | Atlanta Astronomy Club Monthly Meeting | =
+atlanta/https://www.alleycatmusic.club | Secret Location | Alley Cat Music: a concert in a secret location | Alley Cat Music
+atlanta/https://www.artsxchange.org | (.*?) \d\d-\d\d-\d\d | \1 | =
+atlanta/https://atlantaeagle.com | Cruise Control|Code Night|ONYX Gear Night | - | -
+atlanta/https://atlantahardcider.com | (Mixcoatl Tacos|Dano's Dogs).* | - | -
+atlanta/https://www.atlantamusicguide.com/concert/candlelight | @ Atlanta Music Guide | = | Performing Arts Studio
+atlanta/https://www.atlantamusicguide.com/concert/ | / \S*center-stage-theater\S* | = | Center Stage Theater
+atlanta/https://atlantarollerderby.com/events/ard-x-the-plaza | .* | Atlanta Roller Derby x The Plaza | Plaza Theatre
+atlanta/https://www.braveandkindbooks.com/products/author-event-tamron-hall | .* | Tamron Hall: Bet on Yourself | =
+atlanta/https://www.braveandkindbooks.com/products/author-event-bettina | .* | - | -
+atlanta/https://tickets.citywinery.com | Weekly Winery Tour | - | -
+atlanta/https://www.eventbrite.com/e/2005429946956 | .* | Expressions: Student Showcase | Paul Robeson Theater, ArtsXchange
+atlanta/https://fireandiceatl.com | Heels | Heels dance class | =
+atlanta/https://casa-almenara.com | The Lambirria Challenge | - | -
+atlanta/https://casa-almenara.com | @ Casa Almenara: Best of Mexican | = | Casa Almenara
+atlanta/https://fulcolibrary.bibliocommons.com | Kindergarten.*|Stories with Dad.*|Art Exploration with Abby.* | - | -
+atlanta/ | @ District – GA | = | District
+atlanta/https://www.pbdcatl.com | (Salsa Beginner), to; (.*) | Salsa classes: beginner, intermediate | =
+atlanta/https://www.the-actorsgym.com | \d+th, .*|Unified Adults.* | - | -
+atlanta/https://station11atl.com | Station 11 .* | - | -
+atlanta/https://oldeblinddog.com | Plus, we'll have.* | - | -
+atlanta/ | @ O'Sullivans Irish Pub | = | O'Sullivan's Irish Pub
+atlanta/ | @ (MSR|My Sisters Room/ MSR) | = | My Sister's Room
+atlanta/https://movinginthespirit.org | .* | - | -
+miami/ | @ (E11EVEN|E11even)( Miami)? | - | -
+miami/ | @ betsey hotel | = | The Betsy Hotel
+miami/ | @ Zeyzey | = | ZeyZey
+miami/https://bougiesbar.com | \d+ wed Dec | - | -
+miami/https://bougiesbar.com | (Living Room|Backyard) (.*) | \2 | =
+miami/https://wynwoodmiami.com/event/taco-tuesday | .* | - | -
+miami/https://johnmartinsmiami.com | Lucky Hour | - | -
+miami/https://moad.mdc.edu | @ English | = | Museum of Art and Design, Freedom Tower
+miami/https://mdpls.org | Meet Pigeon|Character Dance Party|Adult Learning Academy.*|Let's Talk Tech for Tots|Grupo de Apoyo.*|First Time Home.*|.*for Young Adult|Identity Theft.* | - | -
+miami/https://calledragonesmia.com | Let the music happen | Live music: Let the music happen | =
+miami/https://themojitobar.com | .* | - | -
+miami/https://www.tickettailor.com/events/onthebside | (MLK Day )?Katz Lounge, North Miami (.*) | \2 | Katz Lounge, North Miami
+miami/https://perryssteakhouse.com | (?!Live Music|Ring in).* | - | -
+miami/https://www.simpletix.com | .*Hoboken.* | - | -
+miami/https://calendar.mdc.edu | Canvas for Beginners | - | -
+miami/https://events.miami.edu | Chemistry Career Panel|The Legal Link|Save The Date | - | -
+miami/https://events.miami.edu | @ (Merrick Building.*|Storer Auditorium|Richter Library) | = | University of Miami, \1
+miami/https://www.titanicbrewery.com | International Salmon Friday|Thursday Wing Night|Miami Hurricanes vs.* | - | -
+miami/https://theleinstermiami.com | @ The Leinster Irish Pub | = | The Leinster
+miami/https://breakwaterhg.com/events/merry-wharfmas | .* | = | The Wharf Fort Lauderdale
+miami/https://breakwaterhg.com/events/captains-ball | .* | = | The Wharf Fort Lauderdale
+miami/https://breakwaterhg.com/events/new-years-eve | .* | New Year's Eve | John Martin's Irish Pub
+miami/https://breakwaterhg.com/events/nye-cruising | .* | NYE: Cruising Into 2027 | Pier 5
+miami/https://breakwaterhg.com/events/nye-2027 | .* | - | -
+miami/https://breakwaterhg.com/events | Karaoke.* | Karaoke on the Mile | John Martin's Irish Pub
+miami/https://mdpls.org | Library Outreach Event | - | -
+miami/https://www.katzmiami.com | Daytime experiences | - | -
+miami/https://www.mocanomi.org | miniMakers.*|New Member.* | - | -
+las-vegas/https://armeniandanceschool.com | .* | Armenian Dance School: Annual Concert 2027 | Clark County Library
+las-vegas/https://www.eightloungelv.com | See Playoff Football|NYE 2027 | - | -
+las-vegas/https://www.eightloungelv.com | See (.*) | \1 | =
+las-vegas/https://eurekarestaurantgroup.com | All Day Live Music | Live music | Eureka! Las Vegas
+las-vegas/https://www.lasvegascontradance.org | .* | Contra dance | Unitarian Universalist Congregation
+las-vegas/https://www.mcbmlv.com | .* | Marriage Can Be Murder: dinner show | Palms Place
+las-vegas/https://www.sincityclassic.org | Watch the latest.*|Athlete's Early.* | - | -
+las-vegas/https://sincityclubcrawl.com | .* | Sin City Club Crawl | =
+las-vegas/https://puredancecenter.com | @ Studio B | = | Pure Dance Center
+las-vegas/https://ondemandsushi.com | January 16 Omakase | Omakase night | =
+las-vegas/ | @ Wiseguys - Town Square | = | Wiseguys Town Square
+las-vegas/ | @ Canyon Club at Four Queens Hotel | = | Canyon Club, Four Queens
+las-vegas/ | @ Studio ([A-C]) @ Ballroom Addiction | = | Ballroom Addiction
+las-vegas/ | @ Comic Oasis, NV | = | Comic Oasis
+las-vegas/ | Christmas Day the Lounge will open | - | -
+phoenix/ | @ 702 N 21St Ave | = | Walter Where?House
+phoenix/ | @ 9800 E\. Talking Stick Way | = | Talking Stick Resort
+phoenix/ | @ 555 W Middle Verde Rd | - | -
+phoenix/ | @ 92nd Street Cafe Llc | = | 92nd Street Cafe
+phoenix/ | @ StandUpLive Phoenix | = | Stand Up Live
+phoenix/ | @ East Lake Park Underpass | = | Eastlake Park
+phoenix/ | @ Virginia g piper center | = | Virginia G. Piper Center
+phoenix/https://saltfirebrewingtaphouse.com | Sunday Supper.* | - | -
+phoenix/https://www.dinkanddine.com | Save My Spot | - | -
+phoenix/https://www.azpost62.com | If the qualified.* | - | -
+phoenix/https://dtphx.org/do/connections | .* | - | -
+phoenix/https://dtphx.org | (Friday Night|Saturday|Sunday) (Bites|Taco Run):.* | - | -
+phoenix/https://club.azreia.org | .* | - | -
+phoenix/https://events.uat.edu | .* | - | -
+phoenix/https://na.eventscloud.com | .* | - | -
+phoenix/https://asuevents.asu.edu | @ .*Tempe campus | - | -
+phoenix/https://VerveStudio.net | .* | - | -
+phoenix/https://caraalveyacting.com | .* | - | -
+phoenix/https://www.mydance101.com | .*Camp | - | -
+phoenix/https://aamesaaz.org | .* | - | -
+phoenix/https://www.fantasiacrystals.com | .*Graduate Only | - | -
+phoenix/https://secure.ticketsage.net | Coming Events | - | -
+phoenix/https://www.visitphoenix.com/event/2027-live-nation-lawn-pass | .* | - | -
+phoenix/https://shotgun.live/en/events/imsomnia-20 | .* | Lovision presents Imsomnia | =
+phoenix/ | Jazzercise | - | -
+phoenix/ | (Skill Studio Workshops) Learn More | \1 | =
+phoenix/ | Monday Special: Burger.* | - | -
+los-angeles/https://lezinque.com | / \S*newport\S* | - | -
+los-angeles/https://lezinque.com | / \S*venice\S* | = | Zinqué, Venice
+los-angeles/https://lezinque.com | / \S*west-hollywood\S* | = | Zinqué, West Hollywood
+los-angeles/https://lezinque.com | (?i)mahjong (mondays|& wine)\b.* | Mahjong \1 | =
+phoenix/https://asuevents.asu.edu | Sun Devil.* | - | -
+phoenix/https://kidsquest.com | .* | - | -
+dallas/https://thewilddetectives.com/events/inner-moonlight-daniel-pena | .* | Inner Moonlight: Daniel Peña | =
+dallas/https://thewilddetectives.com/events/say-it-with-your-chest | .* | Say It With Your Chest: Get Schooled Trivia Night | =
+dallas/https://thewilddetectives.com/events/the-wd-book-club-terrestrial | .* | The WD Book Club: Terrestrial | =
+dallas/https://thewilddetectives.com | IDEAS Dj Session (.*) | \1 | =
+dallas/https://thewilddetectives.com | IDEAS Happy Hour (Industry Night|Mezze & Martinis|Press Night).* | \1 | =
+dallas/https://thewilddetectives.com | IDEAS Book Presentation Book Talk (.*) | Book Talk: \1 | =
+dallas/https://thewilddetectives.com | @ The Wild Detectives.* | = | The Wild Detectives
+dallas/https://freemandallas.com | Live Music This Week.* | - | -
+dallas/https://dallasdesigndistrict.com/events/cabinet-iq | .* | - | -
+dallas/https://dallasdesigndistrict.com/events/opening-reception-of-como-el | .* | Como el Río: opening reception | =
+dallas/https://dallasdesigndistrict.com/events/dreams-unfolding | .* | Dreams Unfolding: Zhuang Hong Yi | =
+dallas/titas-dance-unbound-presents-step-afrika | .* | Step Afrika! | Moody Performance Hall
+dallas/titas-dance-unbound-presents-alan-lake-factorie | .* | Alan Lake Factorie | Moody Performance Hall
+dallas/https://aldeez.com | Apple / iCal | - | -
+dallas/https://aldeez.com | Unwrapped | Unwrapped: The Annual Christmas Affair | =
+dallas/https://www.clubkaiju.net | .*ORLANDO.* | - | -
+dallas/https://www.clubkaiju.net | @ Vibe Lounge, Club Kaiju | = | Vibe Lounge
+dallas/https://Goodsidepizza.com | (Today )?\w+ @ \w+ | - | -
+dallas/https://clubdecombat.eventbrite.com | It'll Do | Club De Combat | It'll Do Club
+dallas/https://calendar.utdallas.edu | @ Activity Center.* | = | UT Dallas Activity Center
+dallas/https://calendar.utdallas.edu | @ ATC Lecture Hall.* | = | UT Dallas, ATC Lecture Hall
+dallas/https://calendar.utdallas.edu | @ University Theatre.* | = | University Theatre, UT Dallas
+dallas/https://calendar.utdallas.edu | Big Howdy.* | - | -
+dallas/https://www.farmersbranchtx.gov | (State of the City.*|.*Daddy Daughter Dance) | - | -
+dallas/https://namaste.tixfix.ai | Next up | - | -
+dallas/tx-music-bingo-at-punch-bowl-social | .* | Music Bingo | =
+dallas/https://www.deepellumtexas.com/event/green-light-social | .* | - | -
+dallas/https://shop.salsadallas.com | (Tuesday Night Classes|Thursday Night Classes|Book Tuesday Salsa|Trial Class) | - | -
+dallas/https://shop.salsadallas.com | Not Ready to Commit Yet.* | Try Your First Salsa | =
+dallas/https://shop.salsadallas.com | @ Salsa Dallas Official | = | Salsa Dallas
+dallas/https://studio22dallas.com | FREE Appreciation Event | - | -
+dallas/https://www.dallassymphony.org | @ Morton H. Meyerson Symphony.* | = | Meyerson Symphony Center
+dallas/https://www.dallassymphony.org/productions/dso-on-the-go-mozart-mendelssohn | .* | DSO on the Go: Mozart & Mendelssohn | Cliff Temple Baptist Church
+dallas/https://reservoirmusicfactory.com | @ Reservoir.* | = | Reservoir, Toyota Music Factory
+dallas/https://www.delfriscos.com | Elegant live music | Live music | =
+dallas/https://unpluggedcommons.com/events/first-play-new-years-eve | .* | First Play: New Year's Eve game night | Ollie's Azul House
+dallas/https://unpluggedcommons.com/events/brass-tap-allen | .* | Game Night with Unplugged Commons | The Brass Tap, Allen
+dallas/https://unpluggedcommons.com/events/all-good-cafe | .* | Game Night with Unplugged Commons | AllGood Cafe
+dallas/https://fcbrewing.com | (The Boys take on.*|Free Sunday pub trivia) | - | -
+dallas/https://www.fairparkdallas.com | @ Music Hall at Fair Park | = | Fair Park
+dallas/https://www.fairparkdallas.com/events/detail/phantom-of-the-opera | .* | Phantom of the Opera | Music Hall at Fair Park
+dallas/https://thetexastheatre.com/series-and-programs/suspended-animation | .* | - | -
+dallas/https://www.thedallaseagle.com/events/dallas-eagle-nye | .* | New Year New Gear with DJ Alex Ramos | =
+dallas/https://www.facebook.com/events | event on Facebook | - | -
+dallas/yard-house-guided-open-play | .* | Mahjong Guided Open Play | =
+dallas/https://www.westlakebeer.com | (Wednesday )?Trivia Night | Trivia Night | Westlake Brewing Co
+dallas/https://www.westlakebeer.com | Trivia | - | -
+dallas/cake-carousel | Valentine Cookies Richardson | Valentine Cookies | =
+fort-worth/https://nightsky.jpl.nasa.gov/events/128137 | .* | Astronomy program | North Richland Hills Library
+fort-worth/https://nightsky.jpl.nasa.gov | FWAS Monthly General Meeting | Fort Worth Astronomical Society: Monthly General Meeting | 3500 Camp Bowie Boulevard
+fort-worth/desperado-an-eagles-tribute | .* | = | Texas Live!
+fort-worth/https://nightsky.jpl.nasa.gov | Whiskey Ranch Star Party | = | TX Whiskey Ranch
+fort-worth/https://fortworthjapanesesociety.org/school | .* | - | -
+fort-worth/voted-best-karaoke | .* | Karaoke | The Down 'n Out
+fort-worth/https://greasemonkeyburgers.com | .* | = | Grease Monkey Burgers
+fort-worth/https://www.fortworth.com/event/frog-bar | .* | - | -
+fort-worth/https://www.fortworth.com/event/happy-hour | .* | - | -
+fort-worth/https://www.fortworth.com/event/kentucky-derby | .* | - | -
+fort-worth/https://calendar.tcu.edu | Christian Academic Society | - | -
+fort-worth/https://calendar.tcu.edu | .*Basketball.* | = | Schollmaier Arena
+fort-worth/https://calendar.tcu.edu | @ Buschman Theater - TCU | = | TCU
+fort-worth/https://calendar.tcu.edu/event/guest-artist-series-sergei-nakariakov | .* | Guest Artist Series: Sergei Nakariakov, trumpet | =
+fort-worth/https://calendar.tcu.edu/event/student-recital-series-aleksandra | .* | Student Recital Series: Aleksandra Czerniecka, piano | =
+fort-worth/https://www.central-arts.org | Art Portfolio Development Classes | - | -
+fort-worth/https://leapoffaitharts.com/classes | .* | - | -
+fort-worth/https://broncossportsbar.com | BAND: (.*) | \1 | =
+fort-worth/https://artisancirclefw.com | I.M. Terrell | I.M. Terrell Academy at Artisan Circle | =
+fort-worth/https://fortworthstockyards.com/events/pbr-stockyards-showcase | .* | = | Cowtown Coliseum
+fort-worth/https://fortworthstockyards.com | Stockyards Championship Rodeo | = | Cowtown Coliseum
+fort-worth/https://www.fortworthstockyards.org/events/stockyards-championship-rodeo | .* | = | Cowtown Coliseum
+fort-worth/https://www.fortworthstockyards.org/events/buckin-new-years-eve | .* | = | Cowtown Coliseum
+fort-worth/https://www.themodern.org/program/sunday-family-tour | .* | - | -
+fort-worth/https://www.cartermuseum.org/events/family-workshop | .* | - | -
+fort-worth/https://thedockbookshop.com | Dock Open Mic - Weekly | Dock Open Mic | =
+fort-worth/https://www.fortworthstockyards.org/events/stockyards-championship-rodeo | .* | = | Cowtown Coliseum
+fort-worth/https://www.fortworthstockyards.org/events/midland-new-years-eve | .* | Midland Stages Tour | Billy Bob's Texas
+fort-worth/https://www.fortworthstockyards.org/events | (Eli Young Band|Toadies|Bellamy Brothers|Lee Brice|Aaron Watson|Ted Nugent|Damn Quails) | = | Billy Bob's Texas
