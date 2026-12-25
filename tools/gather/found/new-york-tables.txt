@@ -1,10 +1,8 @@
 carried https://enochs.nyc/events | Enoch's | cafe | 40.7563,-73.9977 | 2/2 | 12-30 17:30 Open Mic Night @ Enoch's Arts & Coffee | https://enochs.nyc/
 carried https://lapreciosa929.iheart.com/ | La Preciosa | restaurant | 40.7985,-73.9408 | 1/7 | 12-24 21:00 Julieta Gil @  | https://www.lapreciosa929.com
 carried https://lapreciosa929.iheart.com/schedule/ | La Preciosa | restaurant | 40.7985,-73.9408 | 1/4 | 12-24 21:00 Julieta Gil @  | https://www.lapreciosa929.com
-carried https://www.nfl.com/plus/shows | Super Bowl | restaurant | 40.7264,-73.9065 | 17/24 | 12-28 20:15 New York Giants at Detroit Lions @  | http://www.superbowl.com
 listing http://www.sugarbarnyc.com/ http://www.sugarbarnyc.com/events/ http://www.sugarbarnyc.com/entertainment/ | Ashford & Simpson's Sugar Bar | restaurant | 40.7793,-73.9839 | 1/1 | 12-29 20:00 ROB SILVERMAN & THE JAZZ QUARTET @  | http://www.sugarbarnyc.com/
 listing https://aoceast.com/ https://aoceast.com/aoc-events/ https://aoceast.com/book-your-event/ | AOC East | restaurant | 40.7747,-73.9508 | 2/2 | 12-24 16:00 Christmas Eve/Christmas Day @ AOC East | http://www.aoceast.com/
-listing https://bagatelle.com/venues/new-york-2/ https://bagatelle.com/events/ | Bagatelle Nyc | restaurant | 40.7378,-74.007 | 1/2 | 01-01 19:00 Weekend @ Athens | https://www.bagatellenyc.com
 listing https://botasupperclub.com:443/ https://botasupperclub.com:443/events | BOTA Supper Club | restaurant | 40.6399,-74.0777 | 1/1 | 12-31 21:00 New Year's Eve · · $135 prix fixe @ BOTA Supper Club | http://botasupperclub.com/
 listing https://verde-nyc.com/en/ | Verde New York | restaurant | 40.7432,-74.0083 | 1/1 | 12-31 20:00 New Year’s Eve @ Verde New York | https://verde-nyc.com/
 listing https://www.jamesbeard.org/events/2026-jbf-gala-for-good https://www.jamesbeard.org/events/patron https://www.jamesbeard.org/events-overview https://www.jamesbeard.org/events/event-calendar | James Beard House-James Beard Foundation Gala | restaurant | 40.758,-73.9723 | 1/3 | 01-14 18:30 Collab Dinner: A Japanese × Italian × Korean Collaboration D @ Pier 57 | http://www.jbfgala.org
@@ -110,7 +108,6 @@ written https://www.fasanorestaurantny.com https://www.fasanorestaurantny.com/ba
 written https://www.guantanamerany.com:443/ https://www.guantanamerany.com:443/events/ | Guantanamera | restaurant | 40.7659,-73.9837 | 33/33 | 12-28 20:30 DAILY LIVE MUSIC @  | http://www.guantanameraNY.com/
 written https://www.hartsbrooklyn.com/ https://www.hartsbrooklyn.com/parties | Hart's | restaurant | 40.6815,-73.9558 | 1/1 | 12-24 18:00 Reservations are @  | http://www.hartsbrooklyn.com
 written https://www.hutong-nyc.com/ https://www.hutong-nyc.com/events/ https://www.hutong-nyc.com/events/emperor-dinner/ https://www.hutong-nyc.com/events/tale-of-mahjong/ | Hutong New York | restaurant | 40.7616,-73.9675 | 14/14 | 12-24 17:30 Live jazz @  | http://www.hutong-nyc.com/
-written https://www.ippudous.com/ https://www.ippudous.com/news | IPPUDO Westside | restaurant | 40.7634,-73.9866 | 6/6 | 12-30 18:30 JAZZ NIGHT @  | http://www.ippudony.com/
 written https://www.jasminecaribbeancuisine.com/ https://www.jasminecaribbeancuisine.com/events/ https://www.jasminecaribbeancuisine.com/special-events/ https://www.jasminecaribbeancuisine.com/entertainment/ | Jasmine's Caribbean Cuisine | restaurant | 40.7609,-73.9903 | 8/8 | 12-24 17:00 Christmas Eve Steel Pan @  | https://jasminecaribbeancuisine.com/
 written https://www.joannenyc.com/ | Joanne Trattoria | restaurant | 40.7745,-73.9803 | 6/6 | 12-28 18:30 Open Mic Night @  | http://www.joannenyc.com
 written https://www.lakoucafe.com/ https://www.lakoucafe.com/events | Lakou Cafe | restaurant | 40.672,-73.9307 | 2/2 | 12-26 19:00 Karaoke Night - ( to) @  | https://www.lakoucafe.com/

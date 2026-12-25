@@ -28,6 +28,7 @@ HERE = Path(__file__).parent
 DATA = HERE.parent.parent / "data"
 KEEP = 4  # days that the last good answer of a calendar still counts
 MANY = {"civic", "state", "university", "library", "electronic", "tickets", "mics"}  # calendars that name a place with every event
+READ = {"written", "page", "listing"}  # readers of pages made for people, where the others get lists made for programs
 REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
            "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
            "fort-worth": "Texas", "el-paso": "Texas"}
@@ -164,7 +165,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
             if kind in ("bar", "brewery", "winery", "restaurant", "cafe"):
                 source["games"] = len({e.title for e in got if re.search(r"\bvs?\b", e.title) or GAME.search(e.title)})
             finds = [f for f in (sift(e, place, source, first, nights, why) for e in got) if f]
-            if reader in ("written", "page", "listing"):
+            if reader in READ:
                 finds = pick.named(finds)
             state[mark] = [today, [[str(first + timedelta(f[0][0])), *f] for f in finds]]
             return place, name, kind, finds, f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}"
@@ -191,8 +192,8 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
     if record:
         tape.save(out / "tape.json.gz")
     by, lines = defaultdict(list), defaultdict(list)
-    for place, name, kind, finds, line in answers:
-        by[place[0]] += [(*f, "civic" if kind in MANY else "place") for f in finds]
+    for n, (place, name, kind, finds, line) in enumerate(answers):
+        by[place[0]] += [(*f, "civic" if kind in MANY else "place", (jobs[n][1][0] in READ, n)) for f in finds]
         lines[place[0]].append(line)
 
     air = json.loads((DATA / "weather.json").read_text()) if (DATA / "weather.json").exists() else {}

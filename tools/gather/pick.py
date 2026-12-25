@@ -1,6 +1,7 @@
 """Puts what every calendar said about one city together: the same event told twice counts once, and a night that holds more
 than anyone could look through keeps its best finds, spread over kinds of evening, places and hours."""
 import re
+import unicodedata
 from collections import Counter, defaultdict
 
 from words import SMALL
@@ -20,10 +21,11 @@ COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall
 
 
 # Houses where one evening is like the next, whatever is painted: two a night are enough.
-ALIKE = {"paintingwithatwist.com"}
+ALIKE = {"paintingwithatwist.com", "punchpass.com"}
 
 
 def words(text, empty=EMPTY):
+    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))  # "Est\u00e9ban" is "Esteban"
     text = re.sub(r"\b(band|dj|mic|class|lesson|dance|game|concert)(e?s)\b", r"\1", text.lower())  # "Live Bands" are the "Live Band"
     return {w for w in re.sub(r"[^a-z0-9 ]", "", text.replace("-", " ").replace("/", " ")).split() if len(w) > 1 and w not in empty}
 
@@ -74,39 +76,48 @@ def told_twice(x, y):
     return abs(x[8] - y[8]) < 0.1 and x[3].lower() == y[3].lower() and house(x[7]) != "" and house(x[7]) == house(y[7])
 
 
+def one_page(x, y):
+    """Whether two calendars send people to the same page for a thing of the same name: then it is one evening, whatever hour each of them has."""
+    return x[7] == y[7] and x[3].lower() == y[3].lower()
+
+
 def join(finds, city=""):
-    """finds: [(row, good, kind, source kind)] of one city. Gives back the same without doubles, an early and a late show as one."""
+    """finds: [(row, good, kind, source kind, (read from a page, which calendar))] of one city, the last part only where there is one.
+    Gives back (row, good, kind, source kind) without doubles, an early and a late show as one."""
     nights = defaultdict(list)
     for f in finds:
         nights[f[0][0]].append(f)
     out = []
     for night in nights.values():
-        night.sort(key=lambda f: (-TRUST.get(f[3], 2), f[0][8]))
+        night.sort(key=lambda f: (-TRUST.get(f[3], 2), bool(f[4:]) and f[4][0], f[0][8]))
         by, kept = defaultdict(list), []
         for f in night:
-            row, good, kind, where = f
+            row, good, kind, where, *which = f
             t, v = words(row[3]), whereabouts(row[4], city)
             twin = None
             for n in {n for w in t | v for n in by[w]}:
-                if where == kept[n][3] == "place" and told_twice(row, kept[n][0]) or (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
+                if where == kept[n][3] == "place" and told_twice(row, kept[n][0]) or (where, which) != (kept[n][3], kept[n][6]) and one_page(row, kept[n][0]) or (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
                     twin = kept[n]
                     break
             if twin:
+                if row[3].lower().startswith(f"{twin[0][3].lower()} with "):
+                    twin[0][3] = row[3]  # "After Christmas", which another calendar calls "After Christmas with Tom Arnold"
                 if not twin[0][5] and row[5]:
                     twin[0][5] = row[5]
                 twin[1] = max(twin[1], good) + (2 if where != twin[3] else 0)  # two calendars agree: it is on
                 continue
             n = len(kept)
-            kept.append([list(row), good, kind, where, t, v])
+            kept.append([list(row), good, kind, where, t, v, which])
             for w in t | v:
                 by[w].append(n)
         # an early and a late show of the same thing are one event with two times
         first = {}
         for k in sorted(kept, key=lambda k: k[0][8]):
             row = k[0]
-            o = first.get((row[3].lower(), row[4].lower()))
+            name = row[3].lower(), re.sub(rf"\W+{re.escape(city.lower())}$", "", row[4].lower())  # "Mic Drop Comedy San Diego" is "Mic Drop Comedy"
+            o = first.get(name)
             if o is None:
-                first[row[3].lower(), row[4].lower()] = k
+                first[name] = k
             elif re.fullmatch(r"[\d:]+", o[0][2]) and re.fullmatch(r"[\d:]+", row[2]) and o[0][2] != row[2]:
                 o[0][2], o[0][9] = f"{o[0][2]} and {row[2]}", max(o[0][9], row[9])
             else:

@@ -3,6 +3,7 @@ import gzip
 import json
 import re
 import socket
+import ssl
 import threading
 import time
 import urllib.error
@@ -41,6 +42,17 @@ socket.getaddrinfo = _where
 
 class Closed(Exception):
     """robots.txt or the terms of a site ask machines to stay out of this page."""
+
+
+def trusted():
+    """How a site proves who it is. Python on Windows knows only some of the authorities that vouch for sites; certifi, where it is installed, brings the rest."""
+    context = ssl.create_default_context()
+    try:
+        import certifi
+    except ImportError:
+        return context
+    context.load_verify_locations(certifi.where())
+    return context
 
 
 class Onward(urllib.request.HTTPRedirectHandler):
@@ -97,7 +109,7 @@ class Web:
         self.sites, self.lock, self.told = {}, threading.Lock(), Counter()
         self.houses = {}
         self.notes, self.deep = {}, 60  # what single events' pages said, and how many of them one calendar may open in a day
-        self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(), Onward())
+        self.opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=trusted()), urllib.request.HTTPCookieProcessor(), Onward())
 
     def _site(self, url):
         p = urllib.parse.urlsplit(url)

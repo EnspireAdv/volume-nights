@@ -226,19 +226,15 @@ def stamp(entry, name, zone):
     """A date in a calendar file, on the clock of the place."""
     if name not in entry:
         return None, False
-    more, value = entry[name][0]
+    value = entry[name][0][1]
     m = re.match(r"(\d{8})(?:T(\d{4})\d\d(Z)?)?", value.strip())
     if not m:
         return None, False
     if not m[2]:
         return datetime.strptime(m[1], "%Y%m%d"), False
     at = datetime.strptime(m[1] + m[2], "%Y%m%d%H%M")
-    theirs = "UTC" if m[3] else more.get("TZID", "").strip('"')
-    if theirs and theirs != zone:
-        try:
-            at = at.replace(tzinfo=ZoneInfo(theirs)).astimezone(ZoneInfo(zone)).replace(tzinfo=None)
-        except Exception:  # a home-made zone name: the hour as written is the hour meant
-            pass
+    if m[3]:  # a named zone is often just what the site's software came with, and the hour beside it is the one on the wall
+        at = at.replace(tzinfo=timezone.utc).astimezone(ZoneInfo(zone)).replace(tzinfo=None)
     return at, True
 
 

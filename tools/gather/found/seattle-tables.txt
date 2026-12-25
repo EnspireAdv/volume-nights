@@ -8,7 +8,6 @@ squarespace https://www.sheridanmkt.com/events-calendar | Sheridan Market and Ro
 tribe https://candpcoffee.com | C & P Coffee Company | cafe | 47.5517,-122.3869 | 17/36 | 12-28 16:30 Reserved for Private Party @ C & P Coffee | http://www.candpcoffee.com/
 tribe https://www.themissingpiecegames.com | The Missing Piece | cafe | 47.561,-122.3874 | 48/73 | 12-24 17:30 Dungeons & Dragons @ The Missing Piece | http://www.themissingpiecegames.com/
 weekly https://www.sheridanmkt.com/ https://www.sheridanmkt.com/events-calendar | Sheridan Market and Roadhouse | cafe | 47.7409,-122.2882 | 7/7 | 12-25 18:00 Live music @  | http://www.sheridanmkt.com/
-written http://iman-wa.org/ http://iman-wa.org/events http://iman-wa.org/programs | Iman | restaurant | 47.5496,-122.2774 | 10/16 | 12-24 16:22 Sunset @  | http://www.iman-wa.org
 written http://www.gabrielacondrea.com http://www.gabrielacondrea.com/tango/events.html | Gabriela Condrea | restaurant | 47.6139,-122.3448 | 15/15 | 01-06 19:00 The Vocalist Studio @  | http://www.gabrielacondrea.com
 written http://www.verasballard.com/ | Vera's Pizza and Bar | restaurant | 47.6683,-122.385 | 14/14 | 12-24 17:00 Trivia @  | http://www.verasballard.com/
 written https://benparis.com/ https://benparis.com/specials/ | Ben Paris | restaurant | 47.6094,-122.3393 | 14/14 | 12-25 16:00 Supper Club @  | http://benparis.com/
@@ -17,12 +16,9 @@ written https://chachaloungeseattle.com/ | Bimbos Cantina | restaurant | 47.614,
 written https://dinesolette.com/seattle/ | Solette Rooftop Restaurant & Bar | restaurant | 47.619,-122.3356 | 14/14 | 12-25 21:00 LIVE MUSIC @  | https://dinesolette.com/seattle/
 written https://lafontanasiciliana.com/ | La Fontana Siciliana | restaurant | 47.6131,-122.3447 | 7/7 | 12-25 18:30 Live piano @  | http://www.lafontanasiciliana.com/
 written https://littlewatercantina.com/ | Little Water Cantina | restaurant | 47.6472,-122.3249 | 1/1 | 12-24 20:59 Site Credits @  | http://www.littlewatercantina.com/
-written https://lukeslobster.com/pages/pike-street | Luke's Lobster | restaurant | 47.6091,-122.3396 | 1/2 | 01-03 21:00 New England Clam Chowder - Serves 1 @  | https://lukeslobster.com/pages/pike-place
 written https://pegasuscoffee.com/pages/original-pegasus-coffee-house-bainbridge https://pegasuscoffee.com/pages/events | Pegasus Coffee House | cafe | 47.6224,-122.5214 | 4/4 | 12-25 16:00 Live Music @  | https://pegasuscoffee.com/original-pegasus-coffee-house-bainbridge/
 written https://sparrowkirkland.com/ https://sparrowkirkland.com/live-music/ | Sparrow | restaurant | 47.7081,-122.2113 | 6/6 | 12-30 18:00 Live music @  | https://sparrowkirkland.com/
-written https://thekeg.com/en | The Keg Steakhouse & Bar - Lynnwood | cafe | 47.6212,-122.3371 | 14/14 | 12-25 20:00 Live DJ @  | http://www.kegsteakhouse.com/
 written https://upwellwinecoffee.com/ https://upwellwinecoffee.com/seattle-west-seattle-upwell-wine-and-coffee-events | Upwell Wine & Coffee | cafe | 47.5587,-122.3871 | 3/3 | 12-31 17:00 ✨ Come ring in the new year with us! ✨ @  | https://www.upwellwinecoffee.com/
-written https://www.bogotahotelsweb.com/en/qcafe.html | Q Café | restaurant | 47.6494,-122.377 | 7/7 | 12-26 20:00 OPEN MIC @  | https://qcafe.org
 written https://www.bushgardenseattle.com/ | Bush Garden | restaurant | 47.5984,-122.3228 | 45/45 | 12-28 21:30 Karaoke @  | http://bushgardenseattle.com/
 written https://www.cafehitchcock.com/ https://www.cafehitchcock.com/holidays | Cafe Hitchcock | cafe | 47.6248,-122.5206 | 1/2 | 01-01 16:00 New Year's Day Brunch @  | http://www.cafehitchcock.com/
 written https://www.cafelago.com/ https://www.cafelago.com/news-and-events https://www.cafelago.com/news-and-events/faqs | Cafe Lago | restaurant | 47.6397,-122.3023 | 1/1 | 12-24 17:00 Benvenuto! @  | http://www.cafelago.com/

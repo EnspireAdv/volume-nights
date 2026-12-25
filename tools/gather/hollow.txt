@@ -247,3 +247,50 @@ taught by\b.*
 presented
 web
 (we'?re |we are )?open (on )?(new year'?s?|christmas)( (eve|day))?( (at|from|until|till|til)\b.*)?
+(both|all) packages include\b.*
+(see|explore|view|all|our|upcoming|more|discover) (club |upcoming )?(happenings|events)
+upcoming (\w+ )?events
+bio
+countless fun things to do
+come on out
+send (us )?a request
+event category
+what'?s included
+merry christmas( and (a )?happy (holidays|new year))?
+use your phone
+museum programs (&|and) activities
+photo shoot
+.*\bselect locations
+aperitivo hour( \| \w+)?
+(our next|in-person|weekly|monthly|month|general|regular|joint|open|annual|club|members?'?|weekly club|monthly club|monthly general) meeting
+weekly shindigs
+upcoming exhibitions?
+more dates
+in partnership( with)?
+gallery talk
+date tbd\b.*
+beginning
+join (the )?wait ?list
+ticket transfer fee
+epk review
+.*\b(festival|film|art|artist|poetry) submissions?
+(call for )?submissions?( (open|close|due|deadline|fee)s?)?
+there's always another reason\b.*
+you deserve this
+your nfl headquarters
+join (the )?chat ?room
+we close\b.*
+our distinguished jurors
+it's show ?time
+we're honored to\b.*
+our new year's resolution\b.*
+when
+'s .*
+'til late
+opening
+test class
+read more about\b.*
+no (stand-?up |weekly )?(open mic|show|trivia|karaoke|class)( (today|tonight|this|on|in|until|\d).*)?
+\S+\.(org|com|net|edu)(/\S*)?
+\d\d:\d\d:\d\d.*
+interested in learning english\b.*

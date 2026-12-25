@@ -1,4 +1,4 @@
-# What a page or the map calls by a name nobody would understand: site | what it says | what it is, in the page's own words, or = | where. \1 stands for the first group of what it says, \g<0> for all of it. A line that begins with @ is about the place an event names, and a - for the name drops it: too far away.
+# What a page or the map calls by a name nobody would understand: site | what it says | what it is, in the page's own words, or = for what the listing says | where, or = again. \1 stands for the first group of what it says, \g<0> for all of it. A line that begins with @ is about the place an event names, and a - for the name drops it: too far away.
 mfpinball.org | MFP\b.* | Monterey Flipper Pinball, open league | Lynn's Arcade
 mfpinball.org | MFLP\b.* | Monterey Flipper Ladies Pinball | Lynn's Arcade
 johnmartinsmiami.com | .* | = | John Martin's Irish Pub
@@ -14,3 +14,38 @@ opentapclt.com | Nominated Best Run Club | Run Club | OpenTap
 portland/https://www.mcmenamins.com | @ (Old St\. Francis School|Anderson School|Gearhart Hotel|Elks Temple|Spanish Ballroom.*|Olympic Club.*|Sand Trap.*|Kalama Harbor Lodge|Roadhouse.*|Boon's Treasury|High Street.*|Sunnyside.*|Thompson.*) | - | up to three hours away
 bobbymckeys.com | (Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\b.* | Dueling pianos | =
 cazbar.com | [A-Z][a-z]+ | Belly dancing: \g<0> | Cazbar
+denver/https://bearracuda.com | (?!.*\bDenver\b).* | - | -
+san-francisco/https://bearracuda.com | (?!.*\b(SF|San Francisco)\b).* | - | -
+washington/https://my.bsomusic.org | @ Baltimore Symphony Orchestra | - | -
+apeconcerts.com | @ (The Bellwether|Channel 24|.*Tahoe.*|.*\bReno\b.*|.*Harveys.*) | - | -
+astirseattle.com | .* | = | a/stir
+sciencehistory.org | .* | = | Science History Institute
+bar200.com | .* | = | Duecento
+edenbarphoenix.com | @ Lustre.* | = | Eden Bar
+13barrelsdallas.com | @ Parker Barrows.* | = | 13 Barrels
+vinology.com | @ Gayle Restaurant | = | The Wine School of Philadelphia
+berkeleypubliclibrary.libnet.info | @ Sf Folk Music Club | = | Berkeley Public Library
+las-vegas/https://bonkerzcomedyproductions.com | @ (?!.*(Red Rock|Santa Fe|Sunset|Palace|Boulder|Green Valley|Durango)).* | - | -
+dallas/https://www.tixr.com/groups/hyenasftw | .* | - | -
+fort-worth/https://www.tixr.com/groups/hyenasdallas | .* | - | -
+philadelphia/https://www.tigerstrikesasteroid.com/ny/ | .* | - | -
+philadelphia/https://www.tigerstrikesasteroid.com/la/ | .* | - | -
+washington/https://baltimorespeakers.org | .* | - | -
+washington.org/event/ | (Woodley Park|Dupont Circle|U Street|Downtown|Upper Northwest|Upper Northeast|Georgetown|Adams Morgan|Penn Quarter.*|Capitol Hill|Capitol Riverfront|Foggy Bottom|Logan Circle|Shaw|Southwest.*|The Wharf|NoMa|Ivy City|H Street.*|Brookland|Columbia Heights|Petworth|National Mall|West End|14th Street|Union Market|Navy Yard|Anacostia|Tenleytown|Cleveland Park|Mount Vernon.*) | - | -
+events.humanitix.com/edfw | .*[Vv]olunteers? | - | -
+teddyandthebullybar.com | .* | = | Teddy & The Bully Bar
+cdn.nba.com | (.+) @ Portland Trail Blazers | Trail Blazers vs. \1 | Moda Center
+rooftopcinemaclub.com/us/san-diego | Little Italy | - | -
+broadwaysd.com | @ Broadway San Diego | = | Civic Theatre
+petcoparkinsider.com | @ Petco Park Insider | = | Petco Park
+paintingandvino.com | (?!.*([Pp]aint|[Pp]arty)).* | Painting: \g<0> | =
+frwsd.org | (.*\b(Avenue|Street|Drive|Way|Park|Road)\b.*) | Run from \1 | Front Runners San Diego
+greatoutdoors.wildapricot.org | (OCLB.*|Join waitlist|Duffy Boat Rentals) | - | -
+bargetto.com | @ Historic Winery & Tasting Room | = | Bargetto Winery
+monterey/https://app.matchplay.events | MFL?P .* | - | -
+oldmonterey.org | First Night.* | First Night Monterey | Downtown Monterey
+scicook.org | North Park Farmers Market | = | North Park
+sandiegovipnightlife.com | Holiday Nightlife Events | - | -
+sandiegorestaurantreview | .*'s? picks | - | -
+comedy.vegas/schedule/la-comedy-club | LA Comedy Club | The Las Vegas Comedy Show | LA Comedy Club
+theempourium.com | This trivia night | Trivia night | =

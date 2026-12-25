@@ -11,7 +11,7 @@ NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar
 |parking|shuttle|2[- ]for[- ]1|giveaway|vip (package|upgrade)|upgrade|add[- ]on|premium seating|club access|suite rental|gift card|season pass|deposit
 |town ?hall|nlh|nl hold ?'?em|plo|no[- ]limit|cash game|lowest rate|cancell?ed|postponed|sold out|private event|closed|tryouts?|practice|rehearsal|class pack|staff meeting|wheelchair|strip club|male revue|acupuncture|playdate|speed dating for)\b""".replace("\n", ""), re.I)
 # A listing without a real place cannot be walked into.
-NOWHERE = re.compile(r"exact location|location (is|will|tb)|\b(tba|tbd|undisclosed|to be announced|register to)\b|^(gowanus/park slope|olympia / south beach)$", re.I)
+NOWHERE = re.compile(r"exact location|sign in to (download|view|see)|location (is|will|tb)|\b(tba|tbd|undisclosed|to be announced|register to)\b|^(gowanus/park slope|olympia / south beach)$", re.I)
 NEAR = "RESCHEDULED|NEW DATE|LAST CHANCE|JUST ADDED|TONIGHT|21\\+|18\\+|HOT(?=[!:])"
 SMALL = {"and", "the", "of", "with", "for", "&", "a", "an", "in", "at", "to", "on", "by", "from", "w/", "feat", "ft", "featuring", "presents", "+", "-", "x", "or", "vs", "vs."}
 KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV", "DC", "LA", "SF", "UFC", "NFL", "NBA", "NHL", "WWE", "MMA", "EDM", "II", "III", "IV", "BBQ", "MC", "OKC", "AI", "UK", "US", "ABBA", "AC/DC", "NOLA", "BPM", "ATL", "HQ", "IPA", "TBA", "VR", "3D", "2K", "BB", "BTS", "OZ"}
@@ -47,6 +47,7 @@ def title(text, venue, city, top=46):
     t = re.sub(rf"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/\d{{2,4}})?\s*[.:|\u2013-]\s*((s[\u00e1a]bado|domingo|viernes|jueves|mi[\u00e9e]rcoles|martes|lunes)\s*[:\u2013-]\s*)?(?=\D{{4}})|(?<=[\w!?).]{{2}})([\s(,|:\u2013\u2014-]+(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?,?)?(\s*[(,|\u2013-]+\s*|\s+){MONTH} (\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?|20\d\d)\)?$|^\d{{1,2}}\.\d{{1,2}}\.(20)?\d\d\s+(?=\w{{3}})", "", t, flags=re.I)  # "12/25. D\u00eda de Navidad"
     t = re.sub(rf"^\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]* {MONTH}\s+(?=\w{{3}})|^{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?\s*[:|\u2013\u2014-]\s*(?=[^\W\d]{{3}})", "", t, flags=re.I)  # "26 sat Dec Living Room"
     t = re.sub(r"^(#?special event:?|save the date( for)?( our)?:?|(learn|read) more about|go ?to page|link to|(exhibit(ion)?s? )?(now )?on view:?)\s+(?=\w{3})|(?<=\w{3})[\s,:|\u2013-]+(doors?( open)? (at\b|\d).*|\(?no cover( charge)?\)?|(first|last|second|early|late) seating|(?<=[|\u2013-] )(book|buy|get|reserve|rsvp)( now| here| tickets?| a table)?)$", "", t, flags=re.I)  # "Erik Martini Doors at & Show"
+    t = re.sub(r"\bcertified (?=farmers\W? ?market)", "", t, flags=re.I)
     t, label = re.subn(r"^(view )?(more )?details (about|for)\s+(?=\w)", "", t, flags=re.I)
     t = re.sub(r"\s+on$", "", t) if label else t  # what a button says to those who cannot see it: "View more details about Sam Baker on"
     t = re.sub(rf"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?\s*[:|\u2013-]\s*(?=\w{{3}})|^view\s+(?!(from|of|to|in|on)\b)(?=\w{{3}})|^(mo|tu|we|th|fr|sa|su),\s*[\u2013-]\s*(?=\w{{3}})", "", t, flags=re.I)  # "Friday January 1: Chicago's Best Comedy Show"
@@ -64,7 +65,7 @@ def title(text, venue, city, top=46):
         t = re.sub(r"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+\d{1,2}(:\d\d)?\s*([ap]\.?m\.?)?\s*(-|\u2013|to)\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s*\)?$", "", t, flags=re.I)
         t = re.sub(r"(?<=\w)[\s,|:(\u2013\u2014-]+(at\s+)?\d{1,2}(:\d\d\s*([ap]\.?m\.?)?|\s*[ap]\.?m\.?)\s*\)?$|(?<=\w{3})\s*[,|:(\u2013\u2014-]+\s*(on\s+)?(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\)?$", "", t, flags=re.I)
         t = re.sub(rf"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?((0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/(20)?\d\d)?|{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?)\)?[\s,]*$", "", t, flags=re.I)
-        t = re.sub(r"(?<=[\w)!?'\u2019])[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|[Tt]ill?|TILL?|[Uu]ntil|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
+        t = re.sub(r"(?<=[\w)!?'\u2019])(?<![Yy]ou)[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|[Tt]ill?|TILL?|[Uu]ntil|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
         t = re.sub(r"[\s,|:(@\u2013\u2014-]+12\s?(midnight|noon)$", "", t, flags=re.I)  # "Jolly Jazzers @ -12midnight on"
     t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)", "", t, flags=re.I)
     if t.startswith("\u00a1") and "!" not in t:
@@ -91,7 +92,7 @@ def title(text, venue, city, top=46):
             left = t.split(mark)[0]
             if len(left) >= (5 if mark == " | " else 9):
                 t = left
-    away = rf"[\s,|-]+(in |at |of )?({re.escape(city)}|{re.escape(city)} [A-Z]{{2}})(,? [A-Z]{{2}})?(\s*20\d\d)?$"
+    away = rf"(?<!\bof)[\s,|-]+(in |at )?({re.escape(city)}|{re.escape(city)} [A-Z]{{2}})(,? [A-Z]{{2}})?(\s*20\d\d)?$"
     t = re.sub(away, "", t, flags=re.I) or t
     t = calm(re.sub(r"\s+", " ", re.sub(r"(?<=\w)(?<! the) details$", "", t, flags=re.I) if t.count(" ") > 2 else t)).strip(" -\u2013\u2014|:.,&\u00b7")
     t = re.sub(r"^[a-z][a-z ]+(?= vs\.? [A-Z])", lambda m: m[0].title(), t)  # "trail blazers vs. Boston Celtics"
@@ -128,7 +129,8 @@ def room(text, city, top=32):
         while len(cut) > 1 and cut[-1].lower() in SMALL:
             cut.pop()
         v = " ".join(cut)
-    return calm(v).strip(" -,|")
+    v = re.sub(r"^(.{3,}), The$", r"The \1", v.strip(" -,|@"))
+    return calm(v).strip(" -,|@")
 
 
 def clock(d):

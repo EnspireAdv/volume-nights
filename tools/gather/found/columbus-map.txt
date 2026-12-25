@@ -1,6 +1,5 @@
 carried https://germaniacolumbus.org/event-6901250 | Germania Singing & Sport Society | community | 39.9508,-83.0005 | 1/1 | 01-30 17:00 Private Event - Club Closed @  | https://germaniacolumbus.org
 civicplus https://www.gahanna.gov | Gahanna Market | market | 40.0183,-82.8809 | 19/28 | 01-11 17:30 Kindertots @ Exploration Center | http://ExploreGahannaParks.com/
-ical https://www.oreillyspub.com/calendar/?ical=1#https://www.oreillyspub.com/ | O'Reilly's Pub | bar | 40.0199,-83.0126 | 10/12 | 12-26 18:45 The Reels @ O’Reilly’s Irish Newfoundland Pub, 13 Ge | http://www.oreillyspub.com
 listing https://gallapark.com/ https://gallapark.com/events/ | Galla Park Social | bar | 39.9806,-83.004 | 1/1 | 12-31 21:00 NYE 2027 @ Galla Park Social | https://gallapark.com/
 page http://www.fourthstreetcolumbus.com/calendar | Fourth Street Taproom & Kitchen | bar | 40.0004,-82.9985 | 2/2 | 12-28 17:00 Glizzies & Goblets @ Fourth Street Taproom & Kitchen | http://www.fourthstreetcolumbus.com/
 page http://www.lifestylecommunitiespavilion.net/ | Lifestyle Community Pavilion /Floetry | music | 39.9697,-83.0099 | 3/3 | 01-10 20:00 Stella Lefty @ KEMBA Live! | http://lifestylecommunitiespavilion.net/lifestyle-communities-pavilion-seating-chart/
@@ -22,7 +21,6 @@ tribe https://gardenassembly.org | Garden Assembly Church | community | 39.9301,
 tribe https://kingartscomplex.com | King Arts Complex | arts | 39.9702,-82.9793 | 1/20 | 12-26 16:00 Umoja Opening Ceremony – Kwanzaa 2026 @ The King Arts Complex | http://www.kingartscomplex.com/
 tribe https://ohiobrewingcolumbus.com | Ohio Brewing Company | brewery | 39.9816,-82.9933 | 12/12 | 12-29 19:30 Tuesday Night Trivia at Ohio Brewing Company @ Ohio Brewing Company | https://ohiobrewingcolumbus.com/
 tribe https://stonewallcolumbus.org | Stonewall Columbus | community | 39.986,-83.0051 | 11/14 | 12-27 18:00 Fears for Queers Bookclub at Clintonville Books @ Clintonville Books | http://www.stonewallcolumbus.org/
-tribe https://www.oreillyspub.com | O'Reilly's Pub | bar | 40.0199,-83.0126 | 74/80 | 12-24 19:00 Kitchinparti Duo @ O’Reilly’s Irish Newfoundland Pub | http://www.oreillyspub.com
 weekly https://blackswan.bar/ https://blackswan.bar/hilliard-black-swan-bar-and-grill-events | Black Swan Bar & Grill | bar | 40.0045,-83.1526 | 20/20 | 12-26 19:00 ALL REQUEST LINE DANCE NIGHT @  | https://blackswan.bar/
 weekly https://luckysgrilletaphouse.com/ https://luckysgrilletaphouse.com/hilliard-lucky-s-grille-events | Lucky's Grille and Sports Pub | bar | 40.0029,-83.151 | 24/24 | 12-24 19:30 Trivia @  | http://luckysgrill.com/
 weekly https://parkstreettavern.com/ https://parkstreettavern.com/columbus-park-street-tavern-events | Park Street Tavern | bar | 39.9724,-83.0047 | 7/7 | 12-24 19:00 Trivia @  | http://www.parkstreettavern.com

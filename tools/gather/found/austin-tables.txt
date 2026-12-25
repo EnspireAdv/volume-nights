@@ -1,5 +1,4 @@
 carried https://cherrywoodcoffeehouse.com/events/ | Cherrywood Coffeehouse | cafe | 30.2935,-97.7161 | 5/7 | 01-25 18:00 Sequoia Rose @  | http://cherrywoodcoffeehouse.com
-ical https://www.chicagoathleticevents.com/calendar/079ba1c4d702b1d6.ics#https://www.chicagoathleticevents.com/event/australia-v-new-zealand-079ba1c4d702b1d6 | Azul Tequila | restaurant | 30.3428,-97.764 | 1/1 | 12-25 17:30 Australia v New Zealand @  | http://www.azultequila.com
 listing https://www.fairmont-austin.com/dine/room-725/ https://www.fairmont-austin.com/events/ https://www.fairmont-austin.com/gather/social-events/ | Fairmont Austin | restaurant | 30.262,-97.7386 | 1/1 | 12-25 17:00 Fairmont Express Holiday Train @ Garrison | https://fairmont-austin.com/room725
 page https://www.carolinerestaurant.com/happenings | Caroline | restaurant | 30.2688,-97.7424 | 1/3 | 12-27 16:00 Sunday Social Happy Hour @  | http://carolinerestaurant.com/
 spothopper https://anisdayandnight.com/austin-east-riverside-ani-s-day-and-night-events | Ani's Day and Night | cafe | 30.2211,-97.6955 | 3/3 | 12-24 20:00 COMEDY NIGHT @  | http://www.anisdayandnight.com/

@@ -5,6 +5,7 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+from gather.web import trusted
 from places import PLACES
 
 OUT = pathlib.Path(__file__).parent.parent / "data" / "weather.json"
@@ -15,7 +16,7 @@ def get(url):
         time.sleep(wait)
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "EveningCalendar/1.0", "Accept": "application/geo+json"})
-            with urllib.request.urlopen(request, timeout=30) as answer:
+            with urllib.request.urlopen(request, timeout=30, context=trusted()) as answer:
                 return json.load(answer)
         except OSError as error:
             last = error
