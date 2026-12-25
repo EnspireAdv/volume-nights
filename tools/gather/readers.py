@@ -524,6 +524,10 @@ def listing(web, address, first, last, zone):
                     said = web.notes[link] = {"read": str(today), **opened(web, link, set(days), first, zone)}
                 except Broken:
                     pass
+        if said and len(days) == 2 and (max(days) - min(days)).days == 1:
+            this, that = (said["hours"].get(str(on)) for on in sorted(days))
+            if this and that and this[0][11:] == that[0][11:] and (this[1] or that[1] or "T99")[11:] < "06:00":
+                days = {min(days): days[min(days)]}  # "Dec 31 to Jan 1, 8 PM to 2 AM" is one night
         for on, (name, venue, price) in days.items() if said else ():
             hours = said["hours"].get(str(on))
             if hours:
@@ -1077,8 +1081,8 @@ def nineteen(web, region, first, last, zone):
         m = re.match(r"(.*?)\s*\(([^()]*)\)\s*$", venue)
         if m:
             venue, town = m[1], m[2]
-        start = datetime(d.year, d.month, d.day, h, int(when[2] or 0)) + timedelta(h < 5)
-        if first <= d <= last:
+        start = datetime(d.year, d.month, d.day, h, int(when[2] or 0))  # one in the morning is one in the morning of that day
+        if first <= d <= last + timedelta(1):
             out.append(Event(plain(what[2]), venue, start, None, html.unescape(what[1]), plain(cells[3]).split("|")[0].strip(), "electronic, dj, " + plain(cells[2]), "", town))
     return out
 

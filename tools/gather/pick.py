@@ -119,12 +119,18 @@ def day_of(link):
 
 
 def on_its_day(finds, first):
-    """What one page holds, without the evening after the one that a link names, where the page ran the two together."""
+    """What one page holds, each evening on the day that its link names: without the evening after, where the page ran the two together,
+    and all of them a day earlier, where the page counts its days in London time and so shows every evening a day late."""
     days, told = defaultdict(set), {}
     for (day, *_, link, _, _), *_ in finds:
         days[link].add(str(first + timedelta(day)))
         told[link] = told.get(link) or day_of(link)
-    return [f for f in finds if told[f[0][7]] not in days[f[0][7]] or str(first + timedelta(f[0][0])) == told[f[0][7]]]
+    finds = [f for f in finds if told[f[0][7]] not in days[f[0][7]] or str(first + timedelta(f[0][0])) == told[f[0][7]]]
+    late = [f for f in finds if f[0][8] >= 16 and told[f[0][7]] == str(first + timedelta(f[0][0] - 1))]
+    if len(late) > 2 and len(late) > 2 * sum(f[0][8] >= 19 and told[f[0][7]] == str(first + timedelta(f[0][0])) for f in finds):
+        for f in late:
+            f[0][0] -= 1
+    return [f for f in finds if f[0][0] >= 0]
 
 
 def told_twice(x, y):

@@ -787,3 +787,31 @@ fort-worth | https://offtheclockbars.com/ | out | .*
 fort-worth | https://www.lot12tcu.com/ | out | .*
 fort-worth | https://www.lot12tcu.com/ | Wed | 20:00-22:00 | Karaoke Night | Lot 12 Rooftop Bar
 fort-worth | https://www.lot12tcu.com/ | Fri Sat | 20:00-23:00 | DJ Night | Lot 12 Rooftop Bar
+washington | https://bethesdatheater.com/shows | out | .*
+washington | https://bethesdatheater.com/shows | 2026-12-31 | 22:00 | New Year's Eve with Raheem DeVaughn | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-01-01 | 20:30 | New Year's Day with Raheem DeVaughn | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-01-16 | 20:00 | Q Da Fool Live in Concert | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-01-22 | 20:30 | Vivian Green with special guest Kwame | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-01-30 | 20:00 | KRS-One | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-02-05 | 20:30 | Jane Eugene, The First Lady of Loose Ends | Bethesda Theater
+washington | https://bethesdatheater.com/shows | 2027-02-06 | 20:00 | Bob Marley One Love Birthday Bash | Bethesda Theater
+philadelphia | https://www.afphila.com/event-rsvp/une-soiree-a-lorchestre-adams-debussy-ravel/ | out | Une soirée.*
+philadelphia | https://www.afphila.com/event-rsvp/une-soiree-a-lorchestre-adams-debussy-ravel/ | 2027-01-28 | 19:30-21:30 | Une soirée à l'Orchestre | Marian Anderson Hall
+philadelphia | https://www.afphila.com/cultural-events/special-events/ | out | .*
+philadelphia | https://www.afphila.com/cultural-events/special-events/ | 2027-01-08 | 18:30 | French Documentary Series: Le monde est à eux | Alliance Française de Philadelphie
+philadelphia | https://www.afphila.com/cultural-events/special-events/ | 2027-01-15 | 18:30 | Lycéen protests & the French revolutionary tradition | Alliance Française de Philadelphie
+philadelphia | https://www.afphila.com/cultural-events/special-events/ | 2027-02-05 | 18:30 | French Documentary Series: La ferme des Bertrands | Alliance Française de Philadelphie
+los-angeles | https://www.1881pasadena.com/ | out | .*
+los-angeles | https://www.1881pasadena.com/ | Wed | 20:00-23:00 | World Jazz Wednesday | 1881, Pasadena | $10
+los-angeles | https://www.1881pasadena.com/ | 1st 3rd Sat | 20:00-23:00 | Vocal Jazz Night | 1881, Pasadena | $10
+los-angeles | https://www.1881pasadena.com/ | last Sat | 20:30-22:30 | Brazilian Sounds | 1881, Pasadena
+chicago | https://marz.beer/events | out | Cantina Night|Magic On Marz
+chicago | https://marz.beer/events | Mon | 19:00 | Music Bingo | Marz Community Brewing
+chicago | https://marz.beer/events | Wed | 19:00 | Trivia on Marz | Marz Community Brewing
+chicago | https://marz.beer/events | Thu | 18:00-21:00 | Magic On Marz | Marz Community Brewing
+chicago | https://marz.beer/events | 2nd Tue | 19:00 | Puzzled Pint | Marz Community Brewing
+houston | https://resethtx.com/events | Wed | 21:00-02:00 | Wednesday Night House Music | Reset HTX
+houston | https://resethtx.com/events | Thu | 21:00-02:00 | Thursday Night R&B: You Deserve This | Reset HTX
+jacksonville | https://boldcitybrewery.com/ | out | .*
+jacksonville | https://boldcitybrewery.com/ | Wed | 19:00 | Trivia | Bold City Brewery
+jacksonville | https://boldcitybrewery.com/ | Thu | 18:30 | Bingo | Bold City Brewery

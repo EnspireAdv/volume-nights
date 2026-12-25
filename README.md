@@ -9,6 +9,7 @@ Every entry keeps the title its listing gave it and links to that listing. Nothi
 - `index.json`: when it was read, the first night, how much is on in every place on every night, and the evening weather
 - `<place>.json`: the things themselves, as `[night, how loud it may be, hours, title, venue, price, notes, link, starts, last hour worth going]`
 - `report.txt`: how each calendar did, and why things were left out; `mornings.txt`: how the last readings went
+- `doubts.txt`: evenings that contradict themselves or each other, for somebody to look at
 
 ## Where it comes from
 

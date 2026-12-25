@@ -394,3 +394,6 @@ upcoming events at .*
 \d+ (days|weeks|hours|months) ago
 save my spot
 Title of the Event
+.+ on (Instagram|Facebook|TikTok)
+reservation request
+Next At The Velv
