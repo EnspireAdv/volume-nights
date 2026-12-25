@@ -83,7 +83,8 @@ def calendars(place, found=None):
 
 
 def by_hand(cities, key, first, nights):
-    """The rows that were read by hand or, where a city has a link base, through a search on that site, as long as their night has not passed."""
+    """The rows that were read by hand or, where a city has a link base, through a search on that site, as long as their night has not passed.
+    Where they come from somewhere else (games.py), s says so, and a last number in a row says how good it is."""
     out = []
     for z in cities:
         if z["k"] == key:
@@ -91,7 +92,7 @@ def by_hand(cities, key, first, nights):
             for e in z["e"]:
                 link = e[7] if e[7].startswith("https:") else z["b"] + e[7]
                 if 0 <= e[0] + shift < nights:
-                    out.append(([e[0] + shift, *e[1:7], link, *e[8:]], 60, kind_of(f"{e[3]} {e[4]}"), "search" if z["b"] and link.startswith(z["b"]) else "hand"))
+                    out.append(([e[0] + shift, *e[1:7], link, *e[8:10]], *(e[10:] or [60]), kind_of(f"{e[3]} {e[4]}"), "search" if z["b"] and link.startswith(z["b"]) else z.get("s", "hand")))
     return out
 
 

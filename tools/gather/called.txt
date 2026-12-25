@@ -111,6 +111,7 @@ trapkaraoke.com | HOB Dallas.* | Trap Karaoke Dallas | House of Blues Dallas
 trapkaraoke.com | ([^,]+?) ?, ?([A-Z]\w+).* | Trap Karaoke \2 | \1
 universe.com | Get Reminder | - | -
 events.sjsu.edu | ((?:Men|Women)'s \w+) - San Jos[eé] State vs\.? (.+) | San Jose State \1 vs. \2 | =
+events.sjsu.edu | San Jose State (?:Men|Women)'s Basketball vs\. .* | = | Provident Credit Union Event Center
 negociantwinery.com | @ Negociant winery | = | Négociant Winery
 fogodechao.com | @ .* | = | Fogo de Chao Brazilian Steakhouse
 baronscreekvineyards.com | (?:McKinney|Dallas|Bishop Arts)\s*[–-]\s*(.+) | \1 | =
@@ -1213,14 +1214,7 @@ centralarkansaslibrarysystemcals.libnet.info | @ Ron Robinson Theater | = | Cent
 centralarkansaslibrarysystemcals.libnet.info | @ Ron Robinson Theater Library | = | Ron Robinson Theater
 centralarkansaslibrarysystemcals.libnet.info | Cals & Lrsd.* | - | -
 centralarkansaslibrarysystemcals.libnet.info | (.*) \(((19|20)\d\d), (NR|G|PG|PG-13|R)\) | \1 (\2) | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-stetson.* | Little Rock vs Stetson, men's basketball | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-fgcu.* | Little Rock vs FGCU, men's basketball | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-west-g.* | Little Rock vs West Georgia, men | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-eastern.* | Little Rock vs Eastern Kentucky, men | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-tarleton.* | Little Rock vs Tarleton State, men | =
-events.ualr.edu | / .*/\d+-mens-basketball-little-rock-vs-north-a.* | Little Rock vs North Alabama, men | =
-events.ualr.edu | / .*/\d+-womens-basketball-little-rock-vs-eastern.* | Little Rock vs Eastern Kentucky, women | =
-events.ualr.edu | / .*/\d+-womens-basketball-little-rock-vs-central.* | Little Rock vs Central Arkansas, women | =
+events.ualr.edu | / .*mens-basketball-.* | - | =
 gallery26.com | .*Annual Holiday Show | - | -
 arkansassymphony.org | @ ASO Stella Boyle.* | = | Stella Boyle Smith Music Center
 # Odds and ends in cities read earlier, 2026-12-25
@@ -1280,3 +1274,4 @@ newdodgelounge/penarth | .* | - | -
 charlotte/https://www.opentapclt.com | Daniel Sarjeant.* | - | -
 bostonfrogpond.com/events/legacy-and-light | .* | - | -
 fortworth.com/event/distinguished-artists-concert-series | .* | - | -
+el-paso/https://www.utepspecialevents.com/ | Land of the Sweets | = | Magoffin Auditorium

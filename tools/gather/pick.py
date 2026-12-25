@@ -10,7 +10,7 @@ from words import SMALL
 from .find import ELSEWHERE
 
 # Which telling wins when two calendars hold the same event: read by hand, the place itself, tickets, everyone else.
-TRUST = {"hand": 5, "place": 4, "tickets": 3, "civic": 2, "search": 1}
+TRUST = {"hand": 5, "place": 4, "tickets": 3, "civic": 2, "search": 1, "games": 0}
 EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show", "la", "el", "le", "les", "los", "las", "de", "del"}
 # Words that half of all venues carry, and that say nothing about which one it is.
 USUALLY = {"open", "mic", "trivia", "quiz", "quizzo", "quizzes", "team", "dj", "djs", "craft", "crafts", "poker", "potluck", "burlesque", "cabaret", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
@@ -57,11 +57,18 @@ def head(venue, told):
     return next((w for w in re.sub(r"[^a-z0-9 -]", "", fold(venue)).replace("-", " ").split() if w in told), "")
 
 
+def rival(title):
+    """Who comes to play, as words: "BYU", of "Sun Devil Men's Basketball v BYU"."""
+    return words(re.split(r"\bvs?\b\.?", title, maxsplit=1, flags=re.I)[-1]) if re.search(r"\bvs?\b", title, re.I) else set()
+
+
 def same(a, b):
     """Whether two rows of one night tell of the same thing. Each: (row, title words, venue words)."""
     (x, t1, v1), (y, t2, v2) = a, b
     if x[7] != y[7] and (one := APART.search(x[7])) and (other := APART.search(y[7])) and one[1] == other[1]:
         return False
+    if v1 & v2 and abs(x[8] - y[8]) < 1.1 and rival(x[3]) & rival(y[3]) - USUALLY:
+        return True  # one game, by the house's name for its team and by the league's
     both = t1 & t2
     if not both - USUALLY and (head(x[4], v1) != head(y[4], v2) or both and both <= WEAK and x[3].lower() != y[3].lower()):
         return False  # quizzes at two sports bars: what they have in common, every bar has

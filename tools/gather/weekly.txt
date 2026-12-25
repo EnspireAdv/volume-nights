@@ -1044,3 +1044,8 @@ austin | https://www.watertroughrestaurant.com/ | 2026-12-31 | 19:00-21:00 | AJ 
 san-diego | https://www.sallyssandiego.com/happenings/newyearseveonthebay | out | New Year's Eve on the bay|Christmas Dinner
 san-diego | https://www.sallyssandiego.com/happenings/christmas-dinner-2dy3d-tlrs5 | 2026-12-25 | 11:00-21:00 | Christmas Dinner | Sally's Fish House & Bar | $65
 san-diego | https://www.sallyssandiego.com/happenings/newyearseveonthebay | 2026-12-31 | 11:00-21:00 | New Year's Eve on the bay | Sally's Fish House & Bar | $85
+
+# Little Rock, 2026-12-25: lessons, then dancing, by the town's own guide to the River Market.
+little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | out | .*
+little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | Tue | 19:45 | Salsa and bachata night | Twenty Seven
+little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | Fri | 21:15 | Salsa and bachata night | Twenty Seven

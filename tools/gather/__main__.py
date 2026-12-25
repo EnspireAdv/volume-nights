@@ -1,4 +1,4 @@
-"""python3 -m gather find|together|samples|nights [--only city,city] [--out folder] [--record | --play what was kept], run from tools/."""
+"""python3 -m gather find|together|samples|nights|games [--only city,city] [--out folder] [--record | --play what was kept], run from tools/."""
 import argparse
 import json
 import re
@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from places import PLACES  # noqa: E402
 
-from . import find, nights, overture  # noqa: E402
+from . import find, games, nights, overture  # noqa: E402
 from .web import Broken, Closed, Web  # noqa: E402
 
 HERE = Path(__file__).parent
@@ -280,9 +280,15 @@ def together(folders, places):
                 (HERE / "places" / towns.name).write_bytes(towns.read_bytes())
 
 
+def by_hand(file):
+    """The rows that were read by hand, and the home games beside them."""
+    beside = file.with_name("games.json")
+    return [z for f in (file, beside) if f == file or f.exists() for z in json.loads(f.read_text(encoding="utf-8"))]
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("do", choices=["find", "samples", "nights", "together"])
+    p.add_argument("do", choices=["find", "samples", "nights", "together", "games"])
     p.add_argument("--only", default="", help="the cities; for find with rounds of their own if need be, like san-diego:official+clubs")
     p.add_argument("--out", default="/tmp/nights")
     p.add_argument("--before", default="", help="the folder of the last reading, for sites that are down today")
@@ -293,8 +299,8 @@ def main():
     p.add_argument("--most", type=int, default=0, help="find: at most this many places in every round, a sample for a trial")
     p.add_argument("--minutes", type=float, default=80, help="find: stop looking after so many minutes and keep what was found")
     p.add_argument("--record", action="store_true", help="also keep what was read: nights in tape.json.gz, find in pages/")
-    p.add_argument("--hand", default=str(HERE.parent.parent / "data" / "cities.json"), help="nights: the rows that were read by hand")
-    p.add_argument("--of", default="", help="together: the folders of the searches, the latest last")
+    p.add_argument("--hand", default=str(HERE.parent.parent / "data" / "cities.json"), help="nights: the rows that were read by hand; games.json beside it holds the home games")
+    p.add_argument("--of", default="", help="together: the folders of the searches, the latest last; games: the folder with the schedules")
     p.add_argument("--play", default="", help="try things out on what was kept, a tape.json.gz or a folder of pages, instead of reading anything")
     a = p.parse_args()
     out, began = Path(a.out), time.time()
@@ -305,7 +311,8 @@ def main():
     play = Path(a.play) if a.play else None
     {"find": lambda: searching(out, places, a.rounds.split(","), a.record, play, a.most, began + a.minutes * 60, {k: v for k, v in only.items() if v}, a.waiting), "samples": lambda: samples(out),
      "together": lambda: together([Path(f) for f in a.of.split(",")], places),
-     "nights": lambda: nights.gather(out, places, first, last, Path(a.before) if a.before else None, play, a.record, [] if a.found else json.loads(Path(a.hand).read_text()), Path(a.found) if a.found else None)}[a.do]()
+     "nights": lambda: nights.gather(out, places, first, last, Path(a.before) if a.before else None, play, a.record, [] if a.found else by_hand(Path(a.hand)), Path(a.found) if a.found else None),
+     "games": lambda: (HERE.parent.parent / "data" / "games.json").write_text(games.made(Path(a.of)), encoding="utf-8")}[a.do]()
     if a.do == "nights" and a.more and not (play or a.found):
         try:
             one_more_look(out, places, Path(a.before) if a.before else None, a.more)
