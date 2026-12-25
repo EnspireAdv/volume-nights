@@ -1,257 +1,126 @@
-18th Street Brewery - Indy Taproom | bar | http://www.18thstreetbrewery.com/18th-st-indy | 39.7812 | -86.1156
 3 in 1 Restaurant | restaurant | http://www.3in1restaurant.com/ | 39.911 | -86.185
 38th Buffet | restaurant | https://www.38thbuffet.com/ | 39.8247 | -86.2389
-500 Festival | music | https://www.500festival.com | 39.8093 | -86.158
-A Question Of Eagles | arts | http://aquestionofeagles.com | 39.8504 | -86.1395
-AFC Sushi | restaurant | http://www.afcsushi.com | 39.769 | -86.157
-Al's Hobby Shop | games | http://www.AlsHobbyShopIndy.com/ | 39.7283 | -86.0386
 Alcatraz Brewing Co. | brewery | http://www.alcatrazbrewing.com/indianapolis.php | 39.7657 | -86.16
-Alicia Zanoni Art | arts | http://www.aliciazanoni.com | 39.7879 | -86.1534
-Alkis Keramidas-Museum Of Art | museum | http://keramidamuseum.org | 39.7727 | -86.1451
 Always Bean | restaurant | http://alwaysbeanllc.com | 39.8257 | -86.1238
-American Lives Theatre | theater | http://americanlivestheatre.org/ | 39.7829 | -86.1283
-American Pianists Association | music | https://americanpianists.org | 39.8409 | -86.1727
 American football field | sport | http://www.pikefootball.com/ | 39.8783 | -86.2555
 Anaya's Mexican Restaurant | restaurant | http://www.mazatlanmexicanrestaurant.com | 39.6347 | -86.158
 Aunt Polly's Pizza | restaurant | http://auntpollyspizza.net | 39.7603 | -86.0772
-Baan Thai Bistro | restaurant | http://www.baanthaibistro.com/ | 39.7057 | -86.0124
 Baby Center | community | https://babykids.vercel.app/ | 39.7358 | -86.3035
-Ball Park Pizza & Eatery | restaurant | http://www.ballparkpizza.com | 39.7814 | -86.0841
-Bar One Fourteen | bar | http://www.baronefourteen.com/ | 39.8428 | -86.1542
 Bar-B-Q Heaven | restaurant | http://www.barbqheaven.com | 39.8033 | -86.1704
-Barbecue and Bourbon | restaurant | http://barbecueandbourbon.com/ | 39.7855 | -86.2413
-Barringer's Tavern | bar | http://www.barringerstavern.com/ | 39.7305 | -86.1588
 Barry's Pizza & Wings | restaurant | http://www.barryspizzaandwings.com/ | 39.7511 | -86.1961
 Basement Dance Complex LLC | dance | http://www.thebasementdance.com/ | 39.7732 | -86.0426
 Beech Bank Brewing Company Llc | brewery | http://www.beechbankbrewing.com | 39.7214 | -86.0852
-Beech Grove Clay Works | gallery | http://beechgroveclayworks.com/ | 39.7216 | -86.086
 Beijing Chinese Restaurant | restaurant | http://beijingdanbury.com | 39.7976 | -86.0241
 Birdy's Live | music | http://www.birdyslive.com | 39.8829 | -86.1227
-Blind Owl Brewery, Llc | restaurant | https://blindowlbrewery.com | 39.8685 | -86.1444
 Blu | bar | http://bluindy.com | 39.7634 | -86.1584
-Blue Moon Bar & Grille | bar | https://markiesminigolf.com | 39.7725 | -86.0407
-Bodhi | bar | http://www.bodhi-indy.com/ | 39.7801 | -86.1418
 Bon Appetit Haitian American Restaurant | restaurant | https://www.bonappetithaitianrestaurant.com/ | 39.8346 | -86.2395
-Bounce Back with Vanessa | dance | http://bouncebackindiana.com/ | 39.7727 | -86.0009
-Brendas Cakes | cafe | http://www.brendascakes.com/ | 39.7644 | -86.2705
 Bronko's Of Southeast Indy | restaurant | https://bronkosofseindy.com | 39.6933 | -86.0801
 Cajun Shack | restaurant | https://cajunshacktogo.com/ | 39.6361 | -86.1213
 Canton Express | restaurant | http://www.cantonexpressspeedway.com | 39.7972 | -86.2637
 Cardinal Stadium | sport | http://southportcardinals.org | 39.672 | -86.1383
 Catalina Sports Bar | bar | http://catalinabar.bzzp.net | 39.7688 | -86.1122
-Chef Dan's Southern Comfort Restaurant | restaurant | http://www.chefdansindy.com | 39.7705 | -86.0724
-Chicago's Pizza Greenwood | restaurant | https://chicagospizza.com/locations/greenwood/ | 39.6344 | -86.1269
 Chicken Scratch | restaurant | http://orderchickenscratch.com | 39.8498 | -86.1228
 China & Thai Cuisine | restaurant | http://chinaandthaicuisine.com/ | 39.6913 | -86.0812
 China King | restaurant | https://chinakingindianapolistogo.com/ | 39.6529 | -86.1362
-Christamore House | community | http://www.christamorehouse.org/you-can-help/donate/ | 39.7749 | -86.2012
 Chuck E Cheese's | restaurant | https://cecentertainment.com | 39.7714 | -86.0239
 Cinco de Mayo Cantina | restaurant | https://restaurant5demayo.com/ | 39.6543 | -86.1588
 City Cafe | restaurant | http://letseat.at/citycafe | 39.7738 | -86.1555
-Club 500 from the Midwest to the mile High city Denver Colorado | bar | http://www.club550.com | 39.7879 | -86.2245
-Coal Yard Coffee | cafe | https://www.cyc5547project.com | 39.7625 | -86.0739
-Continental Dance Club Inc | dance | http://www.continentaldanceclub-indy.com | 39.8565 | -86.2333
 Cracker Barrel | restaurant | https://locations.crackerbarrel.com/in/indianapolis/116/ | 39.7739 | -86.0093
 DUSK | restaurant | https://www.dusk-lounge.com/ | 39.7728 | -86.1516
 Da Big Formaggio | restaurant | http://www.dabigcheese.com/ | 39.8514 | -86.2631
-Daisy Bar | bar | http://daisybarindy.com/ | 39.7813 | -86.1382
 Darrin's Coffee Co | cafe | https://www.darrinscoffee.com | 39.8169 | -86.3237
 Datsa Pizza | restaurant | http://www.datsapizza.com/ | 39.7792 | -86.1555
 Der Pretzel Wagen | restaurant | http://www.derpretzelwagen.com/ | 39.7388 | -86.1401
 Devington Community Charities Bingo | games | https://www.devingtoncdc.org | 39.8421 | -86.0634
-Don Cuervo | restaurant | https://doncuervo.com | 39.6651 | -86.1985
 Dragon City Chinese Restaurant | restaurant | http://www.dragoncityindy.com | 39.8258 | -86.1162
 Easley Winery | winery | https://www.kahnsfinewines.com/products?search=easley | 39.7698 | -86.1455
-Edington Gallery | gallery | http://edingtongallery.art/ | 39.7877 | -86.1873
 El Rodeo | restaurant | http://elrodeo20.com/ | 39.6795 | -86.2912
-Elevation Dance Refinery | dance | http://www.elevationdanceindy.com/ | 39.8145 | -86.0463
 Everest Momo House | restaurant | https://everestmomohouse.com | 39.8242 | -86.2707
 Everwise Amphitheater at White River State Park | theater | http://EverwiseAmphitheater.com/ | 39.7659 | -86.1719
-FLORA Kitchen & Cocktails | music | https://floraindy.com/ | 39.7674 | -86.1584
-Family Asian Restaurant | restaurant | http://www.goodecompany.com | 39.6662 | -86.1296
 First Wok II | restaurant | http://www.firstwok2.com/ | 39.8829 | -86.2437
 Fish 'n Wingz | restaurant | http://www.fishnwingzindianapolis.com/ | 39.8337 | -86.0095
 Fishers Fish And Chicken | restaurant | https://www.fishersfishandchickenin.com/# | 39.9118 | -86.1835
 Flap-Jacks Restaurant | restaurant | http://www.flap-jacks.com/aboutus.html | 39.6944 | -86.1377
-Fountain Fletcher District | music | http://www.fountainfletcher.com/ | 39.7519 | -86.1397
-Fountain Square Music Festival | arts | https://fountainsquaremusicfest.org | 39.7517 | -86.1402
 Fraternal Order Of Police Lodge No 86 | community | https://fop86.org | 39.7471 | -86.1394
-Freddies Pub | bar | http://www.FreddiesPub.com/ | 39.6631 | -86.1833
-Free Mind Creations By Kierra Ready | arts | http://www.freemindcreations.com | 39.84 | -86.1241
-Freetown Village | museum | http://www.freetownvillage.org | 39.776 | -86.1672
 Fresco Italian Cafe | restaurant | http://www.frescoindy.com | 39.775 | -86.1649
-Funkyard | cafe | http://www.discoverfountainsquare.com/funkyard-coffee-shop | 39.7526 | -86.1393
-Fusion Grill n Bar, Indianapolis | bar | http://www.GarnetFusionGrill.com/ | 39.8066 | -86.2839
-GG's Bar and Grill | bar | http://ggsbarandgrill.com | 39.8827 | -86.0715
-Gallery Two | museum | http://gallery-two.com/ | 39.7851 | -86.1597
-Game Preserve - Greenwood | games | http://www.gamepreserve.com/ | 39.6425 | -86.1307
-Garfield Park Farmers Market | market | http://www.garfieldparkfarmersmarket.com/ | 39.7306 | -86.1416
 Gatsby's Pub & Grill | bar | http://www.gatsbysonline.com | 39.88 | -86.2723
 Georgetown Cinemas 14 | cinema | http://www.georgetowncinemas.com | 39.8269 | -86.2395
-God's Embrace Coffee Shop | cafe | https://godsembraceindy.org/ | 39.7828 | -86.01
-Good Morning Mama's | restaurant | http://www.goodmorningmamas.com/ | 39.8507 | -86.1414
 Gramboli's Pizza | restaurant | http://www.grambolispizza.com | 39.8275 | -85.9916
-Gregs Indy | club | https://www.gregsourplace.com/ticketing-reservations | 39.7883 | -86.1527
 Guadalajara Grill | restaurant | http://guadalajaraindy.com/ | 39.7753 | -85.9918
-Gutty's Comedy Club | comedy | https://indiana.guttyscomedyclub.com/ | 39.6328 | -86.1215
 Havana Cafe | restaurant | http://www.tasteofhavanaindy.com | 39.8252 | -86.2556
 Hellas Cafe | restaurant | https://hellascafe.net | 39.9109 | -86.1337
 Hofmann Communications | cinema | http://www.hofmanncommunications.com/ | 39.6903 | -86.1368
 Holy Name Bingo | games | http://shelbyupholstering.com | 39.7354 | -86.1038
 Hong Kong Restaurant | Chinese | restaurant | http://www.hongkongindy.com/ | 39.6632 | -86.1838
-INDYPROV at Talbott Street Nightclub | theater | http://www.indyprov.com | 39.7969 | -86.1547
-Ice House Coffee Roasters | cafe | http://icehousecoffeeroasters.com/ | 39.7625 | -86.0737
 Ike & Jonesy's | bar | https://ikeandjonesys.com | 39.7633 | -86.1587
 Illinois Street Food Emporium | cafe | https://isfeindy.com/?utm_source=facebook&utm_medium=organic&utm_campaign=profile | 39.8537 | -86.1597
 India Garden Restaurant | restaurant | http://www.indiagardenindianapolis.com | 39.87 | -86.1438
 Indiana City Brewing Company | brewery | https://indianacitybeer.com | 39.7661 | -86.1415
 Indiana Fisher Fish & Chicken | restaurant | https://www.jjfishandchickenmarket.com | 39.8256 | -86.1156
-Indiana Latino Expo | arts | https://indianalatinoexpo.org | 39.8279 | -86.1352
 Indianapolis Symphonic Band | museum | http://www.indyband.org | 39.8813 | -86.1478
-Indoor antique advertising show | market | http://IAAshow.com/ | 39.8274 | -86.1348
 Indy Mtr Spdwy Museum | museum | http://www.indyracingmuseum.org/ | 39.7901 | -86.2337
-Indy Urban Flea | market | http://www.antiquehelper.com | 39.7555 | -86.1771
-Indy Winter Farmers Market | market | http://www.indywinterfarmersmarket.org/ | 39.7854 | -86.1837
 IndyRtist Studio / Gallery | gallery | http://www.carmenhurt.com/ | 39.7831 | -86.1348
-Iris Rosa Dance Studio | dance | http://irisrosadance.com/ | 39.7974 | -86.1382
-Irvington Farmer's Market | market | http://www.irvingtongardenclub.com | 39.7778 | -86.0779
-James R. Ross Fine Art | gallery | http://jamesrrossfineart.com/ | 39.8547 | -86.1593
-Janettmarie, Llc | arts | http://www.janettmarie.com | 39.7821 | -86.1615
-Jennifer Meeker Art Ceramics | gallery | http://www.jennifermeekerart.com/ | 39.7363 | -86.1436
-Jodie Bailey Art Llc | arts | https://jodiebaileyart.com | 39.8282 | -86.1562
-Johnson’s BBQ Shack Greenwood LLC | restaurant | https://www.johnsonsbbqshack.com/ | 39.6303 | -86.1567
 Judges Tip of the Rib Barbeque | restaurant | http://www.judgesbbq.com/ | 39.7749 | -86.1972
 Khoury's Restaurant | restaurant | http://www.khourys.com/ | 39.8689 | -86.1286
 Kim's Kakery | cafe | http://kimskbc.com/ | 39.6871 | -86.1352
 King Ribs Bar-B-Q | restaurant | http://kingribsbarbq.com/ | 39.8308 | -86.1224
-Klop's Speakeasy Lounge | bar | http://www.AlpsBrau.com/ | 39.8571 | -86.0168
 Krab Kingz | restaurant | http://Krabkingzindy.com/ | 39.7739 | -85.979
-Kuntz Stadium | sport | https://www.kuntzstadium.com/events-tickets | 39.79 | -86.1889
 La Ola Azul | restaurant | http://azultequilaandbar.com/ | 39.7358 | -86.1975
 Labamba | restaurant | http://www.labambaburritos.com | 39.8697 | -86.1434
-Ladle Llc | restaurant | https://subitosoups.com | 39.768 | -86.1546
-Latin Expressions Dance Company | dance | http://www.latinexp.com/ | 39.7746 | -86.1617
-Live in Fountain Square | music | http://www.deylen.com/ | 39.7617 | -86.1456
-Londo's Flameade | restaurant | http://londosflameade.com | 39.8405 | -86.1279
-Loom | bar | http://www.blackcirclebrewing.com/loom | 39.84 | -86.1287
 MADD Greeks Mediterranean Grill | restaurant | https://madd-greeks-mediterranean-grill.mycloveronline.com | 39.7812 | -86.1746
 MCL Restaurant & Bakery-Corporate Headquarters | restaurant | http://www.mymclmeal.com/ | 39.8691 | -86.1181
-Macizo Restaurant | restaurant | http://www.macizorestaurant.com/ | 39.8799 | -86.2721
-Mackida Loveal & Trip Outreach Center | community | https://mltoutreach.org | 39.8224 | -86.1033
-Madina Restaurant | restaurant | http://www.madibarestaurant.com/home/ | 39.821 | -86.2283
 Major Restaurant | Ethiopian • Eritrean | restaurant | http://majorrestaurantindy.com | 39.7506 | -86.2607
-Mars Hill Arts Center | arts | http://www.marshillarts.com/ | 39.724 | -86.2285
-Mayos Pizza | restaurant | https://mayospizza.com/ | 39.8277 | -85.9901
 McDuffee Music Studio | theater | http://www.mcduffeemusic.com/ | 39.6987 | -86.046
-Mi Amigos | restaurant | http://www.miamigos.com | 39.6933 | -86.0801
-Mike’s Smokey Meathouse BBQ & Soul LLC | restaurant | https://mikessmokeymeathousebbqandsoul.godaddysites.com/ | 39.8208 | -86.1073
 Miller's Pizza And Subshop | restaurant | http://www.millerspizza.com/ | 39.8423 | -86.0158
 Mimi Blue Meatballs | restaurant | http://www.mimibluemeatballs.com | 39.7793 | -86.1427
 Mimi Blue Restaurants | restaurant | https://mimibluerestaurants.com | 39.7796 | -86.1427
 Ming Jiang | restaurant | http://www.mj38.com | 39.8238 | -86.2708
 Moe & Johnny's | bar | https://www.moeandjohnnys.com | 39.8601 | -86.1463
 Mofoco | restaurant | http://www.mononfood.com | 39.7716 | -86.1592
-Monon 30 | bar | https://www.monon30.com | 39.8118 | -86.1374
-Mr Dans | restaurant | http://mrdanshamburgers.com | 39.8177 | -86.0656
 Mr. Pulpo Marisqueria | restaurant | https://mrpulpomariscos.com | 39.8254 | -86.2407
-Naked Tchopstix | restaurant | http://www.tchopstix.com/ | 39.869 | -86.1459
-Nancy Lee Designs | gallery | https://www.nancyleedesigns.com/ | 39.7829 | -86.1366
-Natural State Provisions | restaurant | http://naturalstateprovisions.com | 39.7727 | -86.1387
 Nevermore Union Station | restaurant | http://nevermoreunionstation.com/ | 39.7624 | -86.1584
 New China | restaurant | https://www.newchina388.com/ | 39.716 | -86.1484
 Ocean World | restaurant | http://www.oceanworldsushi.com | 39.9129 | -86.1809
-Oil Palace | museum | http://www.oilpalace.com | 39.8282 | -86.2365
 Omni Restaurants Inc. | restaurant | https://myrestaurant.com | 39.8473 | -86.2345
 Oriental | restaurant | https://pborientaltogo.com | 39.7874 | -86.0638
-Pace | community | https://www.paceindy.org/new-recovery-resource-center-now-open | 39.8084 | -86.1199
-Patina Gallery | gallery | https://www.patinagalleryindy.com | 39.7742 | -86.1241
 Pawn Shop Pub | bar | http://thepawnshoppub.com/ | 39.8518 | -86.124
 Peppy Grill | restaurant | https://www.peppygrill.com | 39.7811 | -86.108
-Perasma Book Company | books | http://perasmabooks.com/ | 39.8749 | -86.1433
 Pho Saigon | restaurant | http://www.saigonrestaurant-indy.com/ | 39.8244 | -86.2396
 PoleVocative Ambition | dance | http://Polevocativeambition.com/ | 39.7813 | -86.1037
 Porter Books And Bread | cafe | https://porterbread.com | 39.8579 | -86.0128
-Puerto Vallarta Restaurant | Mexican | restaurant | http://www.puertovallartamexicanrestaurant.com | 39.8513 | -86.2629
 Pull Up Grill | restaurant | http://www.pullupgrill.com | 39.7382 | -86.1201
 Q Artistry | theater | https://qartistry.org | 39.7704 | -86.0728
-Randy's Tu Your Door Pizza | restaurant | http://www.randyspizzatoyourdoor.com | 39.7069 | -86.0137
 Raw Bar By Slapfish | restaurant | http://www.slapfishrawbar.com/location/indianapolis | 39.7718 | -86.153
 Repeal | restaurant | http://www.repealrestaurant.com/ | 39.7581 | -86.1461
-Restaurante  jireh | restaurant | https://restaurantguru.com/Restaurant-Jireh-Indianapolis | 39.7803 | -86.2502
-Rinconcito Nicaragua | restaurant | https://unrinconcitodenicaragua.com/ | 39.7381 | -86.1204
-Rivoli Theatre | cinema | http://www.rivolitheatre.org/ | 39.7812 | -86.1112
 Rock-Cola 50's Cafe | restaurant | http://www.rockcolacafe.com/ | 39.7591 | -86.0688
 Rooster's Kitchen | restaurant | https://www.roostersindy.com | 39.7796 | -86.1427
-SNUG | bar | http://www.snugin.us/ | 39.7675 | -86.0705
 STIXX | bar | http://www.stixxcigarbar.com/ | 39.7759 | -86.155
 Saffron Cafe | restaurant | https://saffroncafe-indy.com | 39.7759 | -86.1549
 Sam's Gyros | restaurant | http://www.samsgyros.food-places.com/ | 39.8512 | -86.146
 Sangrita Saloon | bar | http://www.sangritasaloon.com | 39.8727 | -86.1432
 Side Wok Cafe | restaurant | http://www.sidewokcafeindianapolis.com | 39.6794 | -86.2915
 Silver Linings Coffeehouse | cafe | https://www.silverliningscoffeehouse.com | 39.722 | -86.09
-Sincere Brunch & Soulhaus | restaurant | http://sincerebrunchandsoulhaus.com/ | 39.8251 | -86.0789
 Slovenian National Home | community | http://sloveniannationalhomeindy.com | 39.7805 | -86.2059
-Solely Wine | bar | http://www.drinksolelywine.com/ | 39.7886 | -86.1396
-St. Vincent Dolphin Pavilion | museum | https://dolphinproject.net/blog/post/indianapolis-zoo-of-drive... | 39.768 | -86.1788
 Stacked Pickle | bar | http://stackedpickle.com/iupui/ | 39.7811 | -86.174
-State Street Pub | bar | http://www.statestreetpubindy.com/ | 39.7703 | -86.1302
-Stick & Hack Broad Ripple | bar | https://stickandhack.com/locations/broad-ripple | 39.8394 | -86.1402
 Stir Crazy Fresh Asian Grill | restaurant | http://stircrazy.com | 39.6346 | -86.1256
-Studio B Creative Exchange | theater | http://studiobcreativeexchange.com | 39.8654 | -86.1458
-Studio Lauren Zoll | arts | http://www.laurenzoll.com | 39.8518 | -86.1265
-Studio OTB | gallery | https://www.otbonline.org/ | 39.8562 | -86.0991
-Super Sharks Fish & Chicken | restaurant | http://supersharksindy.com | 39.8254 | -86.047
 Sushi Bar | restaurant | http://www.sushibarindy.com/ | 39.8696 | -86.1425
 TeaPots n Treasures | cafe | http://www.teapots4u.com | 39.7682 | -86.1571
-Ten Hands Social Bar & Eatery | bar | https://www.tenhandsindy.com/ | 39.7667 | -86.1633
-Tenacity Dance Company | dance | http://www.tenacitydanceco.com/ | 39.7806 | -86.3071
-The Abandoned Station | bar | http://TheAbandonedStation.com/ | 39.8028 | -86.1529
-The Archivist | arts | https://www.paulashoultz.com | 39.7563 | -86.159
-The Brass Ring Lounge | bar | http://thebrassringlounge.com/ | 39.7504 | -86.1397
 The Bull Grill | restaurant | http://www.thebullgrill.com/ | 39.7849 | -86.1843
 The Burger Joint | restaurant | https://www.theburgerjoint.org/ | 39.8537 | -86.0857
 The Coffee Den Indy | cafe | https://coffeedenindy.com | 39.7639 | -86.1615
-The Economic Club Of Indiana | community | https://www.economicclubofindiana.com | 39.7892 | -86.1578
 The Fishbowl | bar | http://midwestsportscomplex.com/ | 39.8901 | -86.2326
-The Foxhole At Hotel Tango | hall | https://hoteltangodistillery.com | 39.7576 | -86.1453
 The Great Divide | restaurant | http://www.ralphsgreatdivide.com | 39.7708 | -86.144
-The Intimate Space Indy | hall | http://www.theintimatespaceindy.com | 39.8829 | -86.0747
 The Koelschip | bar | http://www.thekoelschip.com/ | 39.8031 | -86.153
-The Kut Gallery | gallery | https://kutgallery.com/ | 39.7544 | -86.1595
 The Nook by Northside | restaurant | http://www.northsidenook.com | 39.8741 | -86.1454
-The Northside Social | bar | http://www.northsidesocial.com/ | 39.8742 | -86.1458
-The Philippines Cultural Community Center | community | https://phcenter.org | 39.6885 | -86.1482
 The Point | bar | https://pointapi.com | 39.8177 | -86.0653
-The Selene by OVA | cafe | http://selenebyova.com/ | 39.7521 | -86.1362
-The Silver Centre Event Hall | hall | https://www.thesilvercentre.com | 39.779 | -85.9865
-The Social View | bar | https://www.thesocialviewindy.com | 39.7726 | -86.1628
 The Sol Center Events | music | http://thesolcenter.org | 39.7741 | -86.1447
-The Stutz Artists Association | gallery | http://www.stutzartists.com | 39.7816 | -86.162
-The Whispering Shelf | books | http://thewhisperingshelf.com/ | 39.7729 | -86.1457
-Thieves | bar | http://Thievesindy.com/ | 39.8699 | -86.1431
-Thr3e Wise Men Brewing Co. | restaurant | https://thr3ewisemen.com | 39.8691 | -86.1409
 Tiff's Love Butta Baked Seafood | restaurant | http://tiffslovebutta.com/ | 39.7817 | -86.1553
-Tini | bar | http://www.tiniontheave.com/ | 39.7767 | -86.1464
-Tippy Toes School of Dance | dance | https://www.tippytoesschoolofdance.com/ | 39.6535 | -86.0812
 Tomo Japanese Steakhouse | restaurant | http://www.tomo123.com | 39.8885 | -86.1213
 Tu Casa Latin Food | restaurant | https://www.tucasalatinfoodrestaurant.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 39.884 | -86.2116
-Twenty Tap | bar | http://www.twentytap.com/ | 39.8513 | -86.146
 TwoDEEP Brewing Co. | brewery | http://www.twodeepbrewing.com | 39.7772 | -86.1615
 Unleavened Bread Cafe | cafe | http://www.ubcafe.com | 39.8105 | -86.1494
-Varsity Lounge | club | http://varsitylounge.com/ | 39.7879 | -86.1557
-Vern's Place | bar | https://www.mapado.com/en/indianapolis/the-night-before-valentines-2 | 39.7682 | -86.1223
-Vietnamese & American Buddhi | restaurant | https://www.anlactemple.org | 39.8106 | -86.0797
 Village Pantry | restaurant | http://www.villagepantry.com | 39.7816 | -86.1159
-Vito Provolone's | restaurant | http://vitoprovolone.com/index.html | 39.6503 | -86.1571
-Volume Performance Center | dance | http://www.volumedance.com/ | 39.8763 | -86.0825
-WALA Wine Garden | bar | http://walaonmain.com/ | 39.7218 | -86.0892
-WICR 88.7fm | music | http://wicr.uindy.edu | 39.7093 | -86.1319
-WWII Roundtable | music | http://www.WWIIRoundtable.com/ | 39.8838 | -86.1247
-Welcome Home Vietnam Veterans, Inc. | community | https://www.whvv.org | 39.7768 | -86.1568
 Wings & Kabob | restaurant | http://wingskabobin.com | 39.8833 | -86.2085
-Yo Mama Roux | restaurant | http://paparouxcajun.com/ | 39.7827 | -86.0115
 Yollie's Oriental Market | restaurant | http://www.yollieorientalonline.com/ | 39.7217 | -86.0883
-Yoshi-Greenwood | restaurant | http://yoshiyum.com/ | 39.636 | -86.1213
 Z's Pub | bar | http://www.review-portal.com | 39.7797 | -86.1725
 fei da chinese | restaurant | http://www.feidachinese.com | 39.7881 | -86.2086
-pizzology For Employees Mass Ave | restaurant | http://www.pizzologyindy.com | 39.7758 | -86.1483

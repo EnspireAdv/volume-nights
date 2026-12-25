@@ -2,11 +2,9 @@ Akaoni | restaurant | https://akaoni.food-24h.com/?fbclid=IwAR30bhEDiQplFs1DHYoi
 Andre’s Bouchée | restaurant | http://andresbouchee.com | 36.5545 | -121.9211
 Armida Winery Tasting Room | winery | https://armida.com | 36.9727 | -121.9527
 Beach Break | restaurant | http://www.beachbreakship.com | 36.9729 | -121.9097
-Birrieria & Restaurant Estilo Coalcoman | restaurant | http://birrieriacoalcoman.com/ | 36.7671 | -121.7601
 Blue Ocean Film Festival | arts | https://blueoceanfilmfestival.org | 36.6159 | -121.9034
 Bouchees | cafe | http://www.bouchees.com | 36.9727 | -121.9523
 Bright Coffee | cafe | http://brightcoffeeca.com | 36.6104 | -121.8991
-Bubba Gump Shrimp Co. | restaurant | https://www.bubbagump.com/location/bubba-gump-monterey-ca/ | 36.6168 | -121.9001
 CSUMB Dining Commons | games | http://csumb.org/dining/index.html | 36.6517 | -121.8018
 Cafe Fina | restaurant | http://www.cafefina.com/ | 36.6046 | -121.8928
 Cafe Lumiere | cafe | http://cafelumieremonterey.com | 36.6003 | -121.8948
@@ -17,31 +15,22 @@ Carpe Diem Fine Books | books | https://www.carpediemfinebooks.com | 36.5979 | -
 Caruso's Tuscan Cuisine | restaurant | http://www.carusos-capitola.com | 36.9724 | -121.9516
 Cha-Ya | cafe | http://www.chaya4tea.com | 36.5955 | -121.8949
 China Delight | restaurant | http://chinadelight.com | 36.5374 | -121.9088
-China Express | restaurant | https://americanrestroom.org | 36.7127 | -121.6525
 China Garden | restaurant | http://www.chinagardenmonterey.net | 36.5962 | -121.8938
 China House | restaurant | https://www.chinahousenovato.com | 36.6183 | -121.9037
-Chinatown,salinas | restaurant | http://www.sanfranciscochinatown.com/ | 36.7103 | -121.6272
-Chinese Gourmet Express | restaurant | http://www.chinese-gourmet-express.com | 36.5835 | -121.8968
 Clos Lachance Winery | winery | http://www.closlachance.com | 36.613 | -121.8976
 Coffee Bank | cafe | https://coffeebankcafe.com | 36.543 | -121.9041
-Comanche Cellars | winery | http://www.comanchecellars.com/ | 36.5996 | -121.8945
 Corralitos Pizza | restaurant | http://corralitospizza.delivery | 36.9179 | -121.7851
 Crab House | restaurant | http://crabhousemonterey.com/ | 36.6047 | -121.8925
 Crabby Jim's | restaurant | http://www.crabbyjimsmonterey.com | 36.6038 | -121.8933
-Doc Ricketts Lab | restaurant | http://ticketsus.at/yahooinc/229771.html | 36.5998 | -121.8938
 Doorbell Dining | restaurant | http://doorbelldining.com/ | 36.5932 | -121.8933
-Dos Pescados | restaurant | http://dospescados.com/ | 36.9522 | -121.8771
 Dynasty Restaurant | restaurant | http://www.chinadynastyrestaurant.com | 36.9637 | -121.9692
 Easy Street Billiards | games | http://www.easystreetbilliards.com/ | 36.5975 | -121.894
 Eddison & Melrose | cafe | http://www.eddisonandmelrose.com | 36.6054 | -121.9218
-El Michoacano | restaurant | https://jawy.top/el-michoacano-restaurant-4 | 36.9387 | -121.7762
-Elli's Great American Restaurant | restaurant | http://www.ellisgreatamericanrestaurant.com/ | 36.6566 | -121.6603
 English Ales Brewery | bar | https://englishalesbrewery.com | 36.6802 | -121.8036
 Estate Coffee | cafe | http://www.estatecoffee.net | 36.5851 | -121.8501
 Freedom Blvd Dance Company | dance | https://freedomblvddance.com | 36.9641 | -121.8093
 General Farm Investment Co | restaurant | http://www.thefarm-salinasvalley.com/ | 36.634 | -121.6736
 Green Chalk Contemporary | gallery | http://www.greenchalkcontemporary.com | 36.6139 | -121.9017
-Green Papaya Authentic Thai Aptos | restaurant | https://greenpapayaaptos.com/ | 36.977 | -121.9008
 Grotto Fish Market | restaurant | http://www.grottofishmarket.com | 36.6044 | -121.8927
 Heirloom Pizza Co. Monterey | restaurant | https://heirloompizzapie.com | 36.5947 | -121.8959
 Heller Estate Organic Vineyards | winery | http://hellerestate.com | 36.4808 | -121.7353
@@ -50,27 +39,17 @@ Ice Skating By The Bay | sport | http://www.IceSkatingByTheBay.com/ | 36.6023 | 
 Jack's Bao | restaurant | https://jackbao.com/ | 36.6167 | -121.901
 Julia's Vegetarian Restaurant | restaurant | http://Www.juliasofpacificgrove.com/ | 36.6054 | -121.9216
 Kaito | restaurant | http://www.smilekaito.com | 36.9639 | -121.9648
-Kathy's Little Kitchen | restaurant | https://emaps.top/kathy-s-little-kitchen | 36.4793 | -121.7311
 Kevin Milligan Gallery | gallery | http://www.kevinmilligangallery.com | 36.5546 | -121.9238
-King's Den | bar | http://www.thekingsden.com/ | 36.6739 | -121.6556
-Kristy's School of Dance | dance | http://kristysschoolofdance.weebly.com/ | 36.9766 | -121.9052
 La Dolce Vita Ristorante | restaurant | http://www.ladolcevitaristorante.com | 36.5396 | -121.9058
-Lee's Garden | restaurant | http://diningguide.com | 36.6874 | -121.7977
-Lopez Fine Wines Liquor & Taqueria, Toro Park | restaurant | http://www.lopezfinewinesliqour.com/ | 36.6054 | -121.6965
 Lucia Vineyards & Winery | winery | http://pisonivineyards.com | 36.5206 | -121.4522
 M & M West Coast Produce | market | http://www.mmwestcoast.com | 36.6331 | -121.6686
 MHAA Salvador Dali | museum | http://www.mhaadali.com | 36.6025 | -121.8933
 Main Street Deli | restaurant | http://www.mainstreetdeli.com/ | 36.6734 | -121.6545
 Margies Diner | restaurant | http://www.margiesdiner.com/ | 36.6803 | -121.641
-Maria’s Smoking BBQ Mix | restaurant | http://mariassmokingbbqmix.com/ | 36.9039 | -121.749
-Mariscos Puerto Vallarta | restaurant | https://opmap.top/mariscos-puerto-vallarta-2 | 36.9039 | -121.7494
 McIntyre Tasting Room | winery | http://www.mcintyrevineyards.com | 36.5928 | -121.8757
 Michoacán A Pedir de Boca USA | restaurant | http://www.lamichoacanaweb.com/ | 36.9188 | -121.7797
 Mike's Hot Dogs | restaurant | http://www.mikeshotdog.com | 36.9248 | -121.7627
 Mission Conservation Program | museum | http://www.ThisOldMission.org/ | 36.8459 | -121.5357
-Mission Ranch Restaurant | cafe | http://www.missionranchcarmel.com | 36.5422 | -121.9231
-Miyuki Restaurant | restaurant | https://www.miyukirestaurantwatsonville.com/ | 36.9181 | -121.7493
-Monterey Peninsula Art Foundation | gallery | http://www.mpaf.org/ | 36.613 | -121.8982
 Monterey Wine And Produce Corporation | restaurant | https://tastemonterey.com | 36.6164 | -121.9003
 Mopane | gallery | http://www.mopane.org/ | 36.537 | -121.909
 Move Studios | dance | http://spiritnestcreations.com/ | 36.5988 | -121.8887
@@ -83,18 +62,12 @@ Pajaro Valley Arts | gallery | https://pvarts.org | 36.9145 | -121.757
 Panaderia Acambaritas | restaurant | http://acambaritas.com/ | 36.6932 | -121.5968
 Paradiso Trattoria | restaurant | http://www.pisto.com/ | 36.6155 | -121.8997
 Paula's | restaurant | http://paulassantacruz.cupplanner.website | 36.9633 | -121.9704
-Piara Pizza | restaurant | https://piarapizza.com/ | 36.6786 | -121.6057
 Pink Flamingo Theater | theater | https://pinkflamingotheater.org | 36.5966 | -121.8617
-Ragged Point Inn & Restaurant | restaurant | http://www.bigsurcalifornia.org/restaurants | 36.2705 | -121.8085
 Real Colima 2 Restaurant | restaurant | http://restaurants.watsonville.ypeek.com/ | 36.9262 | -121.746
-Red Apple Café | restaurant | http://redappleaptos.com | 36.9742 | -121.8903
 Reflections Elegante Fine Art Gallery | gallery | http://www.reflectionselegantegallery.com/ | 36.6015 | -121.8938
 Rozas House | museum | https://rozashouse.org/ | 36.8449 | -121.5381
-San Pablo Bakery | cafe | http://tenaska.com/ | 36.6089 | -121.8443
 Sazon Express | restaurant | http://www.sazonmonterey.com | 36.5989 | -121.8932
-Super Taquería | restaurant | https://www.supertaqueria.co/ | 36.9151 | -121.7611
 Sushi Moto | restaurant | http://sushimotomonterey.com | 36.5996 | -121.8943
-Taqueria Jalisco | restaurant | http://www.taqueria-jalisco.com | 36.6853 | -121.6166
 Taste Morgan - Morgan Winery | winery | https://morganwinery.com | 36.5365 | -121.8813
 The Big Fish Grill | bar | http://www.bigfishmonterey.com/ | 36.6054 | -121.8923
 The Salty Seal Brewpub and Sports Bar | bar | https://www.saltysealpub.com/ | 36.6154 | -121.8998
@@ -104,8 +77,6 @@ Uncle Kwok's | restaurant | http://unclekwoks.com/ | 36.9763 | -121.9058
 Urban Arts Collaborative Studio & Studio | gallery | https://urbanartsco.org | 36.6791 | -121.6523
 Urban Wine Row | winery | http://www.urbanwinerow.com/ | 36.6993 | -121.794
 Valley Farm Management | winery | https://valleyfarmmanagement.com | 36.6534 | -121.6366
-Verve Coffee Roasters | cafe | https://www.vervecoffee.com/pages/locations-41st-avenue | 36.9641 | -121.9648
-Villa Pizza | restaurant | http://www.villapizza.com | 36.7162 | -121.6576
 Village Corner Bistro | restaurant | http://villagecornercarmel.com/ | 36.5558 | -121.9226
 Wedos Tacos | restaurant | http://www.wedostacos.com | 36.6011 | -121.8913
 Wyland Gallery Carmel | gallery | http://www.wylandgallerycarmel.com/ | 36.5552 | -121.9212

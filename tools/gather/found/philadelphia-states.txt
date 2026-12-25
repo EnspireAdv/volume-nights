@@ -1,2 +1,4 @@
 localist https://events.dcnr.pa.gov | Pennsylvania State Parks and Forests | state | philadelphia | 20/182 | 01-01 18:00 First Day Hike: UV Night Hike @ Black Moshannon State Park | https://events.dcnr.pa.gov
 placed https://www.destateparks.com/ https://www.destateparks.com/programs/ | Delaware State Parks | state | philadelphia | 1/8 | 12-24 11:00 Zoo Tours @ Brandywine Zoo | https://destateparks.com/events
+simpleview https://www.visitdelaware.com | Visit Delaware | state | philadelphia | 33/48 | 12-25 17:00 Lewes Lights @ Savannah Road, on Kings Highway, and in  | https://www.visitdelaware.com/events
+simpleview https://www.visitpa.com | Visit Pennsylvania | state | philadelphia | 54/101 | 12-25 18:00 Christmas Day Signature Dinner Cruise @ City Cruises | https://www.visitpa.com/events

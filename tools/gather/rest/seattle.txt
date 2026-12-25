@@ -5,7 +5,6 @@
 5 Star Cafe & Bar | cafe | http://Www.5starcafeandbar.com/ | 47.6138 | -122.3456
 8 Ping Yang | restaurant | http://8pingyang.com/ | 47.6131 | -122.3135
 909 Coffee and Wine | cafe | http://909coffeeandwine.com | 47.4667 | -122.3464
-9th & Thomas | arts | http://www.9thandthomas.com/ | 47.6206 | -122.3396
 A J Kollar Fine Paintings | gallery | http://www.ajkollar.com/ | 47.6268 | -122.3134
 A/NT Gallery | gallery | http://www.antgallery.org/ | 47.6016 | -122.3308
 AQUA by El Gaucho | restaurant | https://aquabyelgaucho.com/ | 47.6148 | -122.3549
@@ -20,22 +19,18 @@ Ajfood Inc | restaurant | https://nunaramen.com | 47.6515 | -122.3523
 Aki Kushiyaki | restaurant | https://akikushiyaki.com | 47.6184 | -122.304
 Al dunya restaurant and cafe | restaurant | http://Www.Aldunya.com/ | 47.4692 | -122.2873
 Aliberto's Jr | restaurant | http://www.alibertosjrs.com/ | 47.4697 | -122.3464
-All That Dance | dance | http://www.allthatdanceseattle.com/ | 47.6646 | -122.2954
 Almanqal Mediterranean Grill | restaurant | https://www.almanqalgrill.com/ | 47.6614 | -122.337
 Almquist Winery | winery | https://almquistfamily.com | 47.648 | -122.3529
 Alpha Delta Phi Fraternity | community | http://www.Alphadelt.org | 47.6633 | -122.305
 Alta Glamour | books | http://www.alta-glamour.com | 47.6148 | -122.318
 Aluel Cellars - Capitol Hill | bar | https://www.aluelcellars.com | 47.6209 | -122.3219
-Amandine Bakeshop | cafe | http://www.amandineseattle.com/ | 47.6135 | -122.3181
 Amazing Thai Cuisine | restaurant | http://www.amazingthaiseattle.site90.com | 47.6668 | -122.3172
 Amazon Seattle | restaurant | http://www.shrianandabhavan.com/ | 47.6037 | -122.3295
-Amelia Wynn Winery Bistro | bar | https://ameliawynnwinerybistro.com/ | 47.625 | -122.5171
 American Asian Performing Arts Theatre | theater | http://www.asianperformingarts.org/ | 47.596 | -122.1417
 American Farmers Network | restaurant | https://www.americanfarmersnetwork.com | 47.6114 | -122.1828
 American Pie | cafe | http://www.americanpiebc.com | 47.5514 | -122.3194
 Americana Restaurant | restaurant | http://www.americanaseattle.com | 47.6206 | -122.3211
 Amulya Indian Cuisine | restaurant | http://amulyaindiancuisine.com/ | 47.6309 | -122.1542
-Annapurna Cafe | restaurant | http://www.annapurnacafe.com/ | 47.6185 | -122.321
 Anthony Peters' Tap Dance Seattle | dance | http://tapdanceseattle.com/ | 47.6501 | -122.3465
 Aria Food & Bakery | restaurant | http://ariafoodbakery.com/ | 47.7065 | -122.1766
 Ark Lodge Cinemas | cinema | https://arklodgecinemas.com | 47.559 | -122.2853
@@ -45,15 +40,11 @@ Artwalk | gallery | https://allianceforpioneersquare.org | 47.5995 | -122.3352
 Arundel Books | books | https://www.arundelbooks.com/ | 47.5993 | -122.334
 Ascend Hospitality Group | restaurant | https://www.ascendhg.com | 47.6146 | -122.2013
 Asian Express | restaurant | https://www.asianexpressci.com | 47.6045 | -122.3306
-Aslan Brewing Fremont | bar | https://aslanbrewing.com/seattle | 47.652 | -122.354
-Atrium Bistro | restaurant | http://www.atriumbistro.com | 47.7154 | -122.3121
 Atrium Cafe | cafe | http://dallasmuseumofart.org | 47.6365 | -122.3422
 Atrium Kitchen | arts | http://www.atriumkitchenpikeplace.com/ | 47.6085 | -122.3399
 Au Gavroche | cafe | http://starlightdesserts.com | 47.6295 | -122.3799
 Aura Bakery & coffee bar | cafe | http://www.aurabakery.com/ | 47.6766 | -122.2076
-Autumn Restaurant | restaurant | http://www.autumnseattle.com/ | 47.6785 | -122.3551
 BBQ Chicken | restaurant | http://www.bbqchickenusa.com/ | 47.662 | -122.3133
-BORI Korean Kitchen | restaurant | http://withbori.com/ | 47.5775 | -122.1675
 BRGR Bar Seattle | restaurant | http://www.brgrbarseattle.com/ | 47.6013 | -122.333
 Baas Framing Studio | gallery | http://baasframingstudio.com/ | 47.6226 | -122.2973
 Backyard | hall | https://www.rookiesbackyard.com | 47.5581 | -122.2842
@@ -63,39 +54,30 @@ Baila District | dance | http://www.bailadistrict.com/ | 47.6657 | -122.296
 Bainbridge Ballet | dance | http://www.bainbridgeballet.com/ | 47.6484 | -122.5243
 Bainbridge Dance Center | dance | http://bainbridgedancecenter.com/ | 47.6319 | -122.5208
 Bainbridge Island Historical Museum | museum | http://www.bainbridgehistorymuseum.org/ | 47.6259 | -122.5178
-Bainbridge Performing Arts | music | https://www.bainbridgeperformingarts.org/tickets/unannounced | 47.6259 | -122.5184
 Bainbridge Thai Cuisine | restaurant | https://www.bainbridgethai.com/ | 47.6223 | -122.5207
 Bait Shop | bar | http://baitshopseattle.com | 47.6246 | -122.3208
-Bale Breaker & Yonder Cider Taproom | bar | https://www.bbycballard.com | 47.6645 | -122.3676
 Ballard Academy of Music and Dance | theater | https://www.seattlemusicanddance.com/ | 47.6869 | -122.3879
 Ballard Books | books | http://ballardbooks.com/ | 47.6684 | -122.382
-Ballardworks | arts | https://ballardworks.com | 47.6689 | -122.3954
 Ballet Restaurant | restaurant | http://ballettogo.com | 47.6141 | -122.3201
-Balorico Dance | dance | http://www.balorico.dance/ | 47.5642 | -122.3778
 Bambinos Pizzeria | restaurant | http://www.getbambinos.com/ | 47.6179 | -122.3478
 Bamboo Bar & Grill | bar | http://www.bamboobarandgrill.com/ | 47.5784 | -122.4124
 Bar Code | bar | http://www.barcodebellevue.com | 47.6198 | -122.196
 Bar Miriam | bar | http://www.barmiriam.com | 47.6395 | -122.3615
 Bar Sosta | bar | https://intermezzocarmine.com | 47.5988 | -122.3346
-Barrel & Bacon | bar | https://barrelandbacon.com/ | 47.6273 | -122.3697
 Barrio Mexican Kitchen & Bar | bar | http://www.barriorestaurant.com/ | 47.6137 | -122.3165
-Base Camp Studios 2 | gallery | https://www.basecamp206.com | 47.6116 | -122.3399
 Baxter & Frost | cafe | http://baxterandfrost.com/ | 47.6081 | -122.3397
 Bel-Kirk Stamp Coin and Comics | books | http://www.belkirkstamps.com/ | 47.7016 | -122.1809
 Belle Clementine | restaurant | https://belleclementine.com | 47.6678 | -122.384
-Bellevue Art Studio | arts | http://www.bellevueartstudio.com | 47.6264 | -122.1621
 Bellevue Botanical Garden | garden | http://www.bellevuebotanical.org | 47.6092 | -122.1788
 Bellevue Brewing Company | brewery | http://www.bellevuebrewing.com | 47.6268 | -122.1663
 Bellevue Farmers Market | market | http://www.bellevuefarmersmarket.org/ | 47.6264 | -122.2054
 Bellevue Festival of the Arts | music | http://www.bellevuefest.org | 47.6103 | -122.3427
 Bellevue Friends Of The Library Corner Bookshop | books | https://bellevuefriends.org | 47.6201 | -122.1944
-Belltown Art Walk | gallery | https://www.belltownartwalk.com/ | 47.6131 | -122.3434
 Belltown Burger | restaurant | http://geogychacko.com/belltown-burger.html | 47.6167 | -122.3452
 Belmont | bar | http://belmontseattle.com/ | 47.6142 | -122.3248
 Bemis Arts | gallery | http://www.BemisArts.com/ | 47.59 | -122.3362
 Benbow Room | bar | https://benbowroom.bar | 47.5815 | -122.3857
 Bene Pizza | restaurant | http://www.benepizza.com/ | 47.6339 | -122.5171
-Beneficial Brewing Company | brewery | https://www.beneficialbrewingco.com | 47.5469 | -122.3169
 Big Al Brewing | brewery | http://bigalbrewing.com | 47.5144 | -122.3527
 Birrieria Pepe El Toro | restaurant | https://www.birrieria-pepeeltoro.com | 47.6703 | -122.3129
 Biscuit Bitch Belltown | restaurant | https://biscuitbitch.com | 47.6147 | -122.3453
@@ -108,36 +90,30 @@ Bns Lounge, Llc | restaurant | https://billybeachsushi.com | 47.6682 | -122.3844
 Bobachine Llc | cafe | https://visiongaming.com | 47.6108 | -122.3367
 Bol - Test Kitchen & Bar | restaurant | http://www.bolseattle.com | 47.676 | -122.3184
 Book Bindery | restaurant | http://www.bookbinderyrestaurant.com/ | 47.6481 | -122.353
-Boombox Bar | club | https://www.boomboxbar.com | 47.5171 | -122.355
 Box House | bar | http://boxhouseseattle.com/ | 47.6011 | -122.3331
 Branchwater | bar | http://www.branchwaterseattle.com | 47.6148 | -122.3438
 Brave Horse Tavern | bar | http://www.bravehorsetavern.com/ | 47.6214 | -122.3369
 Bread & Bone | cafe | https://breadandbone.net | 47.5852 | -122.1637
-Bremelo Press | arts | http://www.bremelopress.com | 47.5989 | -122.3137
 Bro's Teriyaki | restaurant | http://brosteriyaki.com/ | 47.5801 | -122.3294
 Broadfork Cafe - Uptown | restaurant | https://broadforkcafe.com | 47.6189 | -122.3571
 Broadview Tap House | bar | http://broadviewtaphouse.com/ | 47.7195 | -122.3562
 Brown Sugar Baking Company, Llc | restaurant | http://brownsugarbakingcompany.com | 47.5728 | -122.3232
 Browne Family Vineyards | winery | https://www.brownefamilyvineyards.com/bellevue | 47.6101 | -122.2033
 Bruciato | restaurant | http://pizzeriabruciato.com/ | 47.6249 | -122.5192
-Brunswick & Hunt | restaurant | https://brunswickandhunt.com | 47.6796 | -122.3765
 Buongusto Ristorante | restaurant | https://www.buongustorestaurant.com | 47.6394 | -122.3566
 Burbs Burgers | restaurant | http://burbsburger.com | 47.5501 | -122.318
 Burgandy Viscosi Gallery | gallery | https://www.burgandyviscosi.com | 47.6048 | -122.3395
 Burger Addict | restaurant | http://www.burgeraddict.com | 47.6802 | -122.18
 Burgundian | restaurant | https://burgundianbar.com | 47.6689 | -122.3314
-Byte Food Truck | restaurant | http://www.bytefoodtruck.com | 47.5618 | -122.3778
 CJ's Eatery | restaurant | http://www.cjseateryseattle.com/ | 47.6157 | -122.3507
 CR architecture + design | community | http://www.cr-architects.com/ | 47.6054 | -122.3364
 Cadence Winery | winery | http://www.cadencewinery.com/ | 47.5192 | -122.313
-Cafe Argento | cafe | http://www.cafeargento.com | 47.6164 | -122.3172
 Cafe Arta & Pub | cafe | http://cafearta.com/ | 47.6759 | -122.3064
 Cafe Bambino | cafe | http://cafebambino.com/ | 47.6759 | -122.3622
 Cafe Cosmos | cafe | https://www.cosmos.coffee | 47.6172 | -122.3536
 Cafe Happy | cafe | https://www.cafe-happy.com/ | 47.6554 | -122.313
 Cafe Paloma | restaurant | http://www.cafepaloma.com | 47.6015 | -122.3346
 Cafe Piccolo | restaurant | http://www.piccoloseattle.com/ | 47.6969 | -122.3173
-Caffe Appassionato Coffee Roastery and Tasting Bar | cafe | http://www.caffeappassionato.com/ | 47.6561 | -122.3836
 Café Cesura | cafe | https://cafecesura.com | 47.6196 | -122.1966
 Café Elite | cafe | http://www.cafeelite.com/ | 47.4692 | -122.3337
 Cairo | cafe | http://www.templeofcairo.com/cairo/ | 47.6241 | -122.3249
@@ -147,7 +123,6 @@ Cantinetta Bellevue | restaurant | http://www.CantinettaBellevue.com/ | 47.6102 
 Capitol Hill Block Party | arts | https://capitolhillblockparty.com | 47.6138 | -122.3197
 Carmine's - 5th Avenue | restaurant | https://carminesonfifth.com/ | 47.6106 | -122.3342
 Carnitas Mr. Porky | restaurant | https://lakefront-landscapes.com | 47.4882 | -122.3503
-Cascade Cliffs Vineyard & Winery - Georgetown Tasting Room | winery | https://cascadecliffs.com | 47.5489 | -122.3171
 Cascade Press | restaurant | https://cascadepress.com | 47.7361 | -122.3455
 Castello Pizza and Pasta | restaurant | http://castellopizzapasta.com/ | 47.5699 | -122.2906
 Castilla Restaurant and Tapas Bar | restaurant | http://castillarestaurant.com | 47.6165 | -122.202
@@ -159,13 +134,9 @@ Central Smoke Bar & Smokery | bar | http://centralsmokeseattle.com/ | 47.606 | -
 Chai House | cafe | https://thechaihouse.com | 47.7061 | -122.1771
 Champagne Diner | bar | http://champagnediner.com | 47.6273 | -122.3703
 Channel Marker Cider | brewery | http://www.channelmarkercider.com/ | 47.6666 | -122.3764
-Chapel Performance Space | music | http://chapelspace.blogspot.com | 47.6641 | -122.3312
 Charles Douglas Gilding Studio | gallery | http://www.gildingstudio.com/ | 47.6542 | -122.325
-Chatwin Arts | gallery | http://www.chatwinarts.com/ | 47.5993 | -122.3345
-Cherry Street Coffee House | cafe | https://cafegulistan.com | 47.6028 | -122.3342
 Cherry Street Public House | cafe | http://www.cherrystreetpublichouse.com | 47.6004 | -122.3329
 Childs Play Cafe | cafe | http://childsplaycafe.com/ | 47.6102 | -122.2038
-Chiso Sushi in Fremont | restaurant | http://www.chisofremont.com | 47.6511 | -122.3497
 Cho Dang Tofu | restaurant | http://www.chodangtofubbq.com | 47.625 | -122.1554
 Chris Brubaker Llc | restaurant | http://www.soundpsychiatry.com | 47.6463 | -122.3258
 Chris's Chili Dogs | restaurant | https://chrisschilidogs.com | 47.6016 | -122.3333
@@ -179,7 +150,6 @@ Clever Bottle | bar | http://www.cleverbottle.com/ | 47.6138 | -122.345
 Cocina Casera | restaurant | http://www.cocinacasera.me/ | 47.5154 | -122.3548
 Cocina Oaxaca | restaurant | http://www.cocinaoaxacafresh.com | 47.6859 | -122.3373
 Coco Izakaya | restaurant | https://www.cocoizakayabellevue.com | 47.6151 | -122.1986
-Coffee & Cone | cafe | https://coffeeandcone.toast.site/ | 47.6755 | -122.2072
 Coffee TAB | cafe | https://www.coffeetab.cafe | 47.6132 | -122.3426
 Coffeemind | cafe | http://www.thecoffeemind.com | 47.6362 | -122.3705
 Collins Books | books | http://collinsbooks.com/ | 47.7234 | -122.3265
@@ -188,89 +158,66 @@ Communitea Kombucha | brewery | https://www.communitea-kombucha.com | 47.6131 | 
 Community Dinners | restaurant | https://www.communitydinners.com | 47.6837 | -122.3556
 Como | restaurant | http://WWW.COMOUSA.COM/ | 47.6567 | -122.2076
 Congeez | restaurant | http://www.congeez.com | 47.6604 | -122.337
-Connors And Co | hall | https://www.connorsandco.com | 47.6139 | -122.3159
 Copper Gate | bar | http://thecoppergate.com/ | 47.6746 | -122.3877
-Cornelly | restaurant | https://www.cornellyseattle.com | 47.6245 | -122.3255
 Corner Pocket | bar | http://CP-SPORT.COM/ | 47.5613 | -122.3869
 Corretto Trattoria and Bar | restaurant | http://correttoseattle.com | 47.6226 | -122.3207
 Corvus & Company | bar | http://www.corvusandcompany.com/ | 47.6244 | -122.3211
 Couth Buzzard Books Espresso Buono Cafe | books | http://www.couthbuzzard.com/ | 47.6895 | -122.3552
-Crab Season | restaurant | https://crabseasonbellevueem.toast.site/ | 47.5808 | -122.1371
 Craftworks Coffee | cafe | http://www.craftworkscoffee.biz | 47.6233 | -122.355
-Creators Club | dance | https://www.creatorsclubdance.com | 47.5547 | -122.3291
 Cutting Board | restaurant | http://www.cuttingboardseattle.com | 47.5532 | -122.321
 DERU | restaurant | http://www.derumarket.com | 47.6821 | -122.1942
 Daawat Indian Grill and Bar | restaurant | http://www.daawatgrillbar.com/ | 47.6125 | -122.3314
 Dada's Plant-Based Burgers | restaurant | http://dadasplantbased.com | 47.5616 | -122.3778
-Daimonji Japanese Restaurant | restaurant | http://daimonjisushi.com/ | 47.5476 | -122.3226
 Dan Gui Sichuan Cuisine | restaurant | http://www.danguisichuancuisine.com | 47.6288 | -122.1657
 Dance Underground | dance | http://www.dance-underground.com/contact_us/contact_us.html | 47.6217 | -122.3126
 Dance! West Seattle | dance | http://www.dancewestseattle.com/ | 47.5224 | -122.3882
 Dark Room | bar | http://Darkroomseattle.com/ | 47.6909 | -122.3556
 Daybreak Star Center Wedding and Event Rentals | music | https://eventrental.unitedindians.org/ | 47.668 | -122.4178
-Deep Sea Sugar & Salt | cafe | http://www.deepseasugarandsalt.com | 47.5504 | -122.3186
-Delridge Farmers Market | market | https://www.achdo.org | 47.519 | -122.3582
 Derby | restaurant | https://derbyrestaurants.com/ | 47.5828 | -122.3266
-Ding Tea+ & 36 Streets Vietnamese Coffee | cafe | https://36streetsofficial.com | 47.7067 | -122.2123
 Dino's Pub | bar | http://www.dinosrenton.com/ | 47.5327 | -122.1942
-Dirty Couch Brewing | brewery | https://dirtycouchbrewing.com | 47.6611 | -122.3918
 Distant Worlds Coffeehouse | cafe | https://www.distantworldscoffee.com/ | 47.6753 | -122.3174
 Divine Movement Dance Eastside | dance | https://www.divinemovementdance.com | 47.7074 | -122.1767
 Doe Bay Wine Co. Phinney Ridge | bar | https://www.doebaywinecompany.com/phinney-ridge-project | 47.6798 | -122.3559
 Donnas | bar | http://donnasseattle.com/ | 47.6166 | -122.3276
 Dote Coffee Bar | cafe | http://www.dailydote.com | 47.6145 | -122.201
-Dreamy Drinks | bar | https://www.dreamydrinksseattle.com | 47.6107 | -122.3382
 Duck Island Ale House | bar | http://www.duckislandalehouse.com/ | 47.6823 | -122.3448
 Duke's Seafood | restaurant | http://www.dukeschowderhouse.com | 47.6149 | -122.2013
 Dumpling and Noodle | restaurant | https://www.dumplingnoodlewa.com | 47.6194 | -122.1932
 Duwamish Longhouse and Cultural Center | arts | http://www.duwamishtribe.org | 47.561 | -122.3521
 East Trading Company | bar | https://www.easttrading.co | 47.6143 | -122.3249
-Eastlake Coffee + Cafe | cafe | http://eastlake-coffee.com/ | 47.6396 | -122.326
 Eastlake Zoo Tavern | bar | http://www.eastlakezoo.com/ | 47.6399 | -122.326
 Eastside Bahá'í Center | community | http://eastsidebahaicenter.org/ | 47.6168 | -122.1268
-Eastside Dance | dance | http://www.eastside-dance.com/ | 47.6672 | -122.1637
 Eastside Heritage Center | museum | http://www.eastsideheritagecenter.org/ | 47.6102 | -122.183
-Ebb & Company | hall | http://www.ebbandcompany.com | 47.6687 | -122.291
 Eden Hill Restaurant | restaurant | http://www.edenhillrestaurant.com | 47.6388 | -122.3572
 Eden Seattle | hall | http://edenseattle.com/ | 47.5845 | -122.3337
-Edge of the Circle Books | books | http://eotcnewsletter.blogspot.com/ | 47.6612 | -122.3139
 El Borracho | restaurant | http://www.elborracho.co/ | 47.6094 | -122.3407
 El Camino | restaurant | http://elcaminorestaurant.com/ | 47.6506 | -122.351
 El Gaucho Bellevue | cafe | https://elgaucho.com/elgauchobellevue/ | 47.6148 | -122.1945
 El Norte | restaurant | http://elnorteloungeseattle.com | 47.7289 | -122.2925
 El Sombrero | restaurant | http://elsombreroseattle.com | 47.5581 | -122.285
 El Super Pollo | restaurant | https://elsuperpollodeburien.com | 47.4793 | -122.3335
-Elemental Pizza | restaurant | http://www.elementalpizza.com/ | 47.6634 | -122.2992
 Eleven : Eleven On the Block | gallery | http://www.elevenelevenontheblock.com/ | 47.6146 | -122.3178
-Eleven Winery Tasting Room | winery | http://www.elevenwinery.com | 47.6248 | -122.5185
 Elliott Bay Brewhouse and Pub | brewery | http://www.elliottbaybrewing.com/locations-menus/burien/ | 47.4666 | -122.339
-Emerald City Drama Club | theater | https://www.ec-dc.org/ | 47.5631 | -122.3871
 Empanadas el Pachi | restaurant | http://empanadaselpachi.com/ | 47.5729 | -122.308
 Enkore Bellevue Karaoke | club | https://www.enkore-k.com | 47.6232 | -122.1614
 Erickson Theatre | theater | http://www.balagantheatre.org/ | 47.6147 | -122.322
 Eritrean Association Of Greater Seattle | community | https://eritreanassociation.org | 47.5886 | -122.307
 Evviva Woodfired Pizza | restaurant | http://www.evvivapizza.com | 47.6393 | -122.3572
-Fable All Day | cafe | http://www.fableallday.com/ | 47.5737 | -122.309
 Falafel King | restaurant | http://www.falafelkingseattle.com/ | 47.6091 | -122.3405
 Feierabend | restaurant | http://www.feierabendseattle.com/ | 47.6224 | -122.3304
 Fiddler's Inn Pub & Pizza | bar | http://www.thefiddlersinn.com/ | 47.6964 | -122.2907
-Findlay School of the Arts | dance | http://findlayschool.blogspot.com/ | 47.6204 | -122.119
 Finn MacCool’s Pub at the Dub | bar | http://www.finnmaccools.com/ | 47.6588 | -122.3134
-Fireboat Duwamish | museum | http://fireboatduwamish.com/ | 47.6278 | -122.3369
 First Crush Wines | winery | http://winemenow.com | 47.6499 | -122.4135
 Fish Ladder Lounge | bar | http://fishladderlounge.com | 47.6644 | -122.3792
-Fishermen's Fall Festival | arts | http://www.fishermensfallfestival.org | 47.6556 | -122.3812
 Fitzgerald's Sports Bar | bar | http://fitzgeraldssportsbar.com | 47.6715 | -122.3879
 Five Hooks Fish Grill | restaurant | http://www.fivehooksfishgrill.com | 47.6395 | -122.3567
 Fju Corporation | restaurant | https://www.chimacseattle.com | 47.6621 | -122.3135
 Flight Wine + Chocolate | bar | http://www.flightwineandchocolate.com/ | 47.6144 | -122.3153
 FloAnna's Diner | restaurant | http://www.floannadiner.com/ | 47.7358 | -122.2928
 Fob Poke & Sushi Bar | restaurant | https://www.fobpokebar.com | 47.6134 | -122.197
-Fogue Studios & Gallery | gallery | http://Foguestudios.com/ | 47.5527 | -122.3207
 Fonté Coffee Roaster | cafe | https://www.fontecafe.com/coffeebellevue-1 | 47.6127 | -122.1966
 Foreign National | bar | http://www.foreignnationalbar.com/ | 47.6142 | -122.3275
 Forza Coffee Co. | cafe | http://forzacoffeecompany.com/index.asp | 47.6667 | -122.3007
-Fotoeffect Studio & Gallery | museum | http://www.fotoeffect.com/ | 47.5448 | -122.3281
 Four Spoons Cafe | restaurant | http://www.fourspoonscafe.com | 47.6909 | -122.3675
 Foxy Lady Latte | cafe | http://www.foxyladycoffee.com | 47.5457 | -122.3268
 Fremont Pizza | restaurant | https://pizzaitalia-fremont.com | 47.651 | -122.3497
@@ -279,36 +226,28 @@ Funky’s BBQ | restaurant | http://Funkysbbq.com/ | 47.5517 | -122.3628
 Fusion Pizza and Wings | restaurant | https://www.fusionpizzaandwingswa.com/ | 47.5518 | -122.363
 Gallery Mack | gallery | http://www.gallerymack.com/ | 47.6114 | -122.345
 Gasworks Brewing | brewery | https://www.gasworksbrewing.com/ | 47.6516 | -122.3293
-Gen Tech | restaurant | https://gentechwireless.com | 47.6542 | -122.3605
 Geni's Ethiopian | restaurant | https://genisethiopian.com/ | 47.6193 | -122.34
 Geo's Bar And Grill | restaurant | http://geosbarandgrill.com | 47.7056 | -122.3558
 Georgetown Stables | bar | http://georgetownstables.com | 47.5497 | -122.3178
-Georgetown Trailer Park Mall | market | http://www.georgetowntrailerparkmall.com/ | 47.5504 | -122.3183
 Glasshouse Studio | gallery | http://www.glasshouse-studio.com/ | 47.5994 | -122.333
-Globe Gallery | gallery | http://www.globegalleryseattle.com/ | 47.5997 | -122.3337
 Gnocchi Bar | restaurant | http://www.gnocchibarseattle.com | 47.615 | -122.3167
 Gohan | restaurant | https://www.gohanseattle.com | 47.5777 | -122.3104
 Golden elephants thai food | restaurant | https://golden-elephant-thai.com/ | 47.5617 | -122.3779
 Gourmet Noodle Bowl | restaurant | https://gourmetnoodlebowl.com | 47.5962 | -122.3228
 Gray Sky Gallery | gallery | http://www.grayskygallery.com/ | 47.5994 | -122.334
 Grean Matcha | cafe | http://drinkgrean.com | 47.662 | -122.3128
-Great Jones Gallery | gallery | http://www.greatjonesgallery.com | 47.6127 | -122.3193
 Great Northwest Soup Company | restaurant | http://www.greatnwsoupcompany.com/ | 47.631 | -122.3275
 Greenwood Flame Burger | restaurant | https://greenwoodflameburgers.com | 47.7049 | -122.355
 Greetings From Seattle | arts | https://greetingstour.com | 47.6138 | -122.3456
-Grim's Provisions & Spirits | club | http://www.grimsseattle.com | 47.6147 | -122.3178
-Grub | restaurant | http://letsgogrub.com | 47.6384 | -122.3564
 Gyro & More | restaurant | http://www.gyroandmore.com | 47.63 | -122.3425
 Gyro Express | restaurant | http://gyroexpresstogo.com | 47.6153 | -122.1964
 Gyro Hut | restaurant | https://gyrohutwa.com/ | 47.7094 | -122.3202
 Gyu-Kaku Japanese BBQ | restaurant | http://www.gyu-kaku.com | 47.6282 | -122.1463
 H Bar | bar | http://www.hyatthouseseattledowntown.com/ | 47.6203 | -122.3478
 H Bar | cafe | https://www.sharepoint.washington.edu/phys/facilities/Pages/H-bar.aspx | 47.6533 | -122.3119
-HalfSeas Wine and Bottle Shop | bar | https://www.halfseaswine.com/ | 47.6682 | -122.3634
 Hamsa | cafe | https://hamsa.toast.site/our-story | 47.6612 | -122.3308
 Happy Garden | restaurant | https://happygardenoh.com | 47.6031 | -122.332
 Harbor Place Restaurant | restaurant | http://aragonaseattle.com | 47.6079 | -122.3394
-Harbor Square Wine Shop | bar | https://harborsquarewineshop.com/ | 47.625 | -122.5121
 Harris Harvey Gallery | gallery | http://www.harrisharveygallery.com/ | 47.6105 | -122.342
 Harry's Fine Foods | restaurant | http://www.harrysfinefoods.com/ | 47.6244 | -122.3267
 Haymaker | restaurant | https://www.haymakerseattle.com | 47.6359 | -122.3262
@@ -317,10 +256,7 @@ Here Today Brewery & Kitchen | bar | http://www.heretodayseattle.com/ | 47.6151 
 High 5 Pie | cafe | http://www.high5pie.com | 47.4987 | -122.3543
 Highline SeaTac Botanical Garden | garden | http://www.highlinegarden.org/ | 47.4796 | -122.3039
 Highliner Public House | restaurant | https://highlinerpub.net | 47.6555 | -122.3803
-Hill City Tap House & Bottle Shop | bar | https://www.hillcitytapandbottle.com/ | 47.5537 | -122.2805
-Himalayan Coffee Roasters Seattle | cafe | http://himalayancoffee.us/ | 47.6183 | -122.3444
 Homer Restaurant | restaurant | https://www.restauranthomer.com/ | 47.5766 | -122.31
-Hot Dogs Perrones | restaurant | http://www.hotdogsperrones.com/ | 47.615 | -122.3159
 Hotel Albatross | restaurant | https://hotelalbatross.com | 47.6685 | -122.3871
 Hudson Public House | bar | http://www.hudsonpublichouse.com | 47.6872 | -122.312
 Hummus Bistro | restaurant | https://hummusbistro.com | 47.7338 | -122.3561
@@ -331,42 +267,30 @@ In The Red Wine Bar & Cafe | bar | https://intheredwinebar.com | 47.6764 | -122.
 India Bistro | restaurant | http://www.seattleindiabistro.com/ | 47.6686 | -122.3864
 India Gate Restaurant | restaurant | http://indiagatebellevue.com/ | 47.5816 | -122.1396
 Indian Spice Bistro | restaurant | https://www.indianspicebistro.com/ | 47.7352 | -122.2928
-International Model Toys | games | http://www.model-toys.com/ | 47.5984 | -122.3266
 Interstitial | gallery | http://interstitialtheatre.com/ | 47.5489 | -122.3176
 Irwin's Neighborhood Bakery and Cafe | cafe | http://www.irwinsbakeryseattle.com | 47.6555 | -122.3328
 Island's Pho and Teriyaki | restaurant | http://Islandphoteriyaki.com/ | 47.5826 | -122.2344
 Islander | bar | http://www.the-islander.com/ | 47.588 | -122.2379
-Itadaki Yakiniku | restaurant | https://www.itadaki.us | 47.6151 | -122.1987
 J. Rinehart Gallery | gallery | https://www.jrinehartgallery.com | 47.5995 | -122.3307
-J2 Selling Group | hall | http://www.j2sellinggroup.com | 47.6137 | -122.3356
-Jack Sprat | restaurant | https://jackspratkitchen.com/ | 47.6354 | -122.135
 Jack's BBQ | restaurant | https://jackschickenshackseattle.com | 47.6205 | -122.3394
 Jackson’s Catfish Corner | restaurant | https://www.jacksonscatfishcorner.com | 47.5994 | -122.3025
 Jade Garden Restaurant | restaurant | http://jadegardenseattle.com | 47.5985 | -122.3236
-Jake's Coffee | cafe | https://jakescoffeeshop.com | 47.6633 | -122.3157
 Jellyfish Brewing Company | brewery | http://www.jellyfishbrewing.com/ | 47.5489 | -122.3202
 Jersey's Great Food and Spirits | bar | http://www.jerseysgreatfood.com/ | 47.7389 | -122.3441
 Jewel Cafe | cafe | http://jewelboxcafe.net/ | 47.5769 | -122.2972
 Joe Bar | cafe | http://joebar.org | 47.6251 | -122.3216
 Joe Chocolate Co. | cafe | http://joechocolateco.com/ | 47.6096 | -122.3419
 Jones Barbeque to Go | restaurant | http://www.jonesbarbeque.com | 47.5642 | -122.3777
-Juisala | restaurant | http://www.juisala.com/ | 47.6605 | -122.3363
-Juisala | restaurant | http://www.juisalabar.com | 47.6236 | -122.3558
 Juju's Caribbean Kitchen | restaurant | https://www.jujuscaribbeankitchen.com | 47.5617 | -122.3778
 Junebaby | restaurant | https://www.junebabyseattle.com | 47.6759 | -122.3041
 Jupiter Bar | bar | http://Jupiterbarseattle.com/ | 47.6132 | -122.3438
 Just Poke Bellevue | restaurant | http://www.just-poke.com | 47.6127 | -122.1988
 Just Poke Fremont | restaurant | http://justpoke.com/?cachebuster=1625986529 | 47.6495 | -122.3483
-KBM Seattle Commissary Kitchen | restaurant | https://www.kbmseattle.com/ | 47.5518 | -122.3628
 KF Sushi | restaurant | http://www.kaisekigarden.com/ | 47.5993 | -122.2995
 Kalia Indian Cuisine | restaurant | http://www.kaliacuisine.com/ | 47.691 | -122.3549
-Kaname Izakaya | restaurant | http://www.kaname-izakaya.com/ | 47.5993 | -122.3258
-Karachi Cowboys | restaurant | https://karachicowboys.com | 47.6146 | -122.3173
-Karaoke Kurt Entertainment | club | https://karaokekurt.com | 47.6797 | -122.3764
 Karoo Cafe | cafe | http://karoo.cafe/ | 47.6106 | -122.3423
 Kasbah Hookah Lounge | bar | http://kasbahauthenticmoroccanrestaurant.food-places.com | 47.6905 | -122.3759
 Kauai Family Restaurant | restaurant | http://www.kauaifamilyrestaurant.com | 47.5455 | -122.326
-Kerf International Exhibits | gallery | http://kerfinternationalexhibits.blogspot.com/ | 47.6608 | -122.3359
 Kezira Cafe | restaurant | http://www.keziracafe.com | 47.5561 | -122.2833
 Kiku Sushi | restaurant | http://www.kikusushi.com | 47.6288 | -122.1658
 Kilig | restaurant | http://kiligseattle.com/ | 47.5966 | -122.3223
@@ -385,13 +309,8 @@ Kong Tofu House | restaurant | http://www.kongtofuhouse.com | 47.6584 | -122.312
 Koo Hoo Thai Street | restaurant | https://www.koohoothai.com | 47.6796 | -122.3765
 Kouzina | bar | http://www.kouzina-greco.com | 47.69 | -122.3556
 Kraken Congee | restaurant | http://krakencongee.com | 47.6018 | -122.3347
-Ksn Inc | restaurant | http://www.ksn.com.au | 47.6325 | -122.137
-LA Palma Mexican Restaurant | restaurant | https://lapalmamexicanrestaurant.com/ | 47.6521 | -122.3759
 La Costa | restaurant | http://lacostaburien.com/ | 47.4674 | -122.3367
 La Panzanella | cafe | http://www.lapanzanella.com/ | 47.5615 | -122.3259
-Lady Bug Espresso | cafe | http://ladybugbikiniespresso.com | 47.5541 | -122.337
-Laika | bar | http://laikalounge.com | 47.6026 | -122.3323
-Lambda Chi Alpha | community | https://www.uwlxa.org | 47.6617 | -122.3076
 Lantern Brewing | brewery | http://www.lanternbrewing.com/ | 47.6979 | -122.3456
 Lari Adda Food Truck | restaurant | http://www.lariaddafoodtruck.com | 47.5956 | -122.1492
 Larry's Tavern | bar | https://www.larrystavern.com/ | 47.5736 | -122.3869
@@ -399,11 +318,8 @@ Last Supper Club | club | http://www.lastsupperclub.com/ | 47.6011 | -122.3332
 Latona Pub | bar | http://latonapub.com/ | 47.6758 | -122.3256
 Latta Wines | winery | http://www.lattawines.com | 47.5675 | -122.3353
 Le Savoir-Faire Wine Cellars | bar | http://www.jackcellars.com/ | 47.6871 | -122.312
-Learn to Dance with Michelle Badion | dance | http://www.michellebadion.com/ | 47.6745 | -122.3135
 Lecosho | restaurant | http://lecosho.com/ | 47.6065 | -122.3389
-Left Foot Boogie | club | http://www.leftfootboogie.com | 47.723 | -122.3467
 Lido Kitchen | restaurant | https://www.lidokitchen.com | 47.4862 | -122.2735
-Lil' Jon Restaurant & Lounge | restaurant | http://liljonrestaurant.com/ | 47.582 | -122.1388
 Lilac Cafe | restaurant | http://www.cafelilackirkland.com/ | 47.677 | -122.2055
 Lily's Salvadorean Restaurant | restaurant | https://www.lilyssalvadoreanrestaurant.com | 47.5697 | -122.3711
 Limoncello Belltown | restaurant | http://Www.limoncelloseattle.com/ | 47.614 | -122.3473
@@ -421,26 +337,20 @@ Local Pho & Sushi | restaurant | https://www.localphoseattlewa.com/?utm_source=b
 Locol Barley & Vine | restaurant | http://www.locolseattle.com/ | 47.5318 | -122.3764
 Lombardis Italian Restaurant & Bar | bar | http://www.lombardisitalian.com/ | 47.669 | -122.3853
 Long Provincial Vietnamese | restaurant | http://longprovincial.com | 47.6108 | -122.3407
-Longhorn Barbecue Outpost | restaurant | http://www.longhornbarbecue.com | 47.6015 | -122.3345
 Lost Lake Cafe and Lounge | restaurant | http://www.lostlakecafe.com/ | 47.6144 | -122.3196
 Lost River Winery | club | http://www.lostriverwinery.com | 47.6108 | -122.3449
 Lowell's Restaurant | restaurant | http://eatatlowells.com | 47.6091 | -122.3416
 Lowrider Baking Company | cafe | https://lowriderbakingco.com | 47.5505 | -122.3188
 Lucia Italian Restaurant | restaurant | http://iheartlucia.com | 47.68 | -122.3243
 Lulaa | cafe | http://www.lulacoffeeco.com/ | 47.5633 | -122.387
-M Cozy Fusion Cafe | restaurant | https://www.mcozycafe.com | 47.6633 | -122.3012
 M.I.A Gallery | gallery | http://www.m-i-a-gallery.com | 47.6066 | -122.3367
 MAI CHI LIN | restaurant | http://www.maichilinseattle.com | 47.6269 | -122.1448
 Ma'ono | restaurant | http://www.springhillnorthwest.com | 47.5636 | -122.387
 Macleod's Scottish Pub | bar | http://www.macleodsballard.com | 47.6658 | -122.3824
 Madhu Cuisine of India | restaurant | http://www.seattlemadhu.com | 47.6147 | -122.3466
-Madison Books | books | https://madisonbks.com | 47.6354 | -122.2791
 Madison Park Conservatory | restaurant | http://madisonparkconservatory.com | 47.6365 | -122.2773
-Madrona Arms | bar | http://madronaarms.com/ | 47.6128 | -122.2892
-Maelstrom Brewing Company | brewery | http://www.maelstrombrewing.com/ | 47.6991 | -122.181
 Magic Dragon | restaurant | http://www.magicdragon.com/ | 47.6214 | -122.3507
 Magnolia Pizza and Pasta | restaurant | https://magnoliapizzaandpasta-seattle-wa.securebrygid.com/zgrid/themes/13191/mobile/intro/index.jsp | 47.6563 | -122.3843
-Magnolia Vintage Warehouse & Flea Market | market | http://seattlelocalmarkets.com/ | 47.6593 | -122.3879
 Magnuson Cafe & Brewery | brewery | http://www.magnusonbrewery.com/ | 47.6882 | -122.2648
 Magus Books | books | http://www.magusbooksseattle.com/ | 47.6584 | -122.3127
 Maharaja Restaurant | restaurant | http://www.maharajawestseattle.com/ | 47.6015 | -122.334
@@ -450,8 +360,6 @@ Mangosteen | restaurant | https://www.bobabarseattle.com | 47.5994 | -122.3148
 Manna Smoked BBQ | restaurant | http://mannasmokedbbqseattle.onlygooddinnerplaces.xyz | 47.7044 | -122.356
 Maple Leaf Grill | restaurant | http://mapleleafgrill.com | 47.6939 | -122.3178
 Marco Polo Bar & Grill | bar | http://www.marcopolopub.com/ | 47.552 | -122.3298
-Market Seafood Eatery | restaurant | https://www.marketfreshfish.com | 47.6073 | -122.3379
-Market off Market | cafe | http://www.marketoffmarket.com/ | 47.6681 | -122.371
 Mars Bar - Seattle | restaurant | http://www.marscafe.net/ | 47.6677 | -122.3129
 Martin Blank Studios | gallery | http://martinblankstudios.com | 47.6611 | -122.3642
 Mayas Restaurant | restaurant | https://www.mayasfiestacatering.com | 47.5008 | -122.222
@@ -465,27 +373,21 @@ Mezcaleria Oaxaca | restaurant | http://www.mercadoluna.com/ | 47.6154 | -122.32
 Mezcaleria Oaxaca | restaurant | http://www.mezcaleriaoaxaca.com/ | 47.6378 | -122.3571
 Migoto | restaurant | https://www.gomigoto.com | 47.6068 | -122.3165
 Miguelitos Cocina Mexicana | restaurant | https://www.miguelitoscocinamexicana.com/miguels-cocina-mexicana/ | 47.6349 | -122.5175
-Milagro Cantina | restaurant | http://milagrocantina.com | 47.6746 | -122.206
 Miller's Guild | cafe | http://www.millersguild.com/ | 47.6141 | -122.3367
-Miss Pho | restaurant | http://www.missphowa.com/ | 47.7022 | -122.3626
 Mode Music and Performing Arts | theater | http://modemusicandperformingarts.org/ | 47.57 | -122.3623
 Modernist Cuisine Gallery By Nathan Myhrvold | gallery | https://www.modernistcuisinegallery.com | 47.6079 | -122.3395
 Moksha Indian Cuisine of Bellevue | restaurant | http://spiceroutecuisine.com/moksha/cuisine/ | 47.6165 | -122.202
-Monster Dogs | restaurant | https://www.seattlemonsterdogs.com | 47.6138 | -122.3197
 Moon Bloom | arts | http://www.moonbloomfloral.com | 47.6643 | -122.373
 Moonrise Bakery | cafe | http://lerevebakery.com/ | 47.635 | -122.3572
 Morfey's Cake | cafe | http://www.morfeyscake.com/ | 47.6173 | -122.3531
 Mother India Cuisine | restaurant | https://www.motherindiaseattle.com/ | 47.6328 | -122.341
 Moti Mahal Indian Cuisine | restaurant | https://www.motimahalindiancuisine.com | 47.6146 | -122.3206
 Mr Kells Inc | restaurant | https://www.kellsirish.com | 47.6103 | -122.3421
-Mr Saigon | restaurant | https://www.mrsaigonbanhmi.com | 47.6007 | -122.3324
 Mr. B's Meadery | bar | http://mrbsmeadery.com/ | 47.6516 | -122.3525
 Mulleady's Irish Pub | bar | http://www.mulleadysirishpub.com/ | 47.6483 | -122.3835
 Muse | restaurant | http://www.createwithmuse.com | 47.6002 | -122.3326
 Music Teachers Network | music | https://www.musicteachersnetwork.com | 47.5757 | -122.1684
-Mutual Arts Collective | gallery | https://www.mutualartscollective.com/ | 47.6089 | -122.3404
 NBHD Wine + Market | bar | http://nbhdwineandmarket.com/ | 47.6394 | -122.3988
-NIKA International DanceSport Academy | dance | http://www.nikadanceacademy.com/ | 47.6302 | -122.1788
 NOLA by Chef Sujay Dutta | restaurant | http://nolapnw.com/ | 47.6906 | -122.2911
 NW Rockhounds | games | http://www.nwrockhounds.com/ | 47.7121 | -122.2984
 NWTXBBQ | restaurant | https://www.nwtxbbq.com | 47.5617 | -122.3779
@@ -493,11 +395,9 @@ Nacho Borracho | restaurant | http://www.nachoborrachoseattle.com/ | 47.6202 | -
 Naked City Brewing, Llc | restaurant | https://nakedcity.beer | 47.6917 | -122.3549
 Nakorn Thai Restaurant | restaurant | http://nibbanarestaurant.com | 47.6052 | -122.201
 Nasai Teriyaki - Totem Lake | restaurant | http://nasaiteriyaki.com | 47.7085 | -122.184
-Nathie Katzoff Art Gallery | gallery | https://www.nathiekatzoff.com | 47.5455 | -122.3455
 New Orleans Creole Restaurant | restaurant | http://www.neworleanscreolerestaurant.com/ | 47.6011 | -122.334
 New Renaissance Cakes | cafe | http://newrenaissancecakes.com | 47.6418 | -122.3264
 New York Pizza | restaurant | http://www.btpizza.com | 47.6648 | -122.1643
-Next Stage | theater | https://thenextstage.co | 47.6161 | -122.3178
 Niko's Gyros | restaurant | http://nikosgyros.com | 47.6392 | -122.3985
 Nk Woodworking & Design | gallery | https://nkwoodworking.com | 47.5455 | -122.3455
 Noble Wines | winery | https://noblewinery.com | 47.5114 | -122.2811
@@ -506,8 +406,6 @@ Nolu Hall | bar | http://noluhall.com | 47.6492 | -122.3423
 Noon Cafe | restaurant | http://www.nooncafewa.com/ | 47.7073 | -122.1764
 Norm's Eatery & Ale House | bar | https://www.normseatery.com | 47.6521 | -122.3528
 North Pacific Seafood | restaurant | https://islandseafoods.com | 47.6618 | -122.3869
-Northside Grill | restaurant | http://thenorthsidegrill.com/ | 47.6914 | -122.3549
-Not Just Fish and Chips | restaurant | http://notjustfishandchips.com/ | 47.6828 | -122.2909
 Nue | restaurant | http://www.nueseattle.com/ | 47.6147 | -122.3145
 O' Asian | restaurant | http://www.oasiankitchen.com/ | 47.6057 | -122.3303
 O'Char Thai | restaurant | http://www.ocharthai.com | 47.6193 | -122.1305
@@ -519,10 +417,7 @@ Orient Express | restaurant | http://www.seattleorientexpress.com/ | 47.5758 | -
 Osprey Bistro | restaurant | http://www.ospreyseattle.com | 47.5247 | -122.3315
 Outlander Brewery And Pub | brewery | https://outlanderbrewing.com | 47.6523 | -122.3556
 Outsider Pizza | restaurant | https://www.outsiderpizzamenu.com | 47.5797 | -122.3112
-Owl N Thistle | bar | http://www.owlnthistle.com/ | 47.6032 | -122.3356
 Ox Billiards | games | http://oxbilliards.com/ | 47.614 | -122.3206
-PRŪF - Cafe & Bar | cafe | http://www.prufcafebar.com | 47.5994 | -122.3124
-PaPa Kitchen | restaurant | http://www.papakitchen25.com/ | 47.6767 | -122.3167
 Palermo Pizza & Pasta | restaurant | https://palermo-pizza-and-pasta-capitol-hill.securebrygid.com/zgrid/proc/site/mobile/start.jsp | 47.622 | -122.3125
 Palermo-Ballard | restaurant | http://www.palermorestaurant.com | 47.6686 | -122.3825
 Palmi Korean BBQ | restaurant | https://uwkoreanbbq.com | 47.6624 | -122.3129
@@ -532,21 +427,15 @@ Paper Boat Booksellers | books | https://www.paperboatbooksellers.com | 47.5473 
 Party Hat, LLC | gallery | https://www.partyhatparty.com/ | 47.6011 | -122.3295
 Pasifika Grill & Bar | restaurant | http://www.pasifikagrill.com/ | 47.6162 | -122.1866
 Patterson Cellars | winery | http://www.pattersoncellars.com | 47.5679 | -122.3352
-Patty's Eggnest | restaurant | http://pattyseggnestrestaurant.net | 47.7088 | -122.3175
 Pawn X-Change | market | http://pawnxchange.com | 47.706 | -122.3443
 Paximadi | cafe | http://paximadico.samsbiz.com | 47.6206 | -122.3213
-Pazzo's on Eastlake | restaurant | http://www.GoPazzos.com/ | 47.6401 | -122.326
-Penn Cove Wine | winery | http://penncovewine.com/ | 47.6095 | -122.3449
-Performing Arts Center Eastside | theater | http://www.pacelive.org/ | 47.619 | -122.1996
 Perihelion Brewery | brewery | http://www.perihelion.beer/ | 47.5785 | -122.312
 Persephone | bar | http://lamedusaseattle.com | 47.5583 | -122.2856
 Pho Bac Restaurant | restaurant | https://www.thephobac.com | 47.5739 | -122.2943
 Pho Mignon | restaurant | http://phomignon.com/ | 47.7126 | -122.1872
 Pho Shizzle | restaurant | https://www.phoshizzlerestaurant.com | 47.6593 | -122.3133
 Phụ Nữ & Sắc Đẹp | cafe | http://bainbridgeapothecaryandteashop.com/ | 47.625 | -122.516
-Pie Times | restaurant | http://www.pietimespizza.com/ | 47.5874 | -122.3345
 Piecora's NY Pizza | restaurant | http://piecoras.com/ | 47.6137 | -122.314
-Piedmont Café | cafe | http://www.piedmontseattle.com/ | 47.6115 | -122.3243
 Pike Place Chowder | restaurant | http://www.pikeplacechowder.com | 47.6128 | -122.3353
 Pine Books | books | http://www.pinebooks.com/ | 47.6089 | -122.3415
 Pineapple Bistro & Bar | bar | http://queenanne.pineapplebistrobar.com/ | 47.6255 | -122.3513
@@ -554,7 +443,6 @@ Ping's Dumpling House | restaurant | https://www.pingsdumplinghouse.com | 47.598
 Pink Bee Curry and Sandwiches | restaurant | https://pinkbeethaifood.com/ | 47.6696 | -122.3827
 Pinto Thai Bistro | restaurant | http://www.pintobistro.com/ | 47.6223 | -122.3208
 Pioneer Square D&e | restaurant | http://www.pioneersquarede.com | 47.5995 | -122.3313
-Piranha Joe’s | restaurant | https://piranhajoes.com | 47.4714 | -122.336
 Piroshki on 3rd Ave | restaurant | http://www.piroshkirestaurant.com | 47.6038 | -122.3323
 Pitch The Baby | bar | http://Pitchthebabybar.com/ | 47.6245 | -122.3072
 Pivot Dance Emporium | dance | http://www.pivotdancemporium.com/ | 47.575 | -122.3339
@@ -563,10 +451,7 @@ Pizza Twist | restaurant | https://seattle2.pizzatwist.com/ | 47.7184 | -122.318
 Pizzeria Credo | restaurant | https://pizzeriacredo.com | 47.5622 | -122.3864
 Pizzeria Fondi | restaurant | http://www.fondi.com | 47.6653 | -122.301
 Pizzeria Guido & Wine Bar | restaurant | http://pizzeriaguido.com/ | 47.6209 | -122.1298
-Pizzuto's Italian Cafe | restaurant | http://www.pizzutos.com/ | 47.5561 | -122.2703
-Plaka Estiatorio | restaurant | http://www.plakaballard.com/ | 47.6684 | -122.3823
 PlayDate SEA | cafe | http://www.playdatesea.com/ | 47.6236 | -122.3307
-Plenty of Clouds | restaurant | http://plentyofclouds.com/ | 47.6151 | -122.3126
 Plum Cafe | restaurant | http://www.hillsidequickie.com/ | 47.6214 | -122.3127
 Pnk Restaurant & Ultra Lounge | restaurant | https://www.pnkultralounge.com | 47.6125 | -122.3352
 Pomerol | restaurant | http://pomerolrestaurant.com/ | 47.6525 | -122.3565
@@ -582,10 +467,7 @@ Que Chevere Restaurant and Bar | bar | http://www.quechevererestaurantandbar.com
 Queen Anne Cafe | restaurant | https://thequeenannecafe.com | 47.6377 | -122.3572
 Queen Anne Coffee Co. | cafe | http://www.queenannecoffeeco.com/ | 47.6352 | -122.3572
 Queen Anne Farmers Market | market | http://www.qafm.org/ | 47.637 | -122.3572
-Queen City | restaurant | http://www.queencityseattle.com/ | 47.6125 | -122.3457
-Queer/Bar | club | http://thequeerbar.com/ | 47.6148 | -122.3181
 R Place | club | http://www.rplaceseattle.com/ | 47.6152 | -122.3235
-Rainier Dance Center | dance | http://rainierdancecenter.com/ | 47.5197 | -122.2614
 Rainier Glass Studio | gallery | http://rainierglassstudio.com/ | 47.5489 | -122.3171
 Rascals Public House | bar | http://www.rascalspublichouse.com/ | 47.614 | -122.1983
 Rat City Studios | gallery | http://www.ratcitystudios.com/ | 47.5087 | -122.3632
@@ -596,13 +478,10 @@ Red Crane Steak & Sushi Cafe | restaurant | http://www.clubhollywoodredcrane.com
 Red Fin | restaurant | http://www.redfinsushi.com | 47.6131 | -122.339
 Resonance Events | hall | https://resonance.events | 47.6126 | -122.1985
 Restaurant Marche Llc | restaurant | http://restaurantmarchebainbridge.com | 47.6254 | -122.5194
-Restaurants On The Run | restaurant | http://restaurantstogo.com | 47.6203 | -122.3381
 Retro Restaurant & Lounge | restaurant | http://www.theretroseattle.com/ | 47.6114 | -122.34
 Revolution Books | books | http://www.revolutionbookssea.org | 47.6007 | -122.335
 Revolver Bar | bar | http://www.revolverbarseattle.com/ | 47.6181 | -122.3261
-Ristorante Paradiso | restaurant | http://www.ristoranteparadiso.com | 47.6762 | -122.206
 Riverdance Soapworks, Llc | market | https://riverdancesoapworks.com | 47.6501 | -122.3517
-Roanoke Inn | bar | http://theroanokeinn.com/ | 47.594 | -122.2433
 Rob Roy | bar | http://www.robroyseattle.com/ | 47.6147 | -122.3466
 Rochambeau | bar | http://rochambeausea.com/ | 47.6253 | -122.3518
 Rock Salt | restaurant | http://www.rocksaltlakeunion.com | 47.6308 | -122.3404
@@ -620,12 +499,9 @@ S3 Maritime | restaurant | http://www.s3maritime.com | 47.6528 | -122.3273
 SOIL Artist Run Gallery | gallery | http://www.soilart.org/ | 47.6012 | -122.33
 STIR Martini + Raw Bar | restaurant | http://www.stirmartinibar.com | 47.6179 | -122.2011
 Saba Ethiopian Cuisine | restaurant | http://www.sabaethiopiancuisine.com | 47.6021 | -122.3168
-Saigon Drip Cafe | restaurant | http://www.saigondripcafe.com | 47.6004 | -122.3326
 Saint John's Bar & Eatery | bar | http://www.saintjohnsseattle.com/ | 47.6139 | -122.3226
 Salare | restaurant | http://salarerestaurant.com | 47.6759 | -122.3013
-Sam Yan | restaurant | https://samyanballard.com | 47.6683 | -122.3786
 Samuel Stubblefield - Seattle Studio | arts | https://samuelstubblefield.com | 47.6205 | -122.3394
-Sansabar | cafe | https://sansabar.org/ | 47.574 | -122.288
 Sansei Seafood Restaurant & Sushi Bar | restaurant | https://sanseiseattle.com | 47.6132 | -122.3322
 Santorini Greek Grill | restaurant | http://santorinigreekgrill.t2-food.com | 47.6765 | -122.208
 Schooner Exact | brewery | https://schoonerexact.com | 47.5678 | -122.3356
@@ -635,17 +511,12 @@ Seattle Art REsource (gallery) | gallery | http://www.seattleartresource.com | 4
 Seattle Art Source | gallery | http://www.seattleartsource.com | 47.5985 | -122.3241
 Seattle Art Walk | gallery | http://seattleartwalks.org | 47.6022 | -122.3361
 Seattle Asian American Film Festival | arts | http://seattleaaff.org | 47.6144 | -122.3173
-Seattle Attic Community Workshop | community | https://seattleattic.com | 47.6012 | -122.3353
 Seattle Baroque Orchestra | theater | https://www.seattlerockorchestra.org | 47.6594 | -122.318
-Seattle Biscuit Company | restaurant | http://www.seattlebiscuitcompany.com/ | 47.6562 | -122.3624
-Seattle Cucina Cooking School | arts | http://seattlecucina.com/ | 47.6548 | -122.3799
 Seattle Early Dance | dance | https://seattleearlydance.org | 47.6915 | -122.3915
 Seattle FOE #1 | restaurant | http://motheraerie.com | 47.6888 | -122.3108
-Seattle Gilbert & Sullivan | theater | https://seattlegilbertandsullivan.com | 47.6974 | -122.3737
 Seattle Home Show | hall | http://www.seattlehomeshow.com/ | 47.5933 | -122.3324
 Seattle Immersive Theatre | theater | http://www.seattleimmersivetheatre.org | 47.6257 | -122.3479
 Seattle Indoor Swap Meet | market | http://WWW.SEATTLESWAP.COM/ | 47.4704 | -122.2856
-Seattle Interactive Media-lab | community | http://seattlesim.com/ | 47.6183 | -122.3577
 Seattle Museum of the Mysteries | museum | http://www.seattlechatclub.org/museum.html | 47.6246 | -122.3212
 Seattle Open Arts Place | theater | http://seattleopenartsplace.org/ | 47.6132 | -122.3087
 Seattle Philharmonic Orchestra | music | http://seattlephil.com | 47.6204 | -122.3402
@@ -654,13 +525,9 @@ Seattle Police Museum | museum | http://www.seametropolicemuseum.org | 47.5996 |
 Seattle Pridefest | arts | https://www.seattlepridefest.org | 47.6143 | -122.3173
 Seattle Public Theatre | theater | http://seattlepublictheater.org | 47.6648 | -122.3123
 Seattle Sunshine Coffee | cafe | http://seattlesunshinecoffee.com/ | 47.6689 | -122.29
-Seattle Swing Dance Club | club | https://seattlewcswing.org | 47.56 | -122.3824
-Seattle's Performers | theater | https://seattleslittlestperformers.com | 47.6669 | -122.3128
 Seven Beef | cafe | http://www.sevenbeef.com | 47.6061 | -122.3151
 Señor Taco | restaurant | https://senor-taco.com | 47.6274 | -122.1489
-Shabu Shabu Kyoto Japanese Restaurant | restaurant | https://shabushabukyoto.net/ | 47.6046 | -122.1325
 Shaburina | restaurant | http://www.shabu-shaburina.com/ | 47.6346 | -122.1375
-Shama | restaurant | http://shamaseattle.com | 47.6084 | -122.341
 Shanghai Kitchen | restaurant | http://theshanghaigarden.com | 47.4729 | -122.2858
 Shelter Lounge | bar | http://theshelterlounge.com/ | 47.6644 | -122.3791
 Shomon Kappo Sushi | restaurant | https://sho-mon.com/ | 47.6161 | -122.3436
@@ -678,8 +545,6 @@ Skyway Model Shop | games | http://www.skywaymodel.com | 47.4909 | -122.24
 Skyway Outdoor Cinema | cinema | http://SkywayOutdoorCinema.org/ | 47.4903 | -122.2377
 Sloop Tavern | bar | http://www.theslooptavern.com/ | 47.6688 | -122.3943
 Smarty Pants Garage | bar | http://www.SmartyPantsGarage.com/ | 47.4671 | -122.343
-Smarty Pants | bar | http://www.SmartyPantsSeattle.com/ | 47.5489 | -122.3167
-Smith Cellars | bar | https://www.rhinowinecellars.com | 47.4975 | -122.2311
 Snoose Junction Pizzeria | restaurant | http://www.snoosejunctionpizzeria.com/ | 47.6685 | -122.3867
 Solas Gallery | gallery | https://www.solas.gallery/ | 47.6011 | -122.3298
 Solution Strategies | music | https://www.stevetrautman.com | 47.6593 | -122.3347
@@ -687,7 +552,6 @@ Some Random Bar | bar | http://somerandombar.com | 47.6155 | -122.3498
 Sonic Boom Records | music | https://www.sonicboomrecords.com | 47.6685 | -122.3851
 Sonya's | bar | http://www.sonyasseattle.com | 47.6105 | -122.3421
 Sophie’s Tacos | restaurant | http://www.sophiestacos.com | 47.6833 | -122.2903
-Soul shack | restaurant | https://soulshackondahill.godaddysites.com/ | 47.6218 | -122.3206
 South Lake Union Saturday Market | market | http://www.slumarket.com/ | 47.6154 | -122.3397
 Southwest Seattle Historical Society | museum | https://www.loghousemuseum.info | 47.5775 | -122.4109
 Spacecraft | community | http://www.spacecraftseattle.com | 47.6206 | -122.3212
@@ -697,16 +561,12 @@ Spice King Seattle | restaurant | https://www.spicekingseattle.com/menu.aspx | 4
 Spitfire | restaurant | http://spitfireseattle.com/ | 47.615 | -122.3434
 SpoonFull Thai Kitchen & Bar | restaurant | http://spoonfullballard.com | 47.6661 | -122.3826
 Stage Nightclub | club | http://www.heavenseattle.com | 47.6011 | -122.332
-Station 18 | restaurant | https://www.station18ballard.com/menu | 47.6683 | -122.3831
-Stickman Coffee | restaurant | https://stickmancoffee.blogspot.com | 47.6512 | -122.3505
 Stoneburner | restaurant | https://www.stoneburnerseattle.com/reservations | 47.6662 | -122.3827
 Stonehouse Bookstore & Growth Center | books | http://www.stonehouse.org | 47.667 | -122.1986
 Streetzeria | restaurant | http://www.streetzeria.com | 47.6685 | -122.3878
-Studio 18 Artist Collective | gallery | http://studio18sodo.blogspot.com/ | 47.5712 | -122.3387
 Studio East | theater | http://studio-east.org | 47.7059 | -122.1833
 Studio Nels | theater | http://www.studionels.com | 47.6037 | -122.3374
 Studio Paradiso | arts | http://www.studioparadiso.org | 47.6016 | -122.3347
-SuBI Japanese Restaurant | restaurant | https://sushibi.com/ | 47.6273 | -122.5214
 Suda Thai Restaurant | restaurant | https://s-u-d-a.com/ | 47.6198 | -122.196
 Sully's Snow Goose Saloon | bar | http://doggoneseattle.com/sullys-snowgoose-saloon-in-phinney-ridge | 47.6737 | -122.3546
 Summit Community Center | community | https://www.summitcommunitycenter.org/sign-up | 47.6184 | -122.3208
@@ -714,21 +574,14 @@ Sun Liquor Distillery | bar | http://sunliquor.com | 47.6142 | -122.3249
 Sunny Hill | restaurant | https://www.sunnyhillseattle.com/ | 47.6904 | -122.398
 Supreme Wings | restaurant | http://thesupremewings.com/ | 47.5419 | -122.2841
 Sushi In Joy | restaurant | http://sushiinjoybellevue.com/ | 47.6342 | -122.2007
-Sushi Joa Restaurant | restaurant | http://sushijoa.com/ | 47.5861 | -122.234
 Sushi and Sumo | restaurant | http://www.sumoandsushi.com/ | 47.6389 | -122.3712
 Swamp Cow Kava Lounge | bar | http://swampcowkavalounge.com/ | 47.6184 | -122.3536
-Swedish Club | arts | http://swedishclubnw.org/ | 47.6365 | -122.3424
 Sweet Cakes Nwi Inc | restaurant | http://www.sweetcakeskirkland.com | 47.6762 | -122.2059
 THE CHENNAI CAFE | restaurant | https://thechennaicafe.com/ | 47.7352 | -122.2929
-TWIST: Seattle Queer Film Festival | music | http://www.threedollarbillcinema.org/2015 | 47.6158 | -122.3166
-Tab Pho | restaurant | http://Tabmilktea.com/ | 47.5617 | -122.378
 TacOrtiz | restaurant | https://www.tacortiz.com | 47.5428 | -122.2836
-Taco Alebrije | restaurant | https://tacoalebrije.com/ | 47.5384 | -122.3606
 Tacos and beer at old stove ship canal | restaurant | http://tacosandbeerseattlewa.com/ | 47.6517 | -122.3647
 Taj Palace Of India | restaurant | https://tajpalaceofindia.com | 47.631 | -122.1543
-Tam Noodle Box | restaurant | http://tamnoodlebox.com | 47.6058 | -122.3205
 TangleTown Public House | bar | http://www.tangletownpublichouse.com/ | 47.6688 | -122.3336
-Tango Happy Hour by Gabriela Condrea | bar | http://www.tangohappyhour.com/ | 47.613 | -122.3457
 Tanpopo | restaurant | http://tanpopo.org | 47.6195 | -122.1308
 Taqueria Cantina - Downtown | restaurant | https://www.taqueriacantina.com | 47.6064 | -122.3384
 Tarasco | bar | http://www.tarascoseattle.com/ | 47.6796 | -122.3749
@@ -736,7 +589,6 @@ Targy's Tavern | bar | http://targysseattle.com/ | 47.6378 | -122.3652
 Taste Cafe & Events | restaurant | http://www.tastesam.com | 47.6072 | -122.3383
 Taste of Mumbai | restaurant | http://www.mumbaikitchen1.com | 47.5617 | -122.3779
 Taswira Gallery | gallery | https://www.taswira.org | 47.598 | -122.3329
-Tavern Hall | bar | http://www.tavern-hall.com/ | 47.6164 | -122.2019
 Tavern Law | bar | https://tavernlaw.com/ | 47.6133 | -122.3167
 Tem Sib Eatery and Bar | restaurant | http://www.temsibbellevue.com/ | 47.6197 | -122.1962
 Tendon Kohaku | restaurant | http://www.tendonkohakuusa.com/ | 47.613 | -122.1993
@@ -744,24 +596,19 @@ Teriyaki Avenue | restaurant | http://www.cityteriyaki.com/ | 47.5532 | -122.279
 Teriyaki Seven | restaurant | http://www.chinoisecafe.com | 47.6233 | -122.296
 Thai Curry Simple | restaurant | http://www.thaicurrysimple.com | 47.5989 | -122.3276
 Thai Ginger | restaurant | https://www.newthaiginger.com | 47.5908 | -122.332
-Thai Hut Llc | restaurant | https://thethaihut.com | 47.7027 | -122.3244
 Thai Kitchen Bird Pepper | restaurant | https://thaikitchenbirdpepper.com | 47.6171 | -122.2028
 Thai Noodle | restaurant | https://thainoodleetc.com | 47.6668 | -122.3171
 The Alley | bar | http://thealleyws.com/ | 47.5626 | -122.3871
 The Athenian Seafood Restaurant and Bar | restaurant | http://www.athenianseattle.com/ | 47.6088 | -122.3413
 The Atlantic Crossing | bar | https://www.theatlanticcrossing.com/ | 47.6807 | -122.3245
-The BBC Studio aka Belltown Ballet | dance | http://belltownballet.com/ | 47.5635 | -122.2883
 The Barrel Thief | bar | https://bthief.com/ | 47.6506 | -122.3514
 The Beacon | dance | http://www.massivemonkees.com/ | 47.5954 | -122.3108
-The Beer Junction | bar | http://www.thebeerjunction.com/ | 47.5625 | -122.3871
 The Berliner Döner Kebab | restaurant | http://www.berlinerseattle.com/ | 47.6228 | -122.3384
 The Blind Cafe | restaurant | http://www.theblindcafe.com | 47.6541 | -122.3445
 The Bottleneck Lounge | bar | http://www.bottlenecklounge.com/ | 47.6199 | -122.3016
 The Box and Burgers Eatery | restaurant | http://www.theboxonwheels.com/ | 47.7091 | -122.1851
 The Bryant Corner Cafe | cafe | http://thebryantcornercafe.com/ | 47.6759 | -122.2931
-The Canal | hall | https://thecanalballard.com/ | 47.667 | -122.4001
 The Capitol Hookah Lounge | bar | http://thecapitalhookahlounge.com | 47.6143 | -122.3198
-The Center for Wooden Boats | museum | http://www.cwb.org/ | 47.6263 | -122.3363
 The Chapel Lounge | bar | https://thechapellounge.com | 47.6003 | -122.3347
 The Comeback Seattle | club | https://thecomebackseattle.com | 47.5845 | -122.3337
 The Comic Stop | books | http://www.comicstoponline.com | 47.6612 | -122.3139
@@ -782,26 +629,19 @@ The J & M Cafe | bar | http://www.jandmcafe.com | 47.6009 | -122.3343
 The Lookout | bar | http://www.thelookoutcapitolhill.com/ | 47.6267 | -122.3268
 The Maple | bar | https://www.themaplepub.com/ | 47.694 | -122.3179
 The Metropole Seattle | community | https://satterberg.org/metropole/ | 47.6014 | -122.3321
-The Mystic Motel | bar | http://themysticmotel.com/ | 47.6146 | -122.3178
 The NOOK | bar | http://thenookseattle.com/ | 47.5837 | -122.3863
 The Olive And Grape | restaurant | http://www.theoliveandgrape.com | 47.6909 | -122.355
 The Panzer Depot | games | http://www.thepanzerdepot.com/ | 47.7015 | -122.1804
 The Park Public House | bar | http://theparkpub.com/ | 47.6736 | -122.3542
-The Pine Box | bar | http://www.pineboxbar.com/ | 47.6155 | -122.3276
-The Porch | bar | https://www.theporchnorman.com | 47.615 | -122.2006
-The Pumphouse Bar & Grill | bar | http://www.pumphousebellevue.com | 47.6178 | -122.1831
 The Runaway | bar | http://therunawayseattle.com/ | 47.6137 | -122.3196
 The Sanctuary | hall | https://thesanctuaryseattle.com | 47.6055 | -122.3312
 The Siren Tavern | bar | http://Www.thesirentavern.com/ | 47.5736 | -122.3295
-The Sitting Room | bar | http://www.the-sitting-room.com | 47.6258 | -122.3586
 The Slate Theater | theater | https://fernshakespeare.com | 47.5951 | -122.3272
 The Waffler | restaurant | https://www.thewaffler.com | 47.6047 | -122.1323
 The Whisky Bar | bar | http://thewhiskybar.com/ | 47.6131 | -122.3437
 The Woods | bar | http://grimseattle.com | 47.6146 | -122.318
-The Works Seattle | community | http://www.theworksseattle.com/ | 47.5616 | -122.3863
 Theta Xi Fraternity | community | http://www.uwthetaxi.com | 47.6619 | -122.3081
 Third & Wall Art Group | gallery | http://www.thirdandwall.com | 47.652 | -122.3783
-Thirst Trap | bar | http://thirsttrapkirkland.com | 47.7071 | -122.2109
 Three 9 Lounge | bar | http://www.three9lounge.com/ | 47.5625 | -122.3817
 Three Dollar Bill Cinema | cinema | http://www.threedollarbillcinema.com/membership | 47.6154 | -122.3266
 Tiffany's Caribbean Eatery | restaurant | http://tiffanyscaribbeaneatery.com | 47.551 | -122.2779
@@ -825,8 +665,6 @@ Twelfth Night Productions | music | http://www.twelfthnightproductions.org | 47.
 Twice Sold Tales | books | http://twicesoldtales.com/ | 47.6186 | -122.3223
 Two Beers Brewing Co. | brewery | https://www.twobeersbrewery.com | 47.5606 | -122.3377
 Two Kick Coffee | cafe | http://www.twokickcoffee.com/ | 47.6489 | -122.3576
-UWMC Plaza Cafe | cafe | http://uwmcplazacafe.com/ | 47.6494 | -122.3078
-Ulysses PUB and Pizzeria | restaurant | http://ulyssespubandpizzeria.com/ | 47.6046 | -122.331
 Umma's Lunch Box | restaurant | http://www.ummaslunchbox.com | 47.6088 | -122.3342
 Uncle Mike's Barbecue | restaurant | http://www.unclemikescatering.com | 47.7154 | -122.3121
 Underbelly | bar | http://www.underbellyofseattle.com | 47.601 | -122.3343
@@ -843,30 +681,21 @@ Via Vadi Caffe | cafe | http://viavadi.com | 47.5263 | -122.3146
 Vice Seattle | club | http://www.viceseattle.com/ | 47.6147 | -122.3282
 Vietnamese Cultural Center | arts | http://www.todinhvietnam.com | 47.5379 | -122.3625
 Vostok Dumpling House | restaurant | http://vostokdh.com/ | 47.6133 | -122.322
-Voxx Coffee | cafe | http://voxxseattle.com | 47.6089 | -122.3325
 Vrindaavan Indian Restaurant And Bakery | restaurant | http://vrindaavanindianrestaurant.com | 47.6273 | -122.149
 Wa Na Wari | gallery | https://www.wanawari.org/ | 47.6104 | -122.3017
-Wallspace | gallery | http://www.wallspaceseattle.com | 47.6017 | -122.3341
 Wallyburger | restaurant | https://www.wallyburgerseattle.com/ | 47.6612 | -122.3364
 Wandering Cafe | cafe | http://www.thewanderingcafe.com | 47.684 | -122.3165
 Wann Japanese Izakaya | bar | https://wann-izakaya.com/ | 47.6122 | -122.3424
-Wasabi Sushi & Izakaya | restaurant | http://www.wasabiseattle.com/ | 47.6142 | -122.3463
 Waving Tree Winery Kirkland Tasting Room | hall | http://www.wavingtreewine.com/ | 47.7063 | -122.1776
-Waystone Wargaming Speakeasy | community | https://www.waystonewargaming.com | 47.6689 | -122.3805
 Weatherhead Experience Design | museum | https://www.weatherhead-design.com | 47.5746 | -122.3211
-Wedgwood Ale House & Cafe | bar | https://wedgwoodalehouse.com | 47.6906 | -122.2912
 Wedgwood pop up farmers market - Seattle | market | http://www.gardentreasuresfarm.com/ | 47.6862 | -122.2908
 Welcome Road Winery | bar | https://www.welcomeroadwinery.com | 47.5699 | -122.3866
-West Seattle Arcade | games | https://westseattlearcade.com/ | 47.5788 | -122.4115
 West Seattle Art Nest | gallery | http://www.westseattleartnest.com/ | 47.5652 | -122.3864
 West Seattle Grounds | cafe | https://www.westseattlegrounds.com | 47.5841 | -122.3865
 West Seattle Outdoor Movie | cinema | http://www.wsmovies.org | 47.5645 | -122.3864
 Westerly Studio | gallery | http://www.westerlystudio.com/ | 47.6395 | -122.4004
 Whisky West | bar | http://Whiskywest.com/ | 47.5452 | -122.3874
-White Horse Tavern | bar | http://whitehorseseattle.com/ | 47.6102 | -122.342
 Whitney L Anderson | gallery | http://www.whitneylanderson.com | 47.6904 | -122.3598
-Wild Ginger Downtown Seattle | restaurant | http://www.wildginger.net/ | 47.6089 | -122.3372
-Wild Wasabi Signature | restaurant | https://www.wildwasabisignature.com/ | 47.6182 | -122.1912
 Willard Geer Planetarium | museum | http://scidiv.bellevuecollege.edu/Astronomy/ | 47.5852 | -122.1486
 Wing Luke Museum | museum | http://www.wingluke.org/ | 47.5983 | -122.3229
 Winnie's Ethiopian Coffee and Restaurant | restaurant | http://www.winniescafe.com/ | 47.5018 | -122.2232
@@ -875,14 +704,11 @@ Winterfest - Ice Rink | sport | https://www.seattle-facelift.com | 47.6214 | -12
 Wok | restaurant | http://www.wokseattle.com | 47.6219 | -122.3513
 Woobling Korean BBQ | restaurant | http://woobling.com/ | 47.6192 | -122.1913
 WordArts | gallery | http://www.garyword.art/ | 47.6273 | -122.2973
-Yaw Theater | theater | http://yawtheater.com/ | 47.5448 | -122.328
 Yen Wor Garden Restaurant | club | http://yenworseattle.com/ | 47.6922 | -122.3552
 Yes Siam Thai Cafe and Bar | restaurant | http://www.yessiamthaicafe.com/ | 47.6871 | -122.3121
 Youth Theatre Northwest | theater | http://www.youththeatre.org | 47.5738 | -122.2221
 Yu Shan Chinese Restaurant | restaurant | https://www.yushanrestaurant.com | 47.7352 | -122.2929
 Yum Yum Teriyaki | restaurant | https://yumyumteriyaki.com | 47.5075 | -122.3554
-Zax Eat 'N Three | restaurant | http://www.zaxeatnthree.com | 47.686 | -122.3448
-addo Ballard | restaurant | https://www.ericriveracooks.com/addo/ | 47.6756 | -122.3873
 black dog forge | gallery | http://www.blackdogforge.com | 47.6145 | -122.3459
 canon | bar | http://www.canonseattle.com/ | 47.6113 | -122.3167
 clēēn:craft Experience Center | bar | http://www.cleencraft.com/ | 47.6139 | -122.3454

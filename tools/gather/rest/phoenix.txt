@@ -1,27 +1,18 @@
 12 West Main | music | http://12-westmain.com/#contact | 33.4154 | -111.832
 16th Street Sports Bar | bar | http://www.16th.st/ | 33.5318 | -112.0482
-435 Collective | hall | http://435collective.com | 33.4436 | -112.0771
 5 Star BBQ and Grill | restaurant | http://5starbbq.com | 33.4188 | -111.8403
 5th Street Burger & Fries | restaurant | http://www.5thstreetburger.com/ | 33.4423 | -111.9554
 6 Degrees Urban Kitchen | restaurant | http://www.6degreesaz.com/ | 33.5671 | -111.9244
 9 The Gallery | gallery | http://www.9thegallery.com/ | 33.4403 | -112.0669
 A & W Enterprises | restaurant | https://hyegraph.com | 33.4086 | -111.923
-ADEN Coffee House | cafe | https://adencoffee.house/ | 33.4146 | -111.9242
 AR Workshop Scottsdale | arts | https://www.arworkshop.com/scottsdale | 33.5839 | -111.9234
 ASU Art Museum Ceramics Research Center | museum | https://asuartmuseum.asu.edu/visit/ceramics-research-center-and-brickyard-gallery | 33.4236 | -111.9393
 ASU Bookstores | books | http://bookstore.asu.edu | 33.4179 | -111.9319
-AZ Foothills Dance | dance | https://azfoothillsdance.com/ | 33.4762 | -112.048
-AZNEXIS | club | http://www.aznexis.com/ | 33.3805 | -111.9692
-Aay Llc.dba Chloe's Corner | restaurant | https://chloescorner6.godaddysites.com | 33.6252 | -111.9286
 Abacus Inn Chinese Restaurant | restaurant | https://abacusinnchineserestaurant.com | 33.3481 | -111.9819
 Abrio Living | restaurant | https://carnivores-oakmont.com | 33.6256 | -112.1382
-Abyssinia Restaurant and Cafe | restaurant | http://www.ethiopianrestaurantinphoenixaz.com/ | 33.4953 | -112.0631
-Across The Pond | bar | http://www.acrossthepondphx.com/ | 33.4975 | -112.0742
 After Noons | arts | http://www.noons.co | 33.4797 | -112.0828
 Against the Grain | restaurant | http://www.AgainstTheGrainFood.com/ | 33.4154 | -111.8351
 Aguila's Hidaway Lil' Drummer | bar | http://Unfuckenbelievable.org/ | 33.4365 | -111.8394
-Ahwatukee Clean Comedy Club | comedy | https://arizonalaughternews.blogspot.com/ | 33.308 | -111.9766
-Aiello's Fine Italian Dining | restaurant | http://www.aiellositalianrestaurant.com | 33.5131 | -112.0742
 Alcuin Books | books | https://www.alcuinbooks.com | 33.4979 | -111.9265
 Aldo's Hot Wings | restaurant | http://www.myhotwings.com/ | 33.4816 | -112.2029
 All American Enterprises Inc | restaurant | https://dublinsquarepub.com | 33.5382 | -112.1655
@@ -31,33 +22,22 @@ Amada’s Mexican Food | restaurant | http://orderamadasmexicanfood.com/ | 33.36
 American Junkie | club | http://www.americanjunkieaz.com | 33.5002 | -111.9199
 Amped Sound & Cinema | cinema | http://www.ampedsoundandcinema.com | 33.6581 | -112.0954
 Anaya's Fresh Mexican Restaurant | restaurant | http://anayasrestaurant.online/glendale | 33.6118 | -112.1836
-Andre Kohn Fine Art | gallery | https://andrekohn.com | 33.4933 | -111.9293
-Arboleda Restaurant | restaurant | https://arboledaaz.com/ | 33.6251 | -111.9233
 Arcadia Theater - SUSD CTE | music | http://susd.arcadia.schoolfusion.us/ | 33.492 | -111.9818
-Archive Advantage | music | https://archiveadvantage.com | 33.4705 | -112.0306
 Arizona Derby Dames - The Hall Of Dames | sport | https://arizonaderbydames.com | 33.4635 | -112.1139
 Arizona Innovation Marketing Association - AZIMA | community | http://joinazima.org/ | 33.5089 | -112.022
 Arizona Performing Arts Thtr | music | http://www.arizonaperformingarts.com | 33.4868 | -112.0255
 Arizona Pizza Company | Avondale | restaurant | https://azpizzacoavondale.com/ | 33.4643 | -112.2731
 Arizona State Cheerleading/Pom Tournament | music | http://statecheer.com/ | 33.4696 | -112.0966
-Arizona Tiki Oasis | arts | https://www.tikioasis.com | 33.4938 | -111.9335
-Ariztlan Studios | gallery | http://jimcovarrubias-artist.com/ | 33.4054 | -111.9278
 Arusuvai Kitchen | restaurant | http://www.arusuvaikitchen.com/ | 33.3796 | -111.8766
-Assyrian American Cultural Organization of Arizona | community | https://www.assyrianamerican.org/ | 33.6096 | -112.0989
 Asylum Records | music | http://asylumrecordsaz.com | 33.4154 | -111.8345
 Atl Wings | restaurant | https://pgmassociates.com | 33.4799 | -111.9978
-Attitude Dance Arizona | dance | http://www.attitudedance.blogspot.com/ | 33.4255 | -111.8992
 Audi Quattro Lounge | bar | http://www.azchasefield.com/audi-quattro-lounge.php | 33.4455 | -112.0667
 August Karaoke Box | club | http://8ktv.net/ | 33.4211 | -111.9165
-Axiom Venue | music | http://www.axiomchurchaz.com/venue | 33.5791 | -112.2372
 Az Ice Arcadia | sport | https://azice.com | 33.4791 | -111.9989
-Azokoza | gallery | https://azokoza.com/ | 33.4257 | -111.9457
 BP Street Cafe | restaurant | http://www.bpstreetcafe.com/ | 33.4068 | -111.9084
 Bamboo China Restaurant | restaurant | http://www.bamboochina.net | 33.5462 | -112.0469
 Barry's Bakery | cafe | http://barrysbakery.com | 33.4455 | -112.2449
 Bear and the Honey Bakery & Coffee Bar | cafe | http://www.bearandthehoney.com/ | 33.606 | -112.0663
-Beaver Choice | restaurant | http://www.beaverchoice.com/ | 33.4069 | -111.91
-Belhaus | gallery | http://belhaus.co/ | 33.518 | -112.0655
 Belly Kitchen And Bar | restaurant | https://www.bellyphx.com | 33.5088 | -112.0822
 Bellydance4me | dance | http://www.bellydance4me.com/ | 33.5062 | -112.0827
 Best Muay Thai | hall | http://www.bestmuaythaiaz.com | 33.4213 | -111.893
@@ -69,7 +49,6 @@ Birriera Taquería Del Yaqui | restaurant | http://www.birrieriajalisco.com/#abo
 Birrieria Tijuana | restaurant | http://birrieriatijuanaaz.com/ | 33.6274 | -112.0125
 Bischoff's Gallery | gallery | http://www.bischoffsgallery.com/ | 33.4929 | -111.9243
 Bite Me Healthy Bakery | cafe | https://bitemehealthybakery.com | 33.3504 | -111.8773
-Bitter & Twisted Cocktail Parlour | bar | http://www.arizonacocktailweek.com/ | 33.447 | -112.074
 Bizzy Burger Merchants | restaurant | https://bizzyburger.com | 33.4355 | -112.0079
 Bleachers Sports Grill | bar | http://www.bleacherssportsgrill.com/ | 33.3067 | -111.9982
 Bobby McGee's USA Alumni & Friends | club | http://bobbyqbbq.com/ | 33.5609 | -112.116
@@ -78,17 +57,10 @@ Bonitas | restaurant | http://www.bonitasphx.com/ | 33.6111 | -112.1662
 Bonus Round | bar | http://www.bonusroundphx.com/ | 33.5098 | -112.0758
 Bootleggers Modern American Smokehouse | restaurant | http://bootleggerssmokehouse.com/ | 33.4921 | -111.9256
 Boss Pizza Bar | restaurant | http://www.bosspizzabar.com | 33.491 | -111.9275
-Bourbon Jim's | bar | https://bourbonjims.com | 33.3187 | -111.944
-Break Free Worldwide Hip Hop School | dance | https://www.breakfreeworldwide.com | 33.4763 | -112.1276
-Brelby Theatre Company | theater | https://www.brelby.com | 33.5377 | -112.1836
 Bri | restaurant | http://brion7th.com | 33.472 | -112.0649
-Broadway Dance Company | music | http://www.broadwaydc.com | 33.3479 | -111.9272
 Brunos Pizza | restaurant | http://brunospizzalongview.com | 33.5678 | -112.2044
-Bubbles Champagne Bar | restaurant | http://www.bubbleschampagnebar.com | 33.583 | -111.9307
 Bugs Auto Art | gallery | http://www.bugsautoart.com | 33.4109 | -111.843
 Bully Brew Co | cafe | http://www.bullybrewco.com/ | 33.5531 | -112.2708
-Bungalow | cafe | http://www.thebungalowaz.com/ | 33.4165 | -111.8371
-Burger Mania | restaurant | http://www.burgermaniaworld.com | 33.6404 | -112.1088
 CRUjiente Tacos | restaurant | http://crutacos.com | 33.5091 | -111.9958
 Call Her Martina | restaurant | http://callhermartina.com/ | 33.501 | -111.9285
 Cannabis Spot Vapor Lounge | bar | http://mmjvapor.club/ | 33.5679 | -112.1502
@@ -104,39 +76,30 @@ Cervantes Restaurant | restaurant | https://www.cervantesrestaurant.com | 33.392
 Chaat House | restaurant | https://www.chaathousechandler.com/ | 33.3047 | -111.9271
 Champis Bakery | cafe | http://orderchampisbakery.com | 33.4928 | -112.2863
 Chanpen Thai Cuisine | restaurant | http://www.chanpenthaicuisine.com/ | 33.3787 | -111.9771
-Charley's Place | bar | http://www.charleysplace.net/ | 33.6115 | -112.1535
 Charr An American Burger Bar | restaurant | https://www.charrburgerbar.com | 33.6071 | -112.0634
 Cheap Thrillz | market | http://www.cheapthrillzphx.com/ | 33.4144 | -111.9133
-Cheezys Wood Fired Pizza | restaurant | https://cheezyspizzas.com | 33.5395 | -112.2609
 Cheuvront | bar | http://cheuvronts.com/ | 33.4634 | -112.074
-Chicharron Shack | restaurant | http://www.chicharronshack.com/ | 33.5811 | -111.9274
 Chick-a-dee | restaurant | http://chickadeeaz.com | 33.4799 | -112.0766
 Chim Banh Mi | restaurant | http://www.mifamiliamexicanfood.com/ | 33.5061 | -112.0837
 China Chili | restaurant | http://www.chinachilirestaurant.com/ | 33.4858 | -112.0691
 China Jade | restaurant | http://www.chinajadetempe.com/location.aspx | 33.3773 | -111.9519
-China Place | restaurant | http://www.chinaplaceaz.com | 33.5805 | -112.2033
 Chinatown Restaurant | restaurant | http://www.chinatownrestaurant.us | 33.3792 | -111.9769
 Chinese Cultural Center | restaurant | http://www.phxchinatown.com | 33.4554 | -111.9884
 Choice Books Of Gulf States | books | http://www.choicebooks.org/about/distributors/gulf-states | 33.5871 | -112.1042
 Chopper John's | bar | http://chopperjohns.com/ | 33.4946 | -112.026
 Chuy's Mesquite Broiler | restaurant | http://www.bajachuys.com | 33.3481 | -111.9832
-Châm Pang Lanes | bar | http://champanglanes.com/ | 33.4578 | -112.0711
 Cinema Latino De Phoenix | cinema | http://www.cinemalatino.com | 33.4774 | -112.2259
 Cinemasolve | cinema | https://cinemasolve.com/ | 33.4134 | -112.0727
-Circle 6 Studios | gallery | http://www.circle6studios.com | 33.4814 | -112.0374
 Cirinos Pizza | restaurant | https://cirinospizza.com/ | 33.4114 | -111.8235
-Citizen Public House | bar | https://www.citizenpublichouse.com | 33.498 | -111.9278
 CitySkate Holiday Ice Rink | sport | http://phxicerink.com | 33.4478 | -112.0739
 Classic Crust Pizza | restaurant | http://classiccrustpizza.com/ | 33.5974 | -112.0352
 Clay Beware Hjalmarson Ceramics | gallery | http://claybeware.com/ | 33.4644 | -112.0759
 Cloudwatchers LLC | gallery | http://www.CloudWatchers.com/ | 33.6031 | -112.0722
 Club Chameleon | bar | http://www.argosy.com/chicago | 33.4855 | -112.1213
-Club Discretions | club | http://www.clubdiscretions.com/ | 33.4861 | -112.1177
 Coconut's Fish Cafe | restaurant | http://www.mauifishhouse.com/ | 33.5842 | -111.9225
 Coffee Club | cafe | http://coffeeclub.com | 33.5534 | -112.1692
 Copper Kettle Grill | restaurant | http://www.copperkettleaz.com | 33.3325 | -111.8603
 Copper Star Smokehouse | restaurant | http://www.copperstarsmokehouse.com/ | 33.5539 | -112.27
-Copper State Taphouse | bar | http://www.CopperStateTaphouse.com/ | 33.4351 | -111.865
 Coprorate Office Center | music | http://www.corporateofficecenters.com | 33.4478 | -112.0739
 Cor Thai Kitchen Llc | restaurant | http://www.thaithaikitchenaz.kitchen | 33.5021 | -112.0566
 Corso Italia Restaurant & Market | restaurant | http://corsoitalia1.com/ | 33.5652 | -111.9152
@@ -148,12 +111,10 @@ Crepes Churros and More | restaurant | https://crepeschurrosandmoreaz.com/ | 33.
 Crowne Plaza San Marcos Golf Resort | hall | http://www.sanmarcosresort.com/ | 33.3548 | -111.8444
 Culichitown | restaurant | https://culichitown.com | 33.4713 | -112.2374
 Cupbop - Korean Bbq In A Cup | restaurant | https://eatcupbop.com | 33.4943 | -111.9882
-Custom Created Cakes by Brandi | cafe | http://www.CCCakesByBrandi.com/ | 33.3461 | -111.8744
 Cypress Golf Course | sport | http://www.golfarizona.com/.../scottsdale/cypress-golf-course-1532.htm | 33.4659 | -111.8496
 D&Y Chinese Food | restaurant | http://www.dychinesefood.com | 33.5827 | -112.2014
 Daily Jam | restaurant | http://www.ncounter.com | 33.4583 | -112.0751
 Dance Connection | dance | http://www.danceconnectionaz.com/contact/ | 33.5743 | -111.8619
-Dance Fitness Tempe | dance | http://dancefitnesstempe.org/ | 33.4083 | -111.9158
 Dance Theater West | dance | http://www.dancetheaterwest.com/ | 33.4942 | -111.996
 Dancing Hearts Studio | dance | http://members.cox.net/dancingheartsstudio | 33.4984 | -112.3016
 Dandelion Books | books | http://www.dandelion-books.com/index.html | 33.3771 | -111.9528
@@ -179,7 +140,6 @@ Dragon Garden Express | restaurant | http://dragongardenexpress.food-ts.com | 33
 Dragon Palace | restaurant | http://www.kcdragonpalace.com/ | 33.6124 | -112.0124
 Dreadnought Comics | books | http://www.dreadnoughtcomics.com/ | 33.6417 | -112.1186
 Dream City Creative Arts | theater | http://dreamcitycreativearts.org/ | 33.6079 | -112.0335
-Dubb Ya Bees BBQ | restaurant | https://dubbyabeesbbq.godaddysites.com | 33.4943 | -112.0598
 East Valley Paranormal HQ / Mesa's Haunted Museum | museum | http://www.evpinvestigates.com/ | 33.4154 | -111.8353
 Eat Up Drive In | restaurant | http://eatupdrivein.com/ | 33.4949 | -111.9951
 Eatza Pizza | restaurant | https://www.eatzapizza.com | 33.6421 | -112.013
@@ -197,7 +157,6 @@ El Pollo Supremo | restaurant | http://www.phxtaco.com | 33.4216 | -111.9429
 El Tataki Sushi Fusion | restaurant | https://eltatakisushi.com/locations/el-tataki-sushi-tempe-az/ | 33.3936 | -111.915
 Eli's American Grille | bar | http://www.elisbar.com/ | 33.583 | -111.929
 Embracing Your Journey Expo | arts | https://www.embracingyourjourneyexpo.com | 33.6505 | -111.978
-Empire Hookah Lounge | bar | http://www.placestogoinphoenix.com/places/523572-Empire-Hookah-Lounge | 33.4885 | -112.1002
 Errl Cup | arts | https://theerrlcup.com | 33.4052 | -111.9549
 Eurest Dining Service | restaurant | http://www.cgnad.com | 33.4477 | -112.0804
 European Bakery And Cafe | cafe | https://eurobakeryaz.com | 33.6405 | -112.1358
@@ -211,9 +170,6 @@ First Draft Book Bar | bar | http://firstdraftbookbar.com/ | 33.5096 | -112.0788
 Five Guys | restaurant | http://order.fiveguys.com/ | 33.5831 | -111.9766
 Five Star Dive Bar And Grill | bar | https://www.fivestardivebar.com | 33.3773 | -111.9073
 FlavorsVegan | restaurant | http://flavorsplantbased.com/ | 33.4608 | -112.0708
-Fluid Dance Conventions, Inc. | dance | http://www.fluiddance.com | 33.4964 | -112.0038
-FnB Restaurant | bar | http://www.FnBrestaurant.com/ | 33.4978 | -111.9273
-Food Dish Llc | restaurant | https://www.amici.catering | 33.6416 | -112.097
 Forum Cafe | cafe | http://www.forumcafeaz.com/ | 33.5287 | -111.9251
 Frank | restaurant | https://www.frankcoexcavating.com | 33.452 | -111.8287
 Freak'N Brewing Company | brewery | http://freaknbrew.com | 33.5619 | -112.259
@@ -221,12 +177,9 @@ Fresko A Mediterranean Kitchen Llc | restaurant | https://freskokitchen.com | 33
 Friday's Front Row Sports Grill | restaurant | https://frontrowphoenix.com | 33.445 | -112.067
 Fuego at The Clarendon | restaurant | https://fuegobistro.com | 33.4911 | -112.0794
 Fuku Sushi | restaurant | http://fukusushico.com | 33.3355 | -111.9083
-Gallery On The Avenue | gallery | http://galleryontheavenue.com | 33.4938 | -111.9251
 Geisha A Go Go | restaurant | https://geishaagogo.com | 33.499 | -111.9268
 Geordie's Restaurant & Lounge | restaurant | http://www.wrigleymansionclub.com/geordies.php | 33.5229 | -112.0268
-Gertrude's | restaurant | http://www.gertrudesrestaurant.net/ | 33.4621 | -111.9451
 Gil's Taste of Taos | restaurant | http://www.gilstasteoftaos.com/ | 33.6396 | -112.0476
-Glendale Woman’s Club-clubhouse Rentals | hall | https://glendalewomansclub.com | 33.5396 | -112.1803
 Gluten Free Creations Bakery | cafe | https://www.glutenfreecreations.com | 33.4652 | -111.9166
 Goat and Ram | restaurant | http://goatandram.com | 33.4153 | -111.836
 Gold Bar Espresso | cafe | http://www.goldbarespresso.org | 33.3948 | -111.9083
@@ -235,7 +188,6 @@ Golden Valley Chinese Restaurant | restaurant | http://goldenvalleymesa.com/ | 3
 Grand Avenue Brewing Company | brewery | http://grandavebrew.com/ | 33.4559 | -112.0886
 Grand Avenue Produce | restaurant | http://grandaverecords.com | 33.4737 | -112.1272
 Grandma's Farm | market | http://www.farmingwithgrandma.com/ | 33.3654 | -112.1006
-Great Papa's Gyros | restaurant | http://www.greatpapasgyro.com | 33.5381 | -112.1662
 Grownup Girlz Camp | community | https://www.grownupgirlzcamp.com | 33.3184 | -111.926
 Guidon Books | books | http://www.guidon.com | 33.6143 | -111.912
 Gus's New York Pizza & Bar | restaurant | http://www.gusnypizzaphoenix.com/ | 33.478 | -112.2546
@@ -252,11 +204,8 @@ Hob Knobs | cafe | http://www.hob-nobs.com/ | 33.4656 | -112.078
 Hobby Bench | games | http://www.hobby-bench.com/ | 33.6405 | -112.151
 Hobby Depot | games | http://www.thehobbydepot.com/ | 33.3919 | -111.9376
 Hogi Yogi | restaurant | http://hogiyogi.com/ | 33.3787 | -111.929
-Honor Amongst Thieves | bar | http://www.honoraz.com | 33.5181 | -112.0652
 Hooked Boil House | restaurant | https://www.hookedboilhouse.com/ | 33.4138 | -111.875
-Hopsology Taproom and Wine Bar/Brewery | bar | https://whatalesya.creator-spring.com/ | 33.6379 | -112.1671
 Humble Bistro | restaurant | http://humblebistro.com | 33.4476 | -112.0711
-I Spy Cigars Club | restaurant | https://modicigar.com | 33.5361 | -112.182
 Icho Izakaya Sushi & Grill | restaurant | http://ichosushiphonix.com | 33.407 | -111.8726
 Imagination Avenue | hall | http://imaginationavenue.us/ | 33.5827 | -112.0131
 Immersive Van Gogh Exhibit | museum | http://vangoghphx.com | 33.4986 | -111.9255
@@ -273,10 +222,8 @@ Jackalope Gastropub | bar | http://www.thejackalopegastropub.com | 33.4568 | -11
 Jack’s Slider House | restaurant | http://jackssliderhouse.com | 33.4241 | -111.9395
 James Turrell air Apparent | gallery | http://skyspace.asu.edu/ | 33.4194 | -111.9272
 Jersey D's Tavern and Grill | bar | http://www.jerseydstavern.com/ | 33.3193 | -111.9444
-Jhr Art Llc | arts | http://jhrart.com | 33.4952 | -112.0266
 Jobot Coffee Diner and Bar | bar | http://jobotcoffee.com | 33.4585 | -112.0697
 Joe's NY Pizza | restaurant | http://www.joesny.pizza/ | 33.5005 | -111.9233
-Joe's Tacos | restaurant | http://Joestacosaz.com/ | 33.5674 | -112.2195
 Johnha, Llc Dba Banh Mi Bistro Vietnamese Eatery | restaurant | https://banhmibistroaz.com | 33.6408 | -112.1109
 Juan's Authentic Mexican Food | restaurant | https://juansauthenticmexicanfood.com | 33.4805 | -112.049
 Julio Cesar Chavez Campeones | restaurant | http://www.juliocesarchavez.net | 33.3916 | -111.8422
@@ -288,25 +235,20 @@ Katzin Concert Hall | music | http://music.asu.edu/facilities/katzin.php | 33.41
 Khải Hoàn Restaurant | restaurant | https://www.khaihoanaz.com | 33.4142 | -111.9127
 Kim's Chinese Kitchen | restaurant | http://Kimschinesekitchen.com/ | 33.4799 | -112.0166
 King Gyros | restaurant | http://kinggyrosaz.com | 33.6102 | -112.149
-Kohinoor Cuisine of India | restaurant | http://www.kohinoortempe.com/ | 33.4163 | -111.9224
 Koreatown | restaurant | http://koreatownmesa.eateryworld.website/ | 33.4079 | -111.8713
 Koryo Korean BBQ | restaurant | http://www.koryosushiandbbq.com | 33.5784 | -112.1521
 Kovo Modern Mediterranean | restaurant | http://www.kovomedi.com | 33.5838 | -111.9769
-Krachai Thai Kitchen | restaurant | https://krachaithaikitchen.com/ | 33.6249 | -112.131
 Kralev Dance | dance | http://www.kralevdance.com | 33.3479 | -111.9274
 Krua Thai Cuisine | restaurant | http://kruathaicuisine.com | 33.6395 | -112.0473
 Kuka Sushi and Izakaya | restaurant | http://kukaizakaya.com/ | 33.4146 | -111.9193
 La Barquita Restaurant | restaurant | https://labarquitaaz.com/ | 33.466 | -112.0312
 La Canasta Capitolio | restaurant | https://www.lacanastacapitolio.com/menu.html | 33.4509 | -112.0972
-La Carreta De Lily | restaurant | http://lacarretadelily.org | 33.4868 | -112.1004
 La Casa DeLa Poblanita | restaurant | http://Lacasadelapoblanita.com/ | 33.4933 | -112.2209
 La Casa Del Mariachi | restaurant | http://www.lacasadelmariachi.com | 33.4646 | -112.0308
 La Mexicana Tortilleria | restaurant | http://www.lamexicanatortilla.com/ | 33.4314 | -112.1175
 La Plancha Grill | restaurant | http://laplanchagrills.com | 33.4308 | -111.8788
 La Purisima Bakery 2 | cafe | http://lapurisimabakery.com/ | 33.4951 | -112.0316
 La's Thai Cuisine | restaurant | http://lasthaicuisine.com/ | 33.4645 | -111.9084
-LaBella Pizzeria and Restaurant | restaurant | http://www.labellapizzeriaandrestaurant.com/ | 33.5312 | -112.0646
-Lacuna Kava Bar | cafe | https://www.lacunakavabar.com | 33.4574 | -112.0696
 Lacuna Phoenix | bar | https://siplacuna.com | 33.4582 | -112.0678
 Lantern Festival - Lights Of The World | arts | https://lightsoftheworldus.com | 33.4662 | -112.0992
 Las Cazuelas Mexican & Seafood Restaurant | restaurant | https://lascazuelasaz.com | 33.4666 | -112.171
@@ -316,10 +258,8 @@ Leo’s Tacos & Burritos | restaurant | http://leostacosandburritos.com | 33.463
 Let's Meet Up | cafe | http://www.letsmeetup.coffee/ | 33.4837 | -112.0479
 Levi Restaurant | restaurant | https://levisrestaurant.com/levis | 33.445 | -112.067
 Lighthouse Theater | comedy | http://lighthousetheater.org/ | 33.5845 | -112.0146
-Little Miss BBQ-Sunnyslope | restaurant | http://www.littlemissbbq.com/ | 33.5662 | -112.0648
 Living North Phoenix | community | http://www.livingnorthphoenix.com/ | 33.583 | -112.008
 Lola Coffee | cafe | http://www.lolacoffeebar.com/ | 33.4587 | -112.0774
-Lola Coffee | cafe | https://lolacoffeebarphx.com | 33.4953 | -111.996
 Lone Spur Cafe | restaurant | http://thelonespur.com | 33.552 | -112.2702
 Los Betos | restaurant | http://www.losbetosrestaurant.com | 33.626 | -112.0123
 Los Cerritos Mexican Food | restaurant | https://www.loscerritosmexicanfood.com | 33.495 | -111.9798
@@ -328,8 +268,6 @@ Lucidi Distilling Co. | bar | http://www.lucididistilling.com | 33.5801 | -112.2
 Luna Pizza | restaurant | http://lunapizzaaz.com/ | 33.5514 | -112.178
 Lux Coffeebar | restaurant | https://www.luxcoffee.com | 33.5006 | -112.0743
 M & A Llc | restaurant | https://www.sunnysaz.com | 33.4217 | -111.9087
-Magic Mikes Delivery & Take Out | restaurant | http://magicmikesaz.com/ | 33.3764 | -111.8587
-Main Street Billiards | games | http://mainstreetbilliards.com/ | 33.4141 | -111.8694
 Mandala Tearoom | cafe | http://www.mandalatearoom.com/urban_teahouse.html | 33.4973 | -111.9299
 Mandarin House | restaurant | http://www.mandarinhousetempe.com | 33.3781 | -111.9063
 Manhattan Pizza & Subs | restaurant | http://www.manhattanpizzeria.com/ | 33.514 | -112.0652
@@ -339,22 +277,15 @@ Manuel's Mexican Restaurant & Cantina | restaurant | http://www.manuelsstore.com
 Marcel's Bar & Grill | bar | http://marcelsbarandgrill.com/ | 33.6553 | -112.0154
 Marcella's Italian Kitchen | restaurant | http://www.marcellasitaliankitchen.com | 33.5032 | -111.9275
 Mariscos Sonora | restaurant | https://mariscossonoraaz.com/ | 33.4668 | -112.1003
-Martha + Mary | arts | https://marthaandmary.net | 33.5003 | -112.0741
 Matthew's Restaurant | restaurant | http://www.graceinn.com | 33.3479 | -111.9736
 Maya Downtown-Mesa | restaurant | http://www.mayanypizzabarandgrill.com/ | 33.4345 | -111.8264
 Mayan Hookah lounge | bar | https://mayanhookahlounge.com/ | 33.4565 | -112.0649
 Mayflower Chinese Rest | restaurant | http://www.mayflowerchandler.com | 33.3494 | -111.8566
 Mekong Palace | restaurant | http://www.mekongplaza.com/restaurants.html | 33.3794 | -111.8747
-Mel's Diner | restaurant | http://melsdinerphoenix.com | 33.4634 | -112.0975
-Melrose Vintage Market | market | http://MelroseVintageMarket.com/ | 33.5034 | -112.0839
 Mercbar | bar | https://www.mercbaraz.com | 33.5087 | -112.0271
 Merci French Cafe | restaurant | https://mercifrenchcafeandpatisserie.com/ | 33.4966 | -111.917
 Merkin Vineyards Old Town Scottsdale | bar | https://merkinvineyards.org | 33.4992 | -111.9274
-Mesa Encore Theatre | theater | http://www.mesaencoretheatre.com | 33.4138 | -111.8305
-Mesa Historical Museum | museum | http://valleyhistoryinc.com | 33.4148 | -111.8299
-Mesquite River Brewing Company | brewery | http://www.mesquiteriverbrewing.com | 33.61 | -111.9277
 Metro Brasserie | restaurant | http://www.metrosouthbridge.com/ | 33.4989 | -111.9283
-Metropolis | restaurant | http://www.metropolisaz.com/ | 33.5072 | -111.9281
 Meza's In Art | gallery | http://www.phgmag.com/resources/stores/200909/meza-s-in-art | 33.4793 | -112.0299
 Mi Amigo's Mexican Grill | restaurant | https://www.miamigos.com | 33.4257 | -111.8407
 Midwest Wings XL | restaurant | https://midwestwingsxl.com | 33.4475 | -112.0711
@@ -365,34 +296,27 @@ Mink's Cabaret | club | http://www.minkscabaret.com/ | 33.5003 | -112.1403
 Mise En Place | bar | http://miseenplaceaz.com/ | 33.6099 | -111.9274
 Mission Clay Art and Industry | gallery | http://www.mcpart.org/ | 33.4421 | -112.1638
 Mojave Records + Coffee | music | http://www.mojavecoffeeaz.com/ | 33.4801 | -111.9788
-Momma's Organic Market | market | http://mommasorganicmarket.com | 33.5533 | -112.2704
 Moonshine Whiskey Bar & Grill | bar | http://www.moonshinewhiskeybar.com | 33.4266 | -111.9412
-Muse & Market | restaurant | http://museandmarket.com | 33.4805 | -111.9821
 Mustache Pretzels | cafe | http://www.mustachepretzels.com | 33.5447 | -111.8861
 Mí Pueblo | restaurant | http://www.mipueblometro.com/ | 33.5741 | -112.1256
 NUNTHAPORN'S THAI CUISINE | restaurant | https://www.ordernunthapornthai.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 33.4149 | -111.8322
 Nagoya Sushi | restaurant | http://www.nagoyasushiaz.com/ | 33.6245 | -112.2209
-Nan Zhou Hand Drawn Noodle House | restaurant | http://www.nanzhounoodlemesa.com | 33.4126 | -111.8739
 Nanaya Japanese Kitchen | restaurant | https://www.nanayajapanesekitchen.com | 33.4942 | -112.0038
 Nana’s Baked Goods | cafe | http://www.nanasbakedgoods.com | 33.4498 | -112.0747
 Nelson Fine Arts Center | museum | https://filmdancetheatre.asu.edu/about/venues-and-facilities/nelson-fine-arts-center | 33.4188 | -111.9388
 Netta Cheta's on Mill | bar | https://nettachetas.com/ | 33.3944 | -111.9413
-New England Patriots Fan Club Of Arizona | bar | https://nepfca.com | 33.6541 | -112.1099
 New Silver Dragon Chinese Restaurant | restaurant | https://www.newsilverdragonaz.com | 33.5382 | -112.097
 New Super China Buffet | restaurant | https://www.newchinabuffetphoenix.com | 33.6397 | -112.0816
 Ni Hao Bao Dumpling House | restaurant | http://www.nihaobaodumplinghouse.com/ | 33.5802 | -111.8814
-Nishikawa Ramen | restaurant | http://www.nishikawa-ramen.com/ | 33.4938 | -112.0135
 Nobuo At Teeter House | restaurant | https://nobuofukuda.com | 33.4496 | -112.0657
 Nogales Hot Dogs | restaurant | http://www.nogaleshotdogs.com | 33.4662 | -112.1183
 Noodles Ranch Inc | restaurant | https://noodlesranch.com | 33.4788 | -111.9257
 Notorious Burgers | restaurant | http://notoriousburger.com | 33.565 | -111.9256
 Nu Towne Saloon | club | http://www.nutownebar.com/ | 33.4513 | -111.9739
-Ocotillo Restaurant | restaurant | http://ocotillophx.com/ | 33.4854 | -112.0692
 Old Town Scottsdale | music | http://www.arizonaguide.com/events-calendar | 33.5003 | -111.9264
 Oliane | restaurant | http://Olianesfood.com/ | 33.5715 | -112.0787
 On Stage Dance Academy | dance | http://www.onstagedanceacademy.com/home.html | 33.6265 | -112.1874
 Onyx Art Gallery | gallery | https://onyxartevents.com/about | 33.4589 | -112.0909
-Open Seasame Market | restaurant | https://opensesame.godaddysites.com | 33.626 | -112.1346
 Orange Theatre | theater | http://www.orangetheatre.org | 33.4627 | -112.0975
 Oriental Express | restaurant | http://www.orientalexpresscharlottesville.com | 33.6567 | -112.0992
 Overlush Gallery | museum | https://overlushgallery.com/contact/ | 33.6244 | -112.0314
@@ -404,7 +328,6 @@ POSH Restaurant | restaurant | http://www.Poshscottsdale.com | 33.507 | -111.926
 Pachamama | restaurant | http://www.pachamamaphx.com | 33.4957 | -112.0997
 Padre Murphy's | bar | https://www.padremurphy.com | 33.6401 | -112.1543
 Pakwan Indian Bistro | restaurant | https://www.pakwanindianbistrochandler.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 33.2872 | -111.9403
-Palermos Pizza & SportsGrill | restaurant | http://www.palermos.com | 33.5099 | -112.2049
 Palermos Pizza | restaurant | http://www.palermospizzamenu.com | 33.4249 | -112.24
 Palms Restaurant and Market | restaurant | http://www.palmskabobmediterraneancuisine.com | 33.6399 | -112.0267
 Panda gourmet | restaurant | http://pandarg.com | 33.5682 | -112.1001
@@ -418,7 +341,6 @@ Passion of Persia | gallery | http://www.passionofpersia.com | 33.6145 | -111.91
 Pastries N Chaat | restaurant | https://pastriesnchaat.com | 33.3072 | -111.8994
 Pastries N Chaat | restaurant | https://www.pastriesnchaattempe.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 33.4224 | -111.9254
 Paul Maranto Dance | dance | http://www.paulmaranto.com | 33.4955 | -112.0633
-Paz Cantina | restaurant | http://www.pazcantina.com/ | 33.4591 | -112.069
 Pee Posh Community Center | community | http://www.gric.nsn.us | 33.3735 | -112.2371
 Perk Eatery | restaurant | http://perkeatery.com/ | 33.6242 | -111.9405
 Persian New Year Festival | arts | https://www.persiannewyearfestival.com | 33.5009 | -111.9282
@@ -431,25 +353,18 @@ Pho Viet Vietnamese Restaurant | restaurant | http://www.phovietkitchen.com/ | 3
 Phoenix Art Garage | arts | http://www.phoenixartgarage.com | 33.4853 | -112.0473
 Phoenix Flea | market | http://www.phx-flea.com/ | 33.45 | -112.066
 Phx Lechon Roasters | restaurant | http://phxlechon.com | 33.4149 | -111.8165
-Phở Thành Restaurant | restaurant | http://michaelsrestaurant.com | 33.51 | -112.0959
 Piccolo Virtu | restaurant | http://www.piccolovirtu.com | 33.4934 | -111.925
 Picture Peddler | gallery | http://www.picturepeddler.com/ | 33.4238 | -111.9773
 Pier 54 | bar | http://www.pier54az.com/ | 33.3755 | -111.9197
-Pitic Restaurant | restaurant | http://www.piticrestaurant.com/ | 33.4335 | -112.0487
 Pizza Bella | restaurant | http://www.pizzabellgrantline.net | 33.3944 | -111.8542
 Planetoons | museum | http://planetoons.com | 33.6492 | -112.1194
 Poca Fiesta 4 Luxury Cinemas | cinema | http://www.giardinelli.com | 33.3946 | -111.8537
-Pointe In Tyme | restaurant | http://www.pointehilton.com | 33.5963 | -112.0647
 Polar Play | bar | https://polarplay.com | 33.5545 | -111.8761
 Poliberto's | restaurant | http://www.polibertos.com | 33.378 | -111.957
 Pop Culture Bar | games | https://www.therevelry.com/pop-culture | 33.4362 | -111.866
 Portland's Restaurant | bar | https://www.portlandsphoenix.com | 33.4597 | -112.0742
-Prankster’s Gar And Brill | restaurant | https://prankstersgarandbrill.com | 33.4078 | -111.923
 Premier Catering AZ | restaurant | https://www.premiercateringaz.com | 33.4485 | -112.0755
-Pretty Please Lounge | club | http://prettypleaseaz.com/ | 33.5016 | -111.9223
 Puerto Rico Latin Bar & Grill | restaurant | http://puertoricanlatingrill.com/ | 33.4808 | -112.119
-Purple Palace Pole Studio | dance | http://www.purplepalacepolestudio.com/ | 33.4812 | -112.03
-Quartz | bar | http://www.quartzphx.com | 33.4511 | -112.0786
 Quinoa Esta Bakery | cafe | http://www.quinoaesta.com | 33.55 | -112.0431
 Ramen Time | restaurant | https://ramentime2020.com | 33.4502 | -111.9251
 Ramiro's Mexican Food | restaurant | http://www.ramirosmexicanfood.com/ | 33.6405 | -112.0945
@@ -466,7 +381,6 @@ Rice Paper | restaurant | http://ricepaperphx.com/ | 33.4726 | -112.065
 Rips Bar | bar | https://ripsbars.com/ | 33.4837 | -112.0475
 Rita's Mexican Food & Mariscos | restaurant | https://ritasphxaz.com/ | 33.4643 | -112.1349
 Rock N Roll Sushi | restaurant | https://rocknrollsushi.com/locations/glendale-az/ | 33.5376 | -112.2738
-Rocket Space | gallery | https://www.tempeartsandmusic.org/about | 33.3926 | -111.9409
 Rockfish Seafood Grill | restaurant | http://www.rockfishseafood.com/ | 33.3048 | -111.8977
 Rocky's Pizza And Cheesesteak | restaurant | https://rockyspizzacheesesteak.com | 33.3778 | -111.8724
 Rogue Bar | bar | http://www.theroguebar.com/ | 33.4532 | -111.9261
@@ -476,26 +390,20 @@ Rub Sports Grill | restaurant | http://www.rubsportsgrill.com | 33.3638 | -111.8
 Rustica Café & Bar | restaurant | https://www.rusticacafe.com | 33.5538 | -112.2702
 Saba's Mediterranean Kitchen | restaurant | http://www.sabaskitchen.com/ | 33.6399 | -111.9784
 Saddle Ranch Chop House | restaurant | http://www.srrestaurants.com | 33.4985 | -111.9264
-Sage Garden Ecovillas | garden | http://www.sagegardenecovillas.com/ | 33.4493 | -111.8304
 Saigon Bowl | restaurant | http://www.saigonbowlaz.net/ | 33.4583 | -111.9077
-Saigon Jade Restuarant | restaurant | http://ordersaigonjade.com/location.php | 33.3903 | -111.8655
 Sala Thai Restaurant | North Phoenix | restaurant | http://salathaiaz.com/ | 33.5857 | -112.0139
 Sales Force Won Ltd | cafe | http://sfscratch.com | 33.457 | -112.096
 Samsara - Restaurant & Lounge | restaurant | https://samsaraphx.com/ | 33.4577 | -112.0686
 San Felipes Cantina | restaurant | https://sanfelipescantina.com | 33.4332 | -111.9042
 Santa Fe Night Club | club | http://www.santafenightclub.com/ | 33.4353 | -112.2946
 Santisi Brothers Pizzeria & Sports Grill | bar | http://www.santisibrothers.com/ | 33.6413 | -112.1177
-SaraLee | cafe | http://www.bimbobakeryusa.com | 33.4499 | -112.0067
-Satellite Coffee Bar | cafe | https://satellitecoffeebar.com/ | 33.5112 | -112.0741
 School of Dance | theater | http://dance.asu.edu/ | 33.4181 | -111.9307
-Scottsdale Artists League | gallery | https://scottsdaleartistsleague.com | 33.5282 | -111.8993
 Scottsdale Culinary Festival | arts | https://www.leagueforthearts.org | 33.4918 | -111.9223
 Second Story Liquor Bar | bar | http://secondstoryaz.com/ | 33.4966 | -111.9265
 September's Bar & Grill | bar | http://www.septembersbarmesa.com/ | 33.394 | -111.8421
 Señor Chelada Tacos y Mariscos | restaurant | http://Senorchelada.com/ | 33.4375 | -112.2015
 Señor Sushi | restaurant | http://senorsushiaz.com | 33.4958 | -112.1527
 Shall We Dance Phoenix | theater | http://www.shallwedancephoenix.com | 33.3942 | -111.9075
-Siderno Italian Bakery | cafe | http://www.sidernobakeryllc.com | 33.4516 | -112.171
 Sidewalk Cafe | restaurant | http://cvsasoccer.org | 33.4217 | -111.9544
 Sierra Vista Academy | cafe | http://susd.sierravista.schoolfusion.us | 33.4721 | -111.9188
 Simic Galleries | gallery | https://simic-galleries.com | 33.4928 | -111.9273
@@ -506,53 +414,40 @@ Slade Grove Creative Gourmet | cafe | http://www.sladegrove.com | 33.5096 | -112
 Slices | restaurant | http://www.slicestempemarketplace.com/ | 33.4335 | -111.9019
 Slim Thick Cafe | restaurant | https://www.slimthickcafe.com | 33.3352 | -111.9128
 Slot Machine Store | games | https://slotmachinestore.com | 33.3788 | -111.8941
-Smash Grill | restaurant | http://Www.smashgrille.com/ | 33.525 | -112.0481
-Smooth Brew Coffee | cafe | https://smoothbrewaz.com | 33.4655 | -112.0501
 Social Tap Scottsdale | bar | https://socialtapscottsdaleaz.com/ | 33.4987 | -111.9246
 Sonoran Brewing Company | brewery | http://www.sonoranbrewing.com | 33.4485 | -112.0168
 Sorso Wine Room | bar | https://sorsowineroom.com | 33.6253 | -111.924
 South Central Mercado | restaurant | http://southcentralmercado.org/ | 33.3872 | -112.073
 Southwest Baking Co. | cafe | http://swbaking.com | 33.4383 | -112.2656
-Spellbound Studios | dance | https://www.thespellboundstudio.com/ | 33.466 | -111.9758
 Stacy's at Dunlap Bar & Lounge | bar | http://stacysatdunlap.com/ | 33.5669 | -112.056
 Stadium Sports Bar & Lounge | bar | http://www.stadiumphx.com/ | 33.4477 | -112.0747
 Steve's Cafe | restaurant | http://stevescafeaz.com | 33.5526 | -111.8961
-Steve's Espresso | cafe | http://stevesespresso.com/ | 33.3771 | -111.9087
 Sticklers cafe | cafe | http://www.sticklersaz.com/ | 33.4484 | -112.0779
 Stingray Sushi | restaurant | https://www.stingraysushi.com | 33.4987 | -111.9264
 Stoudemire's Downtown | restaurant | http://amarestoudemire.com | 33.4474 | -112.0716
 Strad Pizza | restaurant | https://order.stradpizza.com/ | 33.6128 | -111.9265
 Studio 21 Dance | dance | https://studio21-dance.com | 33.4511 | -112.2749
-Stufrageous Burger Bar | restaurant | http://www.stufrageous.com | 33.3175 | -111.969
 Sugar Sweet Bakery Company | cafe | http://www.sugarsweetbakerycompany.com/ | 33.5239 | -112.1024
 SunRoast Coffee Company | cafe | http://sunroastcoffeellc.com/ | 33.3989 | -111.973
-Sundance Studios | dance | https://sundancestudiosphoenix.blogspot.com | 33.3776 | -112.0289
 Super Saver Cinema 8 / Silver Cinemas | cinema | http://www.silvercinemasinc.com/scshowtimes.aspx | 33.6418 | -112.1176
 Superstition Downtown | bar | https://superstitionmeadery.com/superstition-downtown-phoenix/ | 33.4485 | -112.0585
-Sushi Nakano | restaurant | http://www.sushinakano.com/ | 33.3043 | -111.9946
 Sushi Station | restaurant | https://www.phoenixsushistation.com/zlwof28b/restaurant/order-online | 33.5092 | -112.0483
 Sushi Vibe | restaurant | http://sushivibeaz.com | 33.5106 | -112.0721
-Sushiholic | restaurant | http://www.sushiholicaz.com | 33.5091 | -111.9959
 Sylvia's Casita Mexico Imports | restaurant | http://www.sylviascanasta.com | 33.5171 | -112.083
 Szechuan Cuisine | restaurant | https://www.szechuancuisine.us | 33.568 | -112.1709
 Szechwan Kitchen | restaurant | http://www.szechwan-kitchen.com/ | 33.5004 | -112.0828
 Szechwan Noodle | restaurant | http://www.szechwannoodle.com/ | 33.3923 | -111.8936
 T&Y Hawaiian BBQ | restaurant | http://tyhawaiianbbq.com/ | 33.5099 | -112.2048
-TRES Tempe | restaurant | http://www.trestempe.com/ | 33.3551 | -111.8956
 TUK Urban Kafe | cafe | https://www.tukurbankafe.com/ | 33.3033 | -111.975
 Taberna Mexicana | restaurant | http://tabernamexicana.com | 33.5395 | -111.9247
-Taco Cinco | restaurant | https://taco-cinco.com/menu | 33.6071 | -112.0637
 Tacos Sahuaro | restaurant | http://ordertacossahuaro.com | 33.4738 | -112.0131
 Tacos y Mariscos Sinaloa | restaurant | https://www.tacosymariscossinaloaaz.com/ | 33.4663 | -112.1197
 Taggia | restaurant | https://taggiascottsdale.com | 33.5086 | -111.9249
 Tailgater Concierge | sport | https://tailgaterconcierge.com | 33.4252 | -111.9329
-Tamales Guadalajara | restaurant | http://tamalesguadalajara.com/ | 33.4505 | -112.261
 Tanja's Natural Magick | restaurant | https://tanjasnaturalmagick.com | 33.5652 | -112.2529
 Tap House Kitchen | restaurant | http://taphousekitchen.com/ | 33.5265 | -111.9256
 Tapacubo | bar | http://tapacubotempe.com | 33.4142 | -111.9362
 Taqueria Don Pancho | restaurant | http://donpanchophx.com/ | 33.4961 | -112.2038
-Taqueria Tepehuaje | restaurant | https://taqueriatepehuajesin.com | 33.4048 | -112.0739
-Tara Sharpe Studio | gallery | http://tarasharpe.com/ | 33.4831 | -112.0023
 Tatemados Tacos al Carbon | restaurant | https://www.tatemados.com/ | 33.4742 | -112.0648
 Teakwoods Tavern & Grill | restaurant | http://www.teakwoodstavern.com | 33.3188 | -111.9447
 Teddy's Preserve | bar | http://www.teddyspreserve.com | 33.4591 | -112.0729
@@ -567,7 +462,6 @@ Thai Long-an | restaurant | http://www.thailong-an.com | 33.5019 | -112.0821
 Thai Spices | restaurant | http://www.thaispicesmesa.com/ | 33.4126 | -111.8758
 Thailicious | restaurant | https://thailiciousaz.com | 33.3187 | -111.9439
 The Adobe Restaurant | restaurant | http://theadoberestaurant.com/ | 33.5241 | -112.0229
-The B Bar | cafe | http://thebbar602.com | 33.5115 | -112.0834
 The Bamboo Club | restaurant | http://www.thebambooclub.com | 33.4233 | -111.9397
 The Blind Pig | cafe | https://www.theblindpigcafe.com | 33.487 | -111.91
 The Casablanca Lounge | bar | http://www.thecasablancalounge.com | 33.4994 | -111.9278
@@ -578,7 +472,6 @@ The Funk Lab | gallery | http://www.edge-industries.com | 33.4546 | -112.0865
 The Funky Monk | bar | http://www.funkymonktempe.com | 33.4245 | -111.9405
 The Golden Margarita | restaurant | http://www.TheGoldenMargarita.com/ | 33.4588 | -112.0688
 The Golden Pineapple Craft Lounge | restaurant | http://thegoldenpineappleaz.com | 33.3996 | -111.9401
-The Grand | bar | http://www.TheGrandAZ.com/ | 33.456 | -112.0742
 The Great Australian Bakery | cafe | http://thegreataustralianbakery.com | 33.4929 | -111.9254
 The Gym Grill & Bar Glendale | theater | http://gymgrillandbar.com | 33.5076 | -112.2665
 The Helen K. Mason Performing Arts Center | theater | http://azcentral.eventsabout.com/venue.aspx?venue_id=78058 | 33.4479 | -112.0529
@@ -588,14 +481,11 @@ The Italian Spoon | restaurant | http://www.italianspoon.com | 33.6143 | -111.90
 The Larder & The Delta | restaurant | https://www.thelarderandthedelta.com | 33.4605 | -112.076
 The Owl's Nest Saloon | bar | http://www.suite301tempe.com | 33.4253 | -111.9397
 The Pastry Shop | cafe | http://jonathanrobinsbakery.com | 33.3945 | -111.9556
-The Phoenix Warehouse | club | http://www.jackswarehouse.com | 33.6126 | -112.0123
 The Porch | bar | http://www.porchrestaurants.com/tempe/ | 33.3787 | -111.9231
 The Rock | club | http://www.therockdmphoenix.com | 33.4961 | -112.0832
 The Royale | bar | http://royalephx.com/ | 33.4983 | -112.0827
 The Silver Key Lounge | bar | http://thesilverkeylounge.com/ | 33.3629 | -111.8744
-The Sleepy Whale Uptown | bar | https://www.thesleepywhale.com/ | 33.5105 | -112.0718
 The Spicery | cafe | http://www.1895spicery.com/ | 33.5413 | -112.186
-The Valley Buzz | cafe | https://thevalleybuzzcoffeebar.com/ | 33.5648 | -112.2545
 The Watershed | bar | http://www.watershedaz.com/ | 33.376 | -111.92
 The Whining Pig Uptown Phoenix | bar | https://www.whiningpigphoenix.com/ | 33.5239 | -112.0468
 The mint Scottsdale | bar | http://www.themintaz.com/ | 33.5018 | -111.9214
@@ -605,7 +495,6 @@ Tom & Tiny's Restaurant | restaurant | https://www.eyeopeneraz.com | 33.5716 | -
 Top Marks Cafe | cafe | http://www.topmarkscafe.com/ | 33.4934 | -111.925
 Tortas El Guero | restaurant | https://tegtortashop.com | 33.2765 | -112.1872
 Tosos Bar and Restaurant | bar | http://www.tososbarandgrill.com/home.html | 33.6541 | -112.11
-Total Control Slot Car Racing | games | http://www.tcslotracing.com | 33.6115 | -112.1653
 Totts Asian Diner | restaurant | http://www.tottsasiandiner.com/ | 33.3211 | -111.9118
 Tribeup Inc | community | http://www.tribeup.com | 33.4933 | -111.9293
 Triple Delight Bakery | cafe | http://tripledelightbakery.com/ | 33.6216 | -112.0312
@@ -615,30 +504,23 @@ Twisted Vine Pool Bar And Grill | bar | https://www.tworoadshotels.com | 33.5505
 Udupi Indian Vegetarian & Vegan Cuisine | restaurant | https://udupicafetempe.com | 33.4551 | -111.9295
 Unexpected Art Gallery | hall | http://unexpectedartgallery.com/ | 33.4538 | -112.0838
 Urban District | restaurant | https://www.urbandistrictaz.com/ | 33.6416 | -112.0071
-Valentin Dance | dance | http://www.ValentinDance.com/ | 33.3048 | -112.0159
 Vali's Custom Cakes & Sweet Creations | cafe | http://www.valiscakes.com | 33.3782 | -111.8615
 Valor 4 Vet | community | https://www.valor4vet.com/ | 33.4056 | -111.9394
-Vegan House | restaurant | https://www.veganhouseaz.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 33.4495 | -112.0744
-Verve Studios | theater | https://VerveStudio.net/ | 33.6144 | -111.9154
 Veterans First Ltd | community | https://www.veteransfirstltd.org | 33.56 | -112.1134
 Vinyl Planks Flooring | music | http://www.vinylplanksflooring.com/ | 33.4834 | -112.0025
 Vom Fass | bar | http://scottsdale.vomfassusa.com | 33.5016 | -111.9289
 WG Walk by Gallery | gallery | http://www.chefsilvana.com/ | 33.4786 | -112.0478
-Walter Art Gallery | gallery | http://www.walter-art.com/ | 33.48 | -111.9415
 Walter Station Brewery | brewery | https://walterstation.beer | 33.4484 | -111.993
 Weft & Warp Art Bar + Kitchen | bar | https://www.andazscottsdale.com/dining/weft_and_warp/ | 33.5284 | -111.9285
 Welcome Diner | restaurant | http://welcomediner.net/garfield | 33.4555 | -112.0607
 Westside Soccer Complex | sport | https://www.phoenixsportscomplex.com | 33.472 | -112.2694
-Whyld Ass Cafe | restaurant | http://www.whyldass.com | 33.508 | -112.0654
 Wijaya House Books Flowers Coffee | books | http://www.wijayahouse.com/ | 33.3351 | -111.9132
 Willie's Taco Joint | bar | https://williestacojoint.com/ | 33.4455 | -112.0697
 Wineburger The Original | restaurant | http://www.originalwineburger.com | 33.5253 | -112.0993
 Wing Zone | restaurant | https://orderonline.wingzone.com/items.aspx | 33.506 | -112.0837
 Wish Poke & Tea | restaurant | https://www.wishpokebobatea.com/ | 33.3212 | -111.9797
-Wolf by Vanderpump at Caesars Republic Scottsdale | bar | http://wolfbyvanderpumpscottsdale.com/ | 33.5054 | -111.9294
 Wong's Place | restaurant | http://www.wongsplace.com/ | 33.3779 | -111.9063
 World Famous Cali Burgers & Grill | restaurant | https://www.worldfamouscaliburgersgrill.com/x2g7rpkq/world-famous-cali-burgers-and-grill-phoenix-85009/order-online?menu=Breakfast+Menu&category=Breakfast+Plates | 33.451 | -112.1384
-Wraps N Curry | restaurant | https://www.wrapsncurry.com | 33.6388 | -112.1501
 WtfExp | restaurant | http://wtfexp.com | 33.4372 | -112.0594
 Xanadu Coffee Co. | cafe | https://www.xanaducoffee.com/contact | 33.4555 | -112.0649
 YWCA Metropolitan Phoenix | community | https://ywcaaz.org/ | 33.4825 | -111.9865
@@ -646,12 +528,8 @@ Yakiramen | restaurant | http://www.azramen.com/ | 33.5823 | -112.1499
 Yan's Chinese Food | restaurant | http://yanschinesefood.com/ | 33.4801 | -112.2576
 Yessy's | restaurant | http://www.thehotsheetblog.com/top-ten-mexican-food-restaurants-in-phoenix | 33.4067 | -112.0209
 Yogis Grill | restaurant | https://order.tempeeats.com/ | 33.3924 | -111.9382
-Yummy Delicious Bakery | cafe | http://www.yummydeliciousbakery.com | 33.3779 | -111.9492
 Yummy Yummy | restaurant | http://www.scottsdaleyummyyummy.com/ | 33.4788 | -111.9255
-Z-Cafe | cafe | http://www.Z-Cafe.com/ | 33.3783 | -111.8614
 ZuZu | restaurant | https://www.hotelvalleyho.com/zuzu | 33.4934 | -111.9344
 cajunbreakfastjoint | restaurant | http://www.cajunbreakfastjoint.com/ | 33.3504 | -111.8773
-hainoonaz | bar | http://hainoonaz.com/ | 33.4654 | -111.9297
-ollie vaughn's | cafe | http://ollievaughns.com/ | 33.4659 | -112.0488
 sportsman Social Club | bar | http://www.sportsmans4wine.com | 33.4256 | -112.0853
 Áo Nắng Toàn Thân Tân Hiếu 20 | games | http://www.glenfairlanes.com/ | 33.5263 | -112.1875

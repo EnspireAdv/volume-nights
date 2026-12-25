@@ -1,0 +1,10 @@
+listing https://www.puckettsrestaurant.com/ https://www.puckettsrestaurant.com/music https://www.puckettsrestaurant.com/visit | Puckett's Restaurant | restaurant | 36.1632,-86.7803 | 3/3 | 12-26 20:00 Eastern Dreamers @ 500 Church Street | http://puckettsrestaurant.com/
+squarespace https://www.lajacksonbar.com/lajacksonevents | L.A. Jackson | bar | 36.1523,-86.784 | 4/4 | 12-26 16:30 DJ: Daniel Ian Jones @ L.A. Jackson | http://www.lajacksonbar.com/
+squarespace https://www.mielrestaurant.com/livingwell2 | Miel Restaurant | restaurant | 36.1513,-86.8512 | 7/9 | 01-09 16:00 Mocktail Mixology @ Miel Restaurant | http://www.mielrestaurant.com/
+written https://musicmakersstage.com/ https://musicmakersstage.com/events https://musicmakersstage.com/past-shows | Music Makers Stage | music | 36.187,-86.7466 | 1/1 | 01-30 19:30 615 Indie Live @  | http://www.musicmakersstage.com/
+written https://tntsbilliards.com/ https://tntsbilliards.com/events | TNT's Billiards Bar & Grill | bar | 36.0706,-86.7246 | 26/26 | 12-29 20:00 KARAOKE @  | http://tntsbilliards.com
+written https://www.happydoesnash.com/ https://www.happydoesnash.com/events | Happy Does Nashville | bar | 36.1492,-86.7974 | 1/2 | 12-26 16:00 New Year's Eve 🍾 2027 @  | http://happydoesnash.com/
+written https://www.hopscrafts.com/ | Hops & Crafts | bar | 36.1529,-86.7852 | 1/1 | 01-02 17:00 Monday Night Trivia @  | http://www.hopscrafts.com/
+written https://www.hotticketnashville.com/ | Hot Ticket | bar | 36.1804,-86.7495 | 1/1 | 12-31 18:00 EVE @  | http://Hotticketnashville.com/
+written https://www.perfectlyfinenashville.com/ https://www.perfectlyfinenashville.com/events | Perfectly Fine | bar | 36.1605,-86.8493 | 7/7 | 12-24 18:30 Trivia @  | https://perfectlyfinenashville.com/
+written https://www.ziehersmith.com/ | ZieherSmith | gallery | 36.1262,-86.7972 | 1/1 | 01-14 17:00 request preview @  | http://www.ziehersmith.com/

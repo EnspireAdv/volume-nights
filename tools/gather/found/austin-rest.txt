@@ -1,0 +1,12 @@
+listing https://www.04center.com/ | 04 Center | music | 30.2443,-97.7798 | 1/1 | 01-12 19:00 AN EVENING WITH BJ BARHAM @ The 04 Center | http://04center.com/
+listing https://www.lbjlibrary.org/foundation https://www.lbjlibrary.org/events https://www.lbjlibrary.org/exhibitions/upcoming https://www.lbjlibrary.org/events/public | LBJ Foundation | museum | 30.2853,-97.7292 | 2/3 | 01-12 18:30 Education @  | http://www.lbjfoundation.org/
+page https://armadilloworld.com/ | Armadillo World Headquarters | restaurant | 30.3327,-97.7227 | 1/1 | 01-26 19:00 H.O.M.E. with the Armadillo: An evening honoring Gary P. Nun @ ACL Live at the Moody Theater | http://www.armadilloworldheadquarters.com
+squarespace http://www.austinsamba.com/events | Austin Samba School | dance | 30.3098,-97.7355 | 1/1 | 02-06 21:00 Carnaval Brasileiro 2027 @ Speakeasy | http://www.austinsamba.com
+squarespace https://www.austinuptowndance.com/main-events | Austin Uptown Dance | dance | 30.3683,-97.7198 | 8/9 | 12-26 19:00 Milonga @ Austin Uptown Dance | https://www.austinuptowndance.com/
+squarespace https://www.buzzmillcoffee.com/austin-buzzmill-events | The Buzz Mill | bar | 30.2417,-97.727 | 30/31 | 12-27 19:30 Devil's Pawn Chess Club @ The Buzz Mill | http://buzzmillcoffee.com/
+squarespace https://www.lulusaustin.com/upcomingevents | Lulu's | bar | 30.167,-97.8282 | 7/7 | 12-24 16:00 Closed for Christmas Eve @  | https://www.lulusaustin.com/
+weekly https://www.lulusaustin.com/ https://www.lulusaustin.com/upcomingevents | Lulu's | bar | 30.167,-97.8282 | 11/11 | 01-06 19:00 Tableside Karaoke @  | https://www.lulusaustin.com/
+written http://www.fouronthefloor.com/ http://www.fouronthefloor.com/schedule | Four On the Floor | dance | 30.2878,-97.748 | 13/13 | 12-24 20:00 Swing Dancing @  | http://fouronthefloor.com/
+written http://www.schoolhousepub.com/ | School House Pub | bar | 30.2843,-97.7188 | 25/25 | 12-28 17:00 Trivia @  | http://www.schoolhousepub.com/
+written https://www.hellodanceraustin.com/ https://www.hellodanceraustin.com/events https://www.hellodanceraustin.com/southaustindance | Hello Dancer | dance | 30.3148,-97.7422 | 3/13 | 01-01 16:40 Mommy & Me (Toddlers) @  | http://www.hellodanceraustin.com/
+written https://www.nocturnacoven.com/ https://www.nocturnacoven.com/workshops | Nocturna | dance | 30.3021,-97.7392 | 2/2 | 12-28 18:30 2027 Astrological Forecast with Tara Valkyrie @  | http://www.nocturnacoven.com/

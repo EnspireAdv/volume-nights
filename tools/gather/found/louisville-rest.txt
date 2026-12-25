@@ -1,0 +1,13 @@
+carried https://www.4thstlive.com/ | Birracibo | restaurant | 38.2517,-85.7572 | 4/5 | 01-30 20:00 UFC 336 Van vs Kape @ Sports & Social | http://www.birracibo.com/
+page https://www.cornerlouisville.com/events-calendar | Corner | restaurant | 38.2558,-85.7517 | 1/2 | 12-28 19:00 Wine Mondays @  | http://www.cornerlouisville.com/
+spothopper https://dbsbistro.com/events | Dasha Barbour's 217 E. Main St | restaurant | 38.1979,-85.6569 | 1/1 | 12-31 21:00 Comedy show downstairs @  | http://dbsbistro.com/
+spothopper https://thecafetogo.com/events | The Café | cafe | 38.2434,-85.7347 | 2/2 | 12-25 16:00 Prime Rib Fridays! @  | http://www.thecafetogo.com/
+weekly https://www.4thstlive.com/ https://www.4thstlive.com/Events-and-Entertainment | Birracibo | restaurant | 38.2517,-85.7572 | 7/7 | 12-25 21:00 Christmas Karaoke @  | http://www.birracibo.com/
+wix https://www.costadelsolus.com/ | Costa del sol restaurant KY | restaurant | 38.1611,-85.7788 | 2/2 | 12-25 20:00 Noche De Karaoke @ Costa Del Sol Restuarant & Grill | http://www.costadelsolus.com/
+written https://211clover.com/ | 211 Clover Lane | restaurant | 38.2568,-85.65 | 1/1 | 01-21 18:00 One night only: An evening with Heaven Hill Master Distiller @  | http://211clover.com/
+written https://baesbaekerylou.com/ https://baesbaekerylou.com/visit/ https://baesbaekerylou.com/classes/ | Bae's Baekery | cafe | 38.2399,-85.7233 | 4/5 | 01-14 17:00 Sword Heart Cake Masterclass @  | http://Baesbaekerylou.com/
+written https://hunterstationpizza.com/ https://hunterstationpizza.com/events/ https://hunterstationpizza.com/live-music-jacob-head/ https://hunterstationpizza.com/live-music-brady-evan-meenach/ | Hunter Station Pizza | restaurant | 38.3828,-85.7726 | 50/50 | 12-25 19:00 Live music @  | https://hunterstationpizza.com/
+written https://riverhouselouisville.com/ https://riverhouselouisville.com/events https://riverhouselouisville.com/event/meltdown-2026 | River House Restaurant and Raw Bar | restaurant | 38.2812,-85.699 | 1/2 | 12-31 21:00 Meltdown 2026 @  | http://www.riverhouselou.com/
+written https://rubbies.net/ | Rubbies Southside Grill & Bar | restaurant | 38.1572,-85.7645 | 7/7 | 12-26 21:00 KARAOKE @  | http://www.rubbies.net/
+written https://varanese.com/ https://varanese.com/events/ https://varanese.com/events/martini-mondays/ https://varanese.com/events/fridays-at-varanese/ | Varanese | restaurant | 38.2541,-85.7083 | 3/3 | 12-27 20:00 Service Industry Sunday @  | http://www.varanese.com/
+written https://www.sevicherestaurant.com/ https://www.sevicherestaurant.com/events | Seviche A Latin Restaurant | restaurant | 38.2312,-85.7076 | 1/1 | 02-05 18:00 5-couse dinner with wine pairings! @  | http://www.sevicherestaurant.com

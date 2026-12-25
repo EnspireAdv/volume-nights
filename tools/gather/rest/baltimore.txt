@@ -1,65 +1,34 @@
 1157 Bar & Kitchen | restaurant | https://www.1157barandkitchen.com | 39.273 | -76.5919
-A-1 Pizza and Subs | restaurant | https://www.a1pizzaandsub.com/ | 39.2623 | -76.6955
 ABC Sushi | restaurant | http://www.sushininjabaltimore.com | 39.2984 | -76.5892
 AMC Press | gallery | http://www.amcpress.com | 39.2249 | -76.5883
-AREPI Venezuelan Eats | restaurant | https://eatarepi.com/ | 39.2814 | -76.5945
-Absolute Thai | restaurant | http://www.absolutethaisushi.com/ | 39.4117 | -76.6189
-Accents Grill | restaurant | http://accentsgrill.com/ | 39.3746 | -76.6912
 Acropolis Restaurant | restaurant | http://www.acropolisbaltimore.com | 39.2873 | -76.5561
 Act Free Studio | gallery | https://femalepowerproject.com/ | 39.2965 | -76.6054
 Adeli Express Factory | restaurant | http://www.adeliexpress.com | 39.2763 | -76.5649
 Alliance, Inc. | community | http://www.allianceinc.org/ | 39.367 | -76.472
-Amassi Center For Black Wellness & Culture | arts | https://www.amassi.com | 39.3138 | -76.6183
 Ambassador Dining Room | restaurant | https://www.ambassadordining.com/ | 39.3354 | -76.62
 Amber | cafe | http://www.ambercafe.com | 39.2714 | -76.6008
-Amicci's Of Little Italy | restaurant | http://www.amiccis.com | 39.2867 | -76.6019
-Andamento Studio and Gallery | gallery | http://andamentogallery.com/ | 39.3289 | -76.6294
-Angus Korean BBQ | restaurant | https://www.anguskbbq.com | 39.2828 | -76.5837
 Anna Apicella School of Dance | dance | http://Nutcracker.com/ | 39.4026 | -76.6062
 Annabel Lee Tavern | bar | http://www.annabelleetavern.com/ | 39.2854 | -76.5697
-Annoula's Greek Kitchen | restaurant | http://www.annoulaskitchen.com/ | 39.2768 | -76.6133
-Area 405 | gallery | http://area405.com/ | 39.3067 | -76.6103
 Arlon's Carry Out | restaurant | http://arlonscarryout.com/menu-baltimor.html | 39.371 | -76.7199
-Art By Cleatrese | gallery | http://www.1400warnerst.blogspot.in/p/about.html | 39.2752 | -76.6249
 Art Gallery of Fells Point on the Avenue | gallery | http://www.artgalleryoffellspoint.org/ | 39.331 | -76.6302
-Artifact Coffee | cafe | http://artifactcoffee.com/ | 39.3324 | -76.6414
 Ashburton Soul Shack Carry Out | restaurant | http://www.ashburtonsoulshack.com | 39.3059 | -76.6607
 Asian Bistro | restaurant | http://asianbistrobaltimore.com/ | 39.2922 | -76.715
 Asian Taste | restaurant | http://www.asiantaste2parkville.com | 39.3812 | -76.5597
-Atwater's Canton Crossing | cafe | https://www.atwatersfood.com | 39.2768 | -76.5663
-B-More Pies and Sweets | cafe | http://www.bmorepies.com/ | 39.28 | -76.5755
-B-more Pasta | restaurant | https://www.bmorepasta.org | 39.3581 | -76.6101
-BBQ Tonite | restaurant | http://Bbqtonitemd.com/ | 39.3167 | -76.7378
 BK's Pizza Express | restaurant | http://bkspizza.com/ | 39.152 | -76.6299
-BLÜ CĀ | restaurant | http://www.expbluca.com/ | 39.2639 | -76.6074
 BMORE Taqueria | restaurant | http://www.bmoretaqueria.com/ | 39.2856 | -76.5919
-Baba's Halal | restaurant | https://babashalal.net/ | 39.4039 | -76.5997
-Baby's On Fire | cafe | http://www.babysonfire.com | 39.3015 | -76.6167
 Bagby Pizza Company | restaurant | http://www.bagbypizza.com/ | 39.2843 | -76.5999
-Baked In Baltimore | cafe | https://bakedinbaltimore.com/ | 39.3601 | -76.7092
-Baltimore Chef Shop | arts | http://baltimorechefshop.com/ | 39.3311 | -76.6298
 Baltimore Civil War Museum | museum | http://civilwarbaltimore.com | 39.2839 | -76.6023
 Baltimore Comic Con | books | http://www.baltimorecomiccon.com | 39.2874 | -76.6174
-Baltimore Community Action Center | community | https://www.bmorechildren.com/cap | 39.3337 | -76.6635
-Baltimore Dog Bakery | cafe | https://baltimoredogbakery.com | 39.2606 | -76.6786
 Baltimore Flea Market | market | https://www.swapmarts.com/flea-markets/maryland/halethorpe | 39.2446 | -76.641
 Baltimore Soup Co | restaurant | http://www.baltsoupco.com | 39.3993 | -76.603
-Baltimore Waffle Company | market | http://www.baltimorewafflecompany.com | 39.3339 | -76.6098
 Baltimore's Best Events | hall | https://baltimoresbest.net | 39.3073 | -76.4312
-Bangin’ Fish and Chicken | restaurant | http://Banginfishandchicken.com/ | 39.2842 | -76.7455
-Bao Di | restaurant | http://Baodimore.com/ | 39.2863 | -76.571
 Barry Johnston Sculptor | gallery | https://www.sculptorjohnston.com | 39.3163 | -76.7038
 Bay View Sports Bar & Grill | bar | http://bayviewsportbarandgrill.com/ | 39.2605 | -76.4767
 Bbts Inc | restaurant | http://www.bbtscatering.com | 39.3798 | -76.5033
 Bella Roma Pizzeria (Washington Blvd) | restaurant | https://www.bellaromamenu.com/ | 39.2827 | -76.6326
-Bernies Grill | restaurant | http://vintageballroom.com | 39.2012 | -76.6542
 Bill Bateman's Rosedale | restaurant | http://www.billbatemansexpress.com/ | 39.3414 | -76.5054
-Black Woman's Museum | museum | https://blackwomansmuseum.org/ | 39.3121 | -76.5968
-Blackfriars Theatre | theater | http://www.blackfriars.org/ | 39.3127 | -76.5658
 Bmore Chicken And Grill | restaurant | http://www.bmorechickens.com | 39.3016 | -76.6071
 Bmore Photos Photo Booths Rentals | gallery | https://www.bmorephotos.com | 39.2901 | -76.6117
-Bodega and Vino | restaurant | http://Www.bodegaandvino.com/ | 39.2731 | -76.5911
-Bon Fresco | cafe | http://www.bonfrescobmore.com/ | 39.2875 | -76.6065
 Bonfire Outdoor Charcoal Grill | restaurant | https://www.bonfirecharcoalgrillmd.com/#/ | 39.241 | -76.68
 Bonjour Bakery & Cafe | cafe | http://Bonjourbakerybaltimore.com/ | 39.3727 | -76.6502
 BookHolders | books | http://www.bookholders.com/ | 39.398 | -76.6027
@@ -67,159 +36,98 @@ Bop Brick Oven Pizza | restaurant | http://www.boppizza.com/ | 39.2825 | -76.593
 Brass Hen | restaurant | http://metromix.com | 39.3457 | -76.5936
 Breaking Bread | restaurant | http://www.breakingbreadnation.com/ | 39.2924 | -76.6183
 Brothers Sushi | restaurant | http://www.brotherssushi.com | 39.2775 | -76.6141
-Brown Rice Korean Grill | restaurant | http://brownricekgrill.com/ | 39.3709 | -76.465
-Brunch Gods | restaurant | https://www.thebrunchgods.com | 39.3124 | -76.7577
-Bryan's Chicken | restaurant | http://chefbryanskitchen.com | 39.2941 | -76.6936
-Byblos | restaurant | http://bybloslebanesecuisine.com/ | 39.2776 | -76.6123
 C&R Pub | bar | http://candrpub.com | 39.4005 | -76.6031
-Cactus Willies | restaurant | http://cactuswillies.com/ | 39.1706 | -76.6204
 Cafe Infusion | cafe | https://www.cafeinfu.com/ | 39.2839 | -76.4948
-Caffe Di Roma | cafe | http://www.caffediroma.org/ | 39.2734 | -76.7544
 Café Los Sueños | cafe | http://www.cafelossuenos.com/ | 39.3205 | -76.6229
 California Grill & Pizza | restaurant | https://www.californiagrillpizzamd.com/ | 39.3877 | -76.508
-Capt. Jim's Crabs | restaurant | http://www.captjimscrabs.com/ | 39.2802 | -76.5095
 Captain Harvey's Submarines | restaurant | http://www.captainharveysubs.com | 39.249 | -76.5184
 Cardinal Tavern | bar | http://cardinaltav.com | 39.2824 | -76.5696
 Casa Of Maryland | restaurant | http://www.casaofmaryland.com | 39.2944 | -76.5855
-Catalog Coffee | cafe | http://Catalogcoffeebmore.com/ | 39.3313 | -76.6321
 Caton Castle | music | http://www.catoncastle.com | 39.2851 | -76.6732
 Central Asia Carry Out | restaurant | http://www.centralasiatowson.com | 39.3849 | -76.5792
 Champs Pizza | restaurant | https://www.champspizzamenu.com/?utm_source=organic_bing&utm_medium=bing_pw | 39.1693 | -76.6043
 Charlestown Performing Arts | theater | https://ccicharlestown.org/resident-activities/events/performing-arts/ | 39.2689 | -76.7009
 Charlsie's Bakehouse | cafe | http://www.charlsiesbakehouse.com | 39.2722 | -76.7318
-Charm Kitty Cafe | cafe | http://www.charmkittycafe.com | 39.327 | -76.6375
 Charm Thai Corner | restaurant | https://charmthaicorner.com/ | 39.3786 | -76.6081
-Chat Thai | restaurant | http://Chatthaibaltimore.com/ | 39.3847 | -76.6892
 Cheezy's Pizza & Subs | restaurant | http://www.cheezyspizza.com | 39.3969 | -76.564
 Chesapeake Bay Roasting Company | cafe | http://cbrccoffee.com | 39.1803 | -76.6662
 Chesapeake | restaurant | http://www.marriottmodules.com | 39.1962 | -76.6828
-Chicken Rico | restaurant | https://www.chicken-rico.com/copy-of-inner-harbor-1 | 39.2814 | -76.5043
 Chileswing | club | http://www.chileswing.com | 39.3166 | -76.7009
 China East | restaurant | https://www.chinaeastbaltimore.com | 39.2873 | -76.5561
 China King | restaurant | http://www.chinakingglenburnie.com/ | 39.1875 | -76.6423
 China Kitchen | restaurant | https://www.chinakitchenbaltimore.com/accessibility.aspx | 39.2662 | -76.6996
 China One | restaurant | http://www.chinaonerosedale.com | 39.3417 | -76.5069
 China Spring Restaurant | restaurant | http://chinaspringcoralsprings.com | 39.1934 | -76.6116
-China Wok | restaurant | http://azchinawok.com | 39.295 | -76.5699
 China Wok | restaurant | http://chinawok.com | 39.3485 | -76.6752
-Chiu's Sushi | restaurant | http://www.chiussushi.com/ | 39.2837 | -76.6001
 Chocolatea | cafe | http://www.chocolateacafe.com | 39.3356 | -76.6201
-Chopin Noodle House肖邦拉面馆(Catonsville) | restaurant | http://www.chopinnoodle.com/ | 39.2911 | -76.7225
 Chung Wah Restaurant | restaurant | http://www.chungwahbaltimore.com/ | 39.2928 | -76.7309
 Cinco de Mayo Dos | restaurant | http://www.cincodemayomarket.com/ | 39.2854 | -76.5987
 City Cafe Baltimore Restaurant | restaurant | https://citycafebaltimore.com | 39.3011 | -76.6174
 Club Charles | bar | http://www.clubcharles.us | 39.3095 | -76.6166
 Cocoaccino's | restaurant | http://www.cocoaccinos.com/ | 39.3746 | -76.691
-Codetta Bake Shop | cafe | http://www.codettabakeshop.com | 39.2796 | -76.6124
-Corradetti Glassblowing Studio & Gallery | gallery | https://www.corradetti.com | 39.3323 | -76.6445
 Cosmic Comix | books | http://www.cosmiccomix.com/ | 39.2 | -76.6552
-Crab Shack II | restaurant | http://www.crabshack.com/ | 39.3216 | -76.7259
-Craig Flinner Gallery | gallery | http://www.baltimoreantiques.com | 39.331 | -76.6297
 Crazy John's | restaurant | http://crazyjohnsbaltimore.com/ | 39.2898 | -76.6098
-Creole Soul Restaurant | restaurant | https://creolesoulrestaurant.com | 39.3219 | -76.6223
-Crepe Crazy | restaurant | http://www.crepecrazy.com/ | 39.2768 | -76.6135
-Cross Street Public House | bar | http://www.crossstreetpublichouse.com/ | 39.277 | -76.6135
 Cruiser's Pit Beef | restaurant | http://www.cruiserspitbeef.com/ | 39.2308 | -76.4476
 Cups Coffeehouse | cafe | https://www.cupscoffeehouse.org | 39.3213 | -76.5744
 D center Baltimore | gallery | http://www.dcenterbaltimore.com/ | 39.3113 | -76.617
-D'agostino Studios | arts | http://www.laniadagostino.com | 39.2731 | -76.612
 Daily Sushi | restaurant | http://www.dailysushimd.com/ | 39.4005 | -76.5514
-Dangerously Delicious HQ and Test Kitchen Bar | cafe | http://dangerouspies.com/ | 39.3313 | -76.63
 De Kleine Duivel | bar | http://www.dkdbar.com/ | 39.3313 | -76.6339
 DePaola's Pub & Grill | bar | http://www.depaolaspub.com/ | 39.2471 | -76.6933
 Dean Smith soul kuisine & seafood | restaurant | http://www.soulkuisinecafe.com/ | 39.3109 | -76.6136
 Della Rose's Avenue Tavern | restaurant | http://www.dellarosestavern.com/ | 39.3713 | -76.4639
 Dellis Bar and Grill | bar | http://dellisbarandgrill.com | 39.3411 | -76.4843
 Dick's Famous Halfway Inn | bar | http://findlocal.baltimoresun.com/listings/dicks-famous-halfway-inn-rosedale | 39.321 | -76.5143
-Dimensions In Hair | restaurant | https://dimensionsinhairsalon.com | 39.4015 | -76.5994
 Dino’s Restaurant And Carryout | restaurant | https://dinos-baltimore.com | 39.2955 | -76.5891
 Disko Bar | bar | http://diskobarbaltimore.com | 39.3001 | -76.6155
-Don't Know Tavern | bar | https://dontknowtavern.com | 39.2729 | -76.6116
-Double T Diner | restaurant | http://www.doubletdiner.com/ | 39.2841 | -76.7539
 Dragon Best | restaurant | http://www.dragonbestpikesville.com/ | 39.3903 | -76.7416
-Drawn Metal Studios | gallery | http://drawnmetalstudios.com/ | 39.3067 | -76.6105
 Duck Duck Goose | restaurant | https://www.ddgbaltimore.com | 39.282 | -76.5936
-Dylan's Oyster Cellar | restaurant | http://dylansoyster.com/ | 39.3313 | -76.6291
-Easy Like Sunday | restaurant | http://Easylikesundaybrunch.com/ | 39.3554 | -76.6466
 Eden's Lounge | bar | http://www.edenslounge.com | 39.3008 | -76.617
 Eichenkranz | restaurant | http://www.eichenkranz.com/ | 39.2854 | -76.5639
-Ekiben | restaurant | http://ekibenbaltimore.com/ | 39.2856 | -76.5945
 El Pueblito Restaurant | restaurant | https://elpueblitorestaurantwindsormill.toast.site/ | 39.3145 | -76.7518
 El Taquito Mexicano Restaurant | restaurant | http://eltaquitomexicano.com/ | 39.2858 | -76.5917
-Emma's Tea Spot | cafe | http://www.emmasteaspot.com/ | 39.3393 | -76.5726
-Endless Boundaries Dance Sudio, LLC | dance | https://endlessboundariesds.squarespace.com/ | 39.1834 | -76.6396
 Ethel's Creole Kitchen | restaurant | http://ethelscreolekitchen.com/menus | 39.3671 | -76.6525
 Europe Restaurant | restaurant | http://www.europeinbaltimore.com/ | 39.3591 | -76.7081
 Everything Rolled | restaurant | http://www.evrolled.com | 39.261 | -76.6961
-FaBowlous | restaurant | https://fabowlous.food | 39.3684 | -76.4542
 Fast Wok | restaurant | http://www.fastwokbaltimore.com | 39.3524 | -76.5612
 Fiesta Mexicana | restaurant | http://fiestamexicanamd.com/ | 39.3304 | -76.5009
 Firehouse Pizza | restaurant | https://www.firehousepizzamenu.com | 39.2568 | -76.5222
-Flight American Fusion Restaurant | restaurant | http://www.flightbaltimore.com | 39.3602 | -76.6097
-Foraged | restaurant | https://www.foragedeatery.com | 39.309 | -76.6161
 Franco's Italian Bistro Catonsville | restaurant | http://www.francosofcatonsville.com/ | 39.2713 | -76.7342
-Frank Zappa Bust | bar | http://planetazappa.blogspot.com/2011/01/ | 39.2865 | -76.567
-Fresh Air | music | https://www.freddiestevens.com | 39.3942 | -76.7383
 Fried and Fries, Federal Hill | restaurant | http://www.friedandfries.com/ | 39.2774 | -76.6146
 G And G Bmore | cafe | http://www.gandgbmore.com/ | 39.3218 | -76.6222
-Gallery Unicorn | museum | https://www.towsonuuc.org/gallery-unicorn | 39.4296 | -76.5993
-Gameday Firehouse | bar | http://www.gamedayfirehouse.com | 39.278 | -76.6265
 Garden & Grounds Bistro | restaurant | https://www.gardenandgrounds.com | 39.3831 | -76.6572
-Gastro Social | restaurant | http://thegastrosocial.com/ | 39.2867 | -76.6031
 Geckos | restaurant | http://www.geckosonline.com/ | 39.2851 | -76.5836
-George's Cafeteria | restaurant | http://www.baltimorepackaging.com | 39.2475 | -76.5362
-George's on Mount Vernon Square | restaurant | http://www.peabodycourthotel.com/dining.php | 39.297 | -76.6177
-Gino's Burgers & Chicken | restaurant | http://www.ginostowson.com/ | 39.3959 | -76.5776
 Gnocco | restaurant | http://www.gnoccobaltimore.com | 39.2858 | -76.5654
 Golden Dragon Restaurant | restaurant | https://www.goldendragonjacksonville.com | 39.3088 | -76.6703
-Good Times Crab House | restaurant | http://www.goodtimesseafoodcatering.com | 39.3522 | -76.7544
 Govans Farmers Market | market | http://www.govansmarket.org/ | 39.3518 | -76.6104
 Grand Central | club | http://centralstationpub.com | 39.3011 | -76.6158
 Great American Grill | restaurant | https://www.greatamericanpizzaok.com | 39.2101 | -76.6772
 Great Taste Chinese Restaurant | restaurant | http://www.greattaste.us | 39.2729 | -76.6759
-Grille Twelve24 | restaurant | http://www.grilletwelve24.com/ | 39.3043 | -76.6162
-Grilled Cheese & Co. Federal Hill | restaurant | http://www.ilovegrilledcheese.com/ | 39.2773 | -76.6127
 Groundwork Kitchen | restaurant | https://www.groundworkkitchen.com | 39.2827 | -76.6316
-Guest Spot at The Reinstitute | gallery | http://the-reinstitute.org/ | 39.3093 | -76.6136
-Gunther & Co. | restaurant | http://eatatgunther.com/ | 39.2786 | -76.5659
 HALAL GYRO | restaurant | http://www.halalboys.net/ | 39.3999 | -76.6055
 Halal Platter - Pizza and Subs | restaurant | https://halal-platter.com/ | 39.3236 | -76.5495
-Hamilton Crop Circle | market | http://hamiltoncropcircle.blogspot.com/ | 39.3552 | -76.5662
 Happy Garden | restaurant | https://happygardenoh.com | 39.2248 | -76.6639
 Happy Hour Heaven | bar | http://happyhourheavenbmore.com | 39.2876 | -76.5901
 Harbor Grill | bar | http://www.daysinnerharbor.com/ | 39.2873 | -76.618
-Harbor Grille | bar | http://www.harborgrillak.com | 39.1778 | -76.6672
 HarborQue | restaurant | http://www.harborque.com | 39.2721 | -76.601
 Harm City Gallery | gallery | http://charmcityyoga.com/towson | 39.3996 | -76.6023
 Hellenic Heritage Museum of Maryland | museum | https://hellenicheritagemd.org/ | 39.3046 | -76.6177
-Heritage Smokehouse | restaurant | http://www.heritagesmokehousebalt.com/ | 39.3607 | -76.6101
-Hex Superette | restaurant | https://www.hexsuperette.com | 39.36 | -76.6103
 Hibachi Grill & Buffet | restaurant | http://hibachigrillandbuffet.4-food.com | 39.2955 | -76.5083
 Hillcrest Clinic, Inc | restaurant | http://www.hillcrestclinic.com | 39.2897 | -76.7266
 Himalayan House | restaurant | http://himalayan-house.com | 39.2689 | -76.5931
 Hipp Cafe | restaurant | http://www.spectrumfcs.com/ | 39.2894 | -76.6213
 Holiday Inn Express Baltimore at the Stadiums | hall | http://www.hiebaltimorehotel.com/ | 39.2644 | -76.6344
-Hollins Place | bar | https://www.transformhollinsmarket.org/ | 39.2877 | -76.6358
-HonHouse Chicken | restaurant | http://www.honhousechicken.com/ | 39.2858 | -76.5989
 Hot Tomato's | restaurant | http://hottomatoes.com/ | 39.2832 | -76.593
-Huck's American Craft | bar | http://www.hucksamericancraft.com/ | 39.2828 | -76.5651
 Hunan Inn | restaurant | https://hunaninnga.com | 39.1925 | -76.6152
 Hunan Taste | restaurant | http://hunantastemd.com | 39.282 | -76.7553
 Ichiban Buffet & Grill | restaurant | https://www.kabutobaltimore.com | 39.3384 | -76.4791
-Icy Delights - Rosedale | restaurant | http://www.icydelights.com | 39.3413 | -76.5054
 Infinite Resolution | cinema | http://www.infinite-resolution.net | 39.2895 | -76.6137
 Iron Age - Baltimore | cafe | http://www.ironagekoreansteakhouse.com/ | 39.2865 | -76.7615
 J and P Illiano Restaurant | restaurant | http://jandppizza.com/ | 39.3845 | -76.6897
 J. Patrick's Irish Pub | bar | http://home.netcom.com/~leemarsh/jpatrick.html | 39.2695 | -76.5902
-Jade Garden Restaurant | restaurant | http://www.jadegarden1.com | 39.1529 | -76.5961
-James E. Lewis Museum of Art | museum | http://jelmamuseum.org/ | 39.3399 | -76.5831
 Jano Lounge and Bar ጃኖ ምግብ ቤት እና ባር | bar | https://www.janobaltimore.com/ | 39.2877 | -76.621
 Jasa Kabob | restaurant | https://www.jasakabob.com | 39.2799 | -76.5749
 Jasmine Asian Bistro | restaurant | http://www.jasmineasianinc.com/ | 39.3846 | -76.6893
 Java Joe's | cafe | http://javajoesbaltimore.com/ | 39.2896 | -76.6146
-Jazzway 6004 | music | http://www.jazzway6004.com/ | 39.376 | -76.642
-Jazzy's | restaurant | https://jazzyzs.com | 39.3221 | -76.5732
-Jbgb's - Restaurant | restaurant | https://www.jbgbutchery.com | 39.3194 | -76.6201
 Jerry's Subs & Pizza | restaurant | http://www.jerrysusa.com | 39.3593 | -76.583
 Jillianos Pizza | restaurant | http://www.jillianospizza.com/ | 39.3237 | -76.4459
 Jimmy's Carry Out | restaurant | http://weekly.citypaper.com/venues/v7886/jimmys_carry_out | 39.2947 | -76.6208
@@ -231,24 +139,13 @@ Jordan Faye Contemporary | gallery | http://www.jordanfayecontemporary.com | 39.
 Joss Cafe & Sushi Bar | restaurant | http://www.josscafe-sushibar.com | 39.2947 | -76.6155
 Juicy king seafood | restaurant | http://www.juicykingseafood.com/ | 39.153 | -76.5961
 KANOM Cafe | cafe | http://www.kanomcafe.com/ | 39.3356 | -76.6201
-Kandahar Afghan Kitchen | restaurant | http://kandaharkitchen.com/ | 39.3312 | -76.6321
 Kennedys Fried Chicken And Pizza | restaurant | http://www.kennedyfriedchicken.com | 39.2863 | -76.5984
 Kimberly Farms Banquet Hall | hall | http://www.kimberlyfarmsbanquethall.com | 39.2736 | -76.514
-Kinesio Dance Collective | dance | http://www.kinesiodancecollective.com/ | 39.2329 | -76.4538
 King Wok | restaurant | http://www.kingwokbaltimore.com/ | 39.3511 | -76.6095
-Kink Cafe | restaurant | http://www.kinkcafe.org/ | 39.3127 | -76.6165
-Kirbies Grill & Cafe | cafe | http://www.kirbiesgrillmenu.com/ | 39.2887 | -76.6215
 Kitchen of India | restaurant | http://kitchenofindiaus.com/ | 39.4007 | -76.5514
-Kraken Axes & Rage - Baltimore | bar | https://www.krakenaxes.com/book-baltimore | 39.2891 | -76.607
-L&H Food Truck | restaurant | https://landhfoodtruck.com | 39.3556 | -76.7009
-L.p. Steamers | restaurant | https://www.locustpointsteamers.com | 39.271 | -76.5986
-La Carnita | restaurant | http://Lacarnita.com/ | 39.1808 | -76.6645
 La Mi Amore | bar | https://www.lamiamore2023.com | 39.2958 | -76.6159
-Latin American Flavor Restaurant and Bar | restaurant | http://www.latinamericanflavor.com/ | 39.2961 | -76.5677
 Leonard E Hicks Multi Purpose | community | http://www.lehcommunitycenter.com/ | 39.3095 | -76.6618
-Liberty Summer Snow Snowball Stand | restaurant | https://summersnowsnowballstands.godaddysites.com | 39.356 | -76.764
 Lindo Caribbean kitchen | restaurant | https://www.lindocarribeankitchen.com/ | 39.3517 | -76.5338
-Little Donna's | restaurant | https://www.littledonnas.com/ | 39.2869 | -76.5909
 Locust Point Recreation Center | community | http://www.ci.baltimore.md.us | 39.268 | -76.5917
 Los Portales | restaurant | https://losportales4you.com/rewards | 39.1753 | -76.648
 Louise's Bakery | cafe | http://www.louisesbakery.com/ | 39.322 | -76.726
@@ -257,11 +154,8 @@ Lucky Garden | restaurant | https://www.luckygardenypsilanti.com | 39.2927 | -76
 Lumbini Fusion: Nepali Indian Cuisine | restaurant | http://Www.lumbinifusion.com/ | 39.2912 | -76.6211
 Lurman Woods Theater | music | http://www.lurman.com | 39.2626 | -76.7304
 M & S Grill on the harbor | restaurant | http://mandsgrill.com/ | 39.2862 | -76.6121
-M&m Shine Llc | restaurant | https://mmshine.co.uk | 39.2833 | -76.5843
 MAXgallery | gallery | http://www.maxinetaylorarts.com/ | 39.2939 | -76.5857
 Magdalena | restaurant | http://magdalenarestaurant.com/ | 39.3035 | -76.6128
-Maillard Patisserie | cafe | https://www.maillardpastries.com | 39.3307 | -76.6296
-Mama Leah's Pizza | restaurant | https://mamaleahspizza.com | 39.3773 | -76.7262
 Mama Mias | restaurant | http://mamamias.com | 39.2984 | -76.5946
 Mama Rosa Grill Baltimore | restaurant | http://www.mamarosagrill.online/ | 39.2495 | -76.6393
 Man Hing Chinese | restaurant | https://www.manhingmd.com | 39.3057 | -76.4823
@@ -273,61 +167,41 @@ Maryland African American Museum Corporation | museum | http://africanamericancu
 Maryland Bible Society | books | https://www.marylandbible.org | 39.2949 | -76.6149
 Maryland Citizens for The Arts Foundation | gallery | http://www.mdarts.org/ | 39.3309 | -76.6425
 Masala Twist | restaurant | http://www.masalatwist.net/ | 39.3535 | -76.4532
-Matsuri Japanese Restaurant | restaurant | http://www.matsuri.us/ | 39.2765 | -76.6142
 Mattie B. Uzzle Outreach Center | community | http://www.csnpc.org | 39.3049 | -76.5881
 Mayas Restaurant Inc | restaurant | https://www.mayasfiestacatering.com | 39.3147 | -76.7522
 Mazika Hookah Lounge | bar | http://www.tobaccocenters.com/ | 39.4006 | -76.5512
-Medium Rare | cafe | http://mediumrarerestaurant.com/ | 39.3352 | -76.6311
 MemSahib Indian Cuisine | restaurant | http://www.memsahibrestaurant.com/baltimore.php | 39.2914 | -76.6215
 Mex Tequila Bar | bar | http://www.mexbaltimore.com/ | 39.2892 | -76.6073
 Mi Guate Antojitos | restaurant | http://miguateantojitos.com | 39.165 | -76.6241
 Michaelangelo's Pizza | restaurant | http://www.michaelangelosonline.com/ | 39.3006 | -76.6194
 Mid-atlantic Youth Ballet | dance | https://midatlanticyouthballet.org | 39.3995 | -76.569
-Midnite Confections | cafe | https://midniteconfection.com | 39.2668 | -76.6289
 Mikie's Pizza & Subs | restaurant | http://mikiespizzasubs.com/ | 39.2729 | -76.6097
 Milk and Honey Bistro Restaurant and Catering | restaurant | http://Milkandhoneybistro.com/ | 39.3866 | -76.7343
-Miss Erica's Kitchen Llc | restaurant | http://www.missericaskitchen.com | 39.2212 | -76.6301
 Mister Kabob | restaurant | http://www.misterkabob.com | 39.3171 | -76.6151
 Mizu Sushi | restaurant | http://Mizusushibaltimore.com/ | 39.285 | -76.585
-Mobtown Brewing Company | brewery | https://www.mobtownbrewing.com/ | 39.2838 | -76.5625
 Modell Performing Arts Center at the Lyric | theater | http://www.lyricoperahouse.com | 39.3059 | -76.6177
-Mono Practice | gallery | https://www.monopractice.com/signup | 39.3107 | -76.6133
 Morphius Records, Inc. | music | http://www.morphius.com | 39.3154 | -76.6149
-Motte Restaurant & Bar | restaurant | http://motterestaurant.com/ | 39.293 | -76.5622
-Mount Vernon Stable & Saloon | restaurant | http://www.mvstable.com | 39.3001 | -76.6158
 Mr Wok | restaurant | http://www.mr-wok.com | 39.2981 | -76.5875
 Mr. Tepaches | restaurant | https://www.mrtepaches.com/ | 39.2838 | -76.5898
-Murals Of Baltimore | arts | https://www.muralsofbaltimore.com | 39.2868 | -76.5602
-Museum Trustee Association | museum | http://www.museumtrustee.org/ | 39.2878 | -76.6111
-My Mama's Vegan | restaurant | https://mymamasvegan.com | 39.325 | -76.6096
 NY Chicken & Grill | restaurant | http://nychickenandgrill.moonfruit.com | 39.2925 | -76.5695
 Nailah's Kitchen | restaurant | https://freshouthekitchen.com | 39.3604 | -76.6101
-Nanami Cafe | restaurant | http://nanamicafe907.com | 39.2813 | -76.591
 Nature's Kitchen Fresh Cafe | cafe | http://www.hbfairports.com | 39.1794 | -76.6713
 New Asian Taste sushi & Ramen Noodles | restaurant | http://newasiantastemd.com/ | 39.3288 | -76.6295
 New China House | restaurant | http://www.newchinahouseparkville.com | 39.398 | -76.5414
 New China Ii | restaurant | http://www.newchinaiibaltimore.com | 39.338 | -76.6345
-New Kiani's Pizza & Subs | restaurant | https://kianispizzamd.com/ | 39.2927 | -76.7307
 New Lucky Express Inc | restaurant | https://www.luckyexpressbaltimore.com | 39.3299 | -76.5187
 New Ravens Pizza | restaurant | http://www.newravenspizzamd.com | 39.28 | -76.6535
 New Secrets Tea | cafe | http://www.newsecretstea.com | 39.3203 | -76.6228
 New Taste Of China | restaurant | https://www.newtasteofchinabaltimore.com | 39.2889 | -76.6353
 Next Act Cinema | cinema | https://www.nextactcinema.com | 39.3731 | -76.7212
-No Land Beyond | bar | http://nolandbaltimore.com/ | 39.3113 | -76.6184
 No Way Rosé | restaurant | http://www.nowayrosebaltimore.com | 39.2765 | -76.6133
 No. 1 Chinese Kitchen | restaurant | http://no1chinesekitchen.com/ | 39.3371 | -76.6333
 No. 1 Chinese Restaurant | restaurant | https://www.no1chineserestaurantmd.com | 39.3092 | -76.4451
-Noir Sunshine Winery | winery | https://www.noirsunshinewine.com/ | 39.2929 | -76.5623
-Nola | Seafood & Spirits | restaurant | https://www.nolaseafoodandspirits.com/ | 39.2771 | -76.6129
 Number 1 Chinese Restaurant | restaurant | http://www.no1chinesebaltimore.com/ | 39.2869 | -76.5661
-Omi Sushi & Hibachi | restaurant | https://omijapanesehibachi.toast.site/ | 39.3719 | -76.5436
 Omni 1 Band | music | http://www.omni1productions.com | 39.2351 | -76.7037
 Orient Express | restaurant | http://www.orientexpressbaltimore.com | 39.3263 | -76.6157
 Osteria Da Amedeo | bar | http://www.osteriadaamedeo.com | 39.2866 | -76.6005
 Osteria Pirata | restaurant | http://www.osteriapirata.com | 39.2817 | -76.594
-Our House Baltimore | cafe | https://www.ourhousebaltimore.org/ | 39.3123 | -76.6097
-Our Time Kitchen | restaurant | http://www.ourtimekitchen.com | 39.3161 | -76.6191
-Ovenbird Bakery | cafe | https://ovenbirdbread.com/?y_source=1_Mzg1NDY2NTEtNTU5LWxvY2F0aW9uLndlYnNpdGU%3D | 39.2866 | -76.6008
 PJ's Pub | bar | http://pjspub.com/ | 39.3286 | -76.6172
 Papi's Tacos | restaurant | http://www.papistacosfells.com | 39.2835 | -76.5929
 Paradise Indian Cuisine - Maryland | restaurant | https://www.paradisemaryland.com | 39.3112 | -76.7399
@@ -337,139 +211,74 @@ Patterson Pins | bar | http://www.pattersonbowlingcenter.com/ | 39.2856 | -76.58
 Pavan Foods | restaurant | https://pavanfoods.com | 39.3857 | -76.5331
 Peju's Restaurant and Lounge | restaurant | http://www.pejuskitchen.com | 39.3161 | -76.7398
 Pekara | cafe | http://www.pekarabakery.us | 39.3447 | -76.6313
-Penn and Pratt Restaurant and Carry Out | restaurant | http://www.pennandpratt.com/ | 39.286 | -76.6258
-Penny Black | bar | http://www.pennyblackbaltimore.com/ | 39.2821 | -76.591
 Peppa Flame Restaurant And Lounge | restaurant | https://peppaflame.com | 39.2706 | -76.5942
 Perennial | restaurant | https://perennialtowson.com/ | 39.4029 | -76.6029
 Pho 1 | restaurant | https://www.pho1catonsvillemd.com | 39.2891 | -76.7341
 Pho Bac | restaurant | http://phobacbmore.com/ | 39.2842 | -76.5743
 Pie Time | cafe | https://www.pietime.com | 39.2922 | -76.5732
-Pizza Blitz Of Quarry Lake | restaurant | http://www.pizzablitzquarrylake.com/ | 39.3844 | -76.6897
-Pizza Bravo Plus | restaurant | https://www.pbravobaltimore.com | 39.3522 | -76.5618
-Pizza Brothers | restaurant | http://www.pizzabrothersmd.com/ | 39.3762 | -76.7259
-Pizza Choice | restaurant | https://www.mypizzachoice.com/ | 39.1878 | -76.642
-Pizza Man | restaurant | http://www.pizzamanpizza.net | 39.376 | -76.5412
 Pizza Plus | restaurant | https://www.gopizzaplus.com | 39.3252 | -76.6096
-Poke Bowl | restaurant | http://www.pokebowlmd.com | 39.2772 | -76.6125
-Poncho's Tacos | restaurant | http://ponchostacos.org | 39.2769 | -76.6122
-Pono Taco | restaurant | http://www.ponotaco.com/ | 39.3641 | -76.6086
-Popped! Republic Gourmet Popcorn | restaurant | https://poppedrepublic.com | 39.2686 | -76.6574
-PowerUp Dance Center | dance | http://powerupdancecenter.com/ | 39.1582 | -76.6801
 Professional Development Center. Auditorium | theater | https://www.baltimoreteachers.org/members/professional-development-center | 39.3666 | -76.5603
-Queen's Sweet Treats | cafe | https://queenssweettreats.com | 39.1985 | -76.6051
 Quickway Japanese Hibachi | restaurant | https://quickwayhibachi.com | 39.4325 | -76.6232
 Quigley's Half-Irish Pub | bar | http://www.quigleyshalfirishpub.com/pubhome.html | 39.2851 | -76.6248
 Quik Wok | restaurant | http://www.mrchanrestaurant.com | 39.3728 | -76.7217
-R&R Seafood Bar | restaurant | http://www.rrseafoodbar.com | 39.1814 | -76.6676
 Red Canoe Cafe | cafe | https://www.redcanoecafeandchildrensbookstore.com | 39.3394 | -76.5726
 Red Fox Liquor | bar | http://articles.baltimoresun.com/keyword/red-fox | 39.3133 | -76.646
 Red Pepper Sichuan Bistro | restaurant | https://www.redpeppertowson.com/ | 39.4016 | -76.6032
 Red Star Fells Point | bar | http://www.redstarfellspoint.com | 39.2816 | -76.59
-Replay Airsoft | sport | http://www.replayairsoft.com/ | 39.287 | -76.5303
-Republic Bar and Grill | restaurant | http://www.republicbaltimore.com/ | 39.3011 | -76.5495
-Restaurant 2110 | restaurant | https://restaurantguru.com/2110-Bistro-Baltimore | 39.3136 | -76.6171
 Riptide By The Bay | restaurant | https://riptidebythebay.net | 39.2821 | -76.5919
 Riverside Taphouse | bar | http://www.riversidetaphouse.com/ | 39.2717 | -76.6117
 Roadhouse | club | http://roadhousecr.com/ | 39.3223 | -76.5728
 Robert H Smith School Of Bus | dance | http://www.compmed.umm.edu | 39.2881 | -76.6245
-Robert Mcclintock Gallery | gallery | https://www.robertmcclintock.com | 39.3245 | -76.6297
-Rocco's Old School Italian & Wine Bar | restaurant | https://roccostowson.com/ | 39.397 | -76.5758
-Roland Park Community Center | community | https://rolandparkcc.org/events | 39.3683 | -76.6349
 Rosas Bar & Grill | restaurant | https://rosasbarandgrill.com | 39.2781 | -76.6128
-Rosendorff's Bakery | cafe | http://rosendorffchallah.com/ | 39.3705 | -76.7329
 Royal Books | books | http://www.royalbooks.com/ | 39.3179 | -76.6181
 Ryan's Daughter | restaurant | http://www.rdirishpub.com/ | 39.3645 | -76.6076
 Safa's Pizza | restaurant | https://safaspizzadundalk.com | 39.2598 | -76.5252
 Safari Grille & Game Lodge | bar | http://www.gamebaltimore.com/ | 39.2802 | -76.5471
 Saint Agnes Foundation | restaurant | http://givesaintagnes.org/ | 39.2714 | -76.675
 Sakoon Indian Fusion Restaurant | restaurant | http://sakoonindianbaltimore.com | 39.3261 | -76.6158
-Sal and Sons | restaurant | https://www.sal-sons.com | 39.284 | -76.5934
-Samira Shuruk | dance | http://www.samirashuruk.com | 39.2895 | -76.6112
-Sammy's Trattoria | restaurant | http://www.sammystrattoria.com/restaurant/ | 39.3035 | -76.6162
 San Pablo Street Tacos | restaurant | http://www.sanpablostreettacos.com | 39.3025 | -76.6168
 Saturday Morning Cafe | restaurant | http://saturdaymorningcafe.com | 39.2865 | -76.6023
 Saviour African Food Restaurant and Catering | restaurant | https://saviourafricanmd.com/#home | 39.3221 | -76.5729
 Saviour's African Food Restaurant and Catering | restaurant | http://www.savioursafricanfoodrestaurant.com | 39.335 | -76.5559
-Section 771 | bar | https://section771.com/ | 39.2856 | -76.6225
-Serengeti Steakhouse Baltimore | cafe | http://www.serengetibaltimore.com/ | 39.3745 | -76.6911
 Shapiro's Cafe | cafe | http://www.shapiroscafe.com | 39.3043 | -76.6169
 Shareef's House of Wraps | restaurant | http://www.shareefsgrill.com/ | 39.2944 | -76.6381
 Shiso Tavern | restaurant | http://www.shisotavern.com/ | 39.2802 | -76.5743
 Shoo-fly | restaurant | http://shooflydiner.com | 39.3644 | -76.6094
-Shotti's Point Charm City | bar | http://www.shottispointcharmcity.com/ | 39.2725 | -76.604
-Sicily's Pizza | restaurant | https://sicilyspizzas.com/ | 39.3961 | -76.5624
 Silk Road Bistro | restaurant | http://www.silkroadbistro.com/ | 39.373 | -76.7218
-Silver Queen Cafe | cafe | http://www.silverqueencafe.com/ | 39.3518 | -76.5618
 Sip and Bite | restaurant | http://www.SipAndBite.com/ | 39.2839 | -76.5855
 Sky Azure | bar | https://www.aeroservicegrp.com | 39.1792 | -76.6685
 Slurpin Ramen | restaurant | http://www.slurpinramen.com | 39.2961 | -76.6185
 Smokin Chick | restaurant | http://www.smokinchick.com/ | 39.2988 | -76.6144
-Sophomore Coffee | cafe | https://sophomorecoffee.com | 39.3151 | -76.6179
-South Carolina BBQ and Catering | restaurant | http://sccaterers.com/ | 39.3561 | -76.7644
-Southeastern Roastery | cafe | https://www.southeasternroastery.com | 39.2689 | -76.5941
 Souvlaki Greek Cuisine | restaurant | https://www.yoursouvlaki.com | 39.3309 | -76.634
 Spartan Pizzeria | restaurant | http://spartanpizzeriaessexmd.com | 39.3011 | -76.4619
 Spirits West | bar | http://spiritswest.net/ | 39.2788 | -76.6561
-Sporty Dog Creations | restaurant | http://www.sportydogcreations.com/ | 39.2936 | -76.6152
 Spring Cafe | restaurant | https://www.springcafebaltimore.com/ | 39.3312 | -76.6317
-Sprout Vegan 2.0 | restaurant | http://www.sproutvegan2.com | 39.293 | -76.5899
 Sriracha Teriyaki | restaurant | http://www.srirachateriyaki.com | 39.2451 | -76.6409
-Station North Arts Cafe Gallery | cafe | http://www.stationnortharts.com/ | 39.3108 | -76.6188
 Studio 87 | hall | https://www.studio8seven.com | 39.2831 | -76.5225
-Stuggy's | restaurant | http://stuggys.com | 39.2767 | -76.6134
-Sue Island Grill & Crab House | restaurant | http://www.sueislandgrillandcrabhouse.com/ | 39.2824 | -76.4276
-Sugarvale | bar | http://sugarvalebmore.com/ | 39.2986 | -76.616
 Sun Hing | restaurant | https://sunhingtogo.com | 39.273 | -76.6117
 Sunny Carry Out | restaurant | https://sunnycarryouttogo.com | 39.2832 | -76.6278
 Sushi Call Japanese Restaurant | restaurant | https://sushicallusa.com/ | 39.2077 | -76.7291
 Sushi Ichiban | restaurant | http://www.sushiichibantowson.com/ | 39.3936 | -76.5812
 Sushi Oishii AYCE Timonium | restaurant | http://www.sushihanabaltimore.com | 39.4309 | -76.6229
-Sweet Home Jamaica | restaurant | http://sweethomejamaica.com/ | 39.2382 | -76.6098
-Sweetpeaz Southern Kitchen | restaurant | https://sweetpeazsouthernkitchen.com | 39.2773 | -76.6145
 T and M Carryout | restaurant | http://www.carryoutmenu.com/ | 39.2921 | -76.5647
-Taam Thai Sushi and Asian Fusion | restaurant | http://www.taamthai.com/ | 39.3767 | -76.7264
-Taco Town Baltimore | restaurant | https://tacotownbaltimore.site/ | 39.2892 | -76.6215
-Tamber's Restaurant | restaurant | http://www.tambersrestaurant.com/ | 39.3291 | -76.6157
 Tandav Indian Cuisine | restaurant | https://tandavrestaurant.com/ | 39.2903 | -76.5925
-Tapas Adela | restaurant | http://tapasadela.com | 39.282 | -76.5934
 Taqueria Los jarochos 3 | restaurant | http://www.taquerialosjarochos.com | 39.1749 | -76.6183
-Taste of China | restaurant | http://tasteofchinabedford.blogspot.com/ | 39.2896 | -76.6116
 Tatu Asian Restaurant & Lounge | restaurant | http://www.tatubaltimore.com | 39.2887 | -76.6074
 Tavern 101 | bar | http://www.greenfairfieldinn.com | 39.2881 | -76.6045
-Tavern at Woodberry Kitchen | restaurant | http://www.woodberrykitchen.com/ | 39.3319 | -76.6453
-Tequila Works | hall | https://www.experiencekraken.com | 39.2891 | -76.6073
 Texas Pizza | restaurant | http://texaspizzabrooklyn.com | 39.2381 | -76.61
-Thai Street | restaurant | http://www.thaistreetbaltimore.com | 39.2836 | -76.5939
 The Alexander Brown Restaurant | restaurant | https://alexanderbrownrestaurant.com | 39.2895 | -76.6125
-The Avenue Bakery | cafe | http://theavenuebakery.com | 39.3081 | -76.6399
-The Boiler Room Restaurant | restaurant | http://boilerroomrestaurant.com | 39.2929 | -76.5624
-The Breadery | cafe | http://www.breaderyonline.com/ | 39.2737 | -76.7787
 The Bun Shop | cafe | http://www.thebunshopmd.com/ | 39.3007 | -76.6195
 The CHICKEN or the EGG | restaurant | http://www.chicoregg.com/ | 39.305 | -76.6161
-The Carroll School of Dance | dance | http://www.thecarrollschoolofdance.com | 39.3108 | -76.6156
 The Cheesecake Café | cafe | http://www.thecheesecakecafemd.com/ | 39.375 | -76.4729
 The Crackpot | restaurant | http://crackpotcrabs.com/ | 39.3867 | -76.5765
-The Craft Castle | arts | http://thecraftcastle.art | 39.3311 | -76.6303
-The Curious Oyster | restaurant | http://thecuriousoyster.com | 39.3719 | -76.4631
-The Duchess | bar | https://theduchessbaltimore.com/ | 39.3312 | -76.6328
-The Food Market | restaurant | https://www.the-food-market.com/ | 39.3309 | -76.6333
-The Good Guys N.Y. Pizza Kitchen | restaurant | https://thegoodguysnypizza.com/ | 39.3882 | -76.7336
-The Helmand | restaurant | http://helmand.com/ | 39.299 | -76.616
 The Hour Haus | music | http://www.thehourhaus.com/ | 39.3106 | -76.6193
-The Little Hungarian Bake Shoppe | cafe | https://littlehungarianbakeshoppe.com/ | 39.285 | -76.5865
-The Local Oyster | restaurant | http://thelocaloyster.com | 39.2719 | -76.6015
 The Loft Mount Vernon | music | http://TheLoftMtVernon.staydirectly.com/ | 39.2989 | -76.616
-The National Great Blacks In Wax Museum | museum | http://www.greatblacksinwax.org/ | 39.3119 | -76.5969
 The Paradox | club | http://www.thedox.com/site | 39.2763 | -76.626
-The Pizza Trust | restaurant | http://www.thepizzatrust.com/ | 39.3639 | -76.6087
-The Point In Fells | bar | http://www.thepointinfells.com/ | 39.282 | -76.5914
 The Point Restaurant | restaurant | http://www.4105580929.pubcrawler.com | 39.2819 | -76.5936
 The Red Boat - Viet Fusion | restaurant | http://www.TheRedBoatFusion.com/ | 39.2897 | -76.6208
 The Royal Pizza | restaurant | http://ordertheroyalseafoodandpizza.com | 39.3559 | -76.6102
 The Sassy Skillet | cafe | http://getsassyinmaryland.com/ | 39.4015 | -76.6055
 The Spot | restaurant | http://www.thepizzeriaspot.com/ | 39.3027 | -76.6143
-The Stoop Coffee Shop & Cafe | cafe | http://stopbythestoop.com/ | 39.2831 | -76.6286
-The Urban Oyster | restaurant | http://www.theurbanoyster.com/ | 39.3313 | -76.6323
 The Vegan's Choice - Virtual Brand | restaurant | https://theveganschoice.org | 39.317 | -76.6549
 The Windup Space | music | http://www.thewindupspace.com | 39.3113 | -76.617
 The Wing Wagon | restaurant | http://www.thewingwagon.com/ | 39.3091 | -76.6514
@@ -478,12 +287,9 @@ Titan Games And Hobbies | games | http://www.titangamesandhobbies.com | 39.4307 
 Toki Tako | restaurant | http://tokitako.com | 39.3357 | -76.6305
 Tony's Diner | restaurant | http://www.tonysdiner.com | 39.2407 | -76.5762
 Toro Bravo | restaurant | https://torobravouno.com/ | 39.2083 | -76.6575
-Towson Pizzeria | restaurant | https://towsonpizzeria.com | 39.4016 | -76.6039
 Towson Square | cinema | http://www.towson-square.com | 39.4006 | -76.6006
 Towson Tavern | cafe | http://towsontavern.com/ | 39.4025 | -76.6159
-Train Stop Smokehouse | restaurant | http://TrainStopSmokehouse.com/ | 39.3672 | -76.6523
 Two Guys Pizza | restaurant | https://www.twoguyspizzamenu.com | 39.2871 | -76.5939
-Ty's Place | restaurant | http://tysplacearbutus.com | 39.2509 | -76.6936
 Ukazoo Books | books | http://www.ukazoo.com | 39.3964 | -76.5629
 Ultra Lounges | bar | https://golfultralounge.com | 39.2891 | -76.6211
 Unruly Space | hall | http://www.unrulyspace.com | 39.3735 | -76.7223
@@ -495,34 +301,24 @@ Venice Tavern | bar | http://tommystavern.com | 39.2877 | -76.567
 Viccino's Italian Gourmet | restaurant | http://www.viccino.com | 39.3051 | -76.6161
 Village Square Cafe | cafe | http://villagesquarecafe.com | 39.3554 | -76.6464
 Vino Rosina | bar | http://www.vinorosina.com | 39.2846 | -76.6004
-Walt's Cards and Games | games | http://Waltscards.blogspot.com/ | 39.2803 | -76.5028
 Ware House 518 | restaurant | https://www.warehouse518.com | 39.2958 | -76.6158
 Washington Biotechnology Inc | restaurant | https://www.washingtonbiotech.com | 39.2717 | -76.541
 Waterfront Kitchen | restaurant | https://www.waterfrontkitchen.com | 39.2795 | -76.596
 Watermark Gallery | gallery | http://watermarkartgallery.com/ | 39.287 | -76.6156
-Waterzz Media | restaurant | http://waterzzmedia.com | 39.3121 | -76.7292
 West Indian flavor II Restaurant | restaurant | http://www.westindianflavour.com/ | 39.3504 | -76.6811
 Wfm Coffee Bar | cafe | https://naplescoffeebar.com | 39.284 | -76.5995
 White Envelope Arepa Bar | restaurant | http://www.weeatarepas.com | 39.3219 | -76.6221
-Wiley Gunters | bar | http://www.wileygunters.com/ | 39.2718 | -76.6022
 Willow Grove Restaurant | restaurant | http://willowrestaurantpub.com | 39.1988 | -76.6399
 Wing Hing | restaurant | https://www.winghingbronx.com | 39.2498 | -76.6238
-Winkel Gallery | gallery | http://www.justinwinkel.com | 39.2835 | -76.5926
-WombWork Productions | theater | https://WombWork.com/ | 39.3098 | -76.6705
 Wonderfly Arena | hall | http://www.wonderflyarena.com/ | 39.2551 | -76.6858
 Wonderfly Events | hall | https://wonderflygames.com | 39.2553 | -76.686
-Woodlea Bakery | cafe | http://www.woodleabakery.com/ | 39.3346 | -76.5565
 World Dance Festival | arts | https://worlddancefestival.co | 39.286 | -76.6214
 World Peace Cafe Baltimore | cafe | http://www.peacecafebmore.org | 39.3649 | -76.6041
 World Wide Wings & Pizza | restaurant | http://www.wwwandpizza.com/ | 39.3227 | -76.6658
 XP League - Towson | games | http://towson.xpl.gg/ | 39.429 | -76.6245
 Xs | restaurant | http://www.xsbaltimore.com | 39.3049 | -76.6159
-YARD | restaurant | https://www.yardbaltimore.com/ | 39.2772 | -76.6147
 Yattas Performing Summer Camp | theater | http://yattas.org | 39.356 | -76.589
 Yung's Carry Out | restaurant | http://www.yungscarryout.com | 39.2991 | -76.6121
 Ze Mean Bean Cafe | cafe | http://www.zemeanbean.com/ | 39.2844 | -76.5918
-Zella's Pizzeria | restaurant | http://www.zellaspizzeria.com/ | 39.2873 | -76.6365
-Zissimos Bar | bar | http://www.zissimosbar.com/ | 39.331 | -76.6334
 Zorba's Bar and Grill | restaurant | https://www.zorbasbargrill.com | 39.2871 | -76.5562
-china chef | restaurant | http://www.chinachefinarlington.blogspot.com | 39.3878 | -76.5078
 china star | restaurant | http://www.chinastarbaltimore.com | 39.3589 | -76.7056

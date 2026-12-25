@@ -1,17 +1,11 @@
 10 House Studios | music | http://www.bobbyjackpack.com/ | 32.7716 | -96.8252
 22kill | community | https://www.22kill.com | 32.9343 | -96.8355
-2310 Routh Street Lifestyle Studio | music | http://www.theimanproject.com/ | 32.7921 | -96.8023
 286 Noodle House | restaurant | http://www.286noodlehouse.com/ | 32.9183 | -96.68
-3 Hermanas Restaurante | restaurant | http://www.restaurante3hermanas.com/ | 32.7875 | -96.7536
 303 Bar and Grill | bar | http://303grilldallas.com | 32.7495 | -96.827
-365 Tacos Greenville Ave | restaurant | https://365tacos.com/ | 32.8755 | -96.763
 500 X Gallery | gallery | http://www.500x.org | 32.7836 | -96.7709
 8 Cloves | restaurant | http://8cloves.com | 32.7776 | -96.7901
 A Play Cafe | cafe | http://www.aplaycafe.com/ | 32.7784 | -96.5966
 Across the Street Bar | bar | http://www.acrossthestreetbar.com/ | 32.8422 | -96.7718
-Aderet | restaurant | http://www.aderetrestaurant.com/ | 32.9304 | -96.8027
-African Braids Center | cafe | http://www.african-braids-center.com | 32.6926 | -96.8291
-Akoi Lounge | club | http://www.akailounge.com/ | 32.9299 | -96.8234
 Al's Steakhouse | cafe | https://www.alsplumbing.com | 32.8945 | -96.8056
 Albaghdady | cafe | http://al-baghdady.com | 32.9479 | -96.7306
 Ame | restaurant | https://www.amerestaurantdallas.com | 32.7488 | -96.8282
@@ -21,16 +15,11 @@ Amigos Restaurant | restaurant | http://www.amigosrestaurantcomidacasera.com | 3
 Amora Kitchen & Ultra Lounge | bar | https://www.amoralounge.com | 32.9146 | -96.7457
 Amore Italian Bistro | restaurant | http://www.amoreitalianrestaurant.com/ | 32.8501 | -96.7882
 Amvets Post No 52 | community | http://www.amvetsnsf.org/stores.html | 32.7273 | -96.8724
-Andiamo Italian Grill | restaurant | https://www.andiamoitaliangrilltx.com/ | 32.9547 | -96.8397
-Apothecary | bar | https://www.apothecary.bar | 32.8136 | -96.7699
-Apprentice Creative Space | community | http://www.apprenticeoakcliff.org/ | 32.7393 | -96.8096
 Ardy's Grill | restaurant | http://www.ardysgrill.com/ | 32.7809 | -96.8016
 Argentine Tango Dallas | dance | http://www.argentinetangodallas.com | 32.9502 | -96.8308
 Armoury D.E. | bar | https://www.armouryde.com | 32.7844 | -96.7841
 ArtPark Trinity Groves | bar | https://theartparktrinitygroves.com/ | 32.7788 | -96.8287
 Artisan's Collective | gallery | http://www.artisanscollective.net/ | 32.7487 | -96.828
-Arwa Coffee | cafe | http://remotecoffee.com/ | 32.7763 | -96.7968
-Asian Film Festival Of Dallas | hall | https://asianfilmdallas.com | 32.8 | -96.8165
 Asian Star Buffet | restaurant | http://www.asianstardfw.com | 32.7948 | -96.6868
 Aspen Catering | hall | http://www.aspencatering.com/ | 32.8949 | -96.9397
 Atomic Pie | restaurant | http://atomicpie.com | 32.878 | -96.7168
@@ -40,83 +29,58 @@ BABE Grip | dance | http://www.babegrip.com/ | 32.7854 | -96.7757
 Babb Brothers BBQ & Blues | restaurant | http://www.babbbrothers.com/ | 32.78 | -96.8281
 Baboushi | restaurant | http://www.baboushdallas.com/ | 32.7795 | -96.8
 Baja California Grill | restaurant | http://www.randywhitesbbq.com | 32.9506 | -96.8399
-Ballroom Dance Dallas | club | http://www.ballroomdancedallas.net | 32.8825 | -96.7577
-Ballroom Surge Event Space | hall | https://ballroomsurge.com | 32.7938 | -96.82
 Banh Mi Station | restaurant | http://www.banhmistationdallas.com/ | 32.7683 | -96.8354
-Banks Fine Art | gallery | http://www.banksfineart.com/ | 32.7908 | -96.8174
 Basmati Grill | restaurant | http://www.basmatigrill.com | 32.8382 | -96.9739
 Bee Spins Pole Fitness | dance | http://www.powerbarfit.com/ | 32.7853 | -96.7757
-Belo Mansion | hall | http://www.belomansion.com | 32.7884 | -96.7991
 Below 40 Poke House | restaurant | http://www.below40poke.com | 32.8502 | -96.7871
 Best Books and Antiques | books | http://www.bestbooksandantiques.com/ | 32.917 | -96.7368
-Beyond the Bar Alcohol-Free Bottle Shop | bar | http://www.bbbevco.com/ | 32.9495 | -96.7333
 Bice Ristorante | restaurant | http://www.bice.ws | 32.7947 | -96.8045
 Big Mama's Chicken & Waffles | restaurant | http://bigmamaschickenandwaffles.com | 32.9203 | -96.7389
 Big Shucks | restaurant | http://www.awshucksdallas.com/%20--%20or%20--%20http://www.bigshucks.com/ | 32.8362 | -96.757
 Billiards 45 | games | http://Billiards45.com/ | 32.723 | -96.8229
-Bingo Jackpot of Duncanville | games | http://www.bingodfw.com/ | 32.6412 | -96.9231
 Bird Bakery | cafe | http://www.birdbakery.com/ | 32.8353 | -96.8051
-Bishop Cider Co. Cidercade | brewery | http://bishopcider.com | 32.8058 | -96.8458
-Bishop Exchange | bar | http://bishopexchangedallas.com/ | 32.7491 | -96.8282
-Bitter Sisters Brewery | brewery | http://www.bittersistersbrewery.com/ | 32.9547 | -96.8472
 Bizzy - Burger Merchants | restaurant | https://bizzyburger.com | 32.9287 | -96.8117
 Black & Bitter Coffee and Books | cafe | http://www.blackandbitter.com | 32.6513 | -96.9082
 Black Ship Little Katana | restaurant | http://www.lkblackship.com/ | 32.7753 | -96.8036
 Blackbird Society | bar | https://www.blackbirdsocietydallas.com | 32.7842 | -96.7833
 Bliss Raw Cafe & Elixir Bar | restaurant | http://www.blissrawcafe.com | 32.8708 | -96.7661
-Blow-Up Gallery | gallery | http://blowupgallery.blogspot.com | 32.87 | -96.7683
 Blue Goose Cantina Mexican Restaurant | restaurant | https://www.bluegoosecantina.com | 32.8238 | -96.7704
 Blues Burgers | restaurant | https://bluesburgers.net | 32.8215 | -96.8545
 Booty's Street Food | bar | http://bootysdallas.com | 32.7849 | -96.7834
 Botanist | bar | https://botanistdallas.com | 32.7475 | -96.828
 Boulevardier | restaurant | http://www.dallasboulevardier.com | 32.7483 | -96.8281
-Bowen House | bar | http://www.bowenhousedallas.com | 32.7979 | -96.802
-Brake & Clutch Warehouse | hall | https://brakeandclutchwarehouse.com | 32.786 | -96.7746
 Brewed+Pressed | cafe | http://brewedandpressed.com | 32.8079 | -96.7959
-Brisket Rules | restaurant | http://www.brisketrules.com/ | 32.7794 | -96.8002
 British Beverage Company | bar | http://bbcpub.com/ | 32.7985 | -96.8037
 Brooklyn Dumpling Shop | restaurant | https://order.cardfree.com/bds/start-order?ml=bds-108 | 32.7839 | -96.7873
-Bulleez Spicy Eatz | restaurant | https://www.bulleezdfw.com | 32.6051 | -96.8418
 Bullion | restaurant | https://bullionrestaurant.com | 32.7765 | -96.8057
 Burger Island | restaurant | http://www.burgerislanddallas.com | 32.8186 | -96.8132
 Burger Town | restaurant | https://www.orderburgertown.com | 32.8114 | -96.9335
 Burgundy Swine | bar | https://burgundyswine.com | 32.7861 | -96.8092
-CINQ Gallery | gallery | http://www.cinqgallery.com/ | 32.785 | -96.8152
 Cafe Istanbul | restaurant | http://www.cafe-istanbul.net | 32.8504 | -96.82
 Cafe Nostra Pizza | restaurant | http://www.cafenostra.com | 32.815 | -96.7705
 Cajun AllStar Bowl | hall | http://www.cajunallstarbowl.org/ | 32.9269 | -96.8036
-Cake Daddy’s®️ | cafe | http://www.imyourcakedaddy.com/ | 32.7088 | -96.8028
 Campania | restaurant | http://www.campaniapizza.com | 32.8091 | -96.7955
-Campuzano Mexican Food | restaurant | http://www.campuzanomexicanfood.com/ | 32.8058 | -96.8121
 Candy Shack: Daiquiris To Go | bar | https://candyshackdaiquiris.com/ | 32.652 | -96.9262
 Cantina Laredo Restaurants, L.l.c. | restaurant | https://thumbsupcancerdown.com | 32.9155 | -96.8953
 Capital Pizza Ventures Llc Inc | restaurant | https://biscottiinc.com | 32.8878 | -96.8955
 Caribbean Cabana | restaurant | https://580homeinspections.com | 32.7777 | -96.7903
 Casa Linda Salvadoran Cuisine | restaurant | http://casalindasc.com/ | 32.8497 | -96.6844
 Casa Rosa Restaurante | restaurant | http://casarosa.com | 32.8497 | -96.8202
-Casanova Karaoke Lounges | club | https://www.casablancadtx.com/ | 32.7467 | -96.828
-Catfish House | restaurant | https://www.catfishhouserestaurant.com | 32.8079 | -96.9253
 Caulfield's Dance Fitness | dance | https://www.caulfieldsdancefitness.com/ | 32.8332 | -96.7026
 Cedar Grove | restaurant | http://cedargrove-dallas.com | 32.8118 | -96.8133
-Cedars Art House | gallery | http://cedarsarthouse.com/ | 32.7687 | -96.7898
 Center for Community Cooperation | hall | http://www.cccdfw.org | 32.7901 | -96.7872
 Ceviche Oyster Bar | restaurant | http://www.cevichedallas.com | 32.7496 | -96.8301
 Chamberlain's Fish Market Grill | restaurant | http://www.chamberlainsseafood.com/ | 32.9547 | -96.8351
-Charlie's Creole Kitchen | restaurant | https://www.charliescreolekitchentexas.com/ | 32.8162 | -96.7706
-Chelsea Corner | bar | https://www.chelseacornerdallas.com | 32.8267 | -96.7853
 Chesterfield's Food & Spirits | bar | http://www.chesterfields.ws | 32.8221 | -96.8358
 Chiladas | restaurant | http://chiladasfreshmex.com | 32.8515 | -96.8116
 China Coast Restaurant | restaurant | https://www.chinacoastpcb.com | 32.8191 | -96.6315
 Cielito Mexican Flavors | restaurant | https://cielitomexicanflavors.com/ | 32.8665 | -96.9378
-Cinco De Miler | arts | https://cincodemiler.com | 32.7794 | -96.7638
 Circo | restaurant | https://circotx.com/circo-venue | 32.7969 | -96.8019
 Cisco Grill | restaurant | http://peggysuebbq.com/ | 32.8471 | -96.7876
 Citrus Bistro | restaurant | http://www.citrusbistro.com | 32.8944 | -96.8059
 Claudi B's Nashville Style Hot Chicken | restaurant | https://www.claudibshotchicken.com | 32.8756 | -96.9443
 Clay Pit | restaurant | https://claypit.com | 32.9536 | -96.8354
-Club Vivo | club | https://www.vivodallas.com | 32.7828 | -96.7948
 Coal Vines | restaurant | http://coalvinesoftexas.com/ | 32.9545 | -96.8121
-Coffee Cove Dallas | cafe | http://coffeecovedallas.com/ | 32.8637 | -96.9354
 Collectors Covey Mail | gallery | http://www.collectorscovey.com | 32.816 | -96.8806
 Cookies N Smoothies | restaurant | http://www.cookiesnsmoothies.com | 32.6593 | -96.8775
 Corrientes 348 Argentinian Steakhouse | restaurant | http://www.corrientes348.com/ | 32.786 | -96.8005
@@ -132,63 +96,43 @@ D.L. Mack's | bar | http://dlmacks.com/ | 32.8942 | -96.8036
 D.W.P. Grill MD | restaurant | http://thegrillmd.com/index.php | 32.784 | -96.7859
 Daddy Jack's | restaurant | https://daddyjacks.org | 32.8134 | -96.77
 Dahlia Bar & Bistro | restaurant | https://dahliaonross.com | 32.7954 | -96.7887
-Dahlia Woods Gallery | gallery | http://www.dahliawoodsgallery.com | 32.7879 | -96.7883
 Daily Coffee | cafe | http://orders.dailycoffeedallas.com | 32.8035 | -96.7991
 Dallas Arts Studio | gallery | http://www.das12.com | 32.8986 | -96.8992
 Dallas British Rose Pub Inc | restaurant | http://www.oreillysbar.com | 32.91 | -96.7498
-Dallas Goethe Center | arts | http://WWW.DALLASGOETHECENTER.ORG/ | 32.9165 | -96.8654
-Dallas Holiday Parade | arts | https://dallasholidayparade.com | 32.78 | -96.7999
-Dallas Tap Dazzlers | dance | http://www.dallastapdazzlers.org | 32.926 | -96.8629
 Dallas Tortilla and Tamale Factory | restaurant | https://dallastortilla.net/ | 32.7514 | -96.8158
 Dallas Woody's | club | http://www.dallaswoodys.com/ | 32.8113 | -96.8118
 Dana Imports | restaurant | https://www.danaimports.com | 32.897 | -96.8947
-David Sutherland Inc. | arts | https://www.davesutherland.co | 32.8343 | -96.8688
 De Rice Thai Cuisine | restaurant | http://www.dericethaicuisine.com/ | 32.9397 | -96.8156
-Dead White Zombies - Bull Game | theater | https://deadwhitezombies.com | 32.7779 | -96.8317
-Debra Ferrari Fine Art | arts | https://debraferrari.com | 32.8006 | -96.8407
 Deja Vu | club | http://www.saginawvu.com | 32.8795 | -96.8967
-Del Mar Restaurant | restaurant | http://www.delmardisposal.com | 32.8573 | -96.8688
 Del Mar Seafood and Oyster Bar | restaurant | http://www.delmaroysterbar.com/ | 32.7927 | -96.7478
 Doda Burger & Sushi | restaurant | http://dodadallas.com/ | 32.7913 | -96.7741
 Dodie's New Orleans Seafood Cafe | restaurant | http://www.dodiesgreenville.com/ | 32.8161 | -96.7707
 Dolce Oliva Cafe | restaurant | http://dolceoliva.com | 32.8945 | -96.8054
 Dona Lencha | restaurant | https://www.donalenchamexicanrestaurant.com | 32.8541 | -96.9927
-Dong Que Restaurant | restaurant | http://dongquetexas.com/ | 32.9185 | -96.6841
 Dos Jefes | restaurant | http://dosjefesuptown.com | 32.7981 | -96.8052
 Dragon Sushi Dallas | restaurant | http://dragonsushidallas.com/ | 32.7848 | -96.7839
-Dubliner | bar | http://www.dublineririshpubdallas.com/ | 32.8236 | -96.77
 Duckworth Distillery | bar | http://www.duckworthvodka.com | 32.8308 | -96.8385
 Dugg Burger - Casa Linda Plaza | restaurant | http://www.duggburger.com/ | 32.8339 | -96.701
 Dulce Nina at The Cedars | restaurant | https://dulceninaatc.com/ | 32.7704 | -96.787
 Duncancille Outreach | hall | http://duncanvilleoutreachministry.com | 32.6523 | -96.9075
-E Gallery Studios | gallery | http://www.egallerystudios.com/ | 32.8038 | -96.841
 EYM Chicken | restaurant | http://eymchicken.com | 32.8687 | -96.9422
 Eddie's Napoli's Italian Restaurant | restaurant | http://www.napolisbistro.com/ | 32.8601 | -96.6445
 Edith's French Cafe | cafe | http://www.edithsbistro.com | 32.8369 | -96.7775
 Eggdaddy | restaurant | http://www.eggdaddyusa.com/ | 32.957 | -96.8205
 Eight Bells Alehouse | bar | http://eightbellsalehouse.com/ | 32.7821 | -96.7669
-El Jefe Cigars | bar | http://eljefecigarsco.com/ | 32.7918 | -96.768
 El Mazteco Restaurante | restaurant | https://www.elmaztecorestaurant.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.7462 | -96.5965
 El Patron - Mexican Restaurant | restaurant | https://ecs.ci.irving.tx.us/inspectionscores | 32.836 | -96.9122
 El Peñon Restaurante Salvadoreño | restaurant | https://salvadoranfoodirving.com | 32.8222 | -96.9944
 El Pueblo Restaurant | restaurant | http://www.elpueblomexicanrestaurant.com | 32.7469 | -96.8169
 El Rincon Del DF | restaurant | http://elrincondeldf.com | 32.8808 | -96.8892
 El Salvador Restaurant Grill | restaurant | http://www.elsalvadorrestaurant.com | 32.834 | -96.9761
-El Sombrero Tex-Mex Restaurant | restaurant | http://www.elsommanhattan.com | 32.8445 | -96.9586
-El Toro Sinaloense | restaurant | http://eltorosinaloense.com/ | 32.8636 | -96.8985
-Empire Event Center | hall | https://empireeventcenter.com | 32.9062 | -96.7095
-Escape Rooms HQ Las Colinas | hall | http://escaperoomshq.com/ | 32.8766 | -96.9721
 Espresso Tre | restaurant | http://triumphsdallas.com | 32.8173 | -96.8452
-Espumoso Caffe | cafe | http://www.espumosocaffe.com | 32.7482 | -96.8282
-Eyecon Inc | gallery | https://www.eyeconmurals.com | 32.7602 | -96.8206
 Fairgrounds Craft Coffee and Tea | cafe | https://www.fairgrounds.cafe/ | 32.8219 | -96.7893
-Family Music Theatre | theater | http://www.familymusictheatre.com/ | 32.6258 | -96.7635
 Famous Joe's Pizza | restaurant | https://famous-joes.com/ | 32.9184 | -96.9264
 Farwest | club | http://www.farwestdallas.com/ | 32.8131 | -96.7317
 Federales Dallas | bar | https://www.federalesdallas.com | 32.7831 | -96.7821
 Ferris Wheelers Live | music | https://ferriswheelerslive.com/ | 32.7974 | -96.8245
 Fiatto | restaurant | https://www.fiattodfw.com | 32.8083 | -96.7959
-FireHouse Gastro Park | bar | https://www.firehousegp.com/restaurant | 32.7452 | -97.0074
 Firefly | restaurant | http://www.fireflyenergyconsulting.com | 32.9538 | -96.8442
 First Chinese BBQ | restaurant | http://Fcbbq.com/ | 32.9477 | -96.7298
 Fitos Taqueria Irving | restaurant | http://www.fitostacosdetrompo.com/ | 32.7789 | -96.9944
@@ -196,48 +140,30 @@ Flowers Baking Co. | cafe | http://www.flowersfoods.com | 32.6306 | -96.8606
 Fond | restaurant | http://www.Fond-Dallas.com/ | 32.7822 | -96.798
 Foo's Asian Grill & Bubble Tea | restaurant | http://www.foosasiangrill.com | 32.8382 | -96.9774
 Food Innovation Factory | restaurant | https://www.foodinnovationfactory.com | 32.8358 | -96.8067
-For Oak Cliff | community | https://www.foroakcliff.org | 32.6896 | -96.8144
-Fountain Place Cafe | cafe | https://fountainplacecafe.com/ | 32.7856 | -96.8026
 Frank Underground | cafe | http://frankunderground.com | 32.7819 | -96.7843
 Franki's Pizza & Pasta | restaurant | https://www.frankispizza.com/ | 32.9084 | -96.8529
 Frankie's Place | restaurant | https://frankiesplacegarland.com/ | 32.9303 | -96.6998
 Freeney's Bar-B-Que | restaurant | http://www.dallas-barbeque.com | 32.7118 | -96.6877
 Freshella Kitchen | restaurant | https://freshellakitchen.com | 32.816 | -96.8702
-Friends of WRR | museum | http://www.friendsofwrr.org | 32.7761 | -96.7592
-Full Circle Tavern | bar | http://www.fullcircletavern.com | 32.768 | -96.7963
 Fuqua Winery | winery | http://www.fuquawines.com | 32.8339 | -96.8262
 GS Pizza catering | restaurant | http://Www.gspizza18.com/ | 32.9095 | -96.6676
-Gahwena Coffee Station | cafe | https://gahwenacoffeestation.godaddysites.com/ | 32.6455 | -96.9086
-Galleri Urbane Dallas | gallery | http://www.galleriurbane.com/ | 32.7985 | -96.8359
 Galleria Pierra | gallery | http://www.galleriapierra.com | 32.7993 | -96.8066
-Gemstone Banquets | music | http://Fivestarbanquets.vip/ | 32.9269 | -96.7633
 Go 4 It Sports Grill | bar | http://go4itsportsgrill.com | 32.8653 | -96.7009
 Goji Cafe - Vegan & Vegetarian Food Joint | restaurant | http://www.gojicafedallas.com | 32.8952 | -96.9009
-Good Eats | restaurant | https://goodeats.it | 32.9155 | -96.8953
-Good Local Markets | market | http://www.goodlocalmarkets.org | 32.8289 | -96.7069
-Goodwins | bar | http://www.goodwinsdallas.com/ | 32.8237 | -96.7704
 Gospel 1 Inc | restaurant | https://www.onegospel.co.za | 32.6038 | -96.805
 Grand China Super Buffet | restaurant | http://grandchinadallas.com/ | 32.7992 | -96.7841
 Grand Prairie AirHogs | bar | http://www.airhogsbaseball.com | 32.7683 | -96.9867
 Grand Prairie Event Center | music | http://mercadoeventcenter.com | 32.7462 | -97.0095
-Green Light Social | bar | https://greenlightsocial.com/gls-dallas/ | 32.7864 | -96.7876
 Grilled Cheese Society | restaurant | http://grilledcheesesociety.com | 32.8049 | -96.7994
-Guana Cafe LLC | restaurant | http://www.guana-cafe.com/ | 32.8386 | -96.9974
 Guapito's Taqueria Tortilleria y Fruteria | restaurant | http://www.guapitos.com/ | 32.9154 | -96.7
 Gyu-Kaku Japanese BBQ | restaurant | https://www.gyu-kaku.com/dallas | 32.9534 | -96.8168
 Haagen - Dazs | restaurant | http://www.haagen-daz.com | 32.8102 | -96.8773
-Halcyon | bar | http://halcyoncoffeebar.com/dallas | 32.824 | -96.77
 Hall Honey Fried Chicken | restaurant | http://hallshoneyfriedchicken.com | 32.6889 | -96.7913
 Happy Cafe | club | https://www.happycafemenu.com | 32.8955 | -96.8931
 Harper's | cafe | https://www.harpers-steakhouse.com/ | 32.7842 | -96.7876
 Heartland Bread | cafe | https://www.heartlandbreadco.com | 32.9069 | -96.6993
-Heaven's Grotto | music | https://heavensgrotto.com/ | 32.7578 | -96.8386
 Hefe Cocina & Lounge | restaurant | http://hefesdallas.com/ | 32.7434 | -96.8267
-Hendy's on Henderson | bar | http://HendysonHenderson.com/ | 32.8148 | -96.7788
 Herman Marshall Whiskey | bar | http://www.dallasdistilleries.com/#myPage | 32.9047 | -96.6966
-Heroes Lounge | restaurant | http://www.heroesdallas.com/ | 32.8126 | -96.8607
-Hid In | bar | http://ilcanerosso.com | 32.7826 | -96.7856
-Hidden Little Chapel | hall | https://hiddenlittlechapel.com | 32.8155 | -96.6409
 Highland Park Cafeteria | restaurant | https://highlandparkcafeteria.com | 32.8336 | -96.7002
 Highland Park Old-Fashioned Soda Fountain | restaurant | http://www.highlandparksodafountain.com | 32.8236 | -96.7901
 Hillside Tavern Llc | restaurant | https://www.hillsiderandolph.com | 32.8148 | -96.7912
@@ -255,38 +181,27 @@ INSTRUMUSIC SOLUTIONS | music | http://www.instrumusicsolutions.com/ | 32.8358 |
 Ideal Sales Inc | market | https://www.idealsalesinc.com | 32.7762 | -96.7909
 Immersive Frida Kahlo | gallery | https://www.immersive-frida.com/dallas | 32.7783 | -96.7928
 In The Cut Cafe | restaurant | https://inthecutcafe.com | 32.9083 | -96.6961
-Indy Rc World | games | https://www.indyrcworld.com | 32.8934 | -96.6476
-Inwood Tavern | bar | http://inwoodtavern.com/ | 32.8501 | -96.8215
 Irving Art Association | gallery | http://www.irvingart.org | 32.8363 | -96.9718
-Irving Community Theatre | theater | http://www.irvingtheatre.org | 32.8446 | -96.9482
 Irving Roller Rink | sport | http://midcitiesskate.com | 32.8019 | -96.9951
 Island Club | bar | http://islandclub-tx.com/ | 32.8423 | -96.6632
 Italy Express | restaurant | http://www.italiaexpressdallas.com | 32.6617 | -96.8797
-Ivy Gallery | gallery | http://Ivy-gallery.com/ | 32.7827 | -96.7662
 Izalco | restaurant | http://mundolatino.com | 32.9235 | -96.8836
 Izkina | bar | https://www.deepellumhostel.com/izkina | 32.7849 | -96.7834
-JC's | club | http://ceoabuniversaldjs.blogspot.com/ | 32.7586 | -96.7558
 Jaguars Dallas | club | http://www.jaguarsgold.net | 32.8742 | -96.9074
 Jalisco Norte | restaurant | https://jalisconorte.com | 32.8148 | -96.8014
-Jam Box Fitness Lounge | dance | https://jamboxfitness.com | 32.9541 | -96.8476
 Jasmine Hookah Bar & Grill | bar | http://Www.jasminetexas.com/ | 32.9492 | -96.7312
 Jaxon Beer Garden | bar | https://jaxonbeergarden.com/ | 32.7786 | -96.7995
 Jaxx Steakhouse | cafe | http://jaxxsteakhouse.com/special/ | 32.9516 | -96.8391
-Jazz BeCuzz | music | http://www.jazzbecuzzac.org/ | 32.9141 | -96.7373
 Jefes Jefes Patio Bar | bar | http://www.dosjefescigarbar.com/gallery.html | 32.6402 | -96.8853
 Jia Modern Chinese | restaurant | https://www.jiamodernchinese.com | 32.865 | -96.8048
-Joe's Italian Cafe | restaurant | http://www.joesitaliancafe.com/ | 32.9535 | -96.847
 John's Cafe | restaurant | http://www.johns-cafe.com | 32.8119 | -96.7706
 Jonathan's Restaurant | restaurant | http://www.JonathansRestaurant.com/ | 32.7663 | -96.7944
-Ka-Tip Thai Street Food | restaurant | http://www.katipthaidallas.com/ | 32.777 | -96.789
 Kaffeine Shop | cafe | https://order.snackpass.co/$6503b547487183292b5b970e | 32.9305 | -96.7485
 Kaliente | club | http://www.kaliente.cc/ | 32.8101 | -96.8208
-Katherine's Collections | games | http://www.katherinescollection.com | 32.8032 | -96.8248
 Kathlyn Joy Gilliam Museum | museum | http://www.kathlynjoygilliammuseum.org/ | 32.7556 | -96.7682
 Kay's Cookiez | restaurant | https://www.kayscookiez.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.8105 | -96.6118
 Kaze | restaurant | http://www.kazerestaurant.com | 32.8847 | -96.7591
 Kids Toys | games | https://www.kidstoys.us | 32.7733 | -96.8333
-Killer Joe Neighborhood Cafe | cafe | http://killerjoetx.com/ | 32.7956 | -96.7638
 Kin Kin Urban Thai | restaurant | http://kinkinurbanthai.com | 32.8103 | -96.8084
 Kitty Carters Dance Factory | dance | http://kittycarterdance.com/ | 32.9077 | -96.7372
 Kono to-go | restaurant | http://www.konousa.com | 32.8084 | -96.6265
@@ -296,17 +211,12 @@ Krave Haven | bar | http://www.kravehaven.com/ | 32.9104 | -96.8938
 LB Wings | restaurant | https://www.lbwings.com/?utm_source=facebook&utm_medium=social&utm_campaign=facebook | 32.7777 | -96.8289
 La Casita Tacos Y Pupusas | restaurant | https://www.lacasitatacos.com | 32.9566 | -96.7682
 La Conga Restaurant Showbar | restaurant | http://www.lacongarestaurant.com | 32.8219 | -96.855
-La Esquinita Panaderia y Taqueria | restaurant | http://Laesquinitapanaderiaytaqueria.com/ | 32.8612 | -96.6432
-La Me | restaurant | http://lame-restaurant.blogspot.com/ | 32.9221 | -96.7206
-La Palapa del Sabor | restaurant | https://lapalapadelsabor.godaddysites.com | 32.7431 | -96.8237
 La Perla Restaurant | restaurant | http://laperlarestaurantdfw.com/ | 32.8298 | -96.9274
 La Roma Pizzeria | restaurant | http://laromapizzadallas.com/ | 32.8719 | -96.6847
 La Sureñita Restaurant | restaurant | https://lasurenitarestaurant.com/ | 32.8129 | -96.9442
 La Zona Rosa Cabaret | club | http://zrcabaret.com/ | 32.8363 | -96.8733
 Lake Highlands Cafe | cafe | http://lakehighlandscafe.com/ | 32.867 | -96.7437
 Lakewood Landing | bar | http://www.lakewood-landing.com | 32.8121 | -96.7611
-Las Flamas Sports Bar | bar | http://lasflamassportsbar.com/ | 32.9387 | -96.7494
-Lattanzio Art | gallery | http://www.chrislattanzio.com/ | 32.8153 | -96.8987
 Laura's Sunny South BBQ | restaurant | https://www.laurassunnysouthbbq.com/ | 32.76 | -96.7432
 Lawler Foods | cafe | https://lawlers.com | 32.8222 | -96.8887
 Lazaranda Modern Kitchen & Tequila | restaurant | http://www.lazarandadallas.com | 32.9536 | -96.8231
@@ -314,30 +224,21 @@ Le Rêve Gelato & Patisserie | cafe | https://lerevegp.com | 32.9235 | -96.8053
 Legal Grounds | cafe | http://www.legalgrounds.youplusdallas.com | 32.8144 | -96.753
 Lexy's | restaurant | https://www.lexysdallas.com | 32.779 | -96.8289
 Limon’s | restaurant | http://www.limonsrestauranttx.com | 32.7497 | -96.8718
-Link Artist Resources | arts | https://linkartistresources.com | 32.8509 | -96.8321
-Little Daisy | restaurant | http://littledaisydallas.com/ | 32.7813 | -96.8009
 Local Moto + Provisions | bar | https://www.localmotoprovisions.com | 32.7642 | -96.8233
 Local Oven | cafe | https://localoven.com | 32.9283 | -96.8339
-Lochland's | bar | http://www.Lochlandsdallas.com/ | 32.8649 | -96.7
 Lonches Don Pepe | restaurant | http://lonchesdonpepe.com/ | 32.7934 | -96.6833
-Longhorn Bingo | games | https://longhornbingo.com | 32.9175 | -96.6989
 Luna De Noche | restaurant | http://www.lunadenochetexmex.com/ | 32.7855 | -96.8096
-MK's AFRICAN CUISINE & BAR | restaurant | https://mksafricancuisine.toast.site/ | 32.8148 | -96.6346
 Mai's Restuarant Inc | restaurant | http://maisrestaurant.net | 32.8031 | -96.7738
-Main Street Cafe | restaurant | http://mainstreetcafe.org/ | 32.6422 | -96.7803
 Main Street Cafe | restaurant | https://www.themainstreetcafe.com | 32.7814 | -96.7947
 Mama Deluca’s | restaurant | https://www.mamadelucaspizza.com | 32.9211 | -96.7288
 Mama Stine's Cafe | restaurant | https://www.mamastinescafe.com | 32.6935 | -96.7719
 Mami Coco | restaurant | https://mamicoco.org/ | 32.8004 | -96.7773
-Manny's Uptown Tex-Mex | restaurant | http://www.mannysuptowntexmex.com/ | 32.8371 | -96.7526
 Maple Leaf Diner | restaurant | http://mldiner.com/ | 32.9234 | -96.8054
 Margaux's | restaurant | http://www.margauxsdallas.com | 32.7856 | -96.8177
 Marie's Kitchen | restaurant | http://www.marieskitchentx.com | 32.9113 | -96.7455
 Marty Walker Gallery | gallery | http://www.martywalkergallery.com | 32.7965 | -96.8315
 Maxiosec | restaurant | http://www.bubalacafe.com/ | 32.7988 | -96.7834
-Mayer's Garden | bar | https://www.mayersgardendallas.com/ | 32.8157 | -96.7792
 McKinney Avenue Tavern | bar | http://thematonline.com/ | 32.7993 | -96.8007
-Mermaid Raw Bar & Champagne Room | bar | https://www.mermaiddallas.com | 32.7476 | -96.828
 Mesquite Diner | restaurant | http://www.mesquitediner.food-places.com | 32.7919 | -96.5997
 Mi Cocina | restaurant | http://micocinaclovis.com | 32.8082 | -96.7979
 MiYa Chinese | restaurant | http://Www.miyachinese.com/ | 32.8335 | -96.7014
@@ -345,10 +246,8 @@ Miami Subs Grill | restaurant | http://www.miamisubs.com | 32.9322 | -96.804
 Midori Sushi | restaurant | http://www.mymidorisushi.com/home.html | 32.8608 | -96.9574
 Mijas Taqueria-Lake Highlands | restaurant | http://Www.mijastaqueria.com/ | 32.8951 | -96.7232
 Mike's Tiki Bar | bar | https://www.mikestikibar.com | 32.7917 | -96.6076
-Milk and Honey Kosher Market | restaurant | http://milkandhoneydallas.com/ | 32.9574 | -96.7682
 Mille Lire | restaurant | https://mille-lire.com | 32.8092 | -96.8077
 Millennium Entertainment, Inc | restaurant | http://www.millenniumdj.net | 32.8694 | -96.7659
-Milo Butterfingers | bar | http://milobutterfingers.com/ | 32.8422 | -96.7707
 Minnie's Place | bar | http://minniesplayhouse.com | 32.7556 | -96.7526
 Mio Nonno Trattoria | restaurant | http://miononno.com | 32.7904 | -96.8091
 Mister O1 Extraordinary Pizza Turtle Creek | restaurant | https://www.mistero1.com/ | 32.8146 | -96.8012
@@ -356,22 +255,16 @@ Miz G's House of Pies | cafe | http://mizgshouseofpies.com | 32.7218 | -96.7859
 Moderena bakery and cafe | cafe | http://moderenabakeryandcafe.com/ | 32.9079 | -96.7365
 Monica's Mex-Tex Cantina | restaurant | http://www.monicasmextex.com | 32.7681 | -96.7957
 Monkey King Noodle Co | restaurant | http://exchange.monkeykingnoodlecompany.com | 32.7795 | -96.7994
-Moon Wok | restaurant | http://www.moonwokdfw.com | 32.8956 | -96.7215
 Mr Jim's Pizza | restaurant | http://www.mrjims.com | 32.6047 | -96.8317
 Mughlai Fine Indian Cuisine | restaurant | http://mughlaidfw.com/ | 32.9334 | -96.8176
 Museo de Arte de Dallas | museum | http://www.DallasMuseumofArt.org/ | 32.7872 | -96.8008
 Museum Of Geometric And Madi Art | museum | https://geometricmadimuseum.org | 32.804 | -96.8031
 Muzeion | gallery | https://www.muzeion.com | 32.788 | -96.8176
 My Canh Chinese Restaurant | restaurant | http://www.mycanh.com | 32.9169 | -96.701
-My Family's Pizza | restaurant | http://www.pizzabymarco.com | 32.8936 | -96.8023
 My Private Chef | restaurant | http://www.my-privatechef.com | 32.7851 | -96.7824
 Naughty Chile Taqueria | restaurant | https://naughtychile.com/ | 32.8221 | -96.8541
-Neighborhood Cellar | bar | https://neighborhoodcellar.com/ | 32.7493 | -96.8264
 Neighborhood Services | restaurant | http://nhsoaklawn.com | 32.8148 | -96.8018
-New Media Contemporary | gallery | http://NewMediaContemporary.com/ | 32.7826 | -96.7671
 New Outlook Counseling And Wellness Center | restaurant | http://www.nolcounseling.com | 32.9112 | -96.7292
-New Texas Symphony Orchestra | music | http://www.ntso.org/ | 32.8 | -96.8166
-Nuu Muse Gallery | gallery | https://nuumuse.com | 32.7959 | -96.832
 O'riley's | bar | http://www.orileys.com | 32.91 | -96.7497
 ONEE Social Restaurant (formally Fivee Bistro) | restaurant | http://www.nylohotels.com/dallas | 32.768 | -96.7965
 Ocean King Buffet | restaurant | http://www.oceankingbuffet.com/ | 32.6456 | -96.8894
@@ -385,78 +278,53 @@ Opaque - Dining in the Dark - Dallas | restaurant | http://www.darkdining.com/ |
 Open Sesame Lebanese Grill | restaurant | http://Opensesamedallas.com/ | 32.8057 | -96.8129
 Origin | restaurant | https://originkitchenandbar.com | 32.8205 | -96.7882
 Orno | restaurant | http://www.ornodallas.com | 32.8105 | -96.8102
-OvenHead Pizza | restaurant | https://ovenheadpizza.com/ | 32.7991 | -96.6335
-Padilla Gallery | gallery | http://www.padillagallery.com/ | 32.6643 | -96.8578
 Pakpao Thai | restaurant | https://pakpaothai.com | 32.7971 | -96.8191
 Palio's Pizza Cafe | restaurant | http://www.paliospizzacafe.com/ | 32.896 | -96.962
 Panda Chinese Food | restaurant | http://www.pandachinesefooddallas.com | 32.8807 | -96.8907
 Panini Wedding & Occasion Cake | cafe | http://www.paninicakes.com | 32.8117 | -96.6849
-Parilla Tacos | restaurant | http://www.pantheonfs.com | 32.7478 | -96.6835
 Paris Cafe | cafe | http://theparistavern.com | 32.784 | -96.7968
 Parkside Bistro | restaurant | http://parkside3500.com | 32.8025 | -96.8117
-Parliament | bar | http://www.parliamentdallas.com/ | 32.7978 | -96.7985
 Party Of 5 | restaurant | http://partyof5bishoparts.com/ | 32.7493 | -96.8263
-Pdnb Gallery | gallery | https://pdnbgallery.com | 32.7952 | -96.8295
 Peak & Elm | restaurant | https://www.peakandelm.com | 32.7907 | -96.7695
 Pencil on Paper Gallery | gallery | http://pencilonpapergallery.com/ | 32.8039 | -96.8485
 Petra And The Beast | restaurant | http://www.petraandthebeast.com | 32.7921 | -96.7751
 Pho Chau | restaurant | http://www.phochaudallas.com/ | 32.8218 | -96.8567
-Pickle & Pepper by Hall’s | restaurant | http://thepickleandpepper.com/ | 32.7532 | -96.6832
-Pierogi Polskie | restaurant | http://www.pierogipolskie.com/ | 32.7773 | -96.7905
 Pizza King | restaurant | https://www.pizzakingindiana.com | 32.706 | -96.7998
 Poets Oak Cliff Bookshop | books | https://www.poetsoakcliff.com | 32.7492 | -96.8282
 Poke Sushi Roll | restaurant | http://pokesushiroll.com/ | 32.836 | -96.7699
 Potato Flats | restaurant | http://potatoflats.com | 32.7793 | -96.8286
 Primebar | restaurant | http://www.primebardallas.com | 32.7986 | -96.8052
 Primo's Tex Mex Grille | restaurant | http://www.primostexmex.com/ | 32.7952 | -96.8161
-Prism Center - Dallas International District | arts | https://www.dallasinternationaldistrict.com | 32.9299 | -96.8123
 Public Taco | restaurant | https://publictaco.com | 32.8958 | -96.8051
-Puerto Cocina | restaurant | http://www.puertococina.com/ | 32.7917 | -96.8258
 Punch Line Irving | comedy | http://PunchLineIrving.com/ | 32.8734 | -96.9446
 Pupuseria el Rinconcito de Olocuilta | restaurant | http://www.pupuseria.com/ | 32.881 | -96.6822
 Pyramid | restaurant | http://www.pyramidrestaurant.com/ | 32.7859 | -96.8018
 Pōk The Raw Bar | restaurant | http://poktherawbar.com | 32.8082 | -96.7979
 Q Q Cafe | cafe | http://qqcafe.net/ | 32.9186 | -96.6846
 Que Buen Taco | restaurant | http://quebuentaco.com/ | 32.7492 | -96.6814
-REACT | theater | http://reactactors.com/ | 32.8276 | -96.8537
 Ravenna Italian Grille & Bar | restaurant | https://ravennadallas.com | 32.7801 | -96.801
-Rebel & Rose Neighborhood Bar | bar | http://rebelandrosebar.com/ | 32.8003 | -96.8006
 Record Grill | restaurant | http://pegasusnews.com/ | 32.78 | -96.8069
 Red Hot & Blue - Irving, TX | restaurant | https://redhotandblue.com/irving-tx/ | 32.8926 | -96.9601
-Red Hot Indo-Chinese & Indian Kitchen | restaurant | https://redhotdallas.com | 32.9429 | -96.743
 Remarkable Cafe | cafe | http://remarkableaffairs.com | 32.9113 | -96.8856
 Restaurant Beatrice | restaurant | https://restaurantbeatrice.com | 32.757 | -96.8232
 Restored Through Grace | community | https://restoredthroughgrace.org | 32.6455 | -96.9164
 Reyniers French Bakery Inc | cafe | https://www.windward-realty.com | 32.8638 | -96.9021
-Rice Bowl Express | restaurant | http://ricebowlmaple.com | 32.8212 | -96.8354
 Richardson Restaurant Park | restaurant | http://hermansenlanddevelopment.com/richardson-restaurant-park/ | 32.943 | -96.743
 Ride On | sport | http://rideonskate.com/ | 32.7864 | -96.8188
-Rita Ford Art | gallery | http://ritafordart.com/ | 32.9227 | -96.8881
 Riverview Cafe & Grill | restaurant | http://www.riverviewcafeonline.com/ | 32.8693 | -96.9353
 Rivieras Comida Tex Mex | restaurant | https://www.rivierascomidatexmexbalch.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.7187 | -96.6157
-Roberts Studio Oak Cliff  | community | http://clifftemple.org/art | 32.7446 | -96.824
 Rockfish | restaurant | http://rockfishseafoodgrill.com/ | 32.8375 | -96.7766
-Rodeo Cold | bar | http://rodeo-cold.com/ | 32.7984 | -96.7851
 Romacorp | restaurant | http://www.sentinelpartners.com/ | 32.9085 | -96.739
-Ronnie's Catfish & More | restaurant | https://www.ronniescatfishandmore.net | 32.7684 | -96.7526
-Ronnies Catfish Daquiri To Go | restaurant | http://ronniescatfishanddaq.com | 32.6608 | -96.9007
 Rosedale Rare Books | books | http://www.rosedalerarebooks.com | 32.8478 | -96.7884
-Round Two | games | http://www.roundtwodallas.com/ | 32.7496 | -96.837
 Royal Wok Chinese Restaurant | restaurant | https://royalwokchinese.com/ | 32.8956 | -96.8939
 Ruby's Tex-Mex | restaurant | https://atheneosgreekcafe-rubystexmex.applova.menu | 32.7831 | -96.628
 Rudy's Tortillas | restaurant | http://www.rudystortillas.com | 32.8158 | -96.8972
-Russell Tether Fine Art | gallery | http://www.russelltether.com | 32.9351 | -96.8382
-SANDAGA 813 | music | http://www.sandaga813.com/ | 32.7823 | -96.7675
-Sabor Latino | restaurant | https://saborlatino5.godaddysites.com/ | 32.8967 | -96.8895
 Sadak at Harry Hines | restaurant | https://www.sadakfood.com/ | 32.8979 | -96.8927
 Sahara Restaurant | restaurant | https://www.sahara.com | 32.8586 | -96.8744
 Saint Rocco's New York Italian | restaurant | http://www.saintroccos.com/ | 32.7792 | -96.8282
 Sal's Pizza Restaurant, Inc | restaurant | http://salspizzadallas.com | 32.8106 | -96.8195
-Salisbury's Pizza | restaurant | http://www.salisburyspizza.com/ | 32.8339 | -96.7012
-Salon La Finca | hall | https://lafincaevents.com | 32.7339 | -96.6861
 Sapa House | restaurant | http://sapahousedallas.com/ | 32.7814 | -96.7976
 Scarlet Lounge & Kitchen | bar | http://www.scarletdtx.com/ | 32.7841 | -96.7858
-Scotty P's Hamburgers | restaurant | http://www.scottyps.com/WebSite/HomePage.aspx | 32.9076 | -96.8052
 Seafood Shack | restaurant | http://seafoodshackdallas.com/ | 32.9078 | -96.8728
 Seely's Mill | restaurant | https://www.thebeemanhotel.com/restaurants-in-park-cities-dallas | 32.8405 | -96.7759
 Seiu Texas | arts | http://www.seiutx.org | 32.8815 | -96.889
@@ -466,10 +334,6 @@ Shark's Comedy Club | comedy | http://www.sharkscomedyclub.com/ | 32.7805 | -96.
 Shenanigan's | restaurant | http://www.Shenanigans.com/ | 32.7718 | -96.7452
 Sherlock's Baker St Pub & Grill | bar | http://www.sherlockspubco.com | 32.8725 | -96.7692
 Skillman Wok | restaurant | http://www.skillmanwokgarland.com/ | 32.8472 | -96.6185
-Skybox logistics | restaurant | https://skybox-shipping.com/ | 32.719 | -96.6204
-Smokey Joe's BBQ | restaurant | http://www.smokeyjoesbbqdallas.com/ | 32.6702 | -96.8233
-Snappy Catfish Mobile Food Trailer-Catering | restaurant | http://www.snappycatfish.com/ | 32.7868 | -96.8497
-Soar Creative Studios | music | http://www.soarcreativestudios.com/ | 32.8016 | -96.8373
 Soulgood Vegan And Vegetarian Fast Food | restaurant | https://eatsoulgood.com | 32.9082 | -96.696
 Special Events at the House of Blues Dallas | music | http://www.houseofblues.com/dallas/pe | 32.785 | -96.8082
 Speed's Billiards & Games | games | http://www.speedbit.com | 32.7723 | -96.8374
@@ -480,31 +344,24 @@ Stone Street Martini Lounge | bar | http://www.stonestreetmartini.com | 32.7815 
 Stonewall Road Automotive Group Llc | restaurant | https://www.heritagerestaurantsjobs.com | 32.9406 | -96.8382
 Strand By Strand Hair Studio Dallas | hall | http://www.strandbystrandhairstudio.com/ | 32.7899 | -96.7839
 Strangeways | bar | http://www.strangewaysdallas.com/ | 32.8119 | -96.783
-Studio Art and Soul | gallery | http://www.studioartandsoul.com/ | 32.7692 | -96.7887
 Studio Bar & Grill | restaurant | http://www.theloftdallas.com | 32.769 | -96.7979
 Sub A | restaurant | http://SubARestaurant.com/ | 32.8092 | -96.9244
 Sultan Cafe | restaurant | http://www.sultantexas.com/ | 32.9471 | -96.7297
 Sumo Shack | restaurant | http://www.sumoshack.com | 32.8423 | -96.7714
 Sunrise Cafe & Grill | cafe | http://www.energyplazadallas.com/amenitiessite-ammenities/sunrise-cafe-grill | 32.7831 | -96.7992
-Sunset Crab Shack | restaurant | http://www.sunsetcrabdallas.com/ | 32.7441 | -96.8317
 Sushi At The Mercury | restaurant | http://www.mercuryvc.com/ | 32.9113 | -96.8053
 Sushi Bayashi at Trinity Groves | restaurant | http://www.sushibayashi.com/ | 32.7791 | -96.8284
 Sushi Sakana Uptown | restaurant | https://www.sushisakanatx.com/ | 32.7992 | -96.801
 SushiFork of Dallas | restaurant | http://www.sushifork.com/sushifork-of-dallas | 32.8411 | -96.7709
 Swank - A Neighborhood Restaurant | restaurant | http://www.beckley1115.com | 32.7571 | -96.8233
 SweetheavenCupcakes | restaurant | https://site.growith.io/sweet-heavens/ | 32.743 | -96.8404
-Swēt Bar | bar | https://www.sweetbardallas.com | 32.7842 | -96.7847
 TNT Sports Page | bar | http://tntsportspagedallas.com | 32.9513 | -96.8013
 Taco Diner | restaurant | https://tacodiner.com/locations/in/dallas/west-village/ | 32.8088 | -96.797
 Taco King | restaurant | http://www.tacokingak.com | 32.8712 | -96.7605
 Tacoria Tacos | restaurant | https://www.tacoriatacos.com/ | 32.9185 | -96.9265
-Tacos Chilo Estilo Chilango | restaurant | http://tacoschilotx.com/ | 32.7667 | -96.7361
-Tacos El Metro | restaurant | http://www.tacoselmetrodfw.com/ | 32.8798 | -96.8556
 Taj Chaat House | restaurant | http://www.tajchaathouse.com/ | 32.8453 | -96.9587
-Tangerine Restaurant | restaurant | http://www.nighthoteldallas.com | 32.9107 | -96.8892
 Tangoamor | dance | http://www.tangoamor.com | 32.9502 | -96.8308
 Tanoshii Ramen | restaurant | http://tanoshiiramen.com/ | 32.783 | -96.7837
-Taqueria Y Carneseria Guanajuato | restaurant | https://guanamexmeats.com | 32.8071 | -96.8766
 TeCo Theatrical Productions | theater | http://www.tecotheater.org | 32.7437 | -96.8378
 Temakeria | restaurant | https://temakeriadallas.com | 32.7792 | -96.8281
 Texas B-team Llc | restaurant | https://texasbytexans.com | 32.7487 | -96.828
@@ -513,25 +370,13 @@ Texas Helicopter Experience | hall | http://www.texashelicopterexperience.com/ |
 Texas Musicians Museum | music | http://texasmusiciansmuseum.com | 32.8136 | -96.944
 Texas Wings | restaurant | https://www.texaswings.net | 32.8966 | -96.7171
 Texas de Brazil Express | restaurant | http://www.tdbe.com | 32.8636 | -96.8064
-Tha Spot DTX | music | http://Thaspotdtx.com/ | 32.7911 | -96.7692
 The Alcove | bar | http://www.alcovewine.com/ | 32.7975 | -96.7978
-The Alley Music House | music | https://thealleymusichouse.com/ | 32.9538 | -96.8268
-The Box Company | gallery | http://www.theboxco.co/ | 32.7721 | -96.7742
-The Branca Room | bar | https://www.thebrancaroom.com/ | 32.7489 | -96.8276
 The Cigar Lounge at Chamberlain's Steak and Chop House | cafe | https://www.chamberlainssteakhouse.com | 32.9534 | -96.8149
 The Clubhouse | club | https://theclubhousedfw.com | 32.9285 | -96.9013
-The Coaches Box | restaurant | http://www.thecoachesboxdfw.com/ | 32.661 | -96.9018
 The Distric | bar | http://www.czarsofvinyl.com | 32.7883 | -96.817
 The Eberhard | bar | http://TheEberhard.com/ | 32.8128 | -96.7764
 The Fish Gallery | garden | http://www.thefishgallery.com | 32.8732 | -96.7637
-The Goss-Michael Foundation | museum | http://www.g-mf.org/ | 32.7981 | -96.834
-The Grove at Harwood | bar | http://www.harwoodgrove.com/ | 32.7968 | -96.8101
-The Irish Goodbye | bar | https://www.irishgoodbyepub.com/ | 32.8138 | -96.77
-The Journey Dance Center | dance | http://www.thejourneydancecenter.com/ | 32.6497 | -96.9265
 The Juicy Pig | restaurant | http://juicypigdenton.com/ | 32.6594 | -96.7454
-The Lawley Art Group | gallery | http://www.thelawleyartgroup.com | 32.7918 | -96.82
-The Libertine Bar | bar | http://www.libertinebar.com/ | 32.8155 | -96.7704
-The Loon | bar | https://www.theloonbar.com | 32.8049 | -96.8
 The Lowkey Poke Joint | restaurant | http://lowkeypokejoint.com/ | 32.9513 | -96.8198
 The Mason Bar | bar | http://www.themasonbar.com/ | 32.7945 | -96.797
 The Monk's Irving | restaurant | http://www.monksirving.com/ | 32.8962 | -96.9397
@@ -539,70 +384,45 @@ The Network Bar | bar | http://www.networkbar.com | 32.7788 | -96.8295
 The New Dodies On Greenville | bar | http://www.dodiestexas.com/ | 32.8234 | -96.7703
 The Old Crow | bar | http://www.theoldcrow.com | 32.8139 | -96.7704
 The Pavilion at Toyota Music Factory | music | https://www.thepaviliontmf.com | 32.8753 | -96.9447
-The Pizza Press | restaurant | https://www.thepizzapress.com | 32.8465 | -96.9913
 The Rhythm Room Ballroom Dance Studio | dance | http://www.therhythmroom.net | 32.8225 | -96.7701
 The Royal Pour | bar | http://theroyalpour.com | 32.8378 | -96.6978
 The Social House | bar | http://www.socialhouseaddison.com | 32.9513 | -96.8197
-The Tech Lab at Bachman Lake Together | community | https://www.bachmanlaketogether.org/events | 32.8566 | -96.8687
 The Women's Museum | museum | http://www.thewomensmuseum.org | 32.7828 | -96.7651
-The Workroom | gallery | http://www.theworkroomdallas.com/ | 32.7786 | -96.831
 Thrive Nightclub | club | http://thrivedallas.com | 32.7807 | -96.8035
 Thunderbird Station | bar | https://thunderbirdstation.com | 32.7846 | -96.7748
-Tia's Latin Grill | restaurant | https://www.tiocarlos.com/ | 32.8438 | -96.951
-Tia's Tex & Mex | restaurant | http://www.tiastexmex.com | 32.9395 | -96.7415
 Tiki Loco Deep Ellum | restaurant | http://www.tikilocodeepellum.com | 32.7847 | -96.785
 Tinted Beauty Institute | restaurant | https://www.tintedbeautydfw.com | 32.8434 | -96.9505
-Tipsy Elf | bar | https://www.thetipsyelfcocktailbar.com | 32.7466 | -96.8279
 Toasty Breakfast & Lunch | restaurant | http://toastybreakfastlunch.com/ | 32.9341 | -96.8397
 Toby Keith I love This Bar | bar | http://www.tobysmesa.com/ | 32.8588 | -96.8949
 Tokyo Bar | restaurant | https://tokyobartx.com/ | 32.9333 | -96.8103
 Tomato Pie Pizza | restaurant | http://www.pizzarestaurantdallas.com/ | 32.908 | -96.8059
 Tommy's Bar-B-Que | restaurant | http://tommysbarbecueirving.foodconstructor.website | 32.8312 | -96.9853
 Ton's Palace Chinese Restaurant | restaurant | https://www.tonspalace.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.6037 | -96.8213
-Toyota Music Factory | music | http://www.toyotamusicfactory.com/ | 32.8738 | -96.945
-Trinity Cider | restaurant | http://TrinityCider.com/ | 32.7839 | -96.7838
-Tropik Vybe Dance Company | dance | http://www.tropikvybe.com | 32.8093 | -96.806
 Tuk Tuk | restaurant | http://www.tuktukasiancuisine.com | 32.7814 | -96.7986
 Turkey D.A.M | bar | https://www.turkeydam.com | 32.7943 | -96.8026
-UNIMARKET • Latin Cafe • Food • Market | cafe | http://unimarketus.com/ | 32.8802 | -96.7359
-Underdog Restaurant & Sports Club | bar | https://underdogdallasbar.com/ | 32.8665 | -96.7425
 Underground Indian Cuisine | restaurant | http://www.undergroundindiancuisine.com/ | 32.8674 | -96.9399
-Unico’s Taqueria | restaurant | http://unicostaqueria.godaddysites.com | 32.7734 | -96.8373
-Union Bear | brewery | https://unionbear.com | 32.8082 | -96.7979
 Unleavened Fresh Kitchen | restaurant | http://unleavened.com/ | 32.8129 | -96.7525
-Uptown Players | theater | http://trinityriverartscenter.org/ | 32.8082 | -96.8411
 Urban Coffee | cafe | https://www.theurbancoffee.com | 32.7801 | -96.8038
-Urban Legends Comics | books | http://urbanlegendscomicshop.com/ | 32.813 | -96.6362
 Urban Taco | restaurant | https://www.urban-taco.com | 32.7962 | -96.7876
 Urban Vines Wine Bistro | bar | http://urbanvineswinebistro.food-places.com | 32.8308 | -96.7068
 V-Eats Modern Vegan | restaurant | http://www.v-eats.com | 32.7793 | -96.8284
-Vector Brewing | brewery | http://www.vectorbrewing.com/ | 32.8775 | -96.716
 Vegan Voodoo | restaurant | https://www.veganvoodoolounge.com | 32.6034 | -96.7867
 Vetted Well | restaurant | http://www.vettedwell.com | 32.7699 | -96.7992
 Via Real Restaurant | restaurant | http://www.viareal.com/ | 32.8613 | -96.9572
 Villa Azur | restaurant | http://www.villaazurdallas.com/ | 32.7887 | -96.809
 Viva's Lounge | hall | https://vivaslounge.com | 32.7982 | -96.8288
-Voices Carey | theater | https://www.voicescarey.com | 32.8133 | -96.8067
 Wang's | restaurant | http://wangscafe.com | 32.8638 | -96.8071
 Wepancakes | restaurant | https://www.wepancakes.com | 32.8383 | -96.9735
-Whiskers Fish & Burgers | restaurant | http://www.whiskersfishandburgers.com/ | 32.7782 | -96.8466
 Whiskey Hatchet | bar | http://whiskeyhatchet.com | 32.782 | -96.7828
-White Rock Alehouse & Brewery | brewery | http://www.whiterockalehouse.com/ | 32.8136 | -96.7303
 White Rock Coffee | cafe | https://pearlcupcoffee.com | 32.848 | -96.787
 White Rock Local Market | market | http://www.goodlocalmarket.org | 32.8458 | -96.712
 White Rock Steak House | cafe | http://www.sams-steakhouse.com/ | 32.8099 | -96.6851
 Wild About Harry's | restaurant | https://wildaboutharrys.com | 32.8228 | -96.7882
-Wiley Fine Art Advisory | gallery | https://www.wileyfineartadvisory.com | 32.8358 | -96.8067
 Wilson’s Sports Grill | bar | http://wilsonssportsgrill.com | 32.934 | -96.8192
-WineTastic Wine Bar and Retail Store | bar | http://www.dallaswinetastic.com | 32.8157 | -96.8096
 Wing House | restaurant | http://www.winghouse.com | 32.954 | -96.8434
 X2o | bar | https://www.x2ovapes.com | 32.7669 | -96.7494
-XChange Kitchen & Sports Club | bar | http://www.xchangeaddison.com/ | 32.9566 | -96.8191
 Xamach, Mexican Cuisine & Bar | restaurant | http://Xamach.com/ | 32.8121 | -96.8127
 Yia Yia's House Of Gyros | restaurant | http://www.yiayiashouseofgyros.com | 32.7652 | -96.5878
-Zeytin Mediterranean Grill | restaurant | http://www.zeytingrill.com | 32.8661 | -96.9446
 Zhulong Gallery | gallery | http://www.zhulonggallery.com | 32.7899 | -96.8182
 Zini's Pizzeria Official | restaurant | http://www.zinispizza.net/ | 32.7845 | -96.7849
-belen de la cruz dallas | cafe | http://belendelacruz.com/ | 32.8515 | -96.8173
 oakcliffbread | cafe | http://oakcliffbread.com/ | 32.7314 | -96.8166
-the French Corner | cafe | http://frenchcornercafe.com | 32.914 | -96.7709

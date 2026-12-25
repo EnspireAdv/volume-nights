@@ -1,0 +1,9 @@
+listing https://www.aurorafoxartscenter.org/ | The Aurora Fox Arts Center | theater | 39.7399,-104.8726 | 1/1 | 02-04 19:30 August Wilson’s Two Trains Running’ @ Aurora Fox Arts Center | http://www.aurorafoxartscenter.org/
+squarespace https://www.akihabaraarcade.com/tournaments-special-events | Akihabara Arcade | bar | 39.8582,-105.0651 | 3/4 | 12-28 19:00 SF Mondays @ Akihabara | http://www.akihabaraarcade.com/
+squarespace https://www.cohesionbeer.com/taproom-calendar | Cohesion Brewing | brewery | 39.7698,-104.9578 | 8/30 | 01-06 16:00 Los Tres Potrillos @ Cohesion Brewing Company | http://Cohesionbeer.com/
+squarespace https://www.marmaladelounge.com/events | Marmalade Lounge | bar | 39.7999,-105.0819 | 9/12 | 12-24 16:00 CHRISTMAS EVE HOURS @ Marmalade Lounge | https://www.marmaladelounge.com/
+squarespace https://www.savoydenver.com/calendar | Savoy at Curtis Park | club | 39.7581,-104.982 | 3/3 | 01-14 19:00 MAS Presents: Sweet Megg @  | http://www.savoydenver.com
+written https://fictionbeer.com/ https://fictionbeer.com/taproom-events https://fictionbeer.com/book-club | Fiction Beer Company | brewery | 39.7405,-104.9056 | 16/23 | 12-24 18:00 Christmas Eve Game Night @  | http://www.fictionbeer.com/
+written https://www.landlockedales.com/ https://www.landlockedales.com/events-food-trucks | LandLocked Ales | brewery | 39.6576,-105.083 | 18/18 | 12-28 18:00 Bingo Nights @  | http://www.landlockedales.com/
+written https://www.littlemachinebeer.com https://www.littlemachinebeer.com/our-beer https://www.littlemachinebeer.com/events | Little Machine Beer | brewery | 39.7474,-105.0244 | 13/13 | 12-25 19:00 Trivia @  | https://www.littlemachinebeer.com
+written https://www.theirishroverpub.com/ https://www.theirishroverpub.com/upcoming-events https://www.theirishroverpub.com/limerick-room | The Irish Rover Pub | bar | 39.7156,-104.9874 | 26/26 | 12-28 19:00 League Trivia @  | https://theirishroverpub.com/

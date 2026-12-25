@@ -1,0 +1,10 @@
+page https://www.swigbar.com/entertainment/fo0uftof3uy1d2nb0wcmnbhfoev5gq-9xfny-ebaja | SWIG | bar | 37.7867,-122.4125 | 1/1 | 12-31 17:00 CLOSED FOR A PRIVATE EVENT — SWIG @  | http://www.swigbar.com/
+written http://www.jackfischergallery.com http://www.jackfischergallery.com/shows.htm | Jack Fischer Gallery | gallery | 37.7543,-122.3895 | 9/10 | 01-11 16:00 Minnesota Street Project @  | http://www.jackfischergallery.com
+written https://www.beachchalet.com/ | Beach Chalet Brewery and Restaurant | brewery | 37.7695,-122.5103 | 13/13 | 12-25 17:00 LIVE MUSIC @  | http://www.beachchalet.com
+written https://www.eatmaritime.com https://www.eatmaritime.com/music | Bar Maritime | bar | 37.7898,-122.4076 | 7/7 | 12-25 18:00 Live music @  | https://www.eatmaritime.com
+written https://www.koshercomedy.com/ | Kung Pao Kosher Comedy | comedy | 37.7951,-122.4069 | 2/2 | 12-27 18:00 PST ( EST) @  | http://www.koshercomedy.com/
+written https://www.lostmarblesbrewpub.com/ https://www.lostmarblesbrewpub.com/trivia-wednesdays | Lost Marbles Brewpub | brewery | 37.7827,-122.4681 | 19/19 | 12-31 22:00 NYE! Open til @  | https://www.lostmarblesbrewpub.com/
+written https://www.sfgirlschorus.org/ https://www.sfgirlschorus.org/performances https://www.sfgirlschorus.org/singwithus | San Francisco Girls Chorus | music | 37.7743,-122.4216 | 43/43 | 12-28 16:15 4½ to 5 @  | http://www.sfgirlschorus.org/
+written https://www.swigbar.com/ https://www.swigbar.com/entertainment/fo0uftof3uy1d2nb0wcmnbhfoev5gq-9xfny-ebaja | SWIG | bar | 37.7867,-122.4125 | 6/6 | 12-27 20:00 Blues Jam @  | http://www.swigbar.com/
+written https://www.thelab.org/ | The Lab | gallery | 37.7653,-122.4185 | 1/1 | 01-15 20:00 Michiko Ogawa: Pancake Moon + Madalyn Merkey @  | http://www.thelab.org/
+written https://www.timeouttavernsf.com/ | TimeOut Tavern | bar | 37.7861,-122.4398 | 6/6 | 12-29 19:00 Trivia Night @  | https://www.timeouttavernsf.com/

@@ -1,7 +1,10 @@
+biblio kcls | King County Library | library | 47.61,-122.33 | 470/1389 | 12-27 16:00 Create a Wonder Jar! @ Duvall Library | https://kcls.bibliocommons.com/v2/events
 page https://events.seattleu.edu | Seattle University | university | 47.61,-122.33 | 39/65 | 01-27 16:00 Winter Catholic Heritage Lecture with Fr. Paolo Benanti @ Student Center | https://events.seattleu.edu
+placed https://westseattleblog.com/events/ | West Seattle Blog | civic | 47.61,-122.33 | 29/64 | 12-25 16:00 After-School Magic League @ Meeples Games @ Meeples Games | https://westseattleblog.com/events/
+squarespace https://queersocialclub.com/events-portland | Queer Social Club | civic | 47.61,-122.33 | 78/118 | 12-24 18:30 Weightlifting & Judo (no-gi) @ Degenderettes | https://queersocialclub.com/events-seattle
+squarespace https://queersocialclub.com/events-seattle | Queer Social Club | civic | 47.61,-122.33 | 22/26 | 12-24 17:00 QU-ART: Queer Artist Meetup @ Push/Pull | https://queersocialclub.com/events-seattle
 tribe https://townhallseattle.org | Town Hall Seattle | square | 47.61,-122.33 | 24/26 | 12-27 19:30 Concert of Duke Ellington’s Sacred Music @ The Great Hall | https://townhallseattle.org/events/
 tribe https://www.visitballard.com | Ballard | civic | 47.61,-122.33 | 92/109 | 12-24 21:30 Karaoke at Hattie’s Hat @ Hattie’s Hat | https://www.visitballard.com/events
 trumba kalendaro | Seattle Public Library | library | 47.61,-122.33 | 39/185 | 12-29 16:00 Pokémon Club @ NewHolly Branch | https://www.spl.org/event-calendar
 trumba sea_campus | University of Washington | university | 47.61,-122.33 | 24/189 | 01-07 16:30 HCDE in Practice Speaker Series: Christopher Sim (OpenAI) @  | https://www.washington.edu/calendar/
 trumba seattlegov-city-wide | City of Seattle | civic | 47.61,-122.33 | 24/173 | 12-28 18:30 Domestic Workers Standards Board Public Meeting @ Visit | https://www.seattle.gov/event-calendar
-written https://westseattleblog.com/2026/11/teriyaki-won-him-an-award-but-not-for-cooking-it/ https://westseattleblog.com/events/ | West Seattle Blog | civic | 47.61,-122.33 | 235/347 | 12-24 17:00 Game Night at The Good Society @ | https://westseattleblog.com/events/
