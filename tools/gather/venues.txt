@@ -1668,7 +1668,7 @@ Lallapalooza | bar | https://www.lalla-palooza.com
 East Village Coffee Lounge | music | https://eastvillagecoffeelounge.com
 Planet Ultra Lounge | comedy | https://www.planetgemini.com
 Midici Monterey | music | https://www.midicimonterey.com
-Salty Seal | bar | https://www.saltyseal.com
+The Salty Seal | bar | https://www.the-salty-seal.com
 Puma Road | winery | https://pumaroad.com
 Carmel Valley Trail and Saddle Club | dance | https://www.trailandsaddleclub.com
 Henry Miller Library | arts | https://henrymiller.org
@@ -1705,6 +1705,11 @@ WeatherTech Raceway | sport | https://www.co.monterey.ca.us/laguna-seca
 Salinas Sports Complex | sport | https://www.carodeo.com
 Monterey County Fairgrounds | hall | https://www.montereycountyfair.com
 Carmel Music Society | music | https://www.carmelmusic.org
+Pop & Hiss | music | https://www.popandhiss.net
+Wild Fish | restaurant | https://www.wild-fish.com
+Mission Ranch | restaurant | https://www.missionranchcarmel.com
+De Tierra Vineyards | winery | https://detierra.com
+Wednesday Night Laundry Runners | sport | https://www.wnlr.org
 @little-rock
 White Water Tavern | music | https://whitewatertavern.com
 Stickyz | music | https://www.stickyz.com

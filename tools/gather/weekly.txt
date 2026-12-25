@@ -38,6 +38,37 @@ monterey | https://www.pearlhour.com/events | 2027-01-09 | 22:00 | Drag Show | =
 monterey | https://www.pearlhour.com/events | 2027-01-16 | 20:00 | Lucky Star Queer Dance Party | = | $5
 monterey | https://www.pearlhour.com/events | 2027-01-29 | 21:00 | Pearlesque Burlesque Show | = | $25
 monterey | https://www.pearlhour.com/events | Sun | 20:00 | Sunday Jazz | = | $10
+monterey | https://www.the-salty-seal.com/weeklycalendar | out | .*
+monterey | https://www.the-salty-seal.com/weeklycalendar | Wed | 20:00-01:00 | DJ Edison Tesla / DJ Auditions
+monterey | https://www.the-salty-seal.com/weeklycalendar | Thu | 20:00-23:00 | Open Mic / Band Auditions
+monterey | https://www.the-salty-seal.com/weeklycalendar | Fri Sat | 19:00-22:00 | Live band
+monterey | https://www.the-salty-seal.com/weeklycalendar | Fri Sat | 22:00-01:00 | Indoor DJ | = | $10
+monterey | https://www.the-salty-seal.com/weeklycalendar | Sun | 14:00-19:00 | Outdoor DJ
+monterey | https://www.the-salty-seal.com/weeklycalendar | 1st Sun | 19:00-22:00 | Line Dancing | = | $10
+monterey | https://www.the-salty-seal.com/weeklycalendar | 4th Sun | 16:00-19:00 | Bingo
+monterey | https://www.popandhiss.net/copy-of-november | 2026-12-26 | 19:00 | Boxing Day Festivus with DJBADDJ & Ritchie Cunning | = | $5
+monterey | https://www.popandhiss.net/copy-of-november | 2026-12-29 | 19:00 | Pete the Drifter
+monterey | https://www.popandhiss.net/copy-of-november | 2026-12-30 | 19:00 | DiscoConsultant
+monterey | https://www.popandhiss.net/copy-of-november | 2026-12-31 | 19:00 | New Years Eve with DJs Hi-Tone & Leo | = | $10
+monterey | https://www.popandhiss.net/copy-of-november | 2027-01-01 | 13:00-19:00 | New Years Day Hangover Party
+monterey | https://www.wild-fish.com/jazz-nights/ | out | .*
+monterey | https://www.wild-fish.com/jazz-nights/ | Fri | 18:30-21:30 | The Lighthouse Jazz Quartet
+monterey | https://www.wild-fish.com/jazz-nights/ | Sat | 18:30-21:00 | The Lighthouse Jazz Quartet
+monterey | https://www.missionranchcarmel.com/restaurant.htm | out | .*
+monterey | https://www.missionranchcarmel.com/restaurant.htm | daily | 17:30 | Piano music
+monterey | https://www.wnlr.org/weeklyruns | out | .*
+monterey | https://www.wnlr.org/weeklyruns | Wed | 17:30 | Wednesday Night Laundry Runners | Hops and Fog Brewing Company | Free
+monterey | https://www.wnlr.org/weeklyruns | Wed | 18:00 | Wednesday Night Laundry Runners: Marina run | The Brass Tap, Marina | Free
+monterey | https://www.seemonterey.com/event/free-bingo-night/ | Mon | 20:00-21:30 | Free Bingo Night | Links Club Golf, Carmel | Free
+monterey | https://www.seemonterey.com/event/salsa-social-dance/ | Wed | 19:30-23:00 | Salsa Social Dance | Links Club Golf, Carmel | Free
+monterey | https://www.seemonterey.com/event/trivia-2/ | Thu | 19:30-21:00 | Trivia | Links Club Golf, Carmel | Free
+monterey | https://www.oldmonterey.org/event/2022/old-monterey-marketplace-and-farmers-market | 2027-01-05 2027-01-12 2027-01-19 2027-01-26 2027-02-02 | 16:00-19:00 | Old Monterey Marketplace and Farmers Market | Alvarado Street | Free
+monterey | https://www.oldmonterey.org/event/2026/pub-run-fleet-feet-and-out-barrel | Mon | 18:00 | Pub Run with Fleet Feet and Out of the Barrel | Out of the Barrel Beer Garden | Free
+monterey | https://www.oldmonterey.org/event/2027/01/dj-father-taj-compact-disco | 2027-01-01 | 20:00 | DJ Father Taj | Compact Disco
+monterey | https://www.oldmonterey.org/event/2027/01/djs-loloh-and-ede-compact-disco | 2027-01-09 | 20:00 | DJs Loloh and Ed.E | Compact Disco
+monterey | https://www.oldmonterey.org/event/2027/01/jgill-compact-disco | 2027-01-15 | 20:00 | J.Gill | Compact Disco
+monterey | https://www.oldmonterey.org/event/2027/01/dj-monkeyman-compact-disco | 2027-01-22 | 20:00 | DJ MonkeyMan | Compact Disco
+monterey | https://www.oldmonterey.org/event/2027/01/jayvi-velasco-compact-disco | 2027-01-30 | 20:00 | Jayvi Velasco | Compact Disco
 
 san-diego | https://camelsbarandgrill.com/ | out | .*
 san-diego | https://camelsbarandgrill.com/ | Tue | 19:00 | Blue's Berry Jam hosted by John Frazier
