@@ -426,11 +426,17 @@ def offered(x):
 
 
 def leaves(web, address):
-    """The pages of a calendar, as [(text, address it ended at)]. One that cannot be read does not cost the others."""
+    """The pages of a calendar, as [(text, address it ended at)]. One that cannot be read does not cost the others. A month of Drupal's calendar names the next one only to its own script."""
     out, why = [], None
     for one in dict.fromkeys(address.split()):
         try:
             out.append(web.text(one))
+            for _ in range(2):
+                text, at = out[-1]
+                after = re.search(r'aria-label="Current .{0,400}?data-calendar-view-submit="[^"]*?&quot;next&quot;(?:&#x3A;|:)(\d{9,11})', text, re.S)
+                if not after:
+                    break
+                out.append(web.text(f"{at.split('?')[0]}?calendar_timestamp={after[1]}"))
         except (Broken, Closed) as e:
             why = e
     if why and not out:
@@ -996,7 +1002,7 @@ def tnew(web, root, first, last, zone):
     word = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', web.text(f"{root}/events")[0])
     said = web.json(f"{root}/api/products/productionseasons", send={"keywordIds": None, "startDate": f"{first}T00:00", "endDate": f"{last}T23:59"}, RequestVerificationToken=word[1] if word else "")
     out = []
-    for x in said.get("productions") or []:
+    for x in (said if isinstance(said, list) else said.get("productions") or []):
         days, what = {}, plain(x.get("productionTitle"))
         for e in x.get("performances") or []:
             start, hour, _ = moment(e.get("iso8601DateString"), zone)

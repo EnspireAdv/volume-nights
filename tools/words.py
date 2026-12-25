@@ -53,6 +53,7 @@ def title(text, venue, city, top=46):
                r"|\s*\(\d{1,2}(:\d\d?)?\s*[\u2013-]\s*\d{1,2}(:\d\d?)?[\])\s]*$|\s+\d{1,2}:?\d\d\s?[ap]m?$|(\s+(at|@))?\s+\d{1,2}\s?[ap]\.?m\.?$|(?<!\bthe)(?<!\bof)(?<!\bopen)(?<!\bclosed)\s+doors$|[\s?]+(book|buy|reserve|register|rsvp) now$", "", t, flags=re.I)  # "Kur Kur 740 Water St SW, Washington, DC"
     t = re.sub(r"^\d{1,2}(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(?=\w{3})|(\s*[\u00b7\u2022|\[(]\s*)+(to)?$|(?<=[a-z])(?-i:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day$", "", t, flags=re.I)  # "26decsat Ideas", "Jump Ensemble ["
     t = re.sub(r"^\d{1,2}(:\d\d\s?([ap]\.?m?\.?\b)?|\s?[ap]\.?m?\.?\b)\s*/?\s*[|:\u2013-]\s+(?=\S{3})", "", t, flags=re.I)  # "11:59 - New Year's Eve"
+    t = re.sub(r"(?<=the new year with us)\b.+$|(?<=\w{3})\s+[\u2022\u00b7|]\s+([\w'&]+ ){0,3}(floor|rooftop|stage|room|patio|lounge|upstairs|downstairs)$", "", t, flags=re.I)
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
     top += 12 * bool(re.search(r" vs\.? ", t))

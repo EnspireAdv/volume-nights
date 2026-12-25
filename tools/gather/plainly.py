@@ -3,6 +3,7 @@
 Nothing is guessed. An event counts only when the page gives its day in a way that can be checked (with its year, or with the
 right day of the week), an hour, and a name. A weekly night counts when the page says so in words: "Trivia every Tuesday at 7".
 """
+import copy
 import re
 import urllib.parse
 from collections import Counter, defaultdict
@@ -100,7 +101,7 @@ def day_of(m, first):
 
 
 def hours_of(text):
-    """When it starts and when it ends, as minutes after midnight. Doors are not the start when the show has its own hour."""
+    """When it starts and when it ends, as minutes after midnight. Doors and the kitchen are not the start when the show has its own hour."""
     show = re.search(r"\b(?:show(?:time)?s?|starts?|music|performance|begins?)\b[^\d]{0,16}(?=\d)", text, re.I)
     found = []
     for m in SPAN.finditer(text):
@@ -127,7 +128,7 @@ def hours_of(text):
         later = [f for f in found if f[0] >= show.end() - 1]
         found = later or found
     else:
-        doors = [f for f in found if re.search(r"\bdoors?\b[^\d]{0,14}$", text[:f[0]], re.I)]
+        doors = [f for f in found if re.search(r"\b(doors?|food|kitchen|bar|happy hour)\b[^\d]{0,14}$", text[:f[0]], re.I)]
         found = [f for f in found if f not in doors] or doors
     _, start, end, stop = found[0]
     if end is None and len(found) > 1 and re.fullmatch(r"\s*(-|\u2013|\u2014|to|until|till?)\s*", text[stop:found[1][0]]):
@@ -274,8 +275,8 @@ def grown(text):
     except (ValueError, lxml.etree.ParserError):
         return None
     for x in list(tree.iter(*SKIP)):
-        if x.tag == "form" and len(x.text_content()) > 2500:
-            x.drop_tag()  # some systems wrap the whole page in one form
+        if x.tag == "form" and len(x.text_content()) > 2500 or x.tag == "nav" and x.find(".//main") is not None:
+            x.drop_tag()  # some systems wrap the whole page in one form, and a menu that nobody closed swallows the rest of it
         elif x.tag != "button" and x.getparent() is not None:
             x.drop_tree()
     return tree
@@ -517,6 +518,22 @@ def marks(tree, first, boxes={}, weight=None):
 _TO = re.compile(r"\W*(to|thru|through|until)?\W*", re.I)
 
 
+_CLOCK = re.compile(r"T([01]\d|2[0-3]):([0-5]\d)(:[\d.]+)?(?!.*(Z|[+-]00:?00)$)")
+
+
+def stamped(x, y=None):
+    """The hours in the notes of one or two <time>, when people read the same ones: "2:00 - 7:00pm" leaves out that the first is in the afternoon too."""
+    out = []
+    for t in (x, y):
+        m = _CLOCK.search((t.get("datetime") or "").strip()) if t is not None and t.tag == "time" else None
+        h, n = (int(m[1]), m[2]) if m else (None, None)
+        out.append(h * 60 + int(n) if m and re.search(rf"\b{h % 12 or 12}(:{n})?(?!\d)" if n == "00" else rf"\b{h % 12 or 12}:{n}\b", t.text_content()) else None)
+    start, end = out
+    if start is not None and end is not None and (end - start) % 1440 > 720:
+        return None, None  # "10:00 - 2:00pm", noted down as ten in the evening
+    return start, end if start is None or end is None or end > start else end + 1440
+
+
 def dated(tree, at, first, last, loose=None):
     """Events that stand beside their day, one block each, or in a list below it. Those without an hour go into loose."""
     weight = weighed(tree)
@@ -526,10 +543,12 @@ def dated(tree, at, first, last, loose=None):
         return
     if sum(proof for _, proof in days.values()) < 1:
         return  # the days on this page cannot be checked, or belong to another year
+    ends = {}
     for x in [x for x in days if x.tag == "time"]:  # "Dec 30, 6pm - 8pm" in two of them: the second one is only the end
         y = x.getnext()
         if x in days and y is not None and y in days and y.tag == "time" and re.fullmatch(r"\W*(to|until)?\W*", x.tail or "") and days[y][0] >= days[x][0]:
             del days[y]
+            ends[x] = y
     until = {}  # "Tue Jan 5" and "Sun Jan 10" beside each other: the first and the last day of a run
     for x in [x for x in days if loose is not None and x not in boxes]:
         y, between = x.getnext(), x.tail or ""
@@ -556,6 +575,9 @@ def dated(tree, at, first, last, loose=None):
                 above = heading(up, block, crowded, weight[0])
                 break
             block = up
+        if x.tag != "time" or stamped(x)[0] is None:
+            if any(y is not x and stamped(y, ends.get(y))[0] is not None for y in under[block]):
+                continue  # the number of the day, above events that note their own hours
         parts = [block]
         if re.search(r"\bsold[ -]?out\b", squeeze(block.text_content()), re.I):
             continue
@@ -570,6 +592,7 @@ def dated(tree, at, first, last, loose=None):
                 parts = [block, *parts]
         told = squeeze(x.text_content())
         clock = hours_of(told) if len(told) < 60 and not re.search(r"\b(doors?|open|from)\b", told, re.I) else (None, None)
+        clock = stamped(x, ends.get(x)) if clock[0] is None else clock
         for name, start, end, link, price, text, venue, beside in entries(parts, at, above, clock) if x not in until else ():
             key = (name.lower(), on, start)
             if key not in seen and start % 1440:  # midnight is what calendars write when nobody gave an hour
@@ -603,6 +626,23 @@ def cost_in(text):
     return "" if not cost else "Free" if cost["free"] else squeeze(cost["a"] or cost["b"] or cost["c"])
 
 
+def broken(x):
+    """The lines of a paragraph as elements of their own, when they tell of an event each: "7pm Trivia<br>9pm Karaoke"."""
+    if x.find("br") is None:
+        return []
+    rows = [lxml.html.Element("p")]
+    rows[0].text = x.text
+    for y in x:
+        if y.tag == "br":
+            rows.append(lxml.html.Element("p"))
+            rows[-1].text = y.tail
+        else:
+            rows[-1].append(copy.deepcopy(y))
+    rows = [r for r in rows if squeeze(r.text_content())]
+    told = [r for r in rows if hours_of(" | ".join(lines(r)))[0] is not None and name_of(r)[0]]
+    return told if len(told) > max(1, len(rows) * 0.6) else []
+
+
 def portions(x):
     """The parts of an element that each tell of one event with an hour of its own."""
     timed = lambda y: hours_of(" | ".join(lines(y)))[0] is not None
@@ -615,7 +655,7 @@ def portions(x):
         named = name_of(x)[1]
         if named is not None and any(y is named for y in kids[0].iter()):
             return portions(kids[0])
-    return [x]
+    return broken(x) or [x]
 
 
 _YEARLY = re.compile(r"\W*(every (week|month)|(weekly|monthly|recurring|regular) (events?|nights?|schedule|happenings))\W*", re.I)
