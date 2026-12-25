@@ -335,3 +335,4 @@ cold cut sandos
 ((elementary|beginning|beginners?|intermediate|advanced|adult|free|basic) )*(english|esl|esol|ell)( as a second language| language( learning| learners?)?)? (class(es)?|course|lessons?)([ /].*)?
 a monthly event
 dinner from\W+party
+price per person

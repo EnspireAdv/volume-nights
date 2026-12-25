@@ -63,3 +63,7 @@ focussocialclub.com | (?!.*(NYE|Gala|Fridays|Hangover|Saturday Brunch|Girlmas)).
 crescentphx.com/tm-event/city-of-the-sun | New Date | City of the Sun | =
 paintingwithatwist.com | (BOGO|Date Night|Monday Special) | Painting: \1 | =
 visithoustontexas.com/event/christmas-village | .* | Christmas Village at Bayou Bend | =
+post460.org | Celebrate New York New Year's at.* | Celebrate New York New Year's with champagne | =
+piazza1909.com/events/a-taste-of-new-years-eve | Price Per Person | A Taste of New Year's Eve | =
+los-angeles/https://www.stonebrewing.com | @ .*Kettner.* | - | -
+san-francisco/https://www.caesars.com/silver-legacy | .* | - | -
