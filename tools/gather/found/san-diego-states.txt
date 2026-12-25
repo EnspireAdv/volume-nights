@@ -1,1 +1,2 @@
 placed https://calhum.org/events/ | California Humanities | state | san-diego los-angeles san-francisco san-jose monterey | 1/1 | 12-26 10:00 Mayan Mam Weaving Series/Grupo de Tejido Maya Mam @ Cesar Chavez Branch Oakland Library | https://calhum.org/events
+tribe https://californiabluegrass.org | California Bluegrass Association | state | san-diego los-angeles san-francisco san-jose monterey | 66/105 | 12-24 17:30 Bluegrass Jam at The Wild Eye Pub @ Wild Eye Pub | https://californiabluegrass.org/calendar/
