@@ -815,3 +815,7 @@ houston | https://resethtx.com/events | Thu | 21:00-02:00 | Thursday Night R&B: 
 jacksonville | https://boldcitybrewery.com/ | out | .*
 jacksonville | https://boldcitybrewery.com/ | Wed | 19:00 | Trivia | Bold City Brewery
 jacksonville | https://boldcitybrewery.com/ | Thu | 18:30 | Bingo | Bold City Brewery
+jacksonville | https://www.hoptinger.com/happenings-5points | out | .*
+jacksonville | https://www.hoptinger.com/happenings-5points | Wed | 19:30 | Trivia Night | Hoptinger, 5 Points
+jacksonville | https://www.hoptinger.com/happenings-5points | Thu | 22:00 | Nick Fresh | Hoptinger, 5 Points
+jacksonville | https://www.hoptinger.com/happenings-5points | Fri Sat | 22:00 | Live Music and Rotating DJs | Hoptinger, 5 Points
