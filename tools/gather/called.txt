@@ -5,3 +5,5 @@ johnmartinsmiami.com | .* | = | John Martin's Irish Pub
 sunkingbrewing.com | Mishawaka\b.* | = | Mishawaka, IN
 ticketmaster.com/butler | Butler University .*Basketball.* | = | Hinkle Fieldhouse
 indycdandvinyl.com | .* | = | Indy CD & Vinyl
+bobbymckeys.com | (Fri-Sat|\d+PM)\b.* | Dueling Pianos | Bobby McKey's Dueling Piano Bar
+welldonecc.com | .* | = | Well Done Cooking Classes

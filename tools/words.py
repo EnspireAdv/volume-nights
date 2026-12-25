@@ -6,7 +6,7 @@ import html
 import re
 
 NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar|zoom|livestream|kids?|children'?s?|toddlers?|playgroup|story ?time|babies|family (event|day|fun|films?|movies?)|teens?|youth|senior center
-|bible|worship|prayer|sermon|sunday school|discipleship|support group|group therapy for|therapy group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
+|bible|worship|prayer|sermon|sunday school|discipleship|support group|(animal|tiger|panda|bear|lion|elephant|giraffe|penguin|dolphin|walrus|orangutan|cheetah|shark|otter|sloth)s? (chat|feeding|encounter|talk)s?|group therapy for|therapy group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
 |pitch|fundraising program|seminar|certification|cpr|training|bootcamp|job fair|career fair|blood drive|open house|orientation|tax|real estate|investor
 |parking|shuttle|2[- ]for[- ]1|giveaway|vip (package|upgrade)|upgrade|add[- ]on|premium seating|club access|suite rental|gift card|season pass|deposit
 |town ?hall|nlh|nl hold ?'?em|plo|no[- ]limit|cash game|lowest rate|cancell?ed|postponed|sold out|private event|closed|tryouts?|practice|rehearsal|class pack|staff meeting|wheelchair|strip club|male revue|acupuncture|playdate|speed dating for)\b""".replace("\n", ""), re.I)
@@ -54,6 +54,14 @@ def title(text, venue, city, top=46):
     t = re.sub(r"^\d{1,2}(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(?=\w{3})|(\s*[\u00b7\u2022|\[(]\s*)+(to)?$|(?<=[a-z])(?-i:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day$", "", t, flags=re.I)  # "26decsat Ideas", "Jump Ensemble ["
     t = re.sub(r"^\d{1,2}(:\d\d\s?([ap]\.?m?\.?\b)?|\s?[ap]\.?m?\.?\b)\s*/?\s*[|:\u2013-]\s+(?=\S{3})", "", t, flags=re.I)  # "11:59 - New Year's Eve"
     t = re.sub(r"(?<=the new year with us)\b.+$|(?<=\w{3})\s+[\u2022\u00b7|]\s+([\w'&]+ ){0,3}(floor|rooftop|stage|room|patio|lounge|upstairs|downstairs)$", "", t, flags=re.I)
+    t = re.sub(r"^copy of\s+(?=\w{3})|(?<=\w{3})\s+(\(copy\)|facebook (page|event))$|[\s(\u2013-]*\bl[o0]w tickets?( alert)?\b[)\s:!]*", "", t, flags=re.I)
+    t = re.sub(r"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(?<!9/11)(/\d{2,4})?\s+(?=(\d{1,2}(:\d\d)?\s*[ap]m\s+)?(?-i:[A-Z][a-z]{2})(?!ce\b))", "", t, flags=re.I)  # "1/20 Wine Dinner"
+    t = re.sub(r"^\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s+(?=\w{3})", "", t, flags=re.I)  # "7:30PM Comedy Show"
+    for _ in range(2):  # what stands behind a name to say when it is
+        t = re.sub(r"(?<=\w)[\s,|:(\u2013\u2014-]+(at\s+)?\d{1,2}(:\d\d\s*([ap]\.?m\.?)?|\s*[ap]\.?m\.?)\s*\)?$|(?<=\w{3})\s*[,|:(\u2013\u2014-]+\s*(on\s+)?(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\)?$", "", t, flags=re.I)
+        t = re.sub(r"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+\d{1,2}(:\d\d)?\s*([ap]\.?m\.?)?\s*(-|\u2013|to)\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s*\)?$", "", t, flags=re.I)
+        t = re.sub(rf"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?((0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/(20)?\d\d)?|{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?)\)?$", "", t, flags=re.I)
+    t = re.sub(r"(?<=[\w)!?'\u2019])[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
     top += 12 * bool(re.search(r" vs\.? ", t))
@@ -101,7 +109,7 @@ def title(text, venue, city, top=46):
 
 
 def room(text, city, top=32):
-    v = re.sub(r"\((soft open|[^)]*21[^)]*)\)", "", re.sub(r"\S+@\S+\.\w+", " ", squash(text))).strip()
+    v = re.sub(r"^(sign|log) in to\b.*$|\((soft open|[^)]*21[^)]*)\)", "", re.sub(r"\S+@\S+\.\w+", " ", squash(text))).strip()
     v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", re.sub(r"^(AT|@)\s+(?=[A-Z])", "", v))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
     v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
