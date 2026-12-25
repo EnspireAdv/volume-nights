@@ -170,7 +170,7 @@ PASSING = re.compile(r"no time left|429|asked to wait|timed out|took too long|Te
 
 
 def together(folders, places):
-    """Adds what several searches found to found/, city by city. The last search that got an answer from a site decides about it, so a site that was down keeps its calendar.
+    """Adds what several searches found to found/, city by city. The last search that found something on a site decides about it, so a site that was down keeps its calendar.
     The places of the map that gave no answer for a passing reason go to rest/, for the round of that name."""
     lists = {"official": listed("official.txt"), "known": known(), "clubs": listed("clubs.txt"), "states": states()}
     for place in places:
@@ -200,8 +200,8 @@ def together(folders, places):
                             rest.pop((site, where), None)
                             if PASSING.search(said):
                                 rest[site, where] = f"{' | '.join(title)} | {kind} | {site} | {lat} | {lon}"
-                        if said.startswith(("Broken", "Closed", "no time left", "stumbled")):
-                            continue
+                        if said.startswith(("Broken", "Closed", "no time left", "stumbled")) or said.startswith(("unread", "no events page")) and has.get((site, where)):
+                            continue  # one bad moment costs no calendar: whether it stays empty shows in the daily reading
                         has[site, where] = [x for x in lines if (p := x.split(" | "))[2] == kind and p[3] == where and (p[6] == site if len(p) > 6 else which in ("map", "tables") or host(site) in p[0] or p[1] == title[0])]
             if which == "found":  # a second look at sites that are in the other lists
                 newer = {site: lines for (site, _), lines in has.items()}
