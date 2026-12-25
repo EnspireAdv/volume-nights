@@ -108,7 +108,7 @@ class Web:
         self.gap, self.wait, self.shelf = gap, wait, shelf
         self.sites, self.lock, self.told = {}, threading.Lock(), Counter()
         self.houses = {}
-        self.notes, self.deep = {}, 60  # what single events' pages said, and how many of them one calendar may open in a day
+        self.notes, self.deep = {}, 100  # what single events' pages said, and how many of them one calendar may open in a day
         self.opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=trusted()), urllib.request.HTTPCookieProcessor(), Onward())
 
     def _site(self, url):

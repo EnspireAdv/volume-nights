@@ -422,18 +422,107 @@ def offered(x):
     return "Free" if str(x.get("isAccessibleForFree")).lower() == "true" else ""
 
 
-def leaves(web, address):
-    """The pages of a calendar, as [(text, address it ended at)]. One that cannot be read does not cost the others. A month of Drupal's calendar names the next one only to its own script."""
-    out, why = [], None
-    for one in dict.fromkeys(address.split()):
+GOES_ON = re.compile(r"events?|calendars?|shows?|concerts?|schedule|what-?s-?on|performances?|programs?|agenda|happenings?|upcoming|tickets|gigs|music|films?|class(es)?|workshops|exhibitions?|comedy", re.I)
+NAMED = {m[:n]: i + 1 for i, m in enumerate("january february march april may june july august september october november december".split()) for n in (3, 9)}
+
+
+def numbered(link):
+    """What list a link belongs to, what else it asks for, and which page of it: ((house, path), {asked for}, number or None)."""
+    p, number, asked = urllib.parse.urlsplit(link), None, {}
+    path = re.sub(r"/features/load/calendar_feature_\d+\.turbo_stream$", "", p.path.rstrip("/"))
+    if m := re.search(r"/page/(\d{1,3})$", path):
+        path, number = path[:m.start()], int(m[1])
+    path = path.removesuffix("/list")
+    for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True):
+        if number is None and re.fullmatch(r"(?:[\w-]*_)?page(?:d|_?num|_?number)?|current_?page|pno|pg|p|e-page-\w+", k, re.I) and re.fullmatch(r"\d{1,3}", v):
+            number = int(v)
+        else:
+            asked[k] = v
+    return (p.netloc.lower().removeprefix("www."), path), asked, number
+
+
+def month_of(link):
+    """The month that a page of a calendar stands for, when its address says so: ((year, month) or None, the path without it)."""
+    p = urllib.parse.urlsplit(link)
+    path, asked = urllib.parse.unquote(p.path).rstrip("/").lower(), {k.lower(): v.strip().lower() for k, v in urllib.parse.parse_qsl(p.query)}
+    number = lambda m: int(m) if m.isdigit() else NAMED.get(m)
+    if m := re.search(r"/(20\d\d)[-/]?(0?[1-9]|1[0-2]|[a-z]{3,9})(?:\.html?)?$", path) or re.search(r"/(?P<m>[a-z]{3,9})[-/]?(?P<y>20\d\d)$", path):
+        year, month = (m["y"], m["m"]) if m.groupdict() else m.groups()
+        return ((int(year), number(month)) if number(month) else None), path[:m.start()]
+    for k, v in asked.items():
+        if m := re.fullmatch(r"(20\d\d)[-/](0?[1-9]|1[0-2])(?:[-/]0?1)?", v):
+            return (int(m[1]), int(m[2])), path
+        if (m := re.fullmatch(r"([a-z]{3,9}|0?[1-9]|1[0-2])[-/ ]?(20\d\d)", v)) and number(m[1]):
+            return (int(m[2]), number(m[1])), path
+    year, month = (next((v for k, v in asked.items() if re.fullmatch(w, k)), "") for w in (r"(cal_?)?(year|yr|y)", r"(cal_?)?(month|mon|mo|m)"))
+    if re.fullmatch(r"20\d\d", year) and month and number(month) and asked.get("day", "1") in ("1", "01"):
+        return (int(year), number(month)), path
+    return None, path
+
+
+def goes_on(text, at, first, last):
+    """Where a calendar goes on from this page: its other months until the last day, and the next page of its list."""
+    (house, path), asked, now = numbered(at)
+    this, base = month_of(at)
+    until, months, pages = (last.year, last.month), {}, {}
+    for href in dict.fromkeys(re.findall(r"""\bhref=["']([^"'#\s]+)""", text)):
         try:
-            out.append(web.text(one))
-            for _ in range(2):
+            link = urllib.parse.urljoin(at, html.unescape(href)).split("#")[0]
+            (theirs, way), more, number = numbered(link)
+        except ValueError:
+            continue
+        if not link.startswith("http") or theirs != house and not theirs.endswith("." + house):
+            continue
+        month, stem = month_of(link)
+        if month and (first.year, first.month) <= month <= until and month != (this or (stem == base and (first.year, first.month))):
+            if re.search(rf"(^|[/_-])({GOES_ON.pattern}|month)$", stem, re.I) or stem == base and (GOES_ON.search(stem) or stem == way.lower()):  # a blog has its months too
+                months[month] = min(months.get(month, link), link, key=len)
+        elif number is not None and (theirs, way) == (house, path) and asked.items() <= more.items():
+            pages.setdefault(number, link)
+    after = pages.get((now if now is not None else 0 if 1 in pages else 1) + 1)
+    listed = GOES_ON.search(path) and not re.search(r"past|archive|previous", path, re.I)
+    return [months[m] for m in sorted(months)], after if listed else None
+
+
+def visible(text):
+    """What a page shows to people, in one piece."""
+    return html.unescape(re.sub(r"<(script|style)\b.*?</\1>|<[^>]*>", " ", text, flags=re.S | re.I))
+
+
+def names_a_day(text, first, last):
+    """Whether a page speaks of a day between these two, to people or to other programs."""
+    shown = visible(text)
+    return any(on and first <= on <= last for p in plainly.DAYS for m in p.finditer(text if p is plainly.DAYS[3] else shown) for on in [plainly.day_of(m, first)[0]])
+
+
+def leaves(web, address, first=None, last=None):
+    """The pages of a calendar, as [(text, address it ended at)], with the ones it goes on to until the last day. One that cannot be read does not cost the others."""
+    out, why, todo, more = [], None, list(dict.fromkeys(address.split())), 12
+    known = {x.rstrip("/") for x in todo}
+    links = lambda text: set(re.findall(r"""\bhref=["']([^"'#\s]+)""", text))
+    seen = set()
+    while todo:
+        one = todo.pop(0)
+        turned = isinstance(one, tuple)
+        try:
+            text, at = web.text(one[0] if turned else one)
+            if turned and links(text) <= seen:
+                continue  # the same page once more, whatever its address says
+            out.append((text, at))
+            seen |= links(text)
+            for _ in range(2):  # a month of Drupal's calendar names the next one only to its own script
                 text, at = out[-1]
                 after = re.search(r'aria-label="Current .{0,400}?data-calendar-view-submit="[^"]*?&quot;next&quot;(?:&#x3A;|:)(\d{9,11})', text, re.S)
                 if not after:
                     break
                 out.append(web.text(f"{at.split('?')[0]}?calendar_timestamp={after[1]}"))
+            if first:
+                months, after = goes_on(text, at, first, last)
+                for link in ([after] if after and (not turned or names_a_day(text, first, last)) else []) + months:
+                    if more and link.rstrip("/") not in known:
+                        known.add(link.rstrip("/"))
+                        todo.append((link,))
+                        more -= 1
         except (Broken, Closed) as e:
             why = e
     if why and not out:
@@ -444,7 +533,7 @@ def leaves(web, address):
 def page(web, address, first, last, zone):
     """Any page that lists its events as structured data. More addresses may follow, separated by spaces."""
     out, both, shown = [], [], Counter()
-    for text, at in leaves(web, address):
+    for text, at in leaves(web, address, first, last):
         shown += hours_on(text)
         for kind, x in described(text):
             start, hour, utc = moment(x["startDate"], zone)
@@ -467,7 +556,7 @@ def page(web, address, first, last, zone):
 def written(web, address, first, last, zone):
     """Any page that simply writes its events down for people to read (plainly.py). More addresses may follow, separated by spaces."""
     out = {}
-    for text, at in leaves(web, address):
+    for text, at in leaves(web, address, first, last):
         for name, start, end, link, price, again, _, venue, beside in plainly.written(text, at, first, last):
             out.setdefault((name.lower(), start), Event(name, venue, start, end, link, price, again=again, beside=beside))
     places = Counter(e.beside for e in out.values() if e.beside)
@@ -506,7 +595,7 @@ def dayful(text, at):
 def listing(web, address, first, last, zone):
     """Pages that give a name and a day, while the hour stands on each event's own page. What those pages said is noted for some days (web.notes)."""
     todo, out, left, today = {}, [], web.deep, date.today()
-    for text, at in leaves(web, address):
+    for text, at in leaves(web, address, first, last):
         for name, on, link, venue, price in plainly.promised(text, at, first, last):
             todo.setdefault(link, {}).setdefault(on, (name, venue, price))
         for _, x in described(text):
@@ -535,6 +624,9 @@ def listing(web, address, first, last, zone):
             if hours:
                 start, end = (datetime.fromisoformat(h) if h else None for h in hours)
                 out.append(Event(name, said["place"][0] or venue, start, end, link, said["price"] or price, "", "", *said["place"][1:]))
+                for later in recurring(said.get("recurs"), on, min(last, date.fromisoformat(said.get("until") or str(last)))) if len(days) == 1 else ():
+                    ahead = later - on
+                    out.append(Event(name, said["place"][0] or venue, start + ahead, end + ahead if end else None, link, said["price"] or price, "", "", *said["place"][1:], again=True))
     return out
 
 
@@ -562,6 +654,21 @@ def placed(web, address, first, last, zone):
     return out
 
 
+RECURS = re.compile(r"Recurring (weekly|monthly) on (?:the )?(?:(first|second|third|fourth|last|[1-4](?:st|nd|rd|th)) )?((?:(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day(?:,? and |, ?| ?& ?| )?)+)", re.I)
+
+
+def recurring(words, on, last):
+    """The days after this one of what comes back by itself, in the words of tourist offices: "Recurring weekly on Wednesday", "Recurring monthly on the 1st Friday"."""
+    m = RECURS.search(words or "")
+    if not m or (m[1].lower() == "monthly") != bool(m[2]):
+        return []
+    days = {d[:3].title() for d in re.findall(r"\b(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)", m[3], re.I)}
+    nth = {"f": 1, "1": 1, "s": 2, "2": 2, "t": 3, "3": 3, "4": 4, "l": 0}[m[2][0].lower()] if m[2] else None
+    nth = 4 if m[2] and m[2].lower() == "fourth" else nth
+    after = [on + timedelta(n) for n in range(1, (last - on).days + 1)]
+    return [d for d in after if d.strftime("%a") in days and (nth is None or ((d + timedelta(7)).month != d.month if nth == 0 else (d.day + 6) // 7 == nth))]
+
+
 def opened(web, link, days, first, zone):
     """What an event's own page says about some days: their hours, the place, the price."""
     text, at = web.text(link)
@@ -578,7 +685,11 @@ def opened(web, link, days, first, zone):
             midnight = datetime(on.year, on.month, on.day)
             hours[on] = midnight + timedelta(minutes=start), midnight + timedelta(minutes=end) if end else None
         place[0], price = place[0] or venue, price or cost
-    return {"hours": {str(d): [h and h.isoformat("T", "minutes") for h in hours[d]] if d in hours else None for d in days}, "place": place, "price": price}
+    said, until = plain(text) if "Recurring " in text else "", ""
+    if m := RECURS.search(said):
+        run = re.search(r"\b([A-Z][a-z]{2})[a-z]*\.? \d{1,2},? 20\d\d,? (?:to|through|until|-|\u2013|\u2014) ([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}),? (20\d\d)", said[max(0, m.start() - 300):m.end() + 300])
+        until = f"{run[4]}-{MONTHS[run[2]]:02}-{int(run[3]):02}" if run and run[2] in MONTHS else ""
+    return {"recurs": m[0].strip() if m else "", "until": until, "hours": {str(d): [h and h.isoformat("T", "minutes") for h in hours[d]] if d in hours else None for d in days}, "place": place, "price": price}
 
 
 # ---- pages that carry their events as data for their own scripts, whatever each of them calls it ----
@@ -627,7 +738,7 @@ def data_in(text):
 
 def carried(web, address, first, last, zone):
     """Pages that hold their events as data for their own scripts. More addresses may follow, separated by spaces."""
-    pages = leaves(web, address)
+    pages = leaves(web, address, first, last)
     return gleaned(((x, at) for text, at in pages for x in data_in(text)), first, last, zone, sum((hours_on(text) for text, _ in pages), Counter()))
 
 
@@ -725,8 +836,7 @@ def instant(v, x, zone, theirs=False):
 
 def hours_on(text):
     """The hours a page shows to people, and how often each: minutes after midnight."""
-    shown = html.unescape(re.sub(r"<(script|style)\b.*?</\1>|<[^>]*>", " ", text, flags=re.S | re.I))
-    return Counter(int(h) % 12 * 60 + int(m or 0) + 720 * (half in "pP") for h, m, half in re.findall(r"\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s?([ap])\.?m\b", shown, re.I))
+    return Counter(int(h) % 12 * 60 + int(m or 0) + 720 * (half in "pP") for h, m, half in re.findall(r"\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s?([ap])\.?m\b", visible(text), re.I))
 
 
 def clocks(both, shown=Counter()):
@@ -750,7 +860,7 @@ def clocks(both, shown=Counter()):
 def squarespace(web, address, first, last, zone):
     """The events page of a Squarespace site, as a visitor sees it."""
     out = []
-    for text, at in leaves(web, address):
+    for text, at in leaves(web, address, first, last):
         if "eventlist" not in text:
             raise Broken("no list of events on the page")
         for block in re.split(r"<article[^>]*class=\"[^\"]*eventlist-event", text)[1:]:
@@ -905,8 +1015,11 @@ def simpleview(web, base, first, last, zone):
             at = datetime(day.year, day.month, day.day, int(start[1]) % 24, int(start[2]))
             end = re.match(r"(\d{1,2}):(\d\d)", str(e.get("endTime") or ""))
             stop = at.replace(hour=int(end[1]) % 24, minute=int(end[2])) if end else None
-            out.append(Event(plain(e["title"]), plain(e.get("location") or house.get("title")), at, stop + timedelta(stop < at) if stop else None, urllib.parse.urljoin(base, str(e.get("url") or "")), plain(e.get("admission")), names(e.get("categories"), "catName"), "",
-                             plain(e.get("city") or house.get("city")), number(e.get("latitude")), number(e.get("longitude"))))
+            until = moment(e.get("endDate"), zone)[0]
+            for on in [at.date(), *recurring(str(e.get("recurrence") or ""), at.date(), min(last, until.date()) if until else last)]:
+                ahead = on - at.date()
+                out.append(Event(plain(e["title"]), plain(e.get("location") or house.get("title")), at + ahead, stop + timedelta(stop < at) + ahead if stop else None, urllib.parse.urljoin(base, str(e.get("url") or "")), plain(e.get("admission")), names(e.get("categories"), "catName"), "",
+                                 plain(e.get("city") or house.get("city")), number(e.get("latitude")), number(e.get("longitude")), again=on != at.date()))
         skip += len(docs)
         if len(docs) < 200:
             break
