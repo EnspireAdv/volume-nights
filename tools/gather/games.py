@@ -1,11 +1,13 @@
 """Home games of the season ahead: the NBA, the NHL and the colleges' basketball, out of the open schedules of SportsDataverse
-(https://sportsdataverse.org, CC BY 4.0). Its owners ask to keep what was downloaded instead of fetching it over and over, so this runs now
-and then by hand, and the mornings read what it left in data/games.json, in the form of data/cities.json.
+(https://sportsdataverse.org, CC BY 4.0), and the NFL, out of those of nflverse (https://github.com/nflverse, CC BY 4.0). Their owners ask to
+keep what was downloaded instead of fetching it over and over, so this runs now and then by hand, and the mornings read what it left in
+data/games.json, in the form of data/cities.json.
 
     python -m gather games --of <folder>
 
 The folder holds four files from https://github.com/sportsdataverse/sportsdataverse-data/releases: nba_schedule_2027.csv, nhl_schedule_2027.csv,
-mbb_schedule_2027.csv and wbb_schedule_2027.csv.
+mbb_schedule_2027.csv and wbb_schedule_2027.csv. The fifth is games.csv, from the release "schedules" of
+https://github.com/nflverse/nflverse-data/releases.
 """
 import csv
 import json
@@ -34,8 +36,18 @@ RINKS = {"Honda Center": ("Anaheim", "CA"), "TD Garden": ("Boston", "MA"), "Nati
          "Little Caesars Arena": ("Detroit", "MI"), "Amerant Bank Arena": ("Sunrise", "FL"), "Crypto.com Arena": ("Los Angeles", "CA"), "Prudential Center": ("Newark", "NJ"), "Bridgestone Arena": ("Nashville", "TN"),
          "UBS Arena": ("Elmont", "NY"), "Madison Square Garden": ("New York", "NY"), "Xfinity Mobile Arena": ("Philadelphia", "PA"), "Climate Pledge Arena": ("Seattle", "WA"), "SAP Center at San Jose": ("San Jose", "CA"),
          "T-Mobile Arena": ("Las Vegas", "NV"), "Capital One Arena": ("Washington", "DC")}
+# So does the NFL's, and it gives the hours of New York.
+NFL = dict(ARI="Cardinals", ATL="Falcons", BAL="Ravens", BUF="Bills", CAR="Panthers", CHI="Bears", CIN="Bengals", CLE="Browns", DAL="Cowboys", DEN="Broncos", DET="Lions", GB="Packers", HOU="Texans",
+           IND="Colts", JAX="Jaguars", KC="Chiefs", LA="Rams", LAC="Chargers", LV="Raiders", MIA="Dolphins", MIN="Vikings", NE="Patriots", NO="Saints", NYG="Giants", NYJ="Jets", PHI="Eagles",
+           PIT="Steelers", SEA="Seahawks", SF="49ers", TB="Buccaneers", TEN="Titans", WAS="Commanders")
+STADIUMS = {"State Farm Stadium": ("Glendale", "AZ"), "Mercedes-Benz Stadium": ("Atlanta", "GA"), "M&T Bank Stadium": ("Baltimore", "MD"), "Bank of America Stadium": ("Charlotte", "NC"),
+            "Soldier Field": ("Chicago", "IL"), "AT&T Stadium": ("Arlington", "TX"), "Empower Field at Mile High": ("Denver", "CO"), "Ford Field": ("Detroit", "MI"), "Reliant Stadium": ("Houston", "TX"),
+            "Lucas Oil Stadium": ("Indianapolis", "IN"), "EverBank Stadium": ("Jacksonville", "FL"), "SoFi Stadium": ("Inglewood", "CA"), "Allegiant Stadium": ("Las Vegas", "NV"),
+            "Hard Rock Stadium": ("Miami Gardens", "FL"), "Gillette Stadium": ("Foxborough", "MA"), "MetLife Stadium": ("East Rutherford", "NJ"), "Lincoln Financial Field": ("Philadelphia", "PA"),
+            "Lumen Field": ("Seattle", "WA"), "Levi's Stadium": ("Santa Clara", "CA"), "Nissan Stadium": ("Nashville", "TN"), "Northwest Stadium": ("Landover", "MD")}
 HALLS = {"Cabot Center": "Solomon Court"}  # as the house itself calls the floor
 ALSO = {"san-jose": {"stanford"}}  # just outside the circle, and still the town's own team
+AWAY = {"Levi's Stadium": "san-francisco", "Gillette Stadium": "boston"}  # the same, for a stadium whose town has other teams too
 EPOCH = date(2026, 12, 24)  # the day from which data/cities.json counts
 FREE = {date(2026, 12, 31), date(2027, 1, 1), date(2027, 1, 18), date(2027, 2, 15)}  # days when many have the afternoon off
 
@@ -73,6 +85,17 @@ def told(folder):
     for x in csv.DictReader(open(folder / "nhl_schedule_2027.csv", encoding="utf-8")):
         if x["game_state"] == "FUT" and x["venue"] in RINKS and x["home_team_abbr"] in NHL and x["away_team_abbr"] in NHL:
             yield x["game_time"], f"{NHL[x['home_team_abbr']]} vs {NHL[x['away_team_abbr']]}", x["venue"], *RINKS[x["venue"]], "NHL hockey", (64, 68), f"https://www.nhl.com/gamecenter/{x['game_id']}"
+    weeks = {}
+    for x in csv.DictReader(open(folder / "games.csv", encoding="utf-8")):
+        if not x["home_score"] and x["gametime"]:
+            weeks.setdefault((x["season"], x["week"]), []).append(x)
+    for games in weeks.values():
+        if len(games) > 1 and len({(x["gameday"], x["gametime"]) for x in games}) == 1:
+            continue  # the last week, before the league has given its games their days and hours
+        for x in games:
+            if x["stadium"] in STADIUMS:
+                at = datetime.fromisoformat(f"{x['gameday']}T{x['gametime']}").replace(tzinfo=ZoneInfo("America/New_York"))
+                yield at.isoformat(), f"{NFL[x['home_team']]} vs {NFL[x['away_team']]}", x["stadium"], *STADIUMS[x["stadium"]], "NFL football", (70, 74), ESPN.format("nfl", x["espn"])
 
 
 def paired(rows):
@@ -91,7 +114,7 @@ def made(folder):
     for at, title, hall, town, state, kind, (loud, good), link in told(folder):
         if (town, state) not in where:
             where[town, state] = near(town, state)
-        for key, miles in where[town, state]:
+        for key, miles in [*where[town, state], *([(AWAY[hall], 16)] if hall in AWAY else [])]:
             start = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(zones[key])
             hour = round(start.hour + start.minute / 60, 2)
             if hour < (12 if start.weekday() > 4 or start.date() in FREE else 16):
