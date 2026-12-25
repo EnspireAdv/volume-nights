@@ -229,12 +229,15 @@ def room_on(day):
 
 
 def best(finds, room, before=()):
-    """At most a screenful a night. Every further event of one kind, or at one place, has to be a little better than the last."""
-    nights, out, dropped = defaultdict(list), [], 0
+    """At most a screenful a night. Every further event of one kind, or at one place, has to be a little better than the last.
+    What was read by hand always stays. If it was on in the three days before as well, the app folds it away, so it takes no other event's place."""
+    nights, stood, out, dropped = defaultdict(list), defaultdict(set), [], 0
     for f in finds:
         nights[f[0][0]].append(f)
+        if f[3] == "hand":
+            stood[f[0][3], f[0][4]].add(f[0][0])
     for day, night in nights.items():
-        most = room(day)
+        most = room(day) + sum(f[3] == "hand" and bool(stood[f[0][3], f[0][4]] & {day - 1, day - 2, day - 3}) for f in night)
         if len(night) > most:
             night = [(f, f[1] + 4 * ((f[0][3], f[0][4]) in before) + 100 * (f[3] == "hand")) for f in night]
             night.sort(key=lambda x: -x[1])

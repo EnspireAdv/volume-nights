@@ -223,6 +223,7 @@ City of Los Angeles | civic | https://calendar.lacity.org
 @louisville
 Louisville Tourism | civic | https://www.gotolouisville.com/events-calendar/
 Louisville Downtown | civic | https://louisvilledowntown.org/all-events/
+Things To Lou | civic | https://things-to-lou.com/louisvillecalendar/
 University of Louisville | university | https://events.louisville.edu
 Louisville Free Public Library | library | https://events.lfpl.org/events/month
 Bellarmine University | university | https://events.bellarmine.edu
@@ -513,6 +514,7 @@ Emerald City Contra | dance | http://seattledance.org/contra/emeraldcity
 Visit Tucson | civic | https://www.visittucson.org/events/
 City of Tucson | civic | https://www.tucsonaz.gov/Events-directory
 Downtown Tucson | civic | https://downtowntucson.org/events/calendar
+KXCI Community Radio | civic | https://kxci.org/events/
 University of Arizona | university | https://events.arizona.edu
 University of Arizona calendar | university | https://calendar.arizona.edu
 Pima County Library | library | https://pima.bibliocommons.com/v2/events

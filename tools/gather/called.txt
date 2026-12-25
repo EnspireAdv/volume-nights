@@ -451,6 +451,8 @@ dallas/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | - | -
 fort-worth/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | - | -
 houston/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | = | Premier Wrestling
 visitelpaso.com | @ El Paso Zoo.* | = | El Paso Zoo
+elpasolive.com | @ The Rink | = | The Rink at WinterFest
+visitelpaso.com | The Rink Presents: (.+) | \1 | The Rink at WinterFest
 arts.emory.edu | @ Performing Arts Studio.* | = | Performing Arts Studio, Emory
 novobrew.com | @ Novo Brazil Brewery 901.* | = | Novo Brazil Brewing, Lane Ave
 thechillroomtempe.com | @ The Chill Room.* | = | The Chill Room, Tempe
@@ -1170,7 +1172,7 @@ visitelpaso.com | @ All tours meet at San Jacinto.* | = | San Jacinto Plaza
 events.elpasotexas.gov | Reintroduction of.* | - | -
 events.elpasotexas.gov | @ El Paso Downtown Artist.* | = | Downtown Artist and Farmers Market
 elpasolive.com | Free Holiday Movies.* | = | Plaza Theatre
-elpasolive.com | The Rink Presents: (.*) | \1 | The Rink
+elpasolive.com | The Rink Presents: (.*) | \1 | The Rink at WinterFest
 elpasolive.com | Jewel Box Series.* | = | Philanthropy Theatre
 plazaclassic.com | (Frozen|Die Hard) | - | -
 el-paso/ | @ Farmers Market at Ardovino's | = | Ardovino's Desert Crossing
@@ -1230,6 +1232,8 @@ topsecretcomedyclub.com | @ 44-46 Avenue A | = | Top Secret Comedy Club
 experiencescottsdale.com | (.*) at (Riot House|Cake|Whiskey Row) | = | \2
 experiencescottsdale.com | El Hefe on (Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s? | = | El Hefe
 experiencecolumbus.com | Twofer Tuesday Crowdwork Show | - | =
+experiencecolumbus.com/event/conservatory-aglow | Conservatory Aglow | - | =
+experiencecolumbus.com/event/wildlights | Wildlights | - | =
 fuelseattle.com | All day | - | =
 fortworth.com/event/the-damn-quails | The Damn Quails | - | =
 visitelpaso.com | Chill & Cheer New Year's Eve Party | - | =
@@ -1275,3 +1279,28 @@ charlotte/https://www.opentapclt.com | Daniel Sarjeant.* | - | -
 bostonfrogpond.com/events/legacy-and-light | .* | - | -
 fortworth.com/event/distinguished-artists-concert-series | .* | - | -
 el-paso/https://www.utepspecialevents.com/ | Land of the Sweets | = | Magoffin Auditorium
+corkandforkcapitola.com | @ Cork and Fork | = | Cork and Fork Capitola
+elpasolive.com | The Temptations.* | = | Plaza Theatre
+lumenfield.com/events/slander-2026 | .* | - | -
+lumenfield.com/events/fisher-2027 | .* | - | -
+wamutheater.com/events/fisher-2027 | .* | Fisher | WAMU Theater
+partiful.com/e/sCjMVj8mkrmH8yMFyias | .* | - | -
+humanitix.com/introduction-to-burlesque | (.*) @ Tony Williams.* | \1 | Tony Williams Dance Center
+tixr.com/groups/churchnightclub | Global Dance & .* Present (.*) | \1 | =
+tixr.com/groups/churchnightclub | @ The Church Nightclub | = | The Church
+las-vegas/https://www.area15.com/entertainment | New Years Eve at Altair Sky Lounge | New Years Eve at Altair | Runway Plaza, AREA15
+msg.com/madison-square-garden | @ The Garden | = | Madison Square Garden
+etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall | .* | = | Polaris Hall
+facebook.com/events/1092631270465665 | .* | - | -
+thesanantonioriverwalk.com | @ H-E-B Performance Hall | = | Tobin Center for the Performing Arts
+visitsanantonio.com | @ H-E-B Performance Hall | = | Tobin Center for the Performing Arts
+tickets.kremwerk.com/event/kremwerk-club-connect | .* | - | -
+popscenepresents.com/new-events/2027/1/23/44phantom | .* | = | Brick and Mortar
+nightsky.jpl.nasa.gov/events/129342 | .* | - | -
+miami/https://www.tickettailor.com/events/onthebside | The Encore | The Encore: Cunning Linguistics | =
+miami/https://www.tickettailor.com/events/onthebside | Mellow Dramatic | Mellow Dramatic Mondays Open Mic Poetry Party | =
+miami/https://www.tickettailor.com/events/onthebside | The B Side | - | -
+miami/https://www.tickettailor.com/events/onthebside | @ On The B Side | = | Katz Lounge, North Miami
+miami/https://onthebside.com/ | Open Mic | - | -
+lajollabythesea.com/event/nye-at-comedy-store | .* | - | -
+moonshine | (.*) at Moonshine (Flats|Beach) | \1 | Moonshine \2
