@@ -951,3 +951,12 @@ new-york | https://www.comedycellar.com/ | Thu | 19:30 | Comedy Cellar at the Vi
 new-york | https://www.comedycellar.com/ | Fri Sat | 20:00 | Comedy Cellar at the Village Underground | Village Underground | $25
 new-york | https://www.comedycellar.com/ | Sun | 20:00 | Comedy Cellar at the Village Underground | Village Underground | $18
 new-york | https://LVGSalsaSocial.com/ | 2nd 4th Sun | 18:00-22:00 | LVG Salsa Social | LVG Salsa Social, W 35th St | $25
+san-antonio | https://themixsa.com/full-event-listing/ | out | 80's Night.*|90'? ?Sunday Rewind.*|Mix Industry Night.*|EBSM Tuesday Nights.*|Propaganda.*|Night Of The Living Tone-Deaf Karaoke.*|Shelly
+san-antonio | https://themixsa.com/full-event-listing/ | Fri | 22:00-02:00 | 80's Night | The Mix
+san-antonio | https://themixsa.com/full-event-listing/ | 2026-12-25 2027-01-01 | 22:00-02:00 | 80's Night | The Mix
+san-antonio | https://themixsa.com/full-event-listing/ | Sun | 22:00 | 90'Sunday Rewind | The Mix | Free
+san-antonio | https://themixsa.com/full-event-listing/ | Mon | 22:00-02:00 | Mix Industry Night | The Mix
+san-antonio | https://themixsa.com/full-event-listing/ | Tue | 22:00 | EBSM Tuesday Nights | The Mix
+san-antonio | https://themixsa.com/full-event-listing/ | Wed | 22:00-02:00 | Propaganda | The Mix | Free
+san-antonio | https://themixsa.com/full-event-listing/ | Thu | 22:00-02:00 | Night Of The Living Tone-Deaf Karaoke | The Mix
+san-antonio | https://themixsa.com/full-event-listing/ | 2026-12-31 | 22:00-02:00 | Night Of The Living Tone-Deaf Karaoke | The Mix

@@ -443,8 +443,9 @@ def leaves(web, address):
 
 def page(web, address, first, last, zone):
     """Any page that lists its events as structured data. More addresses may follow, separated by spaces."""
-    out, both = [], []
+    out, both, shown = [], [], Counter()
     for text, at in leaves(web, address):
+        shown += hours_on(text)
         for kind, x in described(text):
             start, hour, utc = moment(x["startDate"], zone)
             status = str(x.get("eventStatus") or "")
@@ -459,7 +460,7 @@ def page(web, address, first, last, zone):
             if utc:
                 both.append((e, moment(re.sub(r"(Z|[+-]00:?00)$", "", str(x["startDate"]).strip()), zone)[0]))
             out.append(e)
-    clocks(both)
+    clocks(both, shown)
     return [e for e in out if first <= e.start.date() <= last and e.start.hour + e.start.minute]
 
 
@@ -626,11 +627,12 @@ def data_in(text):
 
 def carried(web, address, first, last, zone):
     """Pages that hold their events as data for their own scripts. More addresses may follow, separated by spaces."""
-    return gleaned(((x, at) for text, at in leaves(web, address) for x in data_in(text)), first, last, zone)
+    pages = leaves(web, address)
+    return gleaned(((x, at) for text, at in pages for x in data_in(text)), first, last, zone, sum((hours_on(text) for text, _ in pages), Counter()))
 
 
-def gleaned(pieces, first, last, zone):
-    """The events in pieces of data, whatever each site calls their parts. Takes (data, address of the page) one by one."""
+def gleaned(pieces, first, last, zone, shown=Counter()):
+    """The events in pieces of data, whatever each site calls their parts. Takes (data, address of the page) one by one, and the hours those pages show."""
     out, both = {}, []
     for piece, at in pieces:
         todo = [(piece, None)]
@@ -649,7 +651,7 @@ def gleaned(pieces, first, last, zone):
             if isinstance(x, (list, dict)):
                 todo += [(y, around) for y in (x.values() if isinstance(x, dict) else x) if isinstance(y, (list, dict))]
     both = [(e, raw) for e, raw in both if out.get((e.title, e.start)) is e]
-    clocks(both)
+    clocks(both, shown)
     return repeating([e for e in out.values() if first <= e.start.date() <= last and e.start.hour + e.start.minute])
 
 
@@ -721,13 +723,23 @@ def instant(v, x, zone, theirs=False):
     return None, None
 
 
-def clocks(both):
-    """Some sites write their own hours but call them UTC. The reading that puts more of them in the evening is the true one."""
+def hours_on(text):
+    """The hours a page shows to people, and how often each: minutes after midnight."""
+    shown = html.unescape(re.sub(r"<(script|style)\b.*?</\1>|<[^>]*>", " ", text, flags=re.S | re.I))
+    return Counter(int(h) % 12 * 60 + int(m or 0) + 720 * (half in "pP") for h, m, half in re.findall(r"\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s?([ap])\.?m\b", shown, re.I))
+
+
+def clocks(both, shown=Counter()):
+    """Some sites write their own hours but call them UTC. The true reading is the one that the page shows to people, or else the one that puts more of them in the evening."""
     good = lambda at: 16 <= at.hour + at.minute / 60 <= 22.1
+    stands = lambda starts: sum(min(n, shown[at]) for at, n in Counter(s.hour * 60 + s.minute for s in starts).items())
     if not any(raw.hour or raw.minute for _, raw in both):  # these are days, and nobody gave an hour
         for e, raw in both:
             e.start = raw
-    if sum(good(raw) for _, raw in both) > sum(good(e.start) for e, _ in both):
+    written, turned = stands(raw for _, raw in both), stands(e.start for e, _ in both)
+    if written == turned or 2 * max(written, turned) < len(both):  # an hour or two of these may just as well be when the house opens and closes
+        written, turned = sum(good(raw) for _, raw in both), sum(good(e.start) for e, _ in both)
+    if written > turned:
         for e, raw in both:
             e.end = e.end + (raw - e.start) if e.end else None
             e.start = raw
