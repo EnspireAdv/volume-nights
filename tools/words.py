@@ -14,7 +14,7 @@ NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar
 NOWHERE = re.compile(r"exact location|location (is|will|tb)|\b(tba|tbd|undisclosed|to be announced|register to)\b|^(gowanus/park slope|olympia / south beach)$", re.I)
 NEAR = "RESCHEDULED|NEW DATE|LAST CHANCE|JUST ADDED|TONIGHT|21\\+|18\\+|HOT(?=[!:])"
 SMALL = {"and", "the", "of", "with", "for", "&", "a", "an", "in", "at", "to", "on", "by", "from", "w/", "feat", "ft", "featuring", "presents", "+", "-", "x", "or", "vs", "vs."}
-KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV", "DC", "LA", "SF", "UFC", "NFL", "NBA", "NHL", "WWE", "MMA", "EDM", "II", "III", "IV", "BBQ", "MC", "OKC", "AI", "UK", "US", "ABBA", "AC/DC", "NOLA", "BPM", "ATL", "HQ", "IPA", "TBA", "VR", "3D", "2K", "90S", "80S"}
+KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV", "DC", "LA", "SF", "UFC", "NFL", "NBA", "NHL", "WWE", "MMA", "EDM", "II", "III", "IV", "BBQ", "MC", "OKC", "AI", "UK", "US", "ABBA", "AC/DC", "NOLA", "BPM", "ATL", "HQ", "IPA", "TBA", "VR", "3D", "2K", "BB", "BTS", "OZ"}
 
 
 MONTH = r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b\.?"
@@ -32,14 +32,15 @@ def calm(text):
     if len(letters) < 6 or sum(c.isupper() for c in letters) < 0.7 * len(letters):
         return text
     out = []
-    for w in text.split(" "):
+    for w in re.sub(r"\bw/(?=\w)", "w/ ", text).split(" "):
         bare = re.sub(r"[^\w&/+]", "", w).upper()
-        out.append(w.upper() if bare in KEEP else w[:1].upper() + w[1:].lower())
+        small = w[:1].upper() + w[1:].lower()
+        out.append("w/" if w.lower() == "w/" else w[:-1] + "s" if re.fullmatch(r"\W*\d\d+S", w) else w.upper() if bare in KEEP else re.sub(r"(?<=[:(])[a-z]", lambda m: m[0].upper(), small))
     return " ".join(out)
 
 
 def title(text, venue, city, top=46):
-    t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\({2,}\s*([^()]+?)\s*\){2,}", r"\1", squash(text)))  # (((folkYEAH!)))
+    t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\({2,}\s*([^()]+?)\s*\){2,}", r"\1", squash(text).replace("\\'", "'")))  # (((folkYEAH!)))
     t = re.sub(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+\d{1,2}(st|nd|rd|th)?\s+(?=[a-z\d]{3})|(?<=\w{3})\s+(poster|flyer|flier|[-\u2013|(\s]*\$\d+\)?)$", "", t, flags=re.I)
     t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)|(?<=\w)[\s,(|-]+\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\s*[-\u2013]\s*\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\)?$", "", t, flags=re.I)  # "w/ Megan Bernstein 7p-10p"
     t = re.sub(r"(?<=[\w)])[\s,|\u2013-]+\d{1,2}/\d{1,2}(/(20)?\d\d)?$|,? advance tickets.*$|(\s*:|\s+[\u2013-])\s*(on|at|in|with|and|of|the|for|by)$|\s+(has |have )?moved to\b.*$", "", t, flags=re.I)  # "Jack Nichols 1/16"
@@ -63,7 +64,9 @@ def title(text, venue, city, top=46):
         t = re.sub(r"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+\d{1,2}(:\d\d)?\s*([ap]\.?m\.?)?\s*(-|\u2013|to)\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s*\)?$", "", t, flags=re.I)
         t = re.sub(r"(?<=\w)[\s,|:(\u2013\u2014-]+(at\s+)?\d{1,2}(:\d\d\s*([ap]\.?m\.?)?|\s*[ap]\.?m\.?)\s*\)?$|(?<=\w{3})\s*[,|:(\u2013\u2014-]+\s*(on\s+)?(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\)?$", "", t, flags=re.I)
         t = re.sub(rf"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?((0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/(20)?\d\d)?|{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?)\)?[\s,]*$", "", t, flags=re.I)
-    t = re.sub(r"(?<=[\w)!?'\u2019])[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
+        t = re.sub(r"(?<=[\w)!?'\u2019])[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|[Tt]ill?|TILL?|[Uu]ntil|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
+        t = re.sub(r"[\s,|:(@\u2013\u2014-]+12\s?(midnight|noon)$", "", t, flags=re.I)  # "Jolly Jazzers @ -12midnight on"
+    t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)", "", t, flags=re.I)
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
     top += 12 * bool(re.search(r" vs\.? ", t))
@@ -90,8 +93,10 @@ def title(text, venue, city, top=46):
                 t = left
     away = rf"[\s,|-]+(in |at |of )?({re.escape(city)}|{re.escape(city)} [A-Z]{{2}})(,? [A-Z]{{2}})?(\s*20\d\d)?$"
     t = re.sub(away, "", t, flags=re.I) or t
-    t = calm(re.sub(r"\s+", " ", t)).strip(" -\u2013\u2014|:.,&\u00b7")
+    t = calm(re.sub(r"\s+", " ", re.sub(r"(?<=\w)(?<! the) details$", "", t, flags=re.I) if t.count(" ") > 2 else t)).strip(" -\u2013\u2014|:.,&\u00b7")
     t = re.sub(r"^[a-z][a-z ]+(?= vs\.? [A-Z])", lambda m: m[0].title(), t)  # "trail blazers vs. Boston Celtics"
+    if len(t) > top:
+        t = re.split(r"(?<=\w{4})[,.!] (?=(?:A|An|Join|Come|Enjoy|We|Our|With|Featuring) [a-z\d])", t)[0]  # "Free Improv Class, A 90-minute taste of our ..."
     if len(t) > top:
         cut = t[: top + 1].rsplit(" ", 1)[0].split(" ")
         for i, w in enumerate(cut):

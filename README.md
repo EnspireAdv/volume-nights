@@ -24,3 +24,4 @@ The reader keeps to what a site's robots.txt and terms ask, says that it is a pr
 - **Find** (`.github/workflows/find.yml`), by hand: visits places and writes down which of them have a calendar with something on it. The places are in `official.txt`, `venues.txt`, `clubs.txt`, `states.txt` and on the map.
 
 To try things out: `pip install lxml pyarrow numpy`, then in `tools/`: `python3 -m gather nights --only monterey --out /tmp/nights`.
+On Windows: `pip install lxml tzdata`, then `python -X utf8 -m gather nights --only monterey --out ..\nights`.

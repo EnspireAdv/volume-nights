@@ -156,7 +156,7 @@ reserve( (now|here))?
 .*\b(restaurant|bar|kitchen|doors?|patio|venue|museum|lounge|club|house)( is| re-?)? ?(opens?|closes?)\b.*
 (reverse|late[- ]night|all[- ]day|extended) happy hour
 .*\b(ribs?|wings?|tacos?|burgers?|oysters?|lobster|steaks?|crab|fish|pasta|pizza|beer|wine|drinks?|food|lunch|dinner|brunch|margaritas?|martinis?|cocktails?|bottle|happy hour) specials?
-(.* )?seatings?( reserve)?
+(\w+ )?seatings?( reserve)?
 \d+ ([\w-]+ )?(seats?|spots?|courses?)
 see (&|and) do
 see the (lounge|space|room|venue|restaurant|bar|menu)
@@ -233,3 +233,17 @@ your\b.* (starts|begins|awaits)( here)?
 no (tickets?|reservations?|rsvp|partner|experience|purchase|registration|cover( charge)?|wristband) (is |are )?(needed|required|necessary)\b.*
 the (night|evening|party|event)
 \d{1,2} de [a-z]+( de 20\d\d)?
+facebook( event)?( page)?
+\d+ events?,? \d+
+\d+ (places|spots|seats|tickets) (remaining|left|available)
+(mon|tue|wed|thu|fri|sat|sun)\.? (eve|mat|night)\.?
+.*\b(masks?|ids?|vaccination) required
+special events?( and exp\w+)?
+now: .*
+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\W*)+(at\b.*)?
+MONTH \d{1,2}(st|nd|rd|th)?\W*( to)?
+\d{0,2}\s?(noon|midnight)( to\b.*)?
+taught by\b.*
+presented
+web
+(we'?re |we are )?open (on )?(new year'?s?|christmas)( (eve|day))?( (at|from|until|till|til)\b.*)?

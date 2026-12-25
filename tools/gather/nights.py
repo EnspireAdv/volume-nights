@@ -163,7 +163,9 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
             got = tape.hear(mark, lambda: ask(reader, address, kind, place[6]))
             if kind in ("bar", "brewery", "winery", "restaurant", "cafe"):
                 source["games"] = len({e.title for e in got if re.search(r"\bvs?\b", e.title) or GAME.search(e.title)})
-            finds = pick.named([f for f in (sift(e, place, source, first, nights, why) for e in got) if f])
+            finds = [f for f in (sift(e, place, source, first, nights, why) for e in got) if f]
+            if reader in ("written", "page", "listing"):
+                finds = pick.named(finds)
             state[mark] = [today, [[str(first + timedelta(f[0][0])), *f] for f in finds]]
             return place, name, kind, finds, f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}"
         except (Broken, Closed) as e:

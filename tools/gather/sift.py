@@ -40,7 +40,7 @@ ROOM = re.compile(r"\b(rooms?|stage|screen|galler(y|ies)|pavilion|plaza|lounge|p
 HERE = re.compile(r"in[- ]?(store|person)|place|venue|location|main|here|on ?site|(our|the) (store|shop|bar|club|venue|gallery|theat(er|re)|brewery|taproom|museum)", re.I)
 CALLED = [[x.strip() for x in line.split(" | ")] for line in (Path(__file__).parent / "called.txt").read_text().splitlines() if line.count(" | ") == 3 and not line.startswith("#")]
 FAR_OFF = re.compile(r"(?:[(,@|\u2013-]|\b(?:in|at)\b|\d{4})\s*(?P<town>[A-Z][\w .'\u2019-]{2,24}), (A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|P[AR]|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
-                     r"|Israel|Italy|France|Germany|Spain|Canada|England|UK|Japan|China|Korea|Australia|Mexico|Ireland|Scotland|Portugal|Austria|Switzerland|Netherlands|Belgium|Sweden|Norway|Denmark|Finland|Poland|Greece|Turkey|Brazil|Argentina)\b\.?\)?\s*$")
+                     r"|Ala|Ariz|Calif|Colo|Conn|Fla|Ill|Ind|Mich|Minn|Neb|Nev|Okla|Tenn|Tex|Wis|Israel|Italy|France|Germany|Spain|Canada|England|UK|Japan|China|Korea|Australia|Mexico|Ireland|Scotland|Portugal|Austria|Switzerland|Netherlands|Belgium|Sweden|Norway|Denmark|Finland|Poland|Greece|Turkey|Brazil|Argentina)\b\.?\)?\s*$")
 SHUT = re.compile(r"\b(library|city hall|recreation|community (center|room)|senior center|museum)\b", re.I)  # they stay dark on Christmas Day and on New Year's Day, whatever the calendar repeats
 HOUSE = re.compile(r".*\b(church|cathedral|synagogue|temple|chapel|hall|theat(er|re)|cent(er|re)|auditorium|library|school|h\.s\.|museum|park|club|bar|cafe|brewery|arena|stadium|pavilion|lounge|tavern|saloon|winery|vineyards?)[^,]*, (?P<town>[^,]+)(, [A-Z]{2})?", re.I)
 # What calendars write when nobody gave a name.
