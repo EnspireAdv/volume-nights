@@ -133,6 +133,9 @@ def searching(out, places, rounds, record, play, most, until, own, day=""):
     usual, rounds = rounds, [r for r in ("found", "official", "known", "clubs", "states", "rest", "map", "tables") if r in rounds or any(r in some for some in own.values())]
     first, last = window()
     lists, report, asked = {"official": listed("official.txt"), "known": known(), "clubs": listed("clubs.txt"), "states": states()}, [], Counter()
+    if "rest" in rounds and not play:
+        lists["rest"] = {p[0]: [(" | ".join(title), kind, site, float(lat), float(lon)) for *title, kind, site, lat, lon in (x.split(" | ") for x in f.read_text().splitlines())]
+                         for p in places if (f := HERE / "rest" / f"{p[0]}.txt").exists()}
     if day:
         lists = waiting(lists, places, day)
     if not play and {"map", "tables"} & set(rounds):
@@ -146,9 +149,6 @@ def searching(out, places, rounds, record, play, most, until, own, day=""):
         print("the open map took", round(time.time() - began), "seconds:", {k: (len(v["map"]), len(v["tables"]), len(v["towns"])) for k, v in there.items()}, flush=True)
     if "found" in rounds and not play:
         lists["found"] = {p[0]: again(p[0]) for p in places}
-    if "rest" in rounds and not play:
-        lists["rest"] = {p[0]: [(" | ".join(title), kind, site, float(lat), float(lon)) for *title, kind, site, lat, lon in (x.split(" | ") for x in f.read_text().splitlines())]
-                         for p in places if (f := HERE / "rest" / f"{p[0]}.txt").exists()}
     work = []
     for which in rounds:  # every city gets its most promising places first, in case the time runs out
         for place in places:
@@ -177,6 +177,10 @@ def host(site):
     return site.split("/")[2].lower().removeprefix("www.")
 
 
+# Where the look also takes in the places of the open map that nobody has visited yet, the ones in rest/.
+THOROUGH = ("monterey", "san-diego")
+
+
 def one_more_look(out, places, before, minutes):
     """Looks again at the places on our lists that have no calendar yet, all of them the first time and then each once a week, and reads what can be read
     there now. It all goes to <out>/new, where somebody checks it before it joins found/ and the nights. Each half is a program of its own with a time
@@ -184,23 +188,29 @@ def one_more_look(out, places, before, minutes):
     new, seen = out / "new", Path(tempfile.mkdtemp())
     new.mkdir(exist_ok=True)
     day = date.today().weekday() if before and (before / "new").exists() else "all"
+    rounds = ["known", "official", "clubs", "states"]
+    only = ",".join(f"{p[0]}:{'+'.join([*rounds, 'rest'])}" if p[0] in THOROUGH else p[0] for p in places)
     try:
-        for job in (["find", "--waiting", day, "--rounds", "known,official,clubs,states", "--minutes", minutes, "--out", seen], ["nights", "--found", seen / "found", "--out", new]):
+        for job in (["find", "--waiting", day, "--rounds", ",".join(rounds), "--minutes", minutes, "--out", seen], ["nights", "--found", seen / "found", "--out", new]):
             with open(seen / "said.txt", "w") as said:
-                subprocess.run([str(x) for x in (sys.executable, "-X", "utf8", "-m", "gather", *job, "--only", ",".join(p[0] for p in places))], cwd=HERE.parent, stdin=subprocess.DEVNULL, stdout=said,
+                subprocess.run([str(x) for x in (sys.executable, "-X", "utf8", "-m", "gather", *job, "--only", only)], cwd=HERE.parent, stdin=subprocess.DEVNULL, stdout=said,
                                stderr=subprocess.STDOUT, timeout=60 * minutes * 2, check=True, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         went = "looked at"
     except (OSError, subprocess.SubprocessError) as e:
         went = f"{type(e).__name__} while looking at"
     for f in new.glob("*.json"):
         f.unlink()  # the app would not look for them, but somebody else might take them for the nights
+    here = lambda text: re.sub(r"[A-Za-z]:\\[^|'\"\n]*", "...", text)  # it goes on a public page, without the folders of this computer
     count = []
     for folder in ("how", "found"):
-        lines = [f"{f.stem} | " + re.sub(r"[A-Za-z]:\\[^|'\"]*", "...", line) for f in sorted((seen / folder).glob("*.txt")) for line in f.read_text().splitlines() if line]  # without the folders of this computer
+        lines = [f"{f.stem} | {here(line)}" for f in sorted((seen / folder).glob("*.txt")) for line in f.read_text().splitlines() if line]
         (new / f"{folder}.txt").write_text("\n".join(lines) + "\n")
         count.append(len(lines))
+    line = f"{went} {count[0]} places without a calendar, {count[1]} calendars there now"
+    said = (seen / "said.txt").read_text(errors="replace") if (seen / "said.txt").exists() else ""
+    (new / "went.txt").write_text(f"{line}\n\n{here(said)[-3000:]}\n")
     shutil.rmtree(seen, ignore_errors=True)
-    print(went, count[0], "places without a calendar,", count[1], "calendars there now")
+    print(line)
 
 
 # Why a visit may well end better another time.
@@ -276,7 +286,7 @@ def main():
     p.add_argument("--rounds", default="official,known,clubs,states,map,tables", help="find: what to look at; found stands for the calendars that are known already, rest for the places that gave no answer")
     p.add_argument("--waiting", default="", help="find: only the places that have no calendar yet, all of them or the seventh of one day, 0 for Monday to 6")
     p.add_argument("--found", default="", help="nights: only the calendars in this folder, and nothing else")
-    p.add_argument("--more", type=float, default=10, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
+    p.add_argument("--more", type=float, default=12, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
     p.add_argument("--most", type=int, default=0, help="find: at most this many places in every round, a sample for a trial")
     p.add_argument("--minutes", type=float, default=80, help="find: stop looking after so many minutes and keep what was found")
     p.add_argument("--record", action="store_true", help="also keep what was read: nights in tape.json.gz, find in pages/")

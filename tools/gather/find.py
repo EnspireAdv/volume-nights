@@ -21,7 +21,7 @@ from .tape import Shelf
 from .web import TERMS, Broken, Closed, Visit, Web
 
 # How far around the middle of a city to look, in kilometers.
-REACH = {"monterey": 42, "los-angeles": 24, "houston": 22, "dallas": 20, "phoenix": 24, "san-antonio": 20, "jacksonville": 24, "san-francisco": 10, "san-jose": 14, "new-york": 13, "fort-worth": 18, "miami": 18, "san-diego": 36}
+REACH = {"monterey": 42, "los-angeles": 24, "houston": 22, "dallas": 20, "phoenix": 24, "san-antonio": 20, "jacksonville": 24, "san-francisco": 10, "san-jose": 14, "new-york": 13, "fort-worth": 18, "miami": 18, "san-diego": 60}
 # How the postal codes there begin, so that a namesake in another town is not taken for the place next door.
 ZIPS = {"atlanta": "303 300 302 301", "austin": "787 786", "baltimore": "212 210 211 207", "boston": "021 024 018 019 022 020 023", "charlotte": "282 281 280 297", "chicago": "606 601 604 607 602 603 600 608 605",
         "columbus": "432 430 431", "dallas": "752 750 751 760 753 761", "denver": "802 800 801 804 806", "detroit": "482 480 481", "el-paso": "799 798 880", "fort-worth": "761 760 762", "houston": "770 775 774 773",
