@@ -722,3 +722,39 @@ louisville | https://kbsblues.com/events | Wed | 20:00 | Open jam | Stevie Ray's
 louisville | https://kbsblues.com/events | Wed | 20:00 | Blues jam | Frank's Whiskey Place
 louisville | https://kbsblues.com/events | Thu | 19:00 | Thursday Night Throwdown | Stevie Ray's Blues Bar
 louisville | https://kbsblues.com/events | Thu | 18:30-21:30 | Jam Night | Mercurio's Music & RestoBar
+indianapolis | https://guggmanhausbrewing.com/indianapolis-guggman-haus-events | out | Trivia
+indianapolis | https://guggmanhausbrewing.com/indianapolis-guggman-haus-events | Tue | 19:30-21:00 | Tuesday Night Trivia | Guggman Haus, 46th Street
+indianapolis | https://guggmanhausbrewing.com/indianapolis-guggman-haus-events | Wed | 19:30-21:00 | Wednesday Night Trivia | Guggman Haus Brewing Co
+louisville | https://www.saintspizza.com/ | out | .*
+louisville | https://www.saintspizza.com/ | Mon | 19:00 | Heinsight Trivia | Saints Pizza Pub & SkyBar | Free
+louisville | https://www.saintspizza.com/ | Tue | 19:00 | Music Bingo | Saints Pizza Pub & SkyBar | Free
+memphis | https://www.memphisbluessociety.com/events | out | Open Mic.*
+memphis | https://www.memphisbluessociety.com/events | Thu | 19:30-23:00 | MBS Blues Jam | RockHouse Live Memphis
+memphis | https://www.memphisbluessociety.com/events | 2nd 4th Tue | 18:00-21:00 | Open Mic Night | The Haystack, Millington
+memphis | https://www.memphisbluessociety.com/events | Tue | 19:00-23:00 | Open Mic Night | RockHouse Live Memphis
+memphis | https://www.memphisbluessociety.com/events | Wed | 18:00-22:00 | Open Mic / Jam | Hernando's Hideaway
+memphis | https://www.thesliderinn.com | out | .*
+memphis | https://www.thesliderinn.com | Wed | 19:00 | General Team Trivia | Slider Inn Midtown
+memphis | https://www.thesliderinn.com | Thu | 19:00 | General Team Trivia | Slider Inn Downtown
+memphis | https://www.thesliderinn.com | Thu | 19:00 | Cerrito Music Bingo | Slider Inn Midtown
+memphis | https://memphissmokescigarlounge.com/events | out | .*
+memphis | https://memphissmokescigarlounge.com/events | Thu | 17:00 | Game Night | Memphis Smokes Cigar Lounge
+memphis | https://memphissmokescigarlounge.com/events | Wed | 18:00 | The Big SisStars Almighty | Memphis Smokes Cigar Lounge
+memphis | https://brookhavenpubandgrill.com/calendar | out | .*
+memphis | https://brookhavenpubandgrill.com/calendar | Tue | 19:30 | Trivia Night | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | Mon | 19:00 | The Penny Hardaway Radio Show | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-07 | 21:00-23:00 | Liquid Paper Boys | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-14 | 21:00-23:00 | Devan | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-21 | 21:00-23:00 | Nettie Parr Project | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-28 | 21:00-23:00 | Tatum Shappley | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2026-12-25 2027-01-01 2027-01-08 2027-01-16 2027-01-22 2027-01-30 | 21:00-00:00 | Charvey | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2026-12-26 2027-01-23 | 21:00-00:00 | Super 5 Trio | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-02 | 21:00-00:00 | Devan | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-09 | 21:00-00:00 | Pistol & the Queen | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-15 | 21:00-00:00 | Tatum Shappley | Brookhaven Pub & Grill
+memphis | https://brookhavenpubandgrill.com/calendar | 2027-01-29 | 21:00-00:00 | JP & Reagan | Brookhaven Pub & Grill
+columbus | http://clubdiversity.com/entertainment-events/ | out | .*
+columbus | http://clubdiversity.com/entertainment-events/ | Wed | 19:00 | Wednesday Night Karaoke | Club Diversity
+columbus | http://clubdiversity.com/entertainment-events/ | Sun | 19:00 | Sunday Karaoke | Club Diversity
+columbus | http://clubdiversity.com/entertainment-events/ | Thu | 21:00-23:00 | Thomas Crumley | Club Diversity
+columbus | http://clubdiversity.com/entertainment-events/ | 2nd Mon | 18:00-20:00 | Monday Munchies | Club Diversity

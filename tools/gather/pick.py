@@ -18,9 +18,11 @@ USUALLY = {"open", "mic", "trivia", "quiz", "quizzo", "quizzes", "team", "dj", "
            "speed", "dating", "friending", "singles", "dungeons", "dragons", "magic", "gathering", "board", "chess", "first", "last", "walk", "happy", "hour", "industry", "ladies", "taco", "tacos", "wing", "wings", "down", "funday", "free", "weekly", "tournament", "league", "poker", "darts", "pinball",
            "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "holiday", "christmas", "nye", "kids", "family", "group", "meeting", "jam", "session", "knit", "knitting", "crochet"}
 COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall", "house", "room", "lounge", "ballroom", "auditorium", "stage", "main", "downtown", "cafe", "coffee", "brewery", "brewing", "company", "co", "library", "branch", "public", "park", "arena",
-                  "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom"}
+                  "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "st", "avenue", "ave", "road", "rd", "blvd", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom"}
 
 
+# Lists that give every bar a page of its own: two pages are two bars, however much their names are alike.
+APART = re.compile(r"//(?:www\.)?(challengeentertainment|geekswhodrink|nyctrivialeague)\.com/")
 # Houses where one evening is like the next, whatever is painted: two a night are enough.
 ALIKE = {"paintingwithatwist.com", "punchpass.com"}
 
@@ -45,6 +47,8 @@ def house(link):
 def same(a, b):
     """Whether two rows of one night tell of the same thing. Each: (row, title words, venue words)."""
     (x, t1, v1), (y, t2, v2) = a, b
+    if x[7] != y[7] and (one := APART.search(x[7])) and (other := APART.search(y[7])) and one[1] == other[1]:
+        return False
     t, v, near = len(t1 & t2), len(v1 & v2), abs(x[8] - y[8])
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 - USUALLY and house(x[7]) and house(x[7]) == house(y[7]):
         return True  # three museums of one university tell of the same evening
@@ -207,7 +211,7 @@ def best(finds, room, before=()):
             kinds, rooms, hours, ranked = Counter(), Counter(), Counter(), []
             for f, good in night:
                 k, r, h = f[2], f[0][4].lower(), int(f[0][8] * 2)
-                ranked.append((good - (2.2 if k == "karaoke" else 1.1) * kinds[k] - 9 * rooms[r] - 0.35 * hours[h], f))
+                ranked.append((good - (2.2 if k in ("karaoke", "trivia") else 1.1) * kinds[k] - 9 * rooms[r] - 0.35 * hours[h], f))
                 kinds[k] += 1
                 rooms[r] += 1
                 hours[h] += 1
