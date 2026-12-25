@@ -25,6 +25,7 @@ On a computer of our own, not on GitHub's, which are there for building and test
 
 - **Every morning:** `python -X utf8 tools/daily.py` fetches the latest program and the last reading, reads all calendars (about half an hour) and puts the new nights on the branch. If much less comes back than the day before, the old reading stays. `mornings.txt` on the branch says how each morning went.
 - **On Windows** `tools/daily.ps1` sets that up: `powershell -ExecutionPolicy Bypass -File tools\daily.ps1 daily` (or `once`, or `off`). It needs Python and a git that may push here, and tries everything out before it plans anything.
+- **Read by hand:** evenings that no program can read are in `data/cities.json`. `python tools/hand.py` writes them there, one a line, every week of a season, or out of `data/season-2026-27.txt`, the ice rinks and light walks of this winter with their hours.
 - **Put right by hand:** names and places in `tools/gather/called.txt`, and in `weekly.txt` the weeks of houses whose page the program read wrongly, as the page tells them.
 - **New calendars**, now and then and by hand: `python -X utf8 -m gather find --only monterey --out ../work/found` in `tools/` visits places and writes down which of them have a calendar with something on it. The places are in `official.txt`, `venues.txt`, `clubs.txt`, `states.txt` and on the map.
 
