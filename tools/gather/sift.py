@@ -3,6 +3,7 @@
 One event becomes one row, the way the app reads it: [night, loudness, hours, title, place, price, flags, link, starts, last moment worth going].
 Beside each row stands how good a find it is, for nights that hold more than anyone could look through.
 """
+import json
 import re
 import zlib
 from dataclasses import replace
@@ -51,7 +52,7 @@ HOLLOW = re.compile(rf"""\W*(@[\w.]+|here|book|reserve( (now|here))?|opening|exp
 |this (show|week)|packages?|this week (&|and\b|at\b|on\b).*|do\d{{3}}|days?|session|welcome|on view|(more|full) details\b.*|share this\b.*|registration( is)? open|free event|members only|\d+ (shows?|dates?|performances?|times?) available|(when|where|location):.*|let us (introduce|help|host|know|take|show|make|cook|cater)\b.*|there (are|is) (no|currently)\b.*|.*\b(in observance|\d+ per person|will meet|featured in|don'?t wait|(have|has) all (the )?tvs|come (unwind|relax))\b.*|we('| a)?re (closing|reopening)\b.*|we (offer|reopen|accept)\b.*|(service )?industry( (&|and) patrons?)? night|[\d:]+ is the\b.*|every ?day:.*|.*\bhours open|.*, so (don'?t|come|get)\b.*|(weekly )?(on )?((mon|tues|wednes|thurs|fri|satur|sun)days?( and )?)+( every week| weekly)?|call for (applications|entries|artists|submissions|art)
 |individual events\b.*|this is some text\b.*|\[\w+\]|ticketed events?|official (web)?site|(other )?faqs?|next: .*|([\d:]+ )*table for \d+\b.*|next|view|previous|\W*google maps?|announcements?|(go |back |return )?to (the )?top|(read|see|view|show) (all\b.*|more(?! about)\b.*)|address|(listen|watch|stream) (on|now)\b.*|(weekly|monthly|daily), .*|((see|view|read) )?(the |our )?(refund |return |cancellation |ticket )?polic(y|ies)|\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]*|see (&|and) do|discover( more)?|go ahead|know before you go|dress( code)?|website inputs|eventbrite
 |time( (&|and) (location|place)|: to)?|upcoming (dates?|events?|shows?)|(executive|business|express|power) lunch|(lunch|dinner|brunch): .*|(lunch|dinner|brunch) reservations|(current )?(movie|film) schedule\b.*|ticket sales\b.*|creating memorable\b.*
-|no (public )?((class(es)?|jam|meetings?|trivia|karaoke|tours?|open mic)\b.*|(shows?|music)( (today|tonight|this|on)\b.*)?)|whether you\b.*|(?-i:[A-Z][\w.'-]+( [A-Z][\w.'-]+){{0,2}}, [A-Z]{{2}})|teams? \d+|(.* )?(power ?ball|mega ?millions)|.*\bclos(es|ing) (early|at)\b.*|beer garden events?
+|no (take-?out|outside (food|drinks?)|refunds?|cover|pets|smoking|reservations?)\b.*|no (public )?((class(es)?|jam|meetings?|trivia|karaoke|tours?|open mic)\b.*|(shows?|music)( (today|tonight|this|on)\b.*)?)|whether you\b.*|(?-i:[A-Z][\w.'-]+( [A-Z][\w.'-]+){{0,2}}, [A-Z]{{2}})|teams? \d+|(.* )?(power ?ball|mega ?millions)|.*\bclos(es|ing) (early|at)\b.*|beer garden events?
 |(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|open level)(( (&|and) |[ /])(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|levels?))*( class(es)?)?|(reverse|late[- ]night|all[- ]day|extended) happy hour
 |(christmas|new year'?s?)( (day|eve))?\W+(we('| a)re )?open\b.*|(we('| a)re )?open\b.*\b(christmas|new year'?s?|thanksgiving)( (day|eve))?|.*\b\d{{2,5}} ([NSEW]\.? )?[\w.]+ ([\w.]+ )?(st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|hwy|highway|pkwy|parkway)\b\.?( [NS][EW]\b)?(,.*)?)\W*""".replace("\n", ""), re.I)
 # Two teams on the screens of a bar are no evening of its own, unless the bar makes one of them.
@@ -64,10 +65,12 @@ ACTS = r"(open|jam|live|music|jazz|blues|karaoke|trivia|quiz\w*|bingo|comedy|pok
 OF_A_DAY = re.compile(rf"^(the |weekly |every )?(?P<before>{'|'.join(DAYS)})s?( nights?| evenings?| afternoons?)? {ACTS}\b|\b({ACTS}|first|second|third|fourth|last|[1-5](st|nd|rd|th)) (?P<after>{'|'.join(DAYS)})s?\b", re.I)
 # What a holiday is called, and from when to when it may be called that.
 FEASTS = [(re.compile(p, re.I), a, b) for p, a, b in (
-    (r"new year'?s eve|\bnye\b", (12, 29), (1, 2)), (r"christmas eve\b", (12, 23), (12, 25)), (r"christmas (day|dinner|brunch|buffet|morning)\b", (11, 20), (12, 27)),
+    (r"new year'?s eve|\bnye\b|(?<!lunar )(?<!chinese )(?<!old )\bnew year'?s? (fireworks|party|bash|ball|gala|countdown|toast)\b", (12, 29), (1, 3)), (r"christmas eve\b", (12, 23), (12, 25)), (r"christmas (day|dinner|brunch|buffet|morning)\b", (11, 20), (12, 27)),
     (r"\b(hallowe'?en|friendsgiving|thanksgiving)\b", (9, 1), (12, 1)), (r"\b(gal|val)entine'?s\b", (1, 25), (2, 20)), (r"\bst\.? (patrick|paddy)", (2, 25), (3, 25)))]
 # Towns that are never around the corner, unless they are the one that is asked for.
 AWAY = {bare(p[1]) for p in PLACES} | {bare(x) for x in "Berlin,London,Paris,Madrid,Barcelona,Rome,Milan,Vienna,Munich,Hamburg,Amsterdam,Brussels,Copenhagen,Stockholm,Oslo,Dublin,Edinburgh,Glasgow,Manchester,Tokyo,Osaka,Seoul,Hong Kong,Singapore,Sydney,Melbourne,Toronto,Montreal,Vancouver,Mexico City,Brooklyn,Orlando,Tampa,St. Louis,Kansas City,Minneapolis,Milwaukee,Cleveland,Cincinnati,Pittsburgh,Buffalo,New Orleans,Salt Lake City,Sacramento,Albuquerque,Boise,Honolulu,Raleigh,Richmond,Providence,Hartford,Omaha,Des Moines,Madison,Birmingham,Anchorage,Scottsdale,Aspen,Palm Beach,West Palm Beach,Santa Fe,Palm Springs,Fort Lauderdale,East Hampton,Southampton,Beaumont,Corpus Christi,Bossier City,Shreveport,Lubbock,Amarillo,Waco,Killeen,College Station,Laredo,McAllen,Tulsa,Baton Rouge,Mobile,Tallahassee,Chattanooga,Knoxville,Lexington,Dayton,Toledo,Grand Rapids".split(",")}
+# Every town around every city, to know the branch in Plano from the one down the road.
+TOWNS = {town for f in (Path(__file__).parent / "places").glob("*-towns.json") for town in json.loads(f.read_text())}
 # Nights that are about being with other people come first: they are what this app is for.
 TOGETHER = re.compile(r"\b(trivia|quiz|bingo|karaoke|open mic|jam session|board games?|game night|chess|mahjong|run club|social|meet-?up|mixer|book club|silent book|salsa|bachata|swing|contra|square dance|line danc\w+|tango|two[- ]step|lessons?|workshop|craft\w*|knit\w*|stitch\w*|paint\w*|pottery|cooking|tasting"
                       r"|language exchange|conversation|supper club|potluck|storytelling|story slam|poetry slam|sing-?along|community|dance party|speed friending|singles|walk|ride|hike)\b", re.I)
@@ -133,6 +136,8 @@ def sift(e, place, source, first, nights, why):
         return no("only says where")  # "Vibrato Grill Jazz" at vibratogrilljazz.com
     if (spot := HOUSE.fullmatch(e.title.strip())) and (bare(spot["town"]) in source["towns"] or bare(spot["town"]) == bare(city)):
         return no("only says where")  # "Valley Presbyterian Church, Green Valley"
+    if re.match(r"\W*(only )?\$\s?\d", e.title):
+        return no("something to eat")  # "$4.50 Slice + Soda"
     if re.search(r"\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", e.title):
         return no("a telephone number")
     if re.search(r"\bsold[ -]?out\b", e.title, re.I):
@@ -170,6 +175,10 @@ def sift(e, place, source, first, nights, why):
         return no("too far away")  # "80's Night @ Beaumont", at a bar that has houses in five towns
     if re.search(r"\bNYC\b", e.venue) and city != "New York":
         return no("too far away")
+    if not source["many"] and told_apart(source["name"]) & told_apart(e.venue):  # "Mic Drop Comedy Plano", on the page of the one in San Diego
+        last = [bare(" ".join(e.venue.split()[-n:])) for n in (1, 2, 3)]
+        if any(x in TOWNS | AWAY for x in last) and not any(x in source["towns"] or x == bare(city) for x in last) and bare(e.venue) != bare(source["name"]):
+            return no("too far away")
     miles = apart(place[4], place[5], lat, lon)
     if miles > REACH.get(key, 16) / 1.609 * 1.35 + 3:
         return no("too far away")

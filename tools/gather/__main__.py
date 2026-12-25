@@ -135,7 +135,7 @@ def searching(out, places, rounds, record, play, most, until, own):
     if "found" in rounds and not play:
         lists["found"] = {p[0]: again(p[0]) for p in places}
     if "rest" in rounds and not play:
-        lists["rest"] = {p[0]: [(*title, kind, site, float(lat), float(lon)) for *title, kind, site, lat, lon in (x.split(" | ") for x in f.read_text().splitlines())]
+        lists["rest"] = {p[0]: [(" | ".join(title), kind, site, float(lat), float(lon)) for *title, kind, site, lat, lon in (x.split(" | ") for x in f.read_text().splitlines())]
                          for p in places if (f := HERE / "rest" / f"{p[0]}.txt").exists()}
     work = []
     for which in rounds:  # every city gets its most promising places first, in case the time runs out
