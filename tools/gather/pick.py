@@ -7,8 +7,6 @@ from .find import ELSEWHERE
 
 # Which telling wins when two calendars hold the same event: read by hand, the place itself, tickets, everyone else.
 TRUST = {"hand": 5, "place": 4, "tickets": 3, "civic": 2, "search": 1}
-MOST = {4: 72, 5: 80}  # Fridays and Saturdays hold a little more
-USUAL_MOST = 60
 EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show"}
 # Words that half of all venues carry, and that say nothing about which one it is.
 USUALLY = {"open", "mic", "trivia", "quiz", "quizzo", "quizzes", "team", "dj", "djs", "craft", "crafts", "poker", "potluck", "burlesque", "cabaret", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
@@ -101,13 +99,18 @@ def join(finds, city=""):
     return out
 
 
-def best(finds, weekday, before=()):
+def room_on(day):
+    """How many things a night holds at most: a little more on Fridays and Saturdays, and on New Year's Eve."""
+    return 80 if (day.month, day.day) == (12, 31) else {4: 72, 5: 80}.get(day.weekday(), 60)
+
+
+def best(finds, room, before=()):
     """At most a screenful a night. Every further event of one kind, or at one place, has to be a little better than the last."""
     nights, out, dropped = defaultdict(list), [], 0
     for f in finds:
         nights[f[0][0]].append(f)
     for day, night in nights.items():
-        most = MOST.get(weekday(day), USUAL_MOST)
+        most = room(day)
         if len(night) > most:
             night = [(f, f[1] + 4 * ((f[0][3], f[0][4]) in before) + 100 * (f[3] == "hand")) for f in night]
             night.sort(key=lambda x: -x[1])

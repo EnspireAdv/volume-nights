@@ -65,6 +65,7 @@ def calendars(place):
         out.append(("nineteen", REGIONS[place[0]], "19hz", "electronic", place[4], place[5]))
     out.append(("openmikes", f"{place[1].removesuffix(' County').replace(' ', '+')}-{place[3]} {TOWNS.get(place[0], '')}".strip(), "openmikes.org", "mics", place[4], place[5]))
     out.append(("geeks", "all", "Geeks Who Drink", "mics", place[4], place[5]))
+    out.append(("mahj", "all", "MAHJ MAHJ", "mics", place[4], place[5]))
     if place[0] == "new-york":
         out.append(("nycparks", "all", "NYC Parks", "civic", place[4], place[5]))
         out.append(("nyctrivia", "all", "NYC Trivia League", "mics", place[4], place[5]))
@@ -144,7 +145,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
 
     def ask(reader, address, kind, zone):
         """What a calendar says. One that serves several cities is asked once, and all of them listen."""
-        if kind != "state" and reader != "geeks":
+        if kind != "state" and reader not in ("geeks", "mahj"):
             return readers.READERS[reader](web, address, first, last, zone)
         with turns.setdefault((reader, address), threading.Lock()):
             if (reader, address) not in heard:
@@ -201,7 +202,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
         seen = set()
         if before and (before / f"{key}.json").exists():
             seen = {(e[3], e[4]) for e in json.loads((before / f"{key}.json").read_text())}
-        rows, dropped = pick.best(finds, lambda d: (first + timedelta(d)).weekday(), seen)
+        rows, dropped = pick.best(finds, lambda d: pick.room_on(first + timedelta(d)), seen)
         text = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
         (out / f"{key}.json").write_text(text)
         sky = [(air.get(key) or {}).get("nights", {}).get(d, "") for d in days]

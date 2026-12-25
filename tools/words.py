@@ -5,8 +5,8 @@ Nothing is invented here: titles and venues are only shortened, and the loudness
 import html
 import re
 
-NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar|zoom|livestream|kids?|children'?s?|toddlers?|playgroup|story ?time|babies|family (event|day|fun)|teens?|youth|senior center
-|bible|worship|prayer|sermon|sunday school|discipleship|support group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
+NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar|zoom|livestream|kids?|children'?s?|toddlers?|playgroup|story ?time|babies|family (event|day|fun|films?|movies?)|teens?|youth|senior center
+|bible|worship|prayer|sermon|sunday school|discipleship|support group|group therapy for|therapy group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
 |pitch|fundraising program|seminar|certification|cpr|training|bootcamp|job fair|career fair|blood drive|open house|orientation|tax|real estate|investor
 |parking|shuttle|2[- ]for[- ]1|giveaway|vip (package|upgrade)|upgrade|add[- ]on|premium seating|club access|suite rental|gift card|season pass|deposit
 |town ?hall|nlh|nl hold ?'?em|plo|no[- ]limit|cash game|lowest rate|cancell?ed|postponed|sold out|private event|closed|tryouts?|practice|rehearsal|class pack|staff meeting|wheelchair|strip club|male revue|acupuncture|playdate|speed dating for)\b""".replace("\n", ""), re.I)
@@ -55,6 +55,7 @@ def title(text, venue, city, top=46):
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
     top += 12 * bool(re.search(r" vs\.? ", t))
+    t = re.sub(r"[\s\u2013-]*\(\W*(to|at|from|and)?\W*\)$|^NYC \| ", "", t)  # "Karaoke Night - ( to)", when the hours stood inside
     t = re.sub(rf"\s*\(\s*{re.escape(city)}[^)]*\)", "", t, flags=re.I)
     t = re.sub(rf"\s*{re.escape(city)}'s #1.*$", "", t, flags=re.I)
     t = re.sub(rf"^(({NEAR})\b[:!\s-]*)+(?=.{{6}})", "", t, flags=re.I)
@@ -98,7 +99,7 @@ def title(text, venue, city, top=46):
 
 
 def room(text, city, top=32):
-    v = re.sub(r"\((soft open|[^)]*21[^)]*)\)", "", squash(text))
+    v = re.sub(r"\((soft open|[^)]*21[^)]*)\)", "", re.sub(r"\S+@\S+\.\w+", " ", squash(text))).strip()
     v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", re.sub(r"^(AT|@)\s+(?=[A-Z])", "", v))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
     v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"

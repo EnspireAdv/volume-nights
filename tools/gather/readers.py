@@ -12,7 +12,10 @@ import zlib
 from collections import Counter
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 from zoneinfo import ZoneInfo
+
+from places import PLACES
 
 from . import plainly
 from .web import Broken, Closed
@@ -1132,6 +1135,38 @@ def geeks(web, _, first, last, zone):
     return out
 
 
+# States that a city spreads into.
+BORDERS = {"washington": "MD VA", "new-york": "NJ CT", "philadelphia": "NJ DE", "chicago": "IN", "boston": "NH RI", "louisville": "IN", "memphis": "MS AR", "portland": "WA", "charlotte": "SC"}
+
+
+def around_us(town, state):
+    """Where a town is, if it is one of our cities or lies around one of them."""
+    town = re.sub(r"[^a-z]", "", town.lower())
+    for key, name, _, home, lat, lon, *_ in PLACES:
+        if state in (home, *BORDERS.get(key, "").split()):
+            if town == re.sub(r"[^a-z]", "", name.lower()):
+                return lat, lon
+            around = Path(__file__).parent / "places" / f"{key}-towns.json"
+            if around.exists() and town in (towns := json.loads(around.read_text())):
+                return tuple(towns[town])
+    return None
+
+
+def mahj(web, _, first, last, zone):
+    """MAHJ MAHJ: an open list (mahjmahj.co/data, CC BY 4.0) of evenings around a mahjong table, for the whole country at once. A city there is a wide region, so the town is taken from the address where it says one."""
+    out = []
+    for x in web.json("https://mahjmahj.co/api/events.json").get("events") or []:
+        minutes, _ = plainly.hours_of(x.get("time") or "")
+        if minutes is None or not re.fullmatch(r"20\d\d-\d\d-\d\d", x.get("date") or "") or (x.get("status") or "Upcoming") != "Upcoming" or not first <= date.fromisoformat(x["date"]) <= last:
+            continue
+        told = re.search(r",\s*([A-Z][\w .'-]+?),?\s+([A-Z]{2})\b(?:\s+\d{5})?", x.get("street_address") or "")
+        where = around_us(*told.groups()) if told else around_us("San Francisco" if x.get("city") == "Bay Area" else x.get("city") or "", x.get("state") or "")
+        if where:
+            start = datetime.combine(date.fromisoformat(x["date"]), datetime.min.time()) + timedelta(minutes=minutes)
+            out.append(Event(plain(x.get("title")), plain(x.get("venue")), start, None, x.get("source_url") or "https://mahjmahj.co", plain(x.get("cost")), "mahjong", lat=where[0], lon=where[1], beside=plain(x.get("street_address"))))
+    return out
+
+
 _ON = re.compile(rf"(?:{plainly._M}(?:\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\b)?|\b(?P<m2>1?\d)/(?P<d2>[0-3]?\d)\b)(?:,?\s*(?P<y>20\d\d))?", re.I)
 
 
@@ -1252,4 +1287,4 @@ def ticketed(lines, first, last):
                      number(pick(row, "venuelatitude")), number(pick(row, "venuelongitude")), big=pick(row, "hotevent").lower() == "true"), pick(row, "venuestatecode"), segment, genre)
 
 
-READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, openmikes, geeks, nyctrivia, nycparks, crowdwork, tnew)}
+READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, mahj, openmikes, geeks, nyctrivia, nycparks, crowdwork, tnew)}
