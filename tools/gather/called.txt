@@ -175,7 +175,7 @@ sdfolkheritage.org/events/national-guitar-flatpicking | .* | Tyler Grant | Templ
 sdfolkheritage.org/events/rising-bluegrass | .* | Double Knot | Templars Hall
 ticketweb.com/event/bug-guts-calamity | .* | 2027 San Diego FolkFest | Belly Up
 sandiegochorus.org | Repertoire and Resources|SING | - | -
-app.punchpass.com/org/6863 | Current Class On Far Pole | - | -
+app.punchpass.com/org/6863 | (?!BEGINNER: Pole Dance).* | - | -
 cicciottis.com | P[Ii]ano Bar\b.* | Piano Bar | =
 pureplusevents.com | Club Pure Plus!.* | Club Pure Plus! | Goodbar
 urbanmos.com | @ Urban MO's | = | Urban Mo's
@@ -1276,3 +1276,7 @@ txculinary.com/service-page/cook-cork-peruvian-soul | Cook & Cork | Cook & Cork:
 hattiloo.org | This show features .* | - | =
 hattiloo.org | Meet us at Culture Box for Open Mic Night | - | =
 readingrhythms.co/events/washington-dc/writing-rhythms-dc-party-dec-30 | Writing Rhythms DC Party | = | Eighteenth Street Lounge
+newdodgelounge/penarth | .* | - | -
+charlotte/https://www.opentapclt.com | Daniel Sarjeant.* | - | -
+bostonfrogpond.com/events/legacy-and-light | .* | - | -
+fortworth.com/event/distinguished-artists-concert-series | .* | - | -

@@ -1034,3 +1034,8 @@ san-diego | https://www.pourhouseoceanside.com/events | Mon | 20:00-00:00 | Kara
 san-diego | https://www.pourhouseoceanside.com/events | Tue | 18:00-20:00 | Musical Trivia & Bingo! | Pour House, Oceanside
 san-diego | https://www.pourhouseoceanside.com/events | Tue | 20:00-00:00 | Karaoke Tuesdays w/ DJ Keely | Pour House, Oceanside
 san-diego | https://www.pourhouseoceanside.com/events | Wed | 19:00-23:00 | Open Mic w/ Whit | Pour House, Oceanside
+
+# Austin, 2026-12-25: the program had taken the bar's closing hours for the bands' starts.
+austin | https://www.watertroughrestaurant.com/ | out | Matt Creaton|AJ Vallejo
+austin | https://www.watertroughrestaurant.com/ | 2026-12-26 | 20:00-23:00 | Matt Creaton | The Water Trough |
+austin | https://www.watertroughrestaurant.com/ | 2026-12-31 | 19:00-21:00 | AJ Vallejo | The Water Trough |
