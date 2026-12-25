@@ -1,4 +1,4 @@
-47738 things to do in 35 places, 6352 calendars, 5035 of them with something on, {}, 7 seconds
+48628 things to do in 37 places, 6364 calendars, 5035 of them with something on, {}, 6 seconds
 
 == Atlanta: 1394 shown (14 more were found), 1690 from calendars, 0 from Ticketmaster, 143 read by hand or searched, 206 KB
    nights: 12 55 40 31 33 39 82 22 48 26 22 27 26 35 47 55 24 22 23 27 29 43 41 28 16 23 26 25 48 41 24 23 24 29 28 43 41 23 15 19 23 16 40 30
@@ -3416,6 +3416,16 @@
    = miami carried https://copperblueslive.com/locations/miami/live-music/  Broken: not on the tape; kept 6 from 2026-12-25
    - miami listing https://www.coralgables.com/events-calendar https://www.coralgables.com/events/music-mcbride-plaza https://www.coralgables.com/events/burgerliscious https://www.coralgables.com/events-calendar?tags=26&page=0  Broken: not on the tape
 
+== Milwaukee: 278 shown (0 more were found), 0 from calendars, 0 from Ticketmaster, 278 read by hand or searched, 41 KB
+   nights: 0 10 4 4 5 8 12 3 11 4 3 5 5 9 5 10 3 2 6 7 7 10 11 9 3 3 11 5 9 12 5 3 5 6 7 6 13 3 3 4 7 3 8 9
+   tickets left out: {}
+   - milwaukee openmikes Milwaukee-WI Wauwatosa-WI West+Allis-WI Waukesha-WI  Broken: not on the tape
+   - milwaukee nineteen CHI  Broken: not on the tape
+   - milwaukee nightsky all  Broken: not on the tape
+   - milwaukee mahj all  Broken: not on the tape
+   - milwaukee geeks all  Broken: not on the tape
+   - milwaukee challenge all  Broken: not on the tape
+
 == Monterey County: 642 shown (0 more were found), 625 from calendars, 0 from Ticketmaster, 101 read by hand or searched, 82 KB
    nights: 4 22 17 11 10 20 28 9 20 13 8 9 16 16 20 26 14 11 8 17 12 19 22 11 10 9 16 14 15 19 12 10 10 13 13 21 21 10 10 10 14 15 21 16
    tickets left out: {}
@@ -3490,6 +3500,16 @@
    = monterey carried https://folktalewinery.com/whats-on  Broken: not on the tape; kept 16 from 2026-12-25
    = monterey carried https://calendar.countyofmonterey.gov/  Broken: not on the tape; kept 0 from 2026-12-25
    - monterey tribe https://detierra.com  Broken: not on the tape
+
+== Naples: 612 shown (0 more were found), 0 from calendars, 0 from Ticketmaster, 612 read by hand or searched, 89 KB
+   nights: 3 35 19 11 15 17 19 14 24 13 8 15 17 16 15 20 12 8 15 13 15 9 22 11 7 11 13 13 14 16 14 6 11 13 12 10 14 10 6 14 15 16 13 18
+   tickets left out: {}
+   - naples openmikes Naples-FL Bonita+Springs-FL Fort+Myers-FL Estero-FL Marco+Island-FL  Broken: not on the tape
+   - naples nineteen Miami  Broken: not on the tape
+   - naples nightsky all  Broken: not on the tape
+   - naples mahj all  Broken: not on the tape
+   - naples geeks all  Broken: not on the tape
+   - naples challenge all  Broken: not on the tape
 
 == Nashville: 1338 shown (0 more were found), 1378 from calendars, 0 from Ticketmaster, 76 read by hand or searched, 189 KB
    nights: 14 73 49 37 38 46 44 18 36 27 26 32 38 36 34 36 25 23 32 39 39 29 32 23 23 32 35 41 25 26 20 22 24 31 35 24 26 16 18 24 27 29 16 18
