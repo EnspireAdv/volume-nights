@@ -1,4 +1,4 @@
-45563 things to do in 35 places, 6339 calendars, 5026 of them with something on, {}, 5 seconds
+45873 things to do in 35 places, 6351 calendars, 5034 of them with something on, {}, 5 seconds
 
 == Atlanta: 1334 shown (12 more were found), 1690 from calendars, 0 from Ticketmaster, 67 read by hand or searched, 196 KB
    nights: 12 53 37 29 31 36 80 20 45 23 20 24 24 32 45 52 21 21 22 26 28 42 40 27 13 22 24 24 48 40 24 23 24 29 28 43 38 22 15 19 22 16 40 30
@@ -511,8 +511,8 @@
    = baltimore carried https://powerplantlive.com/Events-and-Entertainment  Broken: not on the tape; kept 21 from 2026-12-25
    - baltimore listing https://www.unioncraftbrewing.com https://www.unioncraftbrewing.com/visit https://www.unioncraftbrewing.com/events/pajama-pants-day  Broken: not on the tape
 
-== Boston: 1771 shown (51 more were found), 2044 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 246 KB
-   nights: 22 60 36 36 46 43 80 16 37 22 32 36 34 60 45 40 29 42 46 43 60 46 48 31 30 41 43 60 42 50 26 37 43 39 52 41 48 22 28 34 31 44 40 30
+== Boston: 1770 shown (51 more were found), 2043 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 246 KB
+   nights: 22 60 36 36 46 43 80 16 37 22 32 36 34 60 45 40 29 42 46 43 60 46 48 31 30 41 43 60 42 50 26 37 43 39 52 40 48 22 28 34 31 44 40 30
    tickets left out: {}
    = boston written https://www.wusongroad.com/  Broken: not on the tape; kept 0 from 2026-12-25
    = boston written https://www.winematters.us/ https://www.winematters.us/upcoming-events  Broken: not on the tape; kept 1 from 2026-12-25
@@ -650,7 +650,7 @@
    = boston written https://cie.northeastern.edu/ https://cie.northeastern.edu/events/ https://cie.northeastern.edu/programs/  Broken: not on the tape; kept 0 from 2026-12-25
    = boston written https://camd.northeastern.edu/center-for-the-arts/ https://camd.northeastern.edu/events/ https://camd.northeastern.edu/events/?event-taxonomies=camd-school-and-department--182 https://registrar.northeastern.edu/group/calendar/  Broken: not on the tape; kept 1 from 2026-12-25
    = boston written https://boylstonchess.org https://boylstonchess.org/events https://boylstonchess.org/calendar https://boylstonchess.org/events/1624/herb-healy  Broken: not on the tape; kept 2 from 2026-12-25
-   = boston written https://bostonfrogpond.com/ https://bostonfrogpond.com/events/category/calendar/  Broken: not on the tape; kept 1 from 2026-12-25
+   = boston written https://bostonfrogpond.com/ https://bostonfrogpond.com/events/category/calendar/  Broken: not on the tape; kept 0 from 2026-12-25
    = boston written https://bostonarts.org/ https://bostonarts.org/experiences/ https://bostonarts.org/event/the-tinker-box/ https://bostonarts.org/event/the-curious-soul-book-launch/  Broken: not on the tape; kept 3 from 2026-12-25
    = boston written https://bookendswinchester.com/ https://bookendswinchester.com/events https://bookendswinchester.com/calendar https://bookendswinchester.com/upcoming-events  Broken: not on the tape; kept 4 from 2026-12-25
    = boston written https://bignightlive.com https://bignightlive.com/events  Broken: not on the tape; kept 13 from 2026-12-25
@@ -762,8 +762,8 @@
    - boston tribe https://www.downtownboston.org  Broken: not on the tape
    - boston page https://readingrhythms.co/events/  Broken: not on the tape
 
-== Charlotte: 878 shown (0 more were found), 995 from calendars, 0 from Ticketmaster, 47 read by hand or searched, 116 KB
-   nights: 6 24 15 12 22 26 31 11 21 12 9 24 26 28 25 27 13 15 25 28 30 25 25 12 11 18 27 21 21 27 11 13 23 25 26 22 27 9 9 18 23 18 18 19
+== Charlotte: 877 shown (0 more were found), 994 from calendars, 0 from Ticketmaster, 47 read by hand or searched, 116 KB
+   nights: 6 24 15 12 22 26 31 11 21 12 9 24 26 28 25 27 13 15 25 28 30 25 25 12 11 18 27 21 21 27 11 13 23 25 26 22 26 9 9 18 23 18 18 19
    tickets left out: {}
   14 of   14  charlotte written https://visulite.com https://visulite.com/main/eventRequest https://visulite.com/shows/details/showID/11119 https://visulite.com/shows/details/showID/11120  
    = charlotte written https://www.whiskeywarehouse.com/ https://www.whiskeywarehouse.com/events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -773,7 +773,7 @@
    = charlotte written https://www.spectrumcentercharlotte.com https://www.spectrumcentercharlotte.com/events https://www.spectrumcentercharlotte.com/events/ticket-faq  Broken: not on the tape; kept 0 from 2026-12-25
    = charlotte written https://www.soranc.com/ https://www.soranc.com/events https://www.soranc.com/visit  Broken: not on the tape; kept 0 from 2026-12-25
    = charlotte written https://www.paintingwithatwist.com/studio/indian-trail/calendar/ https://www.paintingwithatwist.com/studio/indian-trail/event/4443864/ https://www.paintingwithatwist.com/studio/indian-trail/event/4454771/ https://www.paintingwithatwist.com/studio/indian-trail/event/4443863/  Broken: not on the tape; kept 22 from 2026-12-25
-   = charlotte written https://www.opentapclt.com/ https://www.opentapclt.com/events-2-1 https://www.opentapclt.com/port  Broken: not on the tape; kept 7 from 2026-12-25
+   = charlotte written https://www.opentapclt.com/ https://www.opentapclt.com/events-2-1 https://www.opentapclt.com/port  Broken: not on the tape; kept 6 from 2026-12-25
    = charlotte written https://www.nickyosrodeo.com/ https://www.nickyosrodeo.com/events  Broken: not on the tape; kept 23 from 2026-12-25
    = charlotte written https://www.mooandbrew.com/  Broken: not on the tape; kept 6 from 2026-12-25
    = charlotte written https://www.midnightmulligan.com/ https://www.midnightmulligan.com/events/  Broken: not on the tape; kept 18 from 2026-12-25
@@ -1896,13 +1896,13 @@
    - denver placed https://www.artsandvenuesdenver.com/events https://www.artsandvenuesdenver.com/events/signature-events https://www.artsandvenuesdenver.com/programs/denver-public-event-film-permitting https://www.artsandvenuesdenver.com/events/detail/otis-taylor-192651  Broken: not on the tape
    - denver listing https://vinylnightclub.com/ https://vinylnightclub.com/upcoming-denver-colorado-nightlife-club-events-shows-concerts-near-me/ https://vinylnightclub.com/event/nala-denver-2027-january-15/  Broken: not on the tape
 
-== Detroit: 706 shown (0 more were found), 726 from calendars, 0 from Ticketmaster, 63 read by hand or searched, 95 KB
-   nights: 4 45 16 10 12 21 49 8 31 7 6 7 16 13 26 30 9 8 7 14 13 28 30 12 8 6 15 15 29 26 9 7 7 14 15 22 30 8 4 6 12 10 18 23
+== Detroit: 705 shown (0 more were found), 725 from calendars, 0 from Ticketmaster, 63 read by hand or searched, 95 KB
+   nights: 4 45 16 10 12 21 49 8 31 7 6 7 16 13 26 29 9 8 7 14 13 28 30 12 8 6 15 15 29 26 9 7 7 14 15 22 30 8 4 6 12 10 18 23
    tickets left out: {}
    = detroit written https://www.timewilltelldet.com/ https://www.timewilltelldet.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = detroit written https://www.thirdstreetdetroit.com https://www.thirdstreetdetroit.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = detroit written https://www.thewright.org https://www.thewright.org/whats-on/events https://www.thewright.org/visit/host-event https://www.thewright.org/events/catlett-legacy-conversation-across-generations  Broken: not on the tape; kept 1 from 2026-12-25
-   = detroit written https://www.thenewdodgelounge.com/ https://www.thenewdodgelounge.com/events  Broken: not on the tape; kept 1 from 2026-12-25
+   = detroit written https://www.thenewdodgelounge.com/ https://www.thenewdodgelounge.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = detroit written https://www.themagicbag.com/ https://www.themagicbag.com/magicbag-concerts-calendar https://www.themagicbag.com/concerts-magicbag/loudernow https://www.themagicbag.com/concerts-magicbag/lez-zeppelin-1-3  Broken: not on the tape; kept 1 from 2026-12-25
    = detroit written https://www.thekitchenbycwq.com/ https://www.thekitchenbycwq.com/events  Broken: not on the tape; kept 5 from 2026-12-25
    = detroit written https://www.thebrakemandetroit.com/  Broken: not on the tape; kept 13 from 2026-12-25
@@ -2048,8 +2048,8 @@
    = el-paso challenge all  Broken: not on the tape; kept 0 from 2026-12-25
    - el-paso listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Fort Worth: 975 shown (0 more were found), 1083 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 130 KB
-   nights: 20 49 21 10 24 34 52 15 32 19 6 12 21 17 31 36 17 6 13 17 25 41 32 15 5 15 20 20 37 37 20 5 13 21 22 33 39 16 7 13 17 19 25 26
+== Fort Worth: 974 shown (0 more were found), 1082 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 130 KB
+   nights: 20 49 21 10 24 34 52 14 32 19 6 12 21 17 31 36 17 6 13 17 25 41 32 15 5 15 20 20 37 37 20 5 13 21 22 33 39 16 7 13 17 19 25 26
    tickets left out: {}
    = fort-worth written https://www.theshotcellar.com/ https://www.theshotcellar.com/events/ https://www.theshotcellar.com/visit/  Broken: not on the tape; kept 29 from 2026-12-25
    = fort-worth written https://www.themodern.org/ https://www.themodern.org/calendar https://www.themodern.org/events-modern https://www.themodern.org/films  Broken: not on the tape; kept 10 from 2026-12-25
@@ -2113,7 +2113,7 @@
    = fort-worth tribe https://jimaustinonline.com  Broken: not on the tape; kept 22 from 2026-12-25
    = fort-worth spothopper https://socialhousefortworth.com/fort-worth-west-7th-entertainment-district-at-artisan-circle-the-social-house-fort-worth-events  Broken: not on the tape; kept 1 from 2026-12-25
    = fort-worth spothopper https://broncossportsbar.com/hurst-bronco-s-sports-bar-and-grill-events  Broken: not on the tape; kept 8 from 2026-12-25
-   = fort-worth simpleview https://www.fortworth.com  Broken: not on the tape; kept 159 from 2026-12-25
+   = fort-worth simpleview https://www.fortworth.com  Broken: not on the tape; kept 158 from 2026-12-25
    = fort-worth simpleview https://www.cowtowncoliseum.com  Broken: not on the tape; kept 0 from 2026-12-25
    = fort-worth simpleview https://www.arlington.org  Broken: not on the tape; kept 35 from 2026-12-25
    = fort-worth placed https://thc.texas.gov/events https://thc.texas.gov/events?type=17 https://thc.texas.gov/events?type=12 https://thc.texas.gov/events?page=1  Broken: not on the tape; kept 0 from 2026-12-25
@@ -3415,18 +3415,23 @@
    = miami carried https://copperblueslive.com/locations/miami/live-music/  Broken: not on the tape; kept 6 from 2026-12-25
    - miami listing https://www.coralgables.com/events-calendar https://www.coralgables.com/events/music-mcbride-plaza https://www.coralgables.com/events/burgerliscious https://www.coralgables.com/events-calendar?tags=26&page=0  Broken: not on the tape
 
-== Monterey County: 466 shown (0 more were found), 473 from calendars, 0 from Ticketmaster, 52 read by hand or searched, 59 KB
-   nights: 5 14 12 8 6 14 21 6 14 10 6 6 12 12 15 19 12 8 5 13 9 13 16 9 7 6 12 11 9 14 9 7 7 9 10 16 15 8 7 7 10 11 16 10
+== Monterey County: 623 shown (0 more were found), 625 from calendars, 0 from Ticketmaster, 81 read by hand or searched, 79 KB
+   nights: 5 20 15 10 9 19 22 8 19 13 8 9 16 15 20 25 14 11 8 17 12 19 21 11 10 9 16 14 15 19 12 10 10 13 13 21 21 10 10 10 14 14 21 15
    tickets left out: {}
    = monterey written https://zeldasonthebeach.com/ https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-events https://zeldasonthebeach.com/-events?source=pop_up&spot_id=81656&destination=events&promotion=nye_party  Broken: not on the tape; kept 0 from 2026-12-25
+   = monterey written https://www.wnlr.org https://www.wnlr.org/weeklyruns  Broken: not on the tape; kept 12 from 2026-12-25
+   = monterey written https://www.wild-fish.com https://www.wild-fish.com/jazz-nights/  Broken: not on the tape; kept 12 from 2026-12-25
    = monterey written https://www.thekingsden.com/  Broken: not on the tape; kept 10 from 2026-12-25
+   = monterey written https://www.the-salty-seal.com https://www.the-salty-seal.com/weeklycalendar https://www.the-salty-seal.com/eventcalendar  Broken: not on the tape; kept 33 from 2026-12-25
    = monterey written https://www.tangomontereybay.com/ https://www.tangomontereybay.com/calendar/ https://www.tangomontereybay.com/classes/ https://www.tangomontereybay.com/workshops/  Broken: not on the tape; kept 9 from 2026-12-25
    = monterey written https://www.sovinowinebar.com/ https://www.sovinowinebar.com/events  Broken: not on the tape; kept 23 from 2026-12-25
    = monterey written https://www.slymcflys.com/ https://www.slymcflys.com/live-music https://www.slymcflys.com/nye-tickets  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey written https://www.portolahotel.com/dining/peter-bs/ https://www.portolahotel.com/events/ https://www.portolahotel.com/meetings-events/  Broken: not on the tape; kept 7 from 2026-12-25
+   = monterey written https://www.popandhiss.net https://www.popandhiss.net/copy-of-november  Broken: not on the tape; kept 5 from 2026-12-25
    = monterey written https://www.pgmeetinghouse.com/ https://www.pgmeetinghouse.com/calendar https://www.pgmeetinghouse.com/music https://www.pgmeetinghouse.com/events/2027-01-17-kevin-mccullough  Broken: not on the tape; kept 29 from 2026-12-25
    = monterey written https://www.pearlhour.com/ https://www.pearlhour.com/events  Broken: not on the tape; kept 12 from 2026-12-25
    = monterey written https://www.nahaumana.org/ https://www.nahaumana.org/classes  Broken: not on the tape; kept 0 from 2026-12-25
+   = monterey written https://www.missionranchcarmel.com/restaurant.htm  Broken: not on the tape; kept 41 from 2026-12-25
    = monterey written https://www.miradorhotelpacificgrove.com/ https://www.miradorhotelpacificgrove.com/monterey-neighborhood/monterey-events https://www.miradorhotelpacificgrove.com/seasonal-attractions https://www.miradorhotelpacificgrove.com/meeting-and-events  Broken: not on the tape; kept 0 from 2026-12-25
    = monterey written https://www.meusegallery.com/ https://www.meusegallery.com/events/  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey written https://www.hopsandfog.beer/ https://www.hopsandfog.beer/event-list https://www.hopsandfog.beer/post/monterey-county-weekly-spotlights-the-upcoming-hops-and-fog-brewpub  Broken: not on the tape; kept 2 from 2026-12-25
@@ -3462,7 +3467,7 @@
    = monterey squarespace https://www.palenkearts.com/upcoming-events  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey spothopper https://dejabluelive.com/events  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey spothopper https://crowsnest-santacruz.com/santa-cruz-the-crows-nest-events  Broken: not on the tape; kept 19 from 2026-12-25
-   = monterey placed https://www.oldmonterey.org/events https://www.oldmonterey.org/conference-calendar https://www.oldmonterey.org/events?date=2026-11 https://www.oldmonterey.org/events?date=2026-12  Broken: not on the tape; kept 7 from 2026-12-25
+   = monterey placed https://www.oldmonterey.org/events https://www.oldmonterey.org/conference-calendar https://www.oldmonterey.org/events?date=2026-11 https://www.oldmonterey.org/events?date=2026-12  Broken: not on the tape; kept 23 from 2026-12-25
    = monterey placed https://calhum.org/events/  Broken: not on the tape; kept 0 from 2026-12-25
    = monterey page https://www.hotelcasamunras.com/events  Broken: not on the tape; kept 6 from 2026-12-25
    = monterey page https://www.bargetto.com/events/upcoming  Broken: not on the tape; kept 8 from 2026-12-25
@@ -3472,10 +3477,10 @@
    = monterey nineteen BayArea  Broken: not on the tape; kept 6 from 2026-12-25
    = monterey nightsky all  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey mahj all  Broken: not on the tape; kept 0 from 2026-12-25
-   = monterey listing https://www.seemonterey.com/events/ https://www.seemonterey.com/events/annual-events/ https://www.seemonterey.com/events/monterey-events-this-weekend/ https://www.seemonterey.com/events/christmas/  Broken: not on the tape; kept 9 from 2026-12-25
+   = monterey listing https://www.seemonterey.com/events/ https://www.seemonterey.com/events/annual-events/ https://www.seemonterey.com/events/monterey-events-this-weekend/ https://www.seemonterey.com/events/christmas/  Broken: not on the tape; kept 26 from 2026-12-25
    = monterey listing https://www.seasideca.gov/calendar.aspx https://www.seasideca.gov/Calendar.aspx?EID=12264&month=12&year=2026&day=24&calType=0 https://www.seasideca.gov/calendar.aspx?CID=34 https://www.seasideca.gov/calendar.aspx?view=list&CID=0  Broken: not on the tape; kept 0 from 2026-12-25
    = monterey listing https://www.photography.org/ https://www.photography.org/upcoming https://www.photography.org/online-activities https://www.photography.org/all-events  Broken: not on the tape; kept 0 from 2026-12-25
-   = monterey listing https://www.oldmonterey.org/events https://www.oldmonterey.org/conference-calendar https://www.oldmonterey.org/events?date=2026-11 https://www.oldmonterey.org/events?date=2026-12  Broken: not on the tape; kept 7 from 2026-12-25
+   = monterey listing https://www.oldmonterey.org/events https://www.oldmonterey.org/conference-calendar https://www.oldmonterey.org/events?date=2026-11 https://www.oldmonterey.org/events?date=2026-12  Broken: not on the tape; kept 23 from 2026-12-25
    = monterey listing http://www.foxtheatersalinas.com/ http://www.foxtheatersalinas.com/new-page  Broken: not on the tape; kept 1 from 2026-12-25
    = monterey geeks all  Broken: not on the tape; kept 12 from 2026-12-25
    = monterey civicplus https://www.cityofmarina.org  Broken: not on the tape; kept 0 from 2026-12-25
@@ -3483,6 +3488,7 @@
    = monterey challenge all  Broken: not on the tape; kept 0 from 2026-12-25
    = monterey carried https://folktalewinery.com/whats-on  Broken: not on the tape; kept 16 from 2026-12-25
    = monterey carried https://calendar.countyofmonterey.gov/  Broken: not on the tape; kept 0 from 2026-12-25
+   - monterey tribe https://detierra.com  Broken: not on the tape
 
 == Nashville: 1293 shown (0 more were found), 1378 from calendars, 0 from Ticketmaster, 28 read by hand or searched, 182 KB
    nights: 14 72 49 37 37 45 43 16 35 26 26 31 37 34 33 34 24 23 30 39 36 29 29 23 22 31 35 39 25 22 19 22 23 30 32 24 23 16 18 24 27 26 16 17
@@ -5060,8 +5066,8 @@
    = portland carried https://stardaytavern.com/  Broken: not on the tape; kept 7 from 2026-12-25
    - portland page https://groundkontrol.com/events/  Broken: not on the tape
 
-== San Antonio: 951 shown (0 more were found), 1138 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 137 KB
-   nights: 20 24 14 19 37 41 43 16 11 10 13 34 37 28 18 14 13 15 30 31 24 18 16 13 13 33 31 27 21 14 11 14 24 36 28 17 16 8 11 26 31 24 14 13
+== San Antonio: 979 shown (0 more were found), 1166 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 140 KB
+   nights: 20 24 14 20 38 42 43 16 11 10 14 35 38 29 19 14 13 16 31 32 25 19 16 13 14 34 32 28 22 14 11 15 25 37 29 18 16 8 12 27 32 25 15 13
    tickets left out: {}
   12 of   12  san-antonio page https://www.riotriverwalk.com/  
    = san-antonio written https://www.therahrahroom.com/ https://www.therahrahroom.com/events-2-1  Broken: not on the tape; kept 2 from 2026-12-25
@@ -5131,7 +5137,7 @@
    = san-antonio simpleview https://www.boeingcentertechport.com  Broken: not on the tape; kept 0 from 2026-12-25
    = san-antonio placed https://thc.texas.gov/events https://thc.texas.gov/events?type=17 https://thc.texas.gov/events?type=12 https://thc.texas.gov/events?page=1  Broken: not on the tape; kept 0 from 2026-12-25
    = san-antonio placed https://centrosanantonio.org/events/calendar https://centrosanantonio.org/events/submit-an-event https://centrosanantonio.org/do/ink-still-wet https://centrosanantonio.org/events/calendar?d=today  Broken: not on the tape; kept 10 from 2026-12-25
-   = san-antonio page https://themixsa.com/full-event-listing/  Broken: not on the tape; kept 9 from 2026-12-25
+   = san-antonio page https://themixsa.com/full-event-listing/  Broken: not on the tape; kept 37 from 2026-12-25
    = san-antonio page https://improvtx.com/sanantonio/event/steve+hofstetter/14608003/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-antonio page https://harpandshamrock.org  Broken: not on the tape; kept 1 from 2026-12-25
    = san-antonio page https://events.trinity.edu  Broken: not on the tape; kept 19 from 2026-12-25
@@ -5152,8 +5158,8 @@
    - san-antonio listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
    - san-antonio ical https://www.dlair.net/medicalcenter/events/?ical=1#https://www.dlair.net/medicalcenter/  Broken: not on the tape
 
-== San Diego: 2308 shown (71 more were found), 2669 from calendars, 0 from Ticketmaster, 64 read by hand or searched, 302 KB
-   nights: 16 80 59 33 60 60 80 33 75 35 27 56 60 60 72 77 42 28 55 59 58 72 64 42 24 56 60 60 60 75 44 24 49 51 60 58 57 36 24 47 52 50 59 59
+== San Diego: 2437 shown (144 more were found), 2726 from calendars, 0 from Ticketmaster, 174 read by hand or searched, 319 KB
+   nights: 16 80 60 36 60 60 80 35 80 42 28 58 60 60 72 80 49 31 58 60 60 72 71 49 26 59 60 60 67 80 51 26 51 54 60 64 64 43 27 49 55 52 65 67
    tickets left out: {}
    = san-diego written https://zenmodernasian.com/ https://zenmodernasian.com/events  Broken: not on the tape; kept 5 from 2026-12-25
    = san-diego written https://www.woodstockspizza.com/locations/san-diego/ https://www.woodstockspizza.com/locations/san-diego/events/  Broken: not on the tape; kept 8 from 2026-12-25
@@ -5200,6 +5206,7 @@
    = san-diego written https://www.petcoparkinsider.com/padres-toyota-terrace https://www.petcoparkinsider.com/concerts https://www.petcoparkinsider.com/petco-park-events https://www.petcoparkinsider.com/gallagher-square-concerts  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego written https://www.peohes.com/ https://www.peohes.com/event/christmas-at-peohes/ https://www.peohes.com/event/christmas-to-go-packs/ https://www.peohes.com/event/austin-hope-wine-dinner/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego written https://www.pechangaarenasd.com https://www.pechangaarenasd.com/events https://www.pechangaarenasd.com/events/events-on-sale https://www.pechangaarenasd.com/events/group-sales  Broken: not on the tape; kept 13 from 2026-12-25
+   = san-diego written https://www.peabodysrocks.com/  Broken: not on the tape; kept 35 from 2026-12-25
    = san-diego written https://www.patricksgaslamppub.com/ https://www.patricksgaslamppub.com/private-events https://www.patricksgaslamppub.com/live-music  Broken: not on the tape; kept 41 from 2026-12-25
    = san-diego written https://www.paradissd.com/ https://www.paradissd.com/upcoming-events  Broken: not on the tape; kept 3 from 2026-12-25
    = san-diego written https://www.papagayoseastlake.com/  Broken: not on the tape; kept 52 from 2026-12-25
@@ -5219,6 +5226,7 @@
    = san-diego written https://www.lestats.com/ https://www.lestats.com/new-page-1  Broken: not on the tape; kept 18 from 2026-12-25
    = san-diego written https://www.legacycas.com/ https://www.legacycas.com/schedule  Broken: not on the tape; kept 24 from 2026-12-25
    = san-diego written https://www.landinispizzeria.com/little-italy-location/ https://www.landinispizzeria.com/special-events/ https://www.landinispizzeria.com/events-little-italy/  Broken: not on the tape; kept 1 from 2026-12-25
+   = san-diego written https://www.jazzywishbone.com/  Broken: not on the tape; kept 14 from 2026-12-25
    = san-diego written https://www.jamulcasino.com/ https://www.jamulcasino.com/entertainment/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego written https://www.islandprime.com/ https://www.islandprime.com/happenings/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego written https://www.houseofsweden.us/ https://www.houseofsweden.us/events.html https://www.houseofsweden.us/calendar.html https://www.houseofsweden.us/annual-events.html  Broken: not on the tape; kept 0 from 2026-12-25
@@ -5248,6 +5256,7 @@
    = san-diego written https://www.alexanderson30th.com/ https://www.alexanderson30th.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego written https://www.actors-place.com/ https://www.actors-place.com/event-list  Broken: not on the tape; kept 3 from 2026-12-25
    = san-diego written https://www.619spirits.com/ https://www.619spirits.com/whats-on  Broken: not on the tape; kept 6 from 2026-12-25
+   = san-diego written https://www.1ststreetbar.com/  Broken: not on the tape; kept 6 from 2026-12-25
    = san-diego written https://waterfrontbarandgrill.com/ https://waterfrontbarandgrill.com/story https://waterfrontbarandgrill.com/contact https://waterfrontbarandgrill.com/visit  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego written https://vittoriossandiego.com/ https://vittoriossandiego.com/events  Broken: not on the tape; kept 2 from 2026-12-25
    = san-diego written https://visitthehouse.com/  Broken: not on the tape; kept 31 from 2026-12-25
@@ -5320,6 +5329,7 @@
    = san-diego written https://blindladyalehouse.com  Broken: not on the tape; kept 2 from 2026-12-25
    = san-diego written https://bellyup.com/ https://bellyup.com/shows/ https://bellyup.com/events/  Broken: not on the tape; kept 7 from 2026-12-25
    = san-diego written https://bardsandcards.com/ https://bardsandcards.com/collections/riftbound-events https://bardsandcards.com/collections/event-reservations https://bardsandcards.com/collections/neuroscape-tcg-events  Broken: not on the tape; kept 25 from 2026-12-25
+   = san-diego written https://aztecbrewery.com/home.html https://aztecbrewery.com/aztec_events.html  Broken: not on the tape; kept 26 from 2026-12-25
    = san-diego written https://artpower.ucsd.edu https://artpower.ucsd.edu/events/ https://artpower.ucsd.edu/support/donor-events/ https://artpower.ucsd.edu/events/filters/special-event/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego written https://americancomedyco.com/ https://americancomedyco.com/pages/calendar https://americancomedyco.com/collections/shows  Broken: not on the tape; kept 10 from 2026-12-25
    = san-diego written https://airconditionedlounge.com/ https://airconditionedlounge.com/calendar-events/ https://airconditionedlounge.com/events-calendar/house-music-fridays-2/ https://airconditionedlounge.com/events-calendar/one-last-throwback/  Broken: not on the tape; kept 10 from 2026-12-25
@@ -5384,6 +5394,7 @@
    = san-diego tnew https://tickets.sdbg.org  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego tnew https://securesite.lajollaplayhouse.org  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego squarespace https://www.sosayweallonline.com/upcoming-events  Broken: not on the tape; kept 4 from 2026-12-25
+   = san-diego squarespace https://www.pourhouseoceanside.com/events  Broken: not on the tape; kept 26 from 2026-12-25
    = san-diego squarespace https://www.ljathenaeum.org/events  Broken: not on the tape; kept 11 from 2026-12-25
    = san-diego squarespace https://www.barleyandsword.com/events  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego spothopper https://yeoldeplankinn.net/imperial-beach-ye-olde-plank-inn-events  Broken: not on the tape; kept 6 from 2026-12-25
@@ -5403,7 +5414,7 @@
    = san-diego placed https://www.sandiego.gov/events https://www.sandiego.gov/events/calendar https://www.sandiego.gov/public-library/news-events https://www.sandiego.gov/leisure  Broken: not on the tape; kept 2 from 2026-12-25
    = san-diego placed https://www.portofsandiego.org/events https://www.portofsandiego.org/events?page=0 https://www.portofsandiego.org/events?page=1 https://www.portofsandiego.org/events?page=2  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego placed https://www.elcajon.gov/i-want-to/view/city-calendar https://www.elcajon.gov/discover-el-cajon/events https://www.elcajon.gov/your-government/city-meetings-with-agendas-and-minutes-575 https://www.elcajon.gov/i-want-to/apply-for/special-event-permit  Broken: not on the tape; kept 0 from 2026-12-25
-   = san-diego placed https://visitoceanside.org/events/ https://visitoceanside.org/submit-an-event/ https://visitoceanside.org/blog/spend-holidays-oceanside/  Broken: not on the tape; kept 1 from 2026-12-25
+   = san-diego placed https://visitoceanside.org/events/ https://visitoceanside.org/submit-an-event/ https://visitoceanside.org/blog/spend-holidays-oceanside/  Broken: not on the tape; kept 35 from 2026-12-25
    = san-diego placed https://sdtechscene.org/ https://sdtechscene.org/add-event/ https://sdtechscene.org/tech-events/ https://sdtechscene.org/event/devfest-2026-7/  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego placed https://oceanbeachsandiego.com/attractions/annual-events https://oceanbeachsandiego.com/calendar/month https://oceanbeachsandiego.com/resources/ob-pier-news-and-events https://oceanbeachsandiego.com/forms/have-announcement  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego placed https://lajollabythesea.com/events/ https://lajollabythesea.com/add-event/ https://lajollabythesea.com/category/events-family-fun/ https://lajollabythesea.com/event/baumer-quartet-chamber-concert/  Broken: not on the tape; kept 30 from 2026-12-25
@@ -5446,7 +5457,7 @@
    = san-diego listing https://fogodechao.com/location/san-diego/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego listing https://actionski.clubexpress.com https://actionski.clubexpress.com/content.aspx?page_id=4001&club_id=468845  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego ical https://tcsrockets.com/?post_type=tribe_events&ical=1&eventDisplay=list#https://tcsrockets.com/  Broken: not on the tape; kept 14 from 2026-12-25
-   = san-diego ical https://queenbees.punchpass.com/org/6863/calendars/all_classes.ics#https://queenbees.punchpass.com/calendar_feed_info  Broken: not on the tape; kept 95 from 2026-12-25
+   = san-diego ical https://queenbees.punchpass.com/org/6863/calendars/all_classes.ics#https://queenbees.punchpass.com/calendar_feed_info  Broken: not on the tape; kept 11 from 2026-12-25
    = san-diego ical https://lajollabythesea.com/event/baumer-quartet-chamber-concert.ics#https://lajollabythesea.com/event/baumer-quartet-chamber-concert/  Broken: not on the tape; kept 1 from 2026-12-25
    = san-diego ical https://calendar.ucsd.edu/calendar/1.ics#https://calendar.ucsd.edu  Broken: not on the tape; kept 49 from 2026-12-25
    = san-diego granicus https://www.nationalcityca.gov/services/calendar-of-events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -5462,6 +5473,7 @@
    = san-diego carried https://www.californiawildales.com/calendar/  Broken: not on the tape; kept 10 from 2026-12-25
    = san-diego biblio sdcl  Broken: not on the tape; kept 49 from 2026-12-25
    - san-diego page https://readingrhythms.co/events/  Broken: not on the tape
+   - san-diego listing https://bellyup.com/shows/  Broken: not on the tape
 
 == San Francisco: 2007 shown (51 more were found), 2402 from calendars, 0 from Ticketmaster, 122 read by hand or searched, 265 KB
    nights: 22 74 57 44 53 56 80 29 55 34 23 41 40 56 70 61 40 27 48 44 59 72 67 46 24 46 42 52 58 64 32 22 37 31 43 59 56 34 20 35 26 40 42 46
