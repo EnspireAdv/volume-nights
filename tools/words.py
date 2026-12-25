@@ -125,17 +125,24 @@ def title(text, venue, city, top=46):
 def room(text, city, top=32):
     v = re.sub(r"^(sign|log) in to\b.*$|\((soft open|[^)]*21[^)]*)\)", "", re.sub(r"\S+@\S+\.\w+", " ", squash(text))).strip()
     v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", re.sub(r"^(AT|@)\s+(?=[A-Z])", "", v))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
+    v = re.sub(r"\s*[-\u2013|,]\s*(1st|2nd|3rd|first|second|third|ground) floor$", "", v, flags=re.I) or v
     v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
     if len(v) > top:
         v = re.split(r"\s+[-|\u2013(]\s*|, ", v)[0]
     if len(v) > top:
+        whole, town = v.split(" "), city.split(" ")
         cut = v[: top + 1].rsplit(" ", 1)[0].split(" ")
+        for n in range(len(town) - 1, 0, -1):  # "Museum of Contemporary Art San"
+            if len(cut) > n + 1 and cut[-n:] == town[:n] and whole[len(cut):][:len(town) - n] == town[n:]:
+                cut = cut[:-n]
         while len(cut) > 1 and cut[-1].lower() in SMALL:
             cut.pop()
+        if cut[-1] == "Performing" and whole[len(cut):][:1] == ["Arts"]:
+            cut.append("Arts")
         v = " ".join(cut)
     v = re.sub(r"^(.{3,}), The$", r"The \1", v.strip(" -,|@"))
-    return calm(v).strip(" -,|@")
+    return calm(v).strip(" -,|@").rstrip(" :;(&")
 
 
 def clock(d):

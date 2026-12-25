@@ -186,3 +186,7 @@ thevaultokc.com | a hotel's page: what other people do in town, without the hous
 hotelpdn.com | a hotel's page: what other people do in town, without the house
 calvaryphx.com | a church's own groups
 riotfest.org | evenings in Milwaukee, mostly without a place
+dancetime.com | a list of dance evenings that nobody has looked after since 2018
+sffolk.org | the folk club of South Florida, open mics without their places
+stjames.org | a church's own groups
+submarinehouse.com | several houses on one page, which does not say whose night it is

@@ -137,3 +137,74 @@ westsidecomedyclub.com | @ .* | = | West Side Comedy Club
 whiskeygirltavern.com/under-construction | (Pool Tables|Stewpendous).* | - | -
 whiskeygirltavern.com/under-construction | Mac Dog | Karaoke | Whiskey Girl Tavern
 ratnermuseum.com | @ (Art|Music) \+ .* | = | Dennis & Phillip Ratner Museum
+aeroclubbar.com/dyno-bar | .* | - | -
+sandiego.gov/event/ascendkemet | .* | - | -
+barleyandsword.com | Pub Food Vendor\b.* | - | -
+barleyandsword.com | Tavern Event: (.+) | \1 | =
+duckfootbeer.com | La Libertad.* | - | -
+greatoutdoors.wildapricot.org | \d+ registrants|PS\b.*|Palm Springs .*|Robert Varga|You can stay | - | -
+greatoutdoors.wildapricot.org | SD - (.+) | \1 | =
+artcenter.org/event | @ (Concert Hall|Center Theater|Art & Education Studios) | = | California Center for the Arts
+cosafoundation.org | @ (Black Box Theater|Main Theatre) | = | Coronado School of the Arts
+poway.org | @ Community Park | = | Poway Community Park
+heartlandcoinclub.com | Theme: .* | Coin club meeting | =
+koizencellars.com | (?i)music (?!bingo|trivia|open)(.+) | Live music: \1 | =
+koizencellars.com | (Wine, Women, Wealth)\b.* | \1 | =
+lazarova.art | Open Studions | Open Studios | =
+friendscardifflibrary.org | .* | = | Cardiff-by-the-Sea Library
+calendar.ucsd.edu | @ Global Initiatives Multipurpose.* | = | Global Initiatives, UC San Diego
+calendar.ucsd.edu | @ LGBT Resource Center.* | = | LGBT Resource Center, UC San Diego
+calendar.ucsd.edu | @ Great Hall.* | = | Great Hall, UC San Diego
+calendar.ucsd.edu | (Queer Community Connections)\b.* | \1 | =
+balboapark.org/event/be-wise | .* | - | -
+belchingbeaver.com | @ Tavern & Grill | = | Belching Beaver Tavern & Grill
+events.leapevents.com/event/fngrs-crssd-presents-hot-since-82 | .* | Hot Since 82 | Palms Beach Club
+san-diego/https://events.leapevents.com | @ Spin | = | Spin Nightclub
+lajollabythesea.com/event/resident-company-sounds-swells | .* | Sounds & Swells | The Baker-Baum Concert Hall
+lajollabythesea.com | @ The Comedy Store - La Jolla | = | The Comedy Store La Jolla
+stoutsd.com | [A-Z][\w ]+ at [A-Z]\w+ | - | -
+prohibitionsd.com | Live Music: [A-Z][a-z]+day\b.* | Live music | =
+purebrewing.org/event/intl-cafe-at-pure-carlsbad | .* | Int'l Cafe | Pure Project Carlsbad
+purebrewing.org/event/pure-miramar-book-club | .* | Pure Book Club | Pure Project Miramar
+purebrewing.org/location/miramar | .* | = | Pure Project Miramar
+vinocartasd.com/products/10th-annual-grand-bubbles-tasting | .* | - | -
+stjamesandleo.org | @ St\. James Bingo | = | St. James Catholic Church
+actors-place.com/service-page/beginning-musical-theatre-dance | .* | Beginning Musical Theatre Dance | =
+actors-place.com/service-page/musical-theatre-3 | .* | Musical Theatre 3: Exploring Contrasting Characters | =
+sdfolkheritage.org/events/national-guitar-flatpicking | .* | Tyler Grant | Templars Hall
+sdfolkheritage.org/events/rising-bluegrass | .* | Double Knot | Templars Hall
+ticketweb.com/event/bug-guts-calamity | .* | 2027 San Diego FolkFest | Belly Up
+sandiegochorus.org | Repertoire and Resources|SING | - | -
+app.punchpass.com/org/6863 | Current Class On Far Pole | - | -
+cicciottis.com | P[Ii]ano Bar\b.* | Piano Bar | =
+pureplusevents.com | Club Pure Plus!.* | Club Pure Plus! | Goodbar
+urbanmos.com | @ Urban MO's | = | Urban Mo's
+westgatehotel.com | @ (Grand Lobby.*|Versailles Ballroom) | = | The Westgate Hotel
+petcoparkinsider.com/concert-temper-festival | .* | - | -
+thefinestcollective.com/event/temper-festival | .* | = | Petco Park
+terahitinui.com | Merahi Trial Class | - | -
+zenmodernasian.com | Bistro Presents Midnight MAHJONG | Midnight Mahjong | =
+carlsbadca.gov | @ Carlsbad City Library on Dove.* | = | Carlsbad City Library
+carlsbadca.gov | (Bilingual Adult Craft Night)\b.* | \1 | =
+lodgetorreypines.com | A\.R\. Valentien (.+) | \1 | A.R. Valentien
+camarada.org | Living Legacy | Camarada: Living Legacy | The San Diego Museum of Art
+camarada.org/calendar/where-beauty-persists | .* | Camarada: Where Beauty Persists | The Baker-Baum Concert Hall
+visitoceanside.org/blog/spend-holidays-oceanside | .* | - | -
+alegreballet.com | Resident Company.* | - | -
+gipna.org/tribune-article | .* | - | -
+events.scu.edu | (Westwood|La Jolla) Law Alumni\b.* | - | -
+stonewallcolumbus.org | @ 1160 N High.* | = | Stonewall Columbus
+issueprojectroom.org | @ 22 Boerum.* | = | ISSUE Project Room
+societyillustrators.org | @ At the Society.* | = | Society of Illustrators
+gaycenter.org | .*\bAA\b.*|T\.R\.A\.N\.S\. Group.* | - | -
+baltimorestreetcarmuseum.org | Volunteer .* | - | -
+outerplanetbrewing.com | New Years Party | - | -
+salinas.gov/Events/HDS-Experimental-Art-Studio | .* | Experimental Art Studio | Hijos del Sol, Salinas
+salinas.gov/Events/Building-Strong-Neighborhoods | .* | - | -
+cityofcapitola.gov | (Climate Action Plan|Esplanade Park Concept)\b.* | - | -
+bargetto.com | Trivia - .* | Trivia Night | =
+daisyssaloon.com | (.+) @ Daisys's Saloon | \1 | =
+nightsky.jpl.nasa.gov/events/126674 | .* | Public Star Party | Garland Ranch Regional Park
+pearlhour.com | holiday Burlesque show by carmel delights | Holiday Burlesque Show by Carmel Delights | =
+mdpls.org | .*\bPublic Meeting\b.* | - | -
+events.scu.edu | .*\bInformation Night | - | -

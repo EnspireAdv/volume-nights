@@ -11,7 +11,6 @@ Movin Shoes | sport | https://www.movinshoes.com
 At Ease Games | games | https://www.ateasegames.com
 Villainous Lair | games | https://www.thevillainouslair.com
 San Diego Bachata | dance | https://www.sandiegobachata.com
-Dancetime Center | dance | https://dancetime.com
 Champion Ballroom Academy | dance | https://championballroom.com
 Infinity Dance Sport Center | dance | https://infinitydancesport.com
 San Diego Gay Rodeo Association | dance | https://www.sdgra.org
@@ -350,7 +349,6 @@ Noisebridge | arts | https://www.noisebridge.net
 San Francisco Amateur Astronomers | garden | https://www.sfaa-astronomy.org
 B.A.D. Roller Derby | sport | https://www.bayareaderby.com
 San Francisco Free Folk Festival | music | https://www.sffolkfest.org
-San Francisco Folk Music Club | music | https://www.sffolk.org
 Queer LGBTQ Contra Dance SF | dance | https://lcfd.org
 SF Bay Contra | dance | https://sfbaycontra.org/
 Circle Left, queer contra dance | dance | http://www.queercontradance.org/circleleft.html

@@ -24,7 +24,7 @@ DAYS = [re.compile(p, re.I) for p in (
 )]
 LATE = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:pm)?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<end>midnight|close|closing|late)\b", re.I)
 HOUR = re.compile(r"(?<![\d$:])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b\.?|\b(?P<noon>noon|midnight)\b(?!['\u2019]|\s+(?!to\b|until\b|till?\b|on\b|and\b)[a-z])", re.I)
-SPAN = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.](?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
+SPAN = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*m?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.](?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
 # An evening's hours, torn apart by the page: what the first piece ends with, and what the second begins with.
 _FROM = re.compile(r"(?:\d:[0-5]\d|\d\s*[ap]\.?m\.?|^\d{1,2})\s*(?:-|\u2013|\u2014|to|until|till?)$", re.I)
 _UNTIL = re.compile(r"\d{1,2}(?:[:.][0-5]\d)?\s*[ap]\.?\s?m\b", re.I)
@@ -73,6 +73,8 @@ def lines(el):
         if x.tag in BLOCK and out[-1].strip():
             out.append("")
         gap = " " if x.tag == "span" else ""  # often drawn apart, though written without a space
+        if x.tag == "time" and re.search(r"\bevent-time\S*-end\b", x.get("class") or ""):
+            out[-1] += "\u2013 "  # Squarespace leaves out what stands between the hours of an evening
         if x.tag in ("em", "small", "i", "b", "strong") and out[-1][-1:].islower() and (x.text or "")[:1].isupper():
             out.append("")  # <a>Ellis Paul &amp; Friends<em>Beatles Singalong Night!</em></a>
         out[-1] += gap + (x.text or "")
@@ -88,8 +90,8 @@ def lines(el):
     walk(el)
     said = []
     for s in filter(None, map(squeeze, out)):
-        if said and (_FROM.search(said[-1]) and _UNTIL.match(s) or _ALONE.search(said[-1]) and _DASHED.match(s)):
-            said[-1] += " " + s  # "6:00 -" and "10:00pm", each in a box of its own
+        if said and (_FROM.search(said[-1]) and _UNTIL.match(s) or _ALONE.search(said[-1]) and (_DASHED.match(s) or s in ("-", "\u2013", "\u2014", "to"))):
+            said[-1] += " " + s  # "6:00 -" and "10:00pm", or "5PM", "\u2013" and "10PM", each in a box of its own
         else:
             said.append(s)
     return said
@@ -325,12 +327,24 @@ def understood(text, at, first, last):
         # nor is "january-13-february-25-2023" a page about this winter
         fresh = lambda link, on: not (years := [int(y) for y in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", link)]) or max(years) >= on.year - 1
         out, loose = [e for e in out if fresh(e[3], e[1])], [e for e in loose if fresh(e[2], e[1])]
-        out += weekly(tree, at, first, last)
+        if not bygone(text, first):
+            out += weekly(tree, at, first, last)
         out += played(tree, at, first, last, weighed(tree)[0])
     if len(_read) > 1000:
         _read.clear()
     _read[key] = out, loose
     return out, loose
+
+
+_CHANGED = re.compile(r"<meta[^>]*(?:modified_time|updated_time)[^>]*content=.(20\d\d)", re.I)
+_DATED = re.compile(r"\b(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*\.? \d{1,2}(?:st|nd|rd|th)?,? (20[012]\d)\b", re.I)
+
+
+def bygone(text, first):
+    """Whether nobody has looked after a page for years: last changed more than three years ago, or full of days of long ago and none since.
+    What it says of every Tuesday was true then."""
+    changed, days = [int(y) for y in _CHANGED.findall(text)], [int(y) for y in _DATED.findall(text)]
+    return bool(changed) and max(changed) < first.year - 3 or len(days) > 2 and max(days) < first.year - 1
 
 
 def written(text, at, first, last):
@@ -563,8 +577,10 @@ def dated(tree, at, first, last, loose=None):
         return  # the days on this page cannot be checked, or belong to another year
     ends = {}
     for x in [x for x in days if x.tag == "time"]:  # "Dec 30, 6pm - 8pm" in two of them: the second one is only the end
-        y = x.getnext()
-        if x in days and y is not None and y in days and y.tag == "time" and re.fullmatch(r"\W*(to|until)?\W*", x.tail or "") and days[y][0] >= days[x][0]:
+        y, between = x.getnext(), x.tail or ""
+        if y is not None and y.tag == "span" and not re.search(r"\w", y.text_content()):  # Squarespace draws the dash
+            y, between = y.getnext(), between + (y.tail or "")
+        if x in days and y is not None and y in days and y.tag == "time" and re.fullmatch(r"\W*(to|until)?\W*", between) and days[y][0] >= days[x][0]:
             del days[y]
             ends[x] = y
     until = {}  # "Tue Jan 5" and "Sun Jan 10" beside each other: the first and the last day of a run
@@ -611,6 +627,8 @@ def dated(tree, at, first, last, loose=None):
         told = squeeze(x.text_content())
         clock = hours_of(told) if len(told) < 60 and not re.search(r"\b(doors?|open|from)\b", told, re.I) else (None, None)
         clock = stamped(x, ends.get(x)) if clock[0] is None else clock
+        if clock[0] is not None and clock[1] is None and x in ends and (end := hours_of(squeeze(ends[x].text_content()))[0]) is not None:
+            clock = clock[0], end if end > clock[0] else end + 1440
         for name, start, end, link, price, text, venue, beside in entries(parts, at, above, clock) if x not in until else ():
             key = (name.lower(), on, start)
             if key not in seen and start % 1440:  # midnight is what calendars write when nobody gave an hour

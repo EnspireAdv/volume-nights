@@ -591,7 +591,6 @@ White Elephant Saloon | music | https://whiteelephantsaloon.com
 Pearl's Dancehall | dance | https://pearlsdancehall.com
 Neon Moon Saloon | dance | https://www.neonmoonsaloon.com
 Stagecoach Ballroom | dance | https://www.stagecoachballroom.com
-Twilite Lounge | music | https://thetwilitelounge.com
 Hyena's Fort Worth | comedy | https://www.hyenascomedynightclub.com/fort-worth
 Big Laugh Comedy | comedy | https://biglaughcomedy.com
 Arlington Improv | comedy | https://improvtx.com/arlington

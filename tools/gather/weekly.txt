@@ -1,0 +1,94 @@
+# Houses whose page the program has read wrongly, and what the page itself says. Read by hand, page by page, on December 25, 2026.
+# until | the last day on which this list holds; the program reads for itself again after it
+# city | page | out | titles that are wrong there, as a pattern for the whole title; .* leaves out everything the program finds on that site
+# city | page | days | hours | what | where, = for the house itself | price. Days: Mon Wed, daily, 1st 3rd Wed, last Fri, or dates
+until | 2027-02-07
+
+monterey | https://oldcapitolbooks.com/events/ | out | .*
+monterey | https://oldcapitolbooks.com/events/ | Sun | 14:00-16:00 | Chess Club
+monterey | https://oldcapitolbooks.com/events/ | 1st Fri | 19:00 | 831 Anarchists reading group | = | Free
+monterey | https://oldcapitolbooks.com/events/ | 2nd Fri | 19:00 | Poetry Writing Workshop with Brian Sheffield
+monterey | https://oldcapitolbooks.com/events/ | last Fri | 19:00 | Philosophy Reading Group
+monterey | https://www.sovinowinebar.com/events | out | .*
+monterey | https://www.sovinowinebar.com/events | Wed | 19:00 | Trivia Night
+monterey | https://www.sovinowinebar.com/events | Thu Fri Sat | 19:00-22:00 | Karaoke
+monterey | https://www.hopsandfog.beer/event-list | out | Trivia Night|New York New Years.*
+monterey | https://www.hopsandfog.beer/event-list | 2027-01-13 | 19:00 | Trivia Night
+monterey | https://www.hopsandfog.beer/event-details/new-york-new-years-70s-dance-party-2 | 2026-12-31 | 19:00 | New York New Years! 70's Dance Party | = | From $20
+monterey | https://www.pgmeetinghouse.com/calendar | out | Patti Zlaket performs .*
+monterey | https://www.pgmeetinghouse.com/calendar | Tue | 18:30 | Tribe in the Sky
+monterey | https://aptosstbbq.com/events/ | out | .*
+monterey | https://aptosstbbq.com/events/ | Sun Wed Sat | 18:00-20:00 | Live music: Mojo Mix
+monterey | https://aptosstbbq.com/events/ | Mon | 18:00-20:00 | Live music
+monterey | https://aptosstbbq.com/events/ | Tue | 18:00-20:00 | Live music: Broken Shades
+monterey | https://aptosstbbq.com/events/ | Thu | 18:00-20:00 | Live music: Back Porch Boys
+monterey | https://aptosstbbq.com/events/ | Fri | 18:00-20:00 | Live music: Preacher Boy
+monterey | https://seascaperesort.com/eat-drink | out | Live Music
+monterey | https://seascaperesort.com/eat-drink | Fri | 17:30 | Live Music
+monterey | https://pgdance.org/calendar/ | out | .*
+monterey | https://pgdance.org/calendar/ | Sat | 19:00 | Dance Party
+monterey | https://www.nahaumana.org/classes | out | .*
+monterey | https://www.tangomontereybay.com/ | out | .*
+monterey | https://www.tangomontereybay.com/ | Tue | 20:00 | Tango: Tuesday Practica | N Space Dance | $10
+monterey | https://www.tangomontereybay.com/ | 2nd Sat | 20:00 | Tango: 2nd Saturday Milonga | House of Four Winds | $20
+monterey | https://www.tangomontereybay.com/ | 4th Sun | 18:00 | Tango: Fourth Sunday Milonga | House of Four Winds | $10
+monterey | https://www.pearlhour.com/events | out | Live JAZZ|Drag Show|Lucky Star .*|Pearlesque .*|Sunday Jazz
+monterey | https://www.pearlhour.com/events | 1st Thu | 20:30 | Cabaret: Carmel Delights with live jazz trio | = | $10
+monterey | https://www.pearlhour.com/events | 2027-01-09 | 22:00 | Drag Show | = | $20
+monterey | https://www.pearlhour.com/events | 2027-01-16 | 20:00 | Lucky Star Queer Dance Party | = | $5
+monterey | https://www.pearlhour.com/events | 2027-01-29 | 21:00 | Pearlesque Burlesque Show | = | $25
+monterey | https://www.pearlhour.com/events | Sun | 20:00 | Sunday Jazz | = | $10
+
+san-diego | https://camelsbarandgrill.com/ | out | .*
+san-diego | https://camelsbarandgrill.com/ | Tue | 19:00 | Blue's Berry Jam hosted by John Frazier
+san-diego | https://camelsbarandgrill.com/ | Thu | 19:30 | Karaoke
+san-diego | https://camelsbarandgrill.com/ | Sat | 16:00 | Live Band
+san-diego | https://camelsbarandgrill.com/ | Sat | 21:00 | Karaoke
+san-diego | https://camelsbarandgrill.com/ | 3rd Sun | 15:00 | Bingo with Little Debbie
+san-diego | https://iladanceacademy.com/ | out | .*
+san-diego | https://iladanceacademy.com/ | Mon | 17:30 | Beginners Adult Persian Dance with Yasaman
+san-diego | https://iladanceacademy.com/ | Mon | 20:00 | Adult Latin Dance with Royan
+san-diego | https://iladanceacademy.com/ | Tue | 17:00 | Group Adult Painting
+san-diego | https://iladanceacademy.com/ | Tue | 20:00 | Adult Heels Dance by Katia
+san-diego | https://u31bar.com/ | Tue | 21:00 | Karaoke
+san-diego | https://u31bar.com/ | Thu | 22:00 | Karaoke
+san-diego | https://u31bar.com/ | Fri | 19:30 | Free Comedy Show | = | Free
+san-diego | https://visitthehouse.com/ | Fri | 18:30 | The Friday Revue
+san-diego | https://visitthehouse.com/ | Sat | 17:30 | Date Night
+san-diego | https://doubledeucesd.com/san-diego-gaslamp-district-double-deuce-daily-specials-events | out | .*
+san-diego | https://doubledeucesd.com/san-diego-gaslamp-district-double-deuce-daily-specials-events | Fri Sat | 19:00 | Karaoke
+san-diego | https://doubledeucesd.com/san-diego-gaslamp-district-double-deuce-daily-specials-events | Wed | 20:00 | Endless Summer House Party
+san-diego | https://doubledeucesd.com/san-diego-gaslamp-district-double-deuce-daily-specials-events | Thu | 20:00 | Yeedm Night
+san-diego | https://www.legacycas.com/schedule | out | .*
+san-diego | https://www.legacycas.com/schedule | Mon | 18:30 | Adult Beginners Hip Hop
+san-diego | https://www.legacycas.com/schedule | Mon | 19:30 | Adult Contemporary
+san-diego | https://www.legacycas.com/schedule | Tue | 19:30 | Adult Beginners Hip Hop
+san-diego | https://www.legacycas.com/schedule | Wed | 18:30 | Adult Beginners Choreography
+san-diego | https://www.thecordovabar.com/san-diego-events/ | Sat | 21:00 | Resident DJs
+san-diego | https://www.theluaubar.com/events | Sun | 20:00 | Karaoke
+san-diego | https://www.collective-sd.com/ | Wed | 19:00 | Comedy Night
+san-diego | https://www.thegartenbaypark.com | Fri Sat | 19:00 | Live music
+san-diego | https://www.thegartenbaypark.com | Sun | 17:30 | Live music
+san-diego | https://www.queenbeessd.com/classes | Tue | 18:30 | Beginning Swing | = | $15
+san-diego | https://sycamoreden.com/happenings | out | Trivia|Trivia Night|Live music|Music Bingo
+san-diego | https://sycamoreden.com/happenings | Mon | 20:00 | Music Bingo
+san-diego | https://sycamoreden.com/happenings | Tue | 20:00 | Trivia Night
+san-diego | https://sycamoreden.com/happenings | Thu | 20:00 | Vinyl DJs
+san-diego | https://dancewithliza.com/classes | out | Line dancing
+san-diego | https://dancewithliza.com/classes | Tue | 18:00 | Line dancing | Orfila Winery
+san-diego | https://tavernatthebeach.com/upcoming-events/ | out | Trivia
+san-diego | https://tavernatthebeach.com/upcoming-events/ | Wed | 19:00 | Trivia
+san-diego | https://tavernatthebeach.com/upcoming-events/ | 1st Fri | 21:00 | Tavern House Party
+san-diego | https://pibbeer.com/events/ | out | Bingo
+san-diego | https://pibbeer.com/events/ | Tue | 18:00 | Bingo Night
+san-diego | https://hiloliquor.com/locations/ | out | .*
+san-diego | https://www.jamulcasino.com/entertainment/ | out | Live music|Poker
+san-diego | https://www.northparkbeerco.com/pages/events | out | Trivia
+san-diego | https://www.northparkbeerco.com/pages/events | Tue | 19:00 | Trivia | NPBC Pizza Shop
+san-diego | http://redwingbar.com/ | out | Karaoke
+san-diego | https://www.mastrosrestaurants.com/location/mastros-ocean-club-san-diego/ | out | Live Entertainment
+san-diego | https://www.mastrosrestaurants.com/location/mastros-ocean-club-san-diego/ | Sun Mon Tue Wed Thu | 18:00 | Live Entertainment
+san-diego | https://www.mastrosrestaurants.com/location/mastros-ocean-club-san-diego/ | Fri Sat | 17:30 | Live Entertainment
+san-diego | https://www.lestats.com/new-page-1 | Fri Sat | 20:00 | Comedy Heights
+san-diego | https://sdfolkheritage.org/events/ | out | 2027 San Diego FolkFest|ACLU Foundation
+san-diego | https://sdfolkheritage.org/events/2027-san-diego-folkfest/ | 2027-01-06 | 19:00-21:00 | 2027 San Diego FolkFest | Belly Up | $25

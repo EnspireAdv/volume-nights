@@ -151,7 +151,6 @@ tribe https://www.louisarmstronghouse.org | Louis Armstrong House Museum | museu
 tribe https://www.nytransitmuseum.org | New York Transit Museum Gallery & Store | museum | 40.7531,-73.9779 | 2/11 | 01-26 18:00 Deep Dive: Innovations of the IND @ Virtual | https://www.nytransitmuseum.org
 tribe https://www.scandinaviahouse.org | Scandinavia House | museum | 40.7495,-73.98 | 19/20 | 12-24 18:00 CHRISTMAS EVE JULBORD 2026 AT BJÖRK @ Björk Cafe & Bistro at Scandinavia House | http://www.scandinaviahouse.org/
 tribe https://www.slam.org | St Louis Art Museum | museum | 40.7195,-73.9095 | 5/32 | 01-08 16:00 Audio Description Tour—City in Layers @ Saint Louis Art Museum | http://slam.org
-tribe https://www.stjames.org | St. James Church | music | 40.7122,-73.9984 | 97/162 | 12-24 17:00 Christmas Lessons and Carols @ Chancel (entire church) | http://www.stjames.org
 tribe https://www.trcnyc.org | The Riverside Theatre | theater | 40.8115,-73.9634 | 41/207 | 12-24 16:00 Christmas Eve: Service for Children and Families @ Nave & Online | http://trcnyc.org/
 trumba frick2 | Frick Madison | museum | 40.7734,-73.9638 | 17/27 | 01-06 16:00 Gallery Talks @ The Frick Collection | http://www.frick.org/madison
 weekly https://birds-nyc.com/?y_source=1_MjAyODE0NDI3NS00ODMtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D | Birds | bar | 40.7289,-74.005 | 13/13 | 12-30 21:00 Live music @  | https://birds-nyc.com/?y_source=1_MjAyODE0NDI3NS00ODMtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D

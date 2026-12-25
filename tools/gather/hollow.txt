@@ -344,3 +344,4 @@ synopsis
 non giants home games
 pricing t\.?b\.?a
 reading buddies\b.*
+Entry begins

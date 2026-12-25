@@ -139,6 +139,12 @@ def misdated(text, night, films=False):
     return not films and any(p.search(text) and not (a <= today <= b if a <= b else today >= a or today <= b) for p, a, b in FEASTS)
 
 
+# The kitchen on wheels that a brewery names for the evening, unless something else goes on with it.
+TRUCK = re.compile(r"""(?!.*(\b(class|classes|nights?|trivia|party|contest|festival|fest|pairing|tasting|workshop|live|music|bands?|dj|vinyl|set|crawl|brunch|bingo|tour|making|competition|cook-?off|challenge|show|eve|market|comedy|run|social|pop-?up
+|takeover|supper|dinner|experience|celebration|benefit|fundraiser|boil|feast|feat|luau|anniversary|release|tuesdays?|wednesdays?|thursdays?|sneak|service|tequila|margaritas?|blues|muay|with|vs|babylon|and pretzel)\b|:|w/))
+.*\b(food trucks?|street food|kitchen|grill|burgers?|tacos?|taqueria|arepas?|bbq|cheesesteaks?|sandwich(es)?|empanadas?|pizz(a|eria)|chowder|hot dogs|smokehouse|catering|birria|lumpia|pupusas?|tamales|mariscos)\b.*""".replace("\n", ""), re.I)
+
+
 def sift(e, place, source, first, nights, why):
     """One event as (row, how good a find, what kind), or None. source: name, kind, lat, lon, whether many places share it, and the towns around."""
     key, city = place[0], place[1]
@@ -205,6 +211,8 @@ def sift(e, place, source, first, nights, why):
         return no("only says where")  # "Vibrato Grill Jazz" at vibratogrilljazz.com
     if (spot := HOUSE.fullmatch(e.title.strip())) and (bare(spot["town"]) in source["towns"] or bare(spot["town"]) == bare(city)):
         return no("only says where")  # "Valley Presbyterian Church, Green Valley"
+    if source["kind"] in ("bar", "brewery", "winery") and TRUCK.fullmatch(e.title):
+        return no("something to eat")  # "Tacos By The Bay" stands in front of the brewery tonight
     if re.match(r"\W*(\d{1,2}:\d\d\W*)?(only )?\$\s?\d", e.title):
         return no("something to eat")  # "$4.50 Slice + Soda", "8:30 - $165 - 7-course"
     if re.search(r"\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", e.title):

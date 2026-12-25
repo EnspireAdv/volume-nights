@@ -71,6 +71,14 @@ def named(finds):
     return [f for f in finds if not spoken(f[0][3]) or (f[0][0], f[0][8], f[0][4]) not in has]
 
 
+def once(finds):
+    """What one page holds, without the second hour of an evening: it is when the evening ends, or when the band begins after the doors."""
+    starts = defaultdict(set)
+    for (day, _, _, title, *_, link, start, _), *_ in finds:
+        starts[day, title, link].add(start)
+    return [f for f in finds if (e := f[0])[8] - min(starts[e[0], e[3], e[7]]) > 4 or e[8] == min(starts[e[0], e[3], e[7]])]
+
+
 def told_twice(x, y):
     """Whether two rows are what one website says of several of its rooms: "Craft Night", in each of the four bars around a square."""
     return abs(x[8] - y[8]) < 0.1 and x[3].lower() == y[3].lower() and house(x[7]) != "" and house(x[7]) == house(y[7])
