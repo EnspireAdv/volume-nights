@@ -185,7 +185,6 @@ Arizona Roller Derby | sport | https://azrollerderby.com
 Snakes and Lattes Tempe | games | https://www.snakesandlattes.com
 Changing Hands Bookstore | books | https://www.changinghands.com
 FilmBar | cinema | https://www.thefilmbarphx.com
-Phoenix Salsa Dance | dance | https://phoenixsalsadance.com
 Phoenix Blues Society | music | https://www.phoenixblues.org
 Painting with a Twist, Phoenix | arts | https://www.paintingwithatwist.com/studio/phoenix/calendar/
 Phoenix Prosocial | other | https://phoenixprosocial.com/
@@ -391,7 +390,7 @@ Lighthouse Writers Workshop | words | https://www.lighthousewriters.org
 Denver Roller Derby | sport | https://denverrollerderby.org
 La Rumba | dance | https://www.larumba-denver.com
 Swallow Hill Music | music | https://swallowhillmusic.org
-Denver Open Mic | music | https://denveropenmic.pages.dev
+Denver Open Mic | mics | https://denveropenmic.pages.dev
 Colorado Bluegrass Music Society | music | https://coloradobluegrass.org
 Colorado Blues Society | music | https://www.coblues.org
 Fleet Feet Denver | sport | https://www.fleetfeet.com/s/denver/events

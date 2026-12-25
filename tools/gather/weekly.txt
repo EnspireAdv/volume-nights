@@ -867,8 +867,8 @@ jacksonville | https://www.thecasbahcafe.com/events | Wed | 20:00 | Flamenco Liv
 jacksonville | https://www.thecasbahcafe.com/events | Thu Fri Sat | 21:30 | Cabaret Belly Dancing | Casbah Cafe
 jacksonville | https://www.thecasbahcafe.com/events | Sun | 21:00-00:00 | Live Jazz | Casbah Cafe
 jacksonville | https://outreachbingo.com/ | out | .*
-jacksonville | https://outreachbingo.com/ | Wed Fri Sat | 18:30 | Bingo | Outreach of America Bingo, Orange Park
-jacksonville | https://outreachbingo.com/ | Sun | 17:30 | Bingo | Outreach of America Bingo, Orange Park
+jacksonville | https://outreachbingo.com/ | Wed Fri Sat | 18:30 | Bingo | Outreach of America, Orange Park
+jacksonville | https://outreachbingo.com/ | Sun | 17:30 | Bingo | Outreach of America, Orange Park
 jacksonville | https://www.latindancejax.com/events | out | .*
 jacksonville | https://monarchballroomdance.com/ | out | .*
 jacksonville | https://monarchballroomdance.com/ | Mon | 19:00 | Rueda de Casino | Monarch Ballroom
@@ -886,7 +886,7 @@ jacksonville | https://bedlamlive.com/ | Tue | 18:30-21:30 | Thunder Buddies Ope
 jacksonville | https://bedlamlive.com/ | Sun | 15:00-18:00 | Sunday Funday Music | Bedlam Live, Atlantic Beach
 jacksonville | https://bedlamlive.com/ | Sun | 20:00 | Stand Up Comedy | Bedlam Live, Atlantic Beach
 oklahoma-city | https://luckysbingomwc.com/ | out | .*
-oklahoma-city | https://luckysbingomwc.com/ | Mon Tue Wed Thu Fri Sat | 18:00 | Bingo | Lucky's Bingo, Midwest City
+oklahoma-city | https://luckysbingomwc.com/ | Mon Tue Wed Thu Fri Sat | 18:00 | Bingo | Lucky's, Midwest City
 san-jose | https://www.oflahertyspub.com/calendar-1 | out | .*
 san-jose | https://www.oflahertyspub.com/calendar-1 | Sun Mon | 21:00 | Karaoke | O'Flaherty's Irish Pub
 san-jose | https://www.oflahertyspub.com/calendar-1 | Tue | 18:30 | Live Irish Seisiún | O'Flaherty's Irish Pub
@@ -896,3 +896,58 @@ louisville | https://www.litcigarbarandlounge.com/ | Mon Wed | 18:00-22:00 | Pok
 louisville | https://www.litcigarbarandlounge.com/ | Thu | 20:00-00:00 | Karaoke Thursdays | Lit Cigar Bar and Lounge
 louisville | https://www.litcigarbarandlounge.com/ | Sat | 16:00-21:00 | Poker Night | Lit Cigar Bar and Lounge
 louisville | https://www.litcigarbarandlounge.com/ | Sat | 22:00-02:00 | DJ in the House | Lit Cigar Bar and Lounge
+austin | https://anisdayandnight.com/austin-east-riverside-ani-s-day-and-night-events | out | .*
+austin | https://anisdayandnight.com/austin-east-riverside-ani-s-day-and-night-events | Thu | 20:00-22:00 | Comedy Night with Rotating Headliners | Ani's Day and Night | $10
+austin | https://anisdayandnight.com/austin-east-riverside-ani-s-day-and-night-events | 2026-12-31 | 20:00-22:00 | Comedy Night with Rotating Headliners | Ani's Day and Night | $10
+austin | https://anisdayandnight.com/austin-east-riverside-ani-s-day-and-night-events | 2027-01-20 | 20:00 | Open Mic Night | Ani's Day and Night
+dallas | https://on-rotation.com/event-calendar/ | out | .*
+dallas | https://on-rotation.com/event-calendar/ | Tue | 19:00 | Pub Trivia Tuesday | On Rotation Brewery & Kitchen
+los-angeles | https://www.avalon-hotel.com/beverly-hills/happenings/ | out | .*
+los-angeles | https://www.avalon-hotel.com/beverly-hills/happenings/ | 2026-12-31 | 15:00-22:00 | New Year's Eve at Viviane | Avalon Hotel Beverly Hills
+austin | https://rustycannonpub.com/ | out | .*
+austin | https://rustycannonpub.com/ | Thu | 22:30 | BCA Pool Tournament | Rusty Cannon Pub
+los-angeles | https://www.avalon-hotel.com/beverly-hills/happenings/ | 2026-12-25 | 17:00-22:00 | Christmas at Viviane | Avalon Hotel Beverly Hills
+san-diego | https://sandiegochessclub.org/ | Wed | 19:00 | Rated Chess Wednesday Nights | San Diego Chess Club
+san-francisco | https://themint.net/ | Mon Wed Thu Fri | 17:00-02:00 | Karaoke | The Mint Karaoke Lounge
+san-francisco | https://themint.net/ | Sat Sun | 16:00-02:00 | Karaoke | The Mint Karaoke Lounge
+san-francisco | https://silvercloudsf.com/ | daily | 21:00 | Karaoke | Silver Cloud
+san-francisco | https://silvercloudsf.com/ | Wed | 19:30 | Trivia | Silver Cloud
+san-francisco | https://silvercloudsf.com/ | 2nd Thu | 20:00-21:30 | IRL Dating Show | Silver Cloud
+san-diego | https://www.thepolishedpigeon.com/ | 2026-12-26 | 18:00 | The Aviary: An Open Stage Drag Show | The Polished Pigeon
+san-diego | https://www.thepolishedpigeon.com/ | 2026-12-31 | 18:00 | NYE Party | The Polished Pigeon
+san-diego | https://www.thepolishedpigeon.com/ | 2027-01-06 | 19:00 | Wellness Community Gathering | The Polished Pigeon | Free
+san-francisco | https://www.zingari.com/live-music.html | daily | 18:30 | Live Jazz in the Artist Room | Zingari Ristorante
+las-vegas | https://casualchessclub.com/events/ | Tue Thu | 16:00-20:30 | Casual Chess Club: Over-the-Board Chess | Jersey Mike's, S. Rainbow Blvd
+houston | https://comedysportzhouston.com/shows | Fri Sat | 19:30 | ComedySportz | ComedySportz Houston
+baltimore | https://hardyacht.com/live-events/ | out | .*
+baltimore | https://hardyacht.com/live-events/ | 2026-12-26 | 18:00-22:00 | RU3 Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2026-12-28 | 18:00-21:00 | Karaoke Night | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2026-12-30 | 18:00-21:00 | The GGs Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-01 | 18:00-22:00 | Idiot Box Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-02 | 18:00-22:00 | Brent and Devin Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-04 | 18:00-21:00 | Karaoke Night | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-06 | 18:00-21:00 | Jim Lewis Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-07 | 19:00-21:00 | Trivia | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-08 | 18:00-22:00 | Half Down Duo | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-09 | 18:00-22:00 | Scott Spivey Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-11 | 18:00-21:00 | Karaoke Night | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-13 | 18:00-21:00 | Mark Jacob Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-14 | 19:00-21:00 | Trivia | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-15 | 18:00-22:00 | Moe Strings Duo | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-16 | 18:00-22:00 | Blues in a Blender | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-18 | 18:00-21:00 | Karaoke Night | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-20 | 18:00-22:00 | Cooper Wade Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-21 | 19:00-21:00 | Trivia | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-22 | 18:00-22:00 | Saegin Live | Hard Yacht Cafe, Dundalk
+baltimore | https://hardyacht.com/live-events/ | 2027-01-23 | 18:00-22:00 | The Mooring Lines Duo | Hard Yacht Cafe, Dundalk
+san-francisco | https://shows.secretimprov.com/calendar | Fri Sat | 19:45 | Secret Improv Society | The Shelton Theater | $25
+san-francisco | https://shows.secretimprov.com/calendar | 2027-01-01 | 19:45 | Secret Improv Society | The Shelton Theater | $25
+new-york | https://www.comedycellar.com/ | Mon Tue Wed | 19:30 | Comedy Cellar | MacDougal Street | $15
+new-york | https://www.comedycellar.com/ | Thu | 18:45 | Comedy Cellar | MacDougal Street | $18
+new-york | https://www.comedycellar.com/ | Fri Sat | 18:45 | Comedy Cellar | MacDougal Street | $25
+new-york | https://www.comedycellar.com/ | Sun | 19:00 | Comedy Cellar | MacDougal Street | $18
+new-york | https://www.comedycellar.com/ | Mon Tue Wed | 20:00 | Comedy Cellar at the Village Underground | Village Underground | $15
+new-york | https://www.comedycellar.com/ | Thu | 19:30 | Comedy Cellar at the Village Underground | Village Underground | $18
+new-york | https://www.comedycellar.com/ | Fri Sat | 20:00 | Comedy Cellar at the Village Underground | Village Underground | $25
+new-york | https://www.comedycellar.com/ | Sun | 20:00 | Comedy Cellar at the Village Underground | Village Underground | $18
+new-york | https://LVGSalsaSocial.com/ | 2nd 4th Sun | 18:00-22:00 | LVG Salsa Social | LVG Salsa Social, W 35th St | $25

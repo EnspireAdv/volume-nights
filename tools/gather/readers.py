@@ -38,6 +38,7 @@ class Event:
     touched: str = ""  # the day its listing last changed
     big: bool = False  # an arena or a stadium
     beside: str = ""  # what else its link names: often the place, on pages that speak of many
+    sure: bool = False  # somebody read it on the page of the house: weekly.txt
 
 
 def plain(text):

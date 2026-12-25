@@ -57,5 +57,5 @@ def put_right(events, city, address, first, last):
             for days, start, end, what, where, price, page in nights:
                 if falls_on(days, on):
                     a, b = at(on, start), at(on, end) if end else None
-                    out.append(Event(what, where, a, b + timedelta(1) if b and b <= a else b, page, price, again=not days.startswith("20")))
+                    out.append(Event(what, where, a, b + timedelta(1) if b and b <= a else b, page, price, again=not days.startswith("20"), sure=True))
     return out

@@ -64,6 +64,7 @@ NAMELESS = re.compile(r"\W*((buy|get) )?(tickets?|rsvp|event details?|register( 
 # Lines that stand beside events and tell about the house, the door, the kitchen or the page.
 IN_HOUSE = re.compile(r"/((under)?graduate|student)-organizations?/|/alumni-association/|/engage/event/|/(school-of-)?law/event/|/office-for-multicultural", re.I)  # the pages of a university for its own students
 SAYS = re.compile(r"\b(live (music|jazz|blues|bands?|djs?|piano|comedy)|(jazz|blues|comedy|dance|salsa|tango|karaoke|trivia|bingo|game|chess|poker|movie) (nights?|jams?|sessions?|brunch)|open[- ]mic|karaoke|trivia|bingo)\b(?!\s+(club|bar|lounge|hall|room|cafe|studio|house|theat))", re.I)  # "Live jazz" at the House of Jazz says what there is, not only where
+DOES = re.compile(r"\b(chess|improv|comedy ?sportz|dinner theat(er|re)|(salsa|bachata|swing|tango|contra|square|folk|line|latin|country)[- ]danc(e|es|ing|ers)|(run|running|cycling|hiking|walking|writers?|knitting|astronomy) (club|group)|hash house harriers)\b", re.I)  # a chess club or a troupe whose evening bears its own name: that is what there is
 HOLLOW = re.compile(r"\W*(" + "|".join(x for x in (Path(__file__).parent / "hollow.txt").read_text().splitlines() if x and x[0] != "#").replace("MONTH", MONTH).replace("DAY", "(mon|tues|wednes|thurs|fri|satur|sun)day") + r")\W*", re.I)
 # Two teams on the screens of a bar are no evening of its own, unless the bar makes one of them.
 TEAM = r"(bills|dolphins|patriots|jets|ravens|bengals|browns|steelers|texans|colts|jaguars|titans|broncos|chiefs|raiders|chargers|cowboys|giants|eagles|commanders|bears|lions|packers|vikings|falcons|panthers|saints|buccaneers|bucs|cardinals|rams|49ers|niners|seahawks|celtics|nets|knicks|76ers|sixers|raptors|bulls|cavaliers|cavs|pistons|pacers|bucks|hawks|hornets|heat|magic|wizards|nuggets|timberwolves|wolves|thunder|blazers|jazz|warriors|clippers|lakers|suns|kings|mavericks|mavs|rockets|grizzlies|pelicans|spurs|bruins|sabres|red wings|canadiens|senators|lightning|maple leafs|hurricanes|blue jackets|devils|islanders|rangers|flyers|penguins|capitals|blackhawks|avalanche|stars|wild|predators|blues|ducks|flames|oilers|sharks|kraken|canucks|golden knights|mammoth)"
@@ -225,7 +226,7 @@ def sift(e, place, source, first, nights, why):
             e = replace(e, venue=source["name"])
     if len(e.title) < 3 or NO.search(e.title) or BLUSH.search(e.title) or DULL.search(e.title) or DULL.search(re.sub(r"[-_+]|%20", " ", e.url.split("?")[0].rstrip("/").rsplit("/", 1)[-1])):  # its address often says more than a name cut short
         return no("not an evening out")
-    if nameless(e.title):
+    if not e.sure and nameless(e.title):
         return no("no name")
     if source["kind"] in ("bar", "restaurant") and re.search(r"\bvs?\b.*\b(pwhl|w?nba|nfl|nhl|mlb|mls|ncaa\w?|epl|premier league|la liga)$|\bcollege (hoops|football|basketball)\b|^(monday|thursday|sunday)( night)? football$", e.title, re.I) and not SCREENS.search(e.title):
         return no("a game on the screens of a bar")
@@ -236,15 +237,15 @@ def sift(e, place, source, first, nights, why):
     if any(w in told.lower() for w in SOLD):
         return no("smuggled in")  # small sites get broken into, and then sell pills and casinos between their concerts
     squeezed, door, inside = (re.sub(r"[\W_]", "", x.lower()) for x in (e.title, "".join(e.url.split("/")[2:3]), e.venue))
-    if len(squeezed) > 8 and squeezed in door and len(inside) > 3 and inside not in door and not HERE.fullmatch(e.venue.strip()) and source["kind"] != "mics":
+    if not e.sure and len(squeezed) > 8 and squeezed in door and len(inside) > 3 and inside not in door and not HERE.fullmatch(e.venue.strip()) and source["kind"] != "mics":
         e = replace(e, title=e.venue, venue=e.title)  # "Palladium Times Square" at "Belinda Carlisle"
     said = told_apart(e.title)
     if re.search(r"happy hours?", e.title, re.I):  # "Friday Happy Hour" is no more than that; "Drag Queen Happy Hour" is
         said = said - {"happy", "hour", "hours", "daily", "weekday", "weekdays", "weekend", "mon", "tue", "tues", "wed", "thu", "thur", "thurs", "fri", "sat", "sun", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"}
-    if said <= told_apart(f"{city} {source['name'] if not source['many'] else ''} {e.venue if not source['many'] else ''}") and not SAYS.search(e.title) or bare(e.title) in source["towns"]:
+    if not e.sure and said <= told_apart(f"{city} {source['name'] if not source['many'] else ''} {e.venue if not source['many'] else ''}") and not (SAYS.search(e.title) or source.get("dated") and DOES.search(e.title)) or bare(e.title) in source["towns"]:
         return no("only says where")
     squeezed, house = (re.sub(r"[\W_]", "", x.lower()) for x in (e.title, f"{source['name']}{city}"))
-    if not source["many"] and len(squeezed) > 4 and (squeezed in house or said & told_apart(source["name"]) and squeezed in re.sub(r"[\W_]", "", "".join(e.url.lower().split("/")[2:3]))):
+    if not (e.sure or source["many"]) and len(squeezed) > 4 and not (SAYS.fullmatch(e.title.strip()) or source.get("dated") and DOES.search(e.title)) and (squeezed in house or said & told_apart(source["name"]) and squeezed in re.sub(r"[\W_]", "", "".join(e.url.lower().split("/")[2:3]))):
         return no("only says where")  # "Vibrato Grill Jazz" at vibratogrilljazz.com
     if (spot := HOUSE.fullmatch(e.title.strip())) and (bare(spot["town"]) in source["towns"] or bare(spot["town"]) == bare(city)):
         return no("only says where")  # "Valley Presbyterian Church, Green Valley"
@@ -334,7 +335,7 @@ def sift(e, place, source, first, nights, why):
     walk_in = re.search(r"\b(market|lights|lantern|festival|fair|skating|ice rink|exhibit\w*|open studios?|art walk|happy hour|jam|carnival)\b", told, re.I)
     weekend = e.start.weekday() >= 5
     if h < (14 if weekend or holiday else 16.5):
-        if not (walk_in and 3 <= long <= 14 and h + long >= 19):
+        if not ((walk_in or e.sure) and 3 <= long <= 14 and h + long >= 19):
             return no("over before the evening")
         opens, closes = 17, h + long
         start, h, end = f"Open to {clock(e.end)}", 17.0, closes - 0.75
@@ -350,7 +351,7 @@ def sift(e, place, source, first, nights, why):
             start, end = f"{start} to {clock(e.end)}", h + long - 0.75
 
     where = e.venue or source["many"] and e.beside or source["name"]
-    if not source["many"] and e.venue:
+    if not (source["many"] or e.sure) and e.venue:
         if HERE.fullmatch(e.venue.strip()) or not re.search(r"[a-z]{2}", e.venue, re.I) or bare(e.venue) in ("nyc", "la", "sf", "dc", "philly", "vegas", bare(city)) or bare(e.venue) in source["towns"]:
             where = source["name"]
         elif ROOM.search(e.venue) and source["kind"] not in ("community", "dance", "words", "books") and not told_apart(e.venue) & told_apart(source["name"]):
@@ -364,9 +365,9 @@ def sift(e, place, source, first, nights, why):
         name = shorter
     if source["kind"] in ("games", "books") and MAGIC.fullmatch(name):
         name = f"Magic: {name}"  # a way to play Magic: The Gathering, which nobody else would guess
-    if len(name) < 3 or not venue or re.search(r"[^\x00-\u024f\u2010-\u2026]", name) or nameless(name):
+    if len(name) < 3 or not venue or re.search(r"[^\x00-\u024f\u2010-\u2026]", name) or not e.sure and nameless(name):
         return no("no name or no place")
-    if told_apart(name) - {"art", "arts", "events"} <= told_apart(venue) and not SAYS.search(name):
+    if not e.sure and told_apart(name) - {"art", "arts", "events"} <= told_apart(venue) and not (SAYS.search(name) or source.get("dated") and DOES.search(name)):
         return no("only says where")
     if re.match(r"^\d+ .*\b(st|ave|blvd|rd|dr|street|avenue|road)\b", venue, re.I) and not source["many"]:
         venue = room(source["name"], city)

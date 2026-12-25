@@ -163,7 +163,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
     def one(job):
         place, (reader, address, name, kind, lat, lon) = job
         mark, why = f"{place[0]} {reader} {address}", Counter()
-        source = dict(name=name, kind=kind, lat=lat, lon=lon, many=kind in MANY or bool(DISTRICT.search(name)), towns=towns[place[0]])
+        source = dict(name=name, kind=kind, lat=lat, lon=lon, many=kind in MANY or bool(DISTRICT.search(name)), towns=towns[place[0]], dated=reader not in ("written", "weekly"))
         try:
             got = weekly.put_right(tape.hear(mark, lambda: ask(reader, address, kind, place[6])), place[0], address, first, last)
             if kind in ("bar", "brewery", "winery", "restaurant", "cafe"):

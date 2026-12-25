@@ -37,7 +37,6 @@ written http://www.thewalruscolumbus.com/ http://www.thewalruscolumbus.com/music
 written https://aladdinshrine.org/ https://aladdinshrine.org/calendar/ | Aladdin Shrine Auditorium | theater | 40.0519,-82.9078 | 4/5 | 12-31 18:00 Aladdin Shrine New Year’s Eve Ball @  | http://www.aladdinshrine.org
 written https://bar200.com/ https://bar200.com/columbus-italian-village-duecento-events | Must-Try Cocktail Bar in Columbus, OH | bar | 39.9858,-82.9996 | 10/10 | 12-29 21:00 TUESDAY NIGHT KARAOKE AT DUECENTO @ Duecento | http://www.bar200.com/
 written https://bernardscolumbus.com/ | Bernards Tavern | bar | 39.9753,-83.003 | 6/6 | 12-29 19:30 Karaoke @  | https://www.bernardscolumbus.com/
-written https://blunotejazzcafe.com https://blunotejazzcafe.com/schedule/ | The Blu - Jazz Cafes | music | 39.957,-82.9215 | 13/13 | 12-30 19:30 Live jazz @  | https://blunotejazzcafe.com
 written https://bossygrrls.com https://bossygrrls.com/events-1 | Bossy Grrl's Pin-up Joint | bar | 40.0152,-83.0115 | 12/12 | 12-29 20:00 Karaoke @  | https://bossygrrls.com
 written https://byrnespub.com/ https://byrnespub.com/shows/ | Byrne's Pub | bar | 39.9849,-83.0389 | 5/5 | 01-16 20:00 Mossy Moran @  | http://byrnespub.com/
 written https://contemporaryartmatters.com/ | Contemporary Art Matters | gallery | 39.9678,-82.9961 | 1/1 | 01-12 17:00 Homecoming @  | http://contemporaryartmatters.com/
