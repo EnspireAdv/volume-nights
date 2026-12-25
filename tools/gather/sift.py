@@ -140,8 +140,8 @@ def sift(e, place, source, first, nights, why):
         return no("only says where")  # "Vibrato Grill Jazz" at vibratogrilljazz.com
     if (spot := HOUSE.fullmatch(e.title.strip())) and (bare(spot["town"]) in source["towns"] or bare(spot["town"]) == bare(city)):
         return no("only says where")  # "Valley Presbyterian Church, Green Valley"
-    if re.match(r"\W*(only )?\$\s?\d", e.title):
-        return no("something to eat")  # "$4.50 Slice + Soda"
+    if re.match(r"\W*(\d{1,2}:\d\d\W*)?(only )?\$\s?\d", e.title):
+        return no("something to eat")  # "$4.50 Slice + Soda", "8:30 - $165 - 7-course"
     if re.search(r"\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", e.title):
         return no("a telephone number")
     if re.search(r"\bsold[ -]?out\b", e.title, re.I):
