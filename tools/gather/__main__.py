@@ -120,6 +120,11 @@ def again(city):
     return list(out.values())
 
 
+# Whose turn comes first in a search, in case the time runs out: San Diego, and the places with little to do so far. The daily look also takes in
+# what nobody has got an answer from yet there, the places of the open map in rest/.
+THOROUGH = ("san-diego", "monterey", "el-paso", "little-rock", "memphis", "louisville", "tucson", "jacksonville", "detroit", "san-jose", "oklahoma-city")
+
+
 def waiting(lists, places, day):
     """Of the places on our lists the ones that have no calendar in found/ yet: all of them, or the seventh whose turn it is on this day of the week."""
     has = {p[0]: {host(x) for f in (HERE / "found").glob(f"{p[0]}-*.txt") for x in re.findall(r"https?://[^\s|]+", f.read_text())} for p in places}
@@ -151,7 +156,7 @@ def searching(out, places, rounds, record, play, most, until, own, day=""):
         lists["found"] = {p[0]: again(p[0]) for p in places}
     work = []
     for which in rounds:  # every city gets its most promising places first, in case the time runs out
-        for place in places:
+        for place in sorted(places, key=lambda p: THOROUGH.index(p[0]) if p[0] in THOROUGH else len(THOROUGH)):
             if which not in own.get(place[0], usual):
                 continue
             spots = before(play, f"{place[0]}-{which}") if play else lists[which].get(place[0], [])
@@ -177,8 +182,6 @@ def host(site):
     return site.split("/")[2].lower().removeprefix("www.")
 
 
-# Where the look also takes in the places of the open map that nobody has visited yet, the ones in rest/.
-THOROUGH = ("monterey", "san-diego")
 
 
 def one_more_look(out, places, before, minutes):
@@ -286,7 +289,7 @@ def main():
     p.add_argument("--rounds", default="official,known,clubs,states,map,tables", help="find: what to look at; found stands for the calendars that are known already, rest for the places that gave no answer")
     p.add_argument("--waiting", default="", help="find: only the places that have no calendar yet, all of them or the seventh of one day, 0 for Monday to 6")
     p.add_argument("--found", default="", help="nights: only the calendars in this folder, and nothing else")
-    p.add_argument("--more", type=float, default=12, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
+    p.add_argument("--more", type=float, default=15, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
     p.add_argument("--most", type=int, default=0, help="find: at most this many places in every round, a sample for a trial")
     p.add_argument("--minutes", type=float, default=80, help="find: stop looking after so many minutes and keep what was found")
     p.add_argument("--record", action="store_true", help="also keep what was read: nights in tape.json.gz, find in pages/")

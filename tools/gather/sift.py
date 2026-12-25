@@ -89,6 +89,9 @@ LISTED = re.compile(r"/events?/[^/]+/[^/]+/(?P<town>[a-z-]+?)-(alabama|alaska|ar
 AT = re.compile(r"(?P<what>.{4,}?) (?:at|@) (?P<where>(?:[Tt]he )?[A-Z][\w'\u2019&.-]*(?: [\w'\u2019&.-]+){0,4})")
 # Every town around every city, to know the branch in Plano from the one down the road.
 TOWNS = {town for f in (Path(__file__).parent / "places").glob("*-towns.json") for town in json.loads(f.read_text())}
+# Titles that do not say who plays. Where a night is full, those that do come first.
+NOBODY = re.compile(r"((free|weekly|nightly|daily|weekend|friday|saturday|sunday) )?(live|local|resident) (music|bands?|entertainment|djs?|acoustic( music)?|musicians?|piano)( playing| nights?| (fri|satur|sun)days?)*"
+                    r"|djs?( nights?)?|music|piano bar", re.I)
 # Nights that are about being with other people come first: they are what this app is for.
 TOGETHER = re.compile(r"\b(trivia|quiz|bingo|karaoke|open mic|jam session|board games?|game night|chess|mahjong|run club|social|meet-?up|mixer|book club|silent book|salsa|bachata|swing|contra|square dance|line danc\w+|tango|two[- ]step|lessons?|workshop|craft\w*|knit\w*|stitch\w*|paint\w*|pottery|cooking|tasting"
                       r"|language exchange|conversation|supper club|potluck|storytelling|story slam|poetry slam|sing-?along|community|dance party|speed friending|singles|walk|ride|hike)\b", re.I)
@@ -397,4 +400,5 @@ def sift(e, place, source, first, nights, why):
     good += 3 if cost == "Free" else 1 if cost else 0
     good += 7 if e.big else 0
     good -= 3 if "W" in flags else 0
+    good -= 4 if NOBODY.fullmatch(name) else 0
     return [day, loud, start, name, venue, cost, flags, re.sub(r"^(https?://[^/:]+):(80|443)(?=/|$)", r"\1", e.url), round(h, 2), round(end, 2)], good, kind_of(low if source["kind"] != "electronic" else "electronic dj")

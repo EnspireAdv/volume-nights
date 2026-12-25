@@ -48,3 +48,9 @@ written https://www.sdopera.org https://tickets.sdopera.org/events https://www.s
 written https://www.stonebrewing.com https://www.stonebrewing.com/events https://www.stonebrewing.com/visit | Stone Brewing | brewery | 32.72,-117.16 | 13/14 | 12-24 18:30 Kettner Trivia Night @ Stone Brewing Tap Room - Kettner | https://www.stonebrewing.com
 written https://www.tioleos.com | Tio Leo's | music | 32.72,-117.16 | 6/6 | 12-27 17:00 World Class JAZZ @  | https://www.tioleos.com
 written https://www.winstonsob.com https://www.winstonsob.com/calendar/month https://www.winstonsob.com/calendar/week/fish-seaweeds https://www.winstonsob.com/calendar/week/oboke-karaoke | Winstons | music | 32.72,-117.16 | 12/12 | 12-26 16:00 Fog Banc Holiday Show @  | https://www.winstonsob.com
+written https://www.peabodysrocks.com/ | Mr. Peabody's Bar & Grill | bar | 33.0498,-117.2895 | 20/20 | 01-02 21:00 Kitty Mao @  | https://www.peabodysrocks.com/
+written https://www.1ststreetbar.com/ | 1st Street Bar | bar | 33.0439,-117.2937 | 1/1 | 12-27 21:00 KARAOKE NIGHT! @  | https://www.1ststreetbar.com/
+written https://aztecbrewery.com/home.html https://aztecbrewery.com/aztec_events.html | Aztec Brewing Company | brewery | 33.1501,-117.23 | 10/10 | 12-28 18:00 Aztec Blues & Rock Jam @  | https://aztecbrewery.com/home.html
+written https://www.jazzywishbone.com/ | The Jazzy Wishbone | music | 33.1933,-117.3772 | 5/5 | 12-30 19:00 Jazz Jam @  | https://www.jazzywishbone.com/
+squarespace https://www.pourhouseoceanside.com/events | Pour House | bar | 33.1734,-117.361 | 7/7 | 12-28 20:00 Karaoke Mondays w/ DJ Keely @  | https://www.pourhouseoceanside.com/
+listing https://bellyup.com/shows/ | Belly Up | music | 32.9916,-117.2712 | 30/30 | 12-27 20:00 Easy Wind - A Jerry Christmas @ Belly Up | https://www.bellyup.com

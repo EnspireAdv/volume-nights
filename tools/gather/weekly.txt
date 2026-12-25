@@ -991,3 +991,46 @@ san-antonio | https://themixsa.com/full-event-listing/ | Tue | 22:00 | EBSM Tues
 san-antonio | https://themixsa.com/full-event-listing/ | Wed | 22:00-02:00 | Propaganda | The Mix | Free
 san-antonio | https://themixsa.com/full-event-listing/ | Thu | 22:00-02:00 | Night Of The Living Tone-Deaf Karaoke | The Mix
 san-antonio | https://themixsa.com/full-event-listing/ | 2026-12-31 | 22:00-02:00 | Night Of The Living Tone-Deaf Karaoke | The Mix
+# San Diego's North County, from their own pages on 2026-12-25
+san-diego | https://www.peabodysrocks.com/ | out | .*
+san-diego | https://www.peabodysrocks.com/ | Sun | 18:00-22:00 | Jazz Jam | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | Mon | 20:30 | Open Mic hosted by Michael Striler | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | Tue | 20:30 | Karaoke with KJ Mike | Mr. Peabody's, Encinitas
+san-diego | https://www.peabodysrocks.com/ | 2026-12-26 | 21:00-00:00 | Emily Afton | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2026-12-31 2027-01-28 | 19:00-23:00 | Jim Allen Band | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-02 | 21:00-00:00 | Kitty Mao | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-07 2027-02-04 | 19:00-23:00 | Lefty Martin Trio | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-08 | 21:00-00:00 | Not All Dead | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-09 2027-02-06 | 21:00-00:00 | Tube Amp'd | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-14 | 19:00-23:00 | California Rangers | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-15 | 21:00-00:00 | Bo & The Hobos | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-16 | 21:00-00:00 | LP Classics | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-21 | 19:00-23:00 | Working Cowboy | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-22 | 21:00-00:00 | MXTAPE | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-23 | 21:00-00:00 | Social Remedy | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-29 | 21:00-00:00 | Reagan Guitar Williams | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.peabodysrocks.com/ | 2027-01-30 | 21:00-00:00 | Jay Cain | Mr. Peabody's, Encinitas | Free
+san-diego | https://www.1ststreetbar.com/ | out | .*
+san-diego | https://www.1ststreetbar.com/ | Sun | 21:00 | Karaoke Night | 1st Street Bar, Encinitas
+san-diego | https://aztecbrewery.com/home.html | out | .*
+san-diego | https://aztecbrewery.com/home.html | Mon | 18:00-22:00 | Aztec Blues & Rock Jam | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/home.html | 1st 3rd Sun | 18:00-21:00 | Aztec Jazz Jam | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/home.html | 2027-01-06 2027-01-27 2027-02-03 | 18:30-22:00 | GratefulDead Night | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/home.html | 2027-01-20 | 18:30-22:00 | Zodiac Birthday Party | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/home.html | 2027-01-02 2027-01-08 2027-01-09 2027-01-15 2027-01-16 2027-01-22 2027-01-23 2027-01-29 2027-01-30 2027-02-05 2027-02-06 | 19:00-22:00 | Local Bands Playing | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/aztec_events.html | 2026-12-26 | 19:00-22:00 | Kitty Mao | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/aztec_events.html | 2026-12-27 | 18:00-22:00 | All Ladies Jam Night | Aztec Brewing Company, Vista
+san-diego | https://aztecbrewery.com/aztec_events.html | 2026-12-31 | 18:00 | Open Mic New Years Eve Party | Aztec Brewing Company, Vista
+san-diego | https://www.jazzywishbone.com/ | out | .*
+san-diego | https://www.jazzywishbone.com/ | Wed | 19:00 | Jazz Jam | The Jazzy Wishbone, Oceanside | $5
+san-diego | https://www.jazzywishbone.com/ | Sun | 18:00 | Cool Jazz | The Jazzy Wishbone, Oceanside | $5
+san-diego | https://www.jazzywishbone.com/ | 2026-12-31 | 21:00 | Agents of Apollo | The Jazzy Wishbone, Oceanside | $10
+san-diego | https://www.jazzywishbone.com/ | 2027-01-02 | 19:00 | Light The Night | The Jazzy Wishbone, Oceanside | $5
+san-diego | https://visitoceanside.org/events/live-music-at-the-jazzy-wishbone/ | 2026-12-26 2027-01-07 2027-01-08 2027-01-09 2027-01-14 2027-01-15 2027-01-16 2027-01-21 2027-01-22 2027-01-23 2027-01-28 2027-01-29 2027-01-30 2027-02-04 2027-02-05 2027-02-06 | 19:00-22:00 | Live Music | The Jazzy Wishbone, Oceanside | $5
+san-diego | https://visitoceanside.org/events/live-music-at-coomber-craft-wines/ | Fri Sat Sun | 18:00-21:00 | Live Music | Coomber Craft Wines, Oceanside
+san-diego | https://www.pourhouseoceanside.com/events | 2026-12-26 | 17:00-20:00 | Joey Harris & the Mentals | Pour House, Oceanside | Free
+san-diego | https://www.pourhouseoceanside.com/events | 2026-12-26 | 21:00-00:00 | The Purple Haze Experience, White Elephant | Pour House, Oceanside | Free
+san-diego | https://www.pourhouseoceanside.com/events | Mon | 20:00-00:00 | Karaoke Mondays w/ DJ Keely | Pour House, Oceanside
+san-diego | https://www.pourhouseoceanside.com/events | Tue | 18:00-20:00 | Musical Trivia & Bingo! | Pour House, Oceanside
+san-diego | https://www.pourhouseoceanside.com/events | Tue | 20:00-00:00 | Karaoke Tuesdays w/ DJ Keely | Pour House, Oceanside
+san-diego | https://www.pourhouseoceanside.com/events | Wed | 19:00-23:00 | Open Mic w/ Whit | Pour House, Oceanside
