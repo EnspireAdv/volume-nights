@@ -176,8 +176,8 @@ washington | https://www.nelliessportsbar.com/ | Tue | 19:00 | Drag Bingo
 washington | https://www.nelliessportsbar.com/ | Tue | 21:00 | Karaoke
 washington | https://www.nelliessportsbar.com/ | Wed | 19:30 | Out of Bounds Trivia Night
 washington | https://www.nelliessportsbar.com/ | Thu | 19:00 | Karaoke
-washington | https://www.nelliessportsbar.com/ | Fri | 22:30 | DJ
-washington | https://www.nelliessportsbar.com/ | Sat | 22:00 | DJ
+washington | https://www.nelliessportsbar.com/ | Fri | 22:30 | Live DJ
+washington | https://www.nelliessportsbar.com/ | Sat | 22:00 | Live DJ
 washington | https://www.meetatsante.com/specials | out | Christmas Day Dinner|New Year's Eve Dinner|Live Music
 washington | https://www.meetatsante.com/specials | 2026-12-25 | 17:00-22:00 | Christmas Day Dinner
 washington | https://www.meetatsante.com/specials | 2026-12-31 | 16:00-22:00 | New Year's Eve Dinner | = | $40
@@ -309,3 +309,142 @@ chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-15 2027-01-16 | 
 chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-15 2027-01-16 | 21:00 | Calvin Evans
 chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-22 2027-01-23 | 19:00 | Eddie Ifft
 chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-22 2027-01-23 | 21:00 | Eddie Ifft
+
+chicago | https://www.bokagrp.com/events-calendar | out | .*
+chicago | https://www.bokagrp.com/events-calendar | Thu Fri Sat | 21:00 | Live Music | Lazy Bird
+chicago | https://www.bokagrp.com/events-calendar | Sun | 19:00-23:00 | Vinyl Nights | Lazy Bird
+chicago | https://www.bokagrp.com/events-calendar | Mon | 19:00-23:00 | Monday Night Karaoke | Izakaya at Momotaro
+chicago | https://malarkeycomedy.com/ | out | .*
+chicago | https://malarkeycomedy.com/ | Fri | 22:00 | House Party, a comedy game show
+chicago | https://strikerlanes.net/ | out | .*
+chicago | https://strikerlanes.net/ | Thu | 21:00 | Karaoke
+chicago | https://strikerlanes.net/ | Fri | 21:00 | Live DJ
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | out | .*
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | Sun | 18:00-21:30 | Swing on Sundays | The MayI Studio | $20
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | 2027-01-15 2027-01-29 2027-02-05 | 20:00-23:15 | TGIF Dance Social | The MayI Studio | $20
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | 2027-01-08 2027-01-22 | 20:00-23:15 | Strictly Ballroom Night Social | The MayI Studio | $20
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | 2027-01-23 | 18:00-21:00 | Latin ConClave Social | The MayI Studio | $20
+chicago | https://www.mayihavethisdance.com/dance-party-chicago | 2027-01-16 | 20:00-00:30 | Argentine Tango Milonga "El Deseo" | The MayI Studio | $20
+
+seattle | https://bainbridgebeer.com/events/ | out | Globe Tilt Trivia
+seattle | http://www.seattletango.com/ | out | .*
+seattle | http://www.seattletango.com/ | 2026-12-31 | 20:30 | New Year's Eve Tango Ball | Dance Underground | $55 to $70
+seattle | http://www.seattletango.com/ | Thu | 21:15-23:30 | Thursday Night Practica | Dance Underground | $10
+seattle | http://www.seattletango.com/ | Sat | 20:30-00:00 | Saturday Night Milonga | Dance Underground | $15
+
+portland | https://www.giganticbrewing.com/pages/events | out | .*
+portland | https://www.giganticbrewing.com/pages/events | Tue | 18:30 | Stumped Town Trivia | Gigantic Brewing Robot Room
+portland | https://www.myomypdx.com/events | out | .*
+portland | https://www.myomypdx.com/events | Sat | 21:00-02:00 | Karaoke | My-O-My
+portland | https://www.myomypdx.com/events | Sun | 21:00 | Movie night | My-O-My
+portland | https://www.myomypdx.com/events | 2nd Thu | 19:00-21:00 | Drag Bingo | My-O-My
+portland | https://conwaysjazz.com/jazz-schedule/ | out | Live music
+portland | https://conwaysjazz.com/jazz-schedule/ | Tue Wed Thu Fri Sat | 19:00-22:00 | Live jazz | Conway's House Of Jazz
+portland | https://dicepool.com/pages/events | out | .*
+portland | https://dicepool.com/pages/events | 1st Tue | 16:00-19:30 | Solo RPG Play Day | Dicepool
+portland | https://dicepool.com/pages/events | 3rd Tue | 17:30-19:30 | RPG Book Club | Dicepool
+portland | https://dicepool.com/pages/events | Wed | 18:00 | One-Shot Wednesdays | Dicepool
+portland | https://dicepool.com/pages/events | Thu | 15:00-19:30 | Miniatures Painting | Dicepool
+portland | https://dicepool.com/pages/events | Fri | 17:00-19:00 | Learn Trench Crusade | Dicepool
+portland | https://dicepool.com/pages/events | Sun | 12:00-15:30 | Crafternoon | Dicepool
+portland | https://dicepool.com/pages/events | 2027-01-04 | 18:00-22:00 | Mork Borg Monday: CY_BORG with Chris M | Dicepool
+portland | https://www.tangoberretin.com/classes | out | .*
+portland | https://www.tangoberretin.com/classes | Sat | 19:30-00:00 | Beginning Argentine Tango class and dance | Tango Berretin | $15
+portland | https://www.tangoberretin.com/classes | Fri | 20:00-00:00 | Fusion dancing | Tango Berretin | $10 to $15
+portland | https://thewaypost.com/ | out | .*
+portland | https://thewaypost.com/ | Wed | 20:00-00:00 | Karaoke | The Waypost
+portland | https://thewaypost.com/ | 1st Tue | 19:00 | Trivia Night | The Waypost
+portland | https://thewaypost.com/ | 1st 3rd Sun | 19:00 | Open Mic | The Waypost
+portland | https://thewaypost.com/ | 2nd Sun | 19:00 | Chamber Jam | The Waypost
+portland | https://ccslaughterspdx.com/ | out | .*
+portland | https://ccslaughterspdx.com/ | Mon | 19:00 | Monday Game-Day: Drag Queen Bingo | CC Slaughters
+portland | https://ccslaughterspdx.com/ | Tue | 21:00 | Rager: EDM dance party | CC Slaughters
+portland | https://ccslaughterspdx.com/ | Thu | 21:00 | Trans-UHH-Licious | CC Slaughters
+portland | https://ccslaughterspdx.com/ | Fri | 19:00 | The Queens Keys, with live piano | CC Slaughters
+portland | https://ccslaughterspdx.com/ | Sun | 19:00 | Keyed Up Karaoke with a live band | CC Slaughters
+portland | https://pourchoices.pub/ | out | .*
+portland | https://pourchoices.pub/ | Mon | 18:30-20:30 | Trivia Night | Pour Choices Pub
+portland | https://pourchoices.pub/ | Fri | 19:00 | Live Music | Pour Choices Pub
+portland | https://pourchoices.pub/ | Sat | 20:30 | Karaoke | Pour Choices Pub
+portland | https://www.pomalobar.com/ | out | .*
+portland | https://www.pomalobar.com/ | Thu | 20:00 | Live jazz | Pomalo Bar
+portland | https://www.pomalobar.com/ | Fri | 21:00 | Karaoke | Pomalo Bar
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | out | .*
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-06 | 17:00-19:00 | Preview Artist Reception | Blackfish Gallery
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-09 | 18:00 | Queer Spirit Collage Workshop | Blackfish Gallery
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-10 | 14:00 | Myra Clark Artist Talk | Blackfish Gallery
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-15 | 18:00 | Clothing Design Workshop | Blackfish Gallery
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-17 | 14:00 | Queer Spirit Artist Talk | Blackfish Gallery
+portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-26 | 19:00-20:30 | Poetry at the Blackfish | Blackfish Gallery
+
+boston | https://www.thedooliner.com/events | out | .*
+boston | https://www.thedooliner.com/events | Tue | 19:00-22:00 | Traditional Irish music session | The Dooliner
+boston | https://www.thedooliner.com/events | Wed | 19:00 | Trivia night | The Dooliner
+boston | https://www.thedooliner.com/events | Thu | 19:00-22:00 | Live music | The Dooliner
+boston | https://www.thedooliner.com/events | Sun | 13:00-15:00 | Live music | The Dooliner
+
+columbus | https://www.badabeanbadabooze.com/ | out | .*
+columbus | https://www.badabeanbadabooze.com/ | Tue | 19:00-21:00 | Trivia Tuesday | Bada Bean Bada Booze, Italian Village
+columbus | https://www.badabeanbadabooze.com/ | Tue | 19:00-21:00 | Trivia Tuesday | Bada Bean Bada Booze, Quarry Trails
+columbus | https://www.badabeanbadabooze.com/ | Thu | 19:00-21:00 | Off The Record: Jazz Night at the Quarry | Bada Bean Bada Booze, Quarry Trails
+
+denver | https://www.theberkeleyinn.com/entertainment | out | .*
+denver | https://www.theberkeleyinn.com/entertainment | Tue | 19:00-22:00 | Open Mic Night | The Berkeley Inn
+denver | https://www.theberkeleyinn.com/entertainment | Sat | 21:00-01:00 | Karaoke Night | The Berkeley Inn
+
+charlotte | https://www.nickyosrodeo.com/events | out | .*(Music Bingo|Live Music|Line Danc).*
+charlotte | https://www.nickyosrodeo.com/events | Thu | 20:15-22:15 | Music Bingo | Nickyo's Rodeo
+charlotte | https://www.nickyosrodeo.com/events | Wed | 20:30-21:30 | Beginner Line Dancing | Nickyo's Rodeo
+charlotte | https://www.nickyosrodeo.com/events | Sun | 14:00-15:00 | Beginner Line Dancing | Nickyo's Rodeo
+
+austin | https://gnarbaratx.com/pages/events | out | .*
+austin | https://gnarbaratx.com/pages/events | Fri Sat | 21:00 | SHRED | Gnar Bar
+austin | https://gnarbaratx.com/pages/events | Tue Thu Sun | 21:00 | The Grind | Gnar Bar
+austin | https://gnarbaratx.com/pages/events | Mon Wed | 23:00 | Crowd Control | Gnar Bar | Pay what you want
+
+denver | https://www.theplatteriverbarandgrill.com/ | out | .*
+denver | https://www.theplatteriverbarandgrill.com/ | Tue | 19:00 | Trivia with Brian | The Platte River Bar and Grill
+
+denver | https://denveropenmic.pages.dev/type/music | out | .*
+denver | https://denveropenmic.pages.dev/type/music | Sun | 18:00 | Open Mic | Western Sky Bar & Taproom
+denver | https://denveropenmic.pages.dev/type/music | Sun | 19:00 | Open Jam | Shifterz Bar & Grill
+denver | https://denveropenmic.pages.dev/type/music | Mon | 18:00 | Open Mic | The Corner Beet
+denver | https://denveropenmic.pages.dev/type/music | 1st Mon | 19:00 | Open Mic | Mozart's Denver
+denver | https://denveropenmic.pages.dev/type/music | Mon | 19:00 | Open Mic | Full House Sports Bar & Grill
+denver | https://denveropenmic.pages.dev/type/music | Mon | 19:00 | Blues Jam | Hesters Burgers Brews and Blues
+denver | https://denveropenmic.pages.dev/type/music | 2nd 4th Tue | 18:00 | Open Mic | Bar 404
+denver | https://denveropenmic.pages.dev/type/music | Tue | 18:30 | Open Mic | BarFly Denver
+denver | https://denveropenmic.pages.dev/type/music | Tue | 18:30 | Open Mic | The Alley
+denver | https://denveropenmic.pages.dev/type/music | 1st Tue | 19:00 | Songwriters' Open Mic | Roxy on Broadway
+denver | https://denveropenmic.pages.dev/type/music | Tue | 20:00 | Blues Jam | Rock-A-Billies
+denver | https://denveropenmic.pages.dev/type/music | Wed | 19:00 | Open Mic | Lincoln's Roadhouse
+denver | https://denveropenmic.pages.dev/type/music | Wed | 19:00 | Open Mic | Lakewood Grill
+denver | https://denveropenmic.pages.dev/type/music | Wed | 19:00 | Jazz Jam | Roxy on Broadway
+denver | https://denveropenmic.pages.dev/type/music | Wed | 19:00 | Blues Jam | The Rusty Bucket Bar and Grill
+denver | https://denveropenmic.pages.dev/type/music | Wed | 19:30 | Open Jam | The Bar at PLAZA 38
+denver | https://denveropenmic.pages.dev/type/music | 2nd 4th Wed | 20:00 | Open Mic | The Karma House
+denver | https://denveropenmic.pages.dev/type/music | Thu | 19:00 | Rock Jam | Hesters Burgers Brews and Blues
+denver | https://salsawithsenoraandjig.com/ | out | .*
+denver | https://salsawithsenoraandjig.com/ | Fri | 20:30-00:30 | Glendale Salsa Party | Cuba Cuba Glendale
+denver | https://salsawithsenoraandjig.com/ | Sat | 18:00-20:30 | Live salsa music and dancing | Cuba Cuba Highlands Ranch
+denver | https://salsawithsenoraandjig.com/ | 1st Sat | 20:00-01:30 | Get Your Sexy On Salsa Social | La Rumba | $15
+denver | https://salsawithsenoraandjig.com/ | 2nd 3rd 4th 5th Sat | 21:00-01:30 | Salsa and bachata with a DJ | La Rumba
+denver | https://salsawithsenoraandjig.com/ | Thu Fri | 21:00-01:30 | Salsa and bachata with a DJ | La Rumba
+denver | https://greenfieldsbar.com/weekly-events/ | out | Live DJ.*|Karaoke|Trivia|Poker
+denver | https://greenfieldsbar.com/weekly-events/ | Thu | 19:30 | Live DJ trivia | Greenfields Pool & Sports Bar
+denver | https://greenfieldsbar.com/weekly-events/ | Sun | 20:00 | Superstar karaoke | Greenfields Pool & Sports Bar
+
+washington | https://alexandriabiergarden.com/upcoming-events | out | .*
+washington | https://alexandriabiergarden.com/upcoming-events | Mon | 19:00 | Monday Comedy Night | Alexandria Bier Garden
+washington | https://alexandriabiergarden.com/upcoming-events | Thu | 19:00 | Cheers & Trivia | Alexandria Bier Garden
+washington | https://alexandriabiergarden.com/upcoming-events | 2026-12-31 | 20:00-02:00 | New Year's Eve Midnight Disco | Alexandria Bier Garden | $15
+washington | https://osullivansirishpub.com/calendar | out | Karaoke.*|.*Trivia.*|Live Music
+washington | https://osullivansirishpub.com/calendar | Tue | 21:00-00:00 | Karaoke | O'Sullivan's Irish Pub
+washington | https://osullivansirishpub.com/calendar | Wed | 19:00 | Trivia Night | O'Sullivan's Irish Pub
+
+houston | https://www.axelradhouston.com/calendar | out | .*
+houston | https://www.axelradhouston.com/calendar | Mon | 20:00-23:00 | Punchline Mondays: free comedy show | Axelrad | Free
+houston | https://www.axelradhouston.com/calendar | Tue | 20:00 | Open Mic with Marley Moon and Luis Olveda | Boombox Taco, Axelrad
+houston | https://www.axelradhouston.com/calendar | Wed | 19:00-22:00 | Jazz Wednesdays | Axelrad | Free
+houston | https://www.axelradhouston.com/calendar | Sun | 20:00-23:00 | Punchline Sundays: comedy open mic | Axelrad | Free
+houston | https://www.axelradhouston.com/calendar | last Sat | 19:00 | Glitch Garden | Axelrad

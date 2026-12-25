@@ -59,6 +59,7 @@ def title(text, venue, city, top=46):
     t = re.sub(rf"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/\d{{2,4}})?\s*[.:|\u2013-]\s*((s[\u00e1a]bado|domingo|viernes|jueves|mi[\u00e9e]rcoles|martes|lunes)\s*[:\u2013-]\s*)?(?=\D{{4}})|(?<=[\w!?).]{{2}})([\s(,|:\u2013\u2014-]+(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?,?)?(\s*[(,|\u2013-]+\s*|\s+){MONTH} (\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?|20\d\d)\)?$|^\d{{1,2}}\.\d{{1,2}}\.(20)?\d\d\s+(?=\w{{3}})", "", t, flags=re.I)  # "12/25. D\u00eda de Navidad"
     t = re.sub(rf"^\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]* {MONTH}\s+(?=\w{{3}})|^{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?\s*[:|\u2013\u2014-]\s*(?=[^\W\d]{{3}})", "", t, flags=re.I)  # "26 sat Dec Living Room"
     t = re.sub(r"^(#?special event:?|save the date( for)?( our)?:?|(learn|read) more about|go ?to page|link to|(exhibit(ion)?s? )?(now )?on view:?)\s+(?=\w{3})|(?<=\w{3})[\s,:|\u2013-]+(doors?( open)? (at\b|\d).*|\(?no cover( charge)?\)?|(first|last|second|early|late) seating|(?<=[|\u2013-] )(book|buy|get|reserve|rsvp)( now| here| tickets?| a table)?)$", "", t, flags=re.I)  # "Erik Martini Doors at & Show"
+    t = re.sub(r"^special (event|engagement)\W+(?=\w{3})|(?<=\w{3})[\s:(\u2013-]+special (event|engagement)s?\)?$|(?<=\w{4})\s+(copy|next up)$", "", t, flags=re.I)  # "Tony Woods Special Event"
     t = re.sub(r"\bcertified (?=farmers\W? ?market)", "", t, flags=re.I)
     t, label = re.subn(r"^(view )?(more )?details (about|for)\s+(?=\w)", "", t, flags=re.I)
     t = re.sub(r"\s+on$", "", t) if label else t  # what a button says to those who cannot see it: "View more details about Sam Baker on"
@@ -139,7 +140,8 @@ def room(text, city, top=32):
     v = re.sub(r"\s*[-\u2013|,]\s*(1st|2nd|3rd|first|second|third|ground) floor$", "", v, flags=re.I) or v
     v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
-    v = re.sub(r"(?<=\w{3}),\s*\d{1,5} ([NSEW]\.? )?[\w'.]+( [\w'.]+){0,2} (st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|pkwy|parkway)\b.*$", "", v, flags=re.I)  # "Cafe du Nord, 2174 Market St"
+    v = re.sub(rf"^(.{{4,}}?)[\s,]+{re.escape(city)}\s*,\s*[A-Z]{{2}}$|^(.{{4,}}?)\s+[-\u2013]\s+([A-Z][\w. ]+), [A-Z]{{2}}$", lambda m: m[1] or f"{m[2]}, {m[3]}", v)  # "Club Sur Seattle , WA", "The Light Horse - Alexandria, VA"
+    v = re.sub(r"(?<=[\w'.!)]{3})[\s,\u00b7\u2013-]+\d{2,5} ([NSEW]\.? )?[\w'.]+( [\w'.]+){0,2} (st|ave|blvd|rd|dr|ln|pl|street|avenue|road|drive|boulevard|pkwy|parkway|way|lane|place|highway|hwy)\b.*$|(?<=\w{3}),\s*\d{2,5} [A-Z][a-z]+$", "", v, flags=re.I)  # "Cafe du Nord, 2174 Market St"
     if len(v) > top:
         v = re.split(r"\s+[-|\u2013(]\s*|, ", v)[0]
     if len(v) > top:

@@ -308,7 +308,7 @@ morbidanatomy.org/events/2022/ | .* | - | -
 morbidanatomy.org | In[- ]Person( Event)? | - | -
 wordupbooks.com | @ In Store | = | Word Up Community Bookshop
 wordupbooks.com | (.+): Fall Schedule | \1 | =
-new-york/https://tickets.citywinery.com | @ Main Stage | = | City Winery
+tickets.citywinery.com | @ Main Stage | = | City Winery
 iloveny.com/event/interpreting-moma | .* | = | MoMA
 iloveny.com | @ New York Arena Partners.* | = | UBS Arena
 donttellmamanyc.com | @ NY | = | Don't Tell Mama NYC
@@ -344,3 +344,220 @@ slipperroom.com | Guest Event: (.+) | \1 | =
 fluxfactory.org | Banquet for America Events | Banquet for America | =
 namastegrill | 29th Pool Tournament | Pool Tournament | =
 seattleastro.org/events-1/eastside-chapter | .* | Eastside chapter meet-up | Willard Geer Planetarium
+arcgallery.org | Curator: .* | - | -
+emporiumarcadebar.com | @ Chicago (Fulton Market|Logan Square|Wicker Park) | = | Emporium, \1
+emporiumarcadebar.com | (.+) At The Emporium!? (.+) | \1 \2 | =
+newyearseveparty.eventbrite.com | .* | - | -
+chicagoplays.com | Studebaker Theater | - | -
+chicagosymphony.org/support | .* | - | -
+chicagosamba.com/PRESS | .* | - | -
+dbchicago.com/events/2026-12-26-sat-mistlehoez-copy | .* | - | -
+demobrewery.com | Food Truck .* | - | -
+demobrewery.com | FREE GAME NIGHT WITH @Games on taproom | Free Game Night with @Games | =
+reggieslive.com | @ Food / New Years Eve / Party | = | Reggies
+reggieslive.com | Reggies Rooftop New Years Eve Package 2026 | New Year's Eve on the Rooftop | =
+flyclub.studio | First Class.* | - | -
+latinstreetdancing.com/event/saturdays-lasfuentes | .* | MX·PR·DR Saturdays | Las Fuentes
+latinstreetdancing.com/event/100-bachata | .* | 100% Bachata Social | Barcocina West Town
+latinstreetdancing.com/event/baila | .* | Baila Tuesdays | Barcocina West Town
+latinstreetdancing.com/event/lavictoria | .* | Tropical Wednesdays | La Victoria
+latinstreetdancing.com/event/nye-2027 | .* | Tropical New Year's Eve Gala | Hilton
+latinstreetdancing.com/event/moes-cantina | .* | Tropical Thursdays | Moe's Cantina
+latinstreetdancing.com/event/las-fuentes | .* | Tropical Fridays | Las Fuentes
+latinstreetdancing.com/cart | .* | - | -
+martyrslive.com/plays-joni | .* | Joni Mitchell night: Curt Morrison, Chris Siebold and Fred Simon | =
+forum301.org | Opening Reception | Sever and Bound Opening Reception | =
+eventbrite.com/e/opening-reception-i-maurice-sullins | .* | Maurice Sullins: The Grand Gesture, opening reception | =
+today.uic.edu/events/walter-kitundu | .* | = | Gallery 400
+uri-eichen.com | Opening at Artists share their work | - | -
+whiskeygirltavern.com | Stewpendous Productions | - | -
+rizalcenter.org | (CL|HG) (.+?)( Tu)? | \2 | =
+robertswestside.com | / .*bobby-s-(eastside|new-year).* | = | Bobby's Eastside
+windycityrollers.com | Home team season \| Game (\d) | Windy City Rollers: home team season, game \1 | =
+theateronthelake.com | Get ready, Chicago!.* | - | -
+victoryandvicechicago.com/naughty | .* | Naughty & Vice | =
+colleges.ccc.edu | Kennedy-King: Black History.* | - | -
+events.depaul.edu | @ (Student Center.*|McGowan.*|Seton Hall|Sanctuary Hall|Ozanam Hall|DPC .*|DePaul Center.*|Damen Den.*|.*(Residence|Dining).*) | - | -
+galwayarms.com | #music (.+) | \1 | =
+hopsmithchicago.com | Happy Hour in Gold Coast.* | - | -
+summerhouserestaurants.com | January: (.+) | \1 | =
+thebutcherstap.com | Iowa vs\..* | - | -
+thegatsbychicago.com | National Constitution Center | - | -
+solemnoathstilllife.com | .* | - | -
+woodieschicago.com | Trivia with Whaddayaknow.* | Trivia with Whaddayaknow | =
+westseattleblog.com/event/open-mic-night-at-skylark | .* | Open Mic Night | The Skylark
+bellevuedowntown.com | Opening: Garden d'Lights | Garden d'Lights | Bellevue Botanical Garden
+bellevuedowntown.com | Trans and Nonbinary Swim|new years eve party | - | -
+hillsidebar.com | @ Hillside Bar.* | = | Hillside Bar
+halfseaswine.com/events/national-champagne-day | .* | National Champagne Day | =
+halfseaswine.com | Halfseas Wine Bar.* | - | -
+sidstavern.com | Sid's Tavern .*|Away|Home | - | -
+polishhome.org | PHA Elections.*|Polish Home Association | - | -
+seattlepride.org | .*Silvertips.* | = | Angel of the Winds Arena, Everett
+seattlepride.org | Queergxrl.* | = | Nectar Lounge
+seattlepride.org | @ Seattle Pride | - | -
+vfw3348.org | .* | - | -
+seattle.gov | Domestic Workers.* | - | -
+seattle.gov | @ Waterfront Showroom | = | Waterfront Park, Pier 62
+whimwhim.org | Cornish Playhouse | Whim W'Him Contemporary Dance | Cornish Playhouse
+holocaustcenterseattle.org | @ Henry and Sandra Friedman.* | = | Holocaust Center for Humanity
+tintecellars.com | @ (Georgetown|Woodinville) | = | Tinte Cellars, \1
+events.seattleu.edu/event/copy-of | .* | - | -
+events.seattleu.edu | @ (Student Center|Casey Building|Campion Ballroom|Stoup Brewing.*) | - | -
+events.seattleu.edu/event/an-evening-with-louie-gong | .* | An evening with Louie Gong | =
+events.seattleu.edu/event/a-125-year-old | .* | A conversation with Jamie Nordstrom | =
+sunsethog.com | .* | - | -
+portland/https://wl.eventim.us | @ 116 Se Yamhill St | = | The Den
+queersocialclub.com | @ 1215 Southeast 8th Avenue | = | Matrika House
+amaterrawines.com | @ 51 Weeks Winemaking | = | Amaterra Winery
+aladdin-theater.com | Winona Fighter Is.* | Winona Fighter | =
+artichoke-4657563 | .* | - | -
+albertarosetheatre.com | @ Bar Cala | - | -
+portlandartmuseum.org | @ Bar Cala | - | -
+mcmenamins.com | @ Bar Cala | - | -
+events.humanitix.com/radiant-resistance | .* | Radiant Resistance | Blackfish Gallery
+purchase.broadwayrose.org/just-desserts | .* | Just Desserts | =
+concordiapdx.org | .* | - | -
+contraremix.com | community welcome.* | - | -
+contraremix.com | Norse Hall | Contra Remix | Norse Hall
+mcmenamins.com | @ Crystal Ballroom and McMenamins | = | Crystal Ballroom
+gorgesbeer.com | .* | - | -
+lakewood-center.org | @ Lake Oswego Festival.* | = | Lakewood Center for the Arts
+magentatheater.com | Live Local Music, Dancing, Countdown | New Year's Eve Jam Session | =
+buytickets.at/newrenaissancebookshop | @ .* | = | New Renaissance Bookshop
+pwnw-pdx.org/2026/11/12/january-14 | .* | Brown, Stillabower, Jenkins | =
+popehousebourbonlounge.com | Events, tastings.* | - | -
+saltyrhinopub.com | Karaoke Karaoke host|Cody Kimmel Live music | - | -
+sidestreetpdx.com | Trivia nights | Trivia | =
+whitebird.org/2627-season/ballet-hispanico | .* | Ballet Hispánico | Arlene Schnitzer Concert Hall
+binarybrewing.co | @ BinaryBrewing.co | = | Binary Brewing
+scienceontaporwa.org/events/kiggins | @ .* | = | Kiggins Theatre, Vancouver
+scienceontaporwa.org/events/alberta | .* | - | -
+scienceontaporwa.org/events/aladdin | .* | - | -
+science-on-tap-a-journey-through-the-large-hadron | .* | Science on Tap: A Journey Through the Large Hadron Collider | Alberta Rose Theatre
+literary-arts.org/event/the-ballad-of-x-ray | .* | The Ballad of X-ray and Koko: Nicole Georges and Carson Ellis | =
+mcmenamins.com/events/273288 | .* | DJ Ambush x DJ Klyph: No Requests | =
+sesameclub.org | Lesson: TBD | Lesson and dance | =
+sesameclub.org | @ Sesame Dance Club Hall | = | Sesame Dance Club
+videodanceattack.com/events/new-years-eve-downtown | .* | Video Dance Attack: New Year's Eve Downtown | =
+corduroylv.com | @ Downtown Las Vegas | = | Corduroy
+cantinetta.com | @ 1270 Carillon Point.* | = | Cantinetta, Kirkland
+themab.co | @ .*The Mab | = | The Mab
+guesthousegraceland.com | @ TCB Showroom.* | = | TCB Showroom, Graceland
+harvard.edu | @ Harvard Ed Portal.* | = | Harvard Ed Portal
+fsgw.org | @ Glen Echo Town Hall.* | = | Glen Echo Town Hall
+dallas/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | - | -
+fort-worth/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | - | -
+houston/https://tickets.mosaicgrouptx.com | @ Premier Wrestling.* | = | Premier Wrestling
+visitelpaso.com | @ El Paso Zoo.* | = | El Paso Zoo
+arts.emory.edu | @ Performing Arts Studio.* | = | Performing Arts Studio, Emory
+novobrew.com | @ Novo Brazil Brewery 901.* | = | Novo Brazil Brewing, Lane Ave
+thechillroomtempe.com | @ The Chill Room.* | = | The Chill Room, Tempe
+scvanguard.org | Vanguard Alumni.* | - | -
+shotgun.live | @ (Denver|Los Angeles) | - | -
+taada.us | Austin Barn Dancer website | Austin Barn Dancers contra dance | Hancock Recreation Center
+austintexas.org | @ Email for .* | - | -
+bouldincreekcafe.com | .* | - | -
+an-evening-with-david-ramirez | .* | An Evening with David Ramirez | =
+austintexas.org/event/headlights-gone-black | .* | = | Dell Fine Arts Center, St. Andrew's
+order.fresaschicken.com | .* | - | -
+hideouttheatre.com | Hideout Annex.*|Level One | - | -
+texasperformingarts.org | Bates Recital Hall | - | -
+pinthouse.com | .* | - | -
+sambaparty.com | .* | - | -
+austin/https://ra.co | @ W | = | W Austin
+otopiarooftop.com | .* | - | -
+kokosbavarian.com | .* | - | -
+hyperrealfilm.club | (.*) At Hyperreal Film Club | \1 | =
+lydiaartsalon.com | Reopening.* | - | -
+danzversity.com | .*101 | - | -
+godancestudio.com | New Group Class.* | - | -
+tentenaustin.com | .* | - | -
+library.austintexas.gov | Talk Time | - | -
+acre41austin.com | Happier Hour | - | -
+universityunions.utexas.edu | @ Texas Union Ballroom | = | Cactus Cafe
+coldtownetheater.com | The L8 Mic.* | The L8 Mic | =
+theplatteriverbarandgrill.com | Live entertainment | - | -
+nmbr38.com | America/Denver|Free 32 oz.*|2027 (Orange|Sugar) Bowl.*|2027 CFP.* | - | -
+nmbr38.com | @ (Number Thirty Eight|3560 Chestnut Place) | = | Number 38
+hi-dive.com | @ 7 S Broadway | = | Hi-Dive
+axs.com/series/34665 | .* | - | -
+visitdenver.com/event/pretty-lights | .* | - | -
+visitdenver.com/event/%c5%81aszewo | .* | - | -
+auroraculturalartsdistrict.org | Trivia Night at Cheluna | - | -
+bearracuda.com/events/denver | .* | - | -
+bistrovendome.com | .* | - | -
+brotherjeff.com | Stay informed | - | -
+zencenterofdenver.org | MBSR.* | - | -
+zencenterofdenver.org | @ .* | = | Zen Center of Denver
+cleatz.com | .* | - | -
+cohesionbeer.com | Hot Wax.*|.*(party|music|trivia|market|release|fest).* | = | =
+cohesionbeer.com | (?!Hot Wax|.*(party|music|trivia|market|release|fest)).* | - | -
+denverzoo.org | Conservation Carousel|Denver Zoo Railroad|.*Waste Audit | - | -
+edgewaterbooksofcolorado.com | Edgewater Books inside.* | - | -
+lighthousewriters.org | \d-Week.* | - | -
+lighthousewriters.org | @ Fiction | = | Lighthouse Writers Workshop
+flytecotower.com | Football Sunday | - | -
+flytecotower.com | Celebrate New Year's Eve.* | New Year's Eve at FlyteCo Tower | =
+izakayaden.net | .* | - | -
+swallowhillmusic.org | Daniels Hall | - | -
+the-midnight-toad-presents | .* | - | -
+hudsongardens.org | (Colorado Room|The Inn) .* | - | -
+westfaxbrewingcompany.com | / .*springs.* | - | -
+walters303.com | Bow Mar News | - | -
+someplaceelse.beer | Take Out Tuesday | - | -
+zunistreet.com | Cilantro y Perejil|Tula's Tapas|Mug Club HH | - | -
+rumourskaraokecafe.com | NYE!!!.* | NYE at Rumours Karaoke Cafe | =
+thegalleryandbar.com | @ thegalleryandbar | = | The Gallery and Bar
+denvereaglebar.com | Topless Tuesday|Leather.*|Krampussy|Third Gear | - | -
+shellytruedanceacademy.com | Wednesdays.* | - | -
+auroracohistoricalsociety.org | Aurora History Museum | - | -
+liveatjacks.com | DOT LUNCH.* | - | -
+a-court-of-forgotten-melody | .* | A Court of Forgotten Melody book release party | Edgewater Books
+littletonco.gov | ESB Meeting | - | -
+calendar.du.edu | Industry Insights|Daniels Networking Night|Self Defense Class|Mace in the Face class | - | -
+givecampus.com | .* | - | -
+greenfieldsbar.com | Live DJ | - | -
+visitdenver.com/event/ydg | .* | YDG | Mission Ballroom
+visitdenver.com/event/effin | .* | Effin | Mission Ballroom
+visitdenver.com | @ AEG Presents | - | -
+washington.org | @ 1500 S Capitol St | = | Nationals Park
+events.humanitix.com | @ 1921 Biergarten.* | = | Heurich House Museum
+dupontcirclebid.org | Dupont Circle park | - | -
+washington/https://www.eventbrite.com | Black Friday Sale | - | -
+navyyarddc.org | New Year's Eve Dinner at Jackie.* | New Year's Eve Dinner | Jackie
+artsclubofwashington.org | Event Overview | - | -
+when-the-smoke-clears-labor-and-state-power | .* | When the Smoke Clears: Labor and State Power at China's Daqing Oilfield | George Washington University
+comedyshowsnear.me | @ Comedy Shows Near Me | - | -
+crabboss.com | .* Pull Up | - | -
+prommonwealth-nye-party | .* | - | -
+jbabfss.com | .* | - | -
+spainculture.us | @ East Building | = | National Gallery of Art
+edcjcc.org | Day at the J|January Adult Group Swim | - | -
+etvoiladc.com | Sunday Roasted Chicken|For general inquiries.* | - | -
+gottaswing.com | Events for December | New Year's Eve Swing Dance | Spanish Ballroom, Glen Echo Park
+glenechopark.org | Lesson \| - : Social Dance | Social Dance | Spanish Ballroom, Glen Echo Park
+glenechopark.org | @ Glen Echo Park | = | Spanish Ballroom, Glen Echo Park
+capitalonehall.com | @ Main Theater | = | Capital One Hall
+nationallanding.org | (.*) (?:at|@) (Highline RxR|McNamara's Pub.*|Crystal City Sports Pub|Freddie's.*) | \1 | \2
+nationallanding.org | Freddie's Follies Drag Show | = | Freddie's Beach Bar
+unitydanceandmovement.com | .* | January Showcase | Bender JCC of Greater Washington
+kalanidhi.org | Pragnya Thamire India Tour | - | -
+bernadettesdc.com | Dress Code.* | - | -
+willowsongdc.com | .* | New Year's Eve at Willowsong | =
+vasosonking.com | Min | - | -
+tix.com/ticket-sales/MCLIVEARTS | .* | - | -
+lajambedc.com | .*Pickup Day | - | -
+laportas.net | Restaurant Week.*|.*Happy Hour | - | -
+calendar.gwu.edu | OIE Find.*|Blackboard.*|Dean's Conversation.* | - | -
+metropolitanarts.org | Chipotle Night | - | -
+northbrentwood.com | Xmas Yard.* | - | -
+adamsmorgan.com | Taco Tuesday | - | -
+travelingplayers.org | English Speaking Union.* | - | -
+hillcenterdc.org | .*(Course|Beginning Drawing|Kitchen Basics).* | - | -
+tangomercurio.org | Take the Challenge | - | -
+dcbu.org | Mullin's 1847.* | Bluegrass jam | Mullin's 1847 Restaurant
+dcbu.org | Jam At Farm Brewery|Jam at The Farm Brewery.* | Bluegrass jam | The Farm Brewery at Broad Run
+dcbu.org | Takoma Park Bluegrass Jam.* | Takoma Park Bluegrass Jam | School of Musical Traditions
+washington/ | @ District Eagle | - | -
+dcbu.org | Get Yer Lonesome On.* | Get Yer Lonesome On Bluegrass Jam | Hell's Bottom, Takoma Park VFW

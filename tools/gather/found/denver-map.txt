@@ -1,5 +1,4 @@
 carried https://cherrycreekdance.com/ | Cherry Creek Dance | dance | 39.721,-104.9563 | 8/8 | 12-31 19:45 Studio Closed @  | http://www.cherrycreekdance.com/
-ical https://coloradostartups.org/calendar.ics#https://coloradostartups.org/event-calendar/ | Colorado Startups | community | 39.7511,-104.9892 | 20/46 | 12-30 17:00 Vibe AI Meetup at ID345 Hosted by Let’s Vibe @ ID345, 3960 High St, Denver, CO 80205, U | https://coloradostartups.org
 listing https://bearracuda.com/ https://bearracuda.com/events/sd/ https://bearracuda.com/events/abp/ | Bearracuda Denver | club | 39.7534,-104.9952 | 3/3 | 12-31 21:00 Denver NYE @ Bearracuda | http://www.bearracuda.com/
 listing https://highlinelounge303.com/ https://highlinelounge303.com/events/ https://highlinelounge303.com/events/ladies-night/ https://highlinelounge303.com/events/fire-fridays/ | Highline Lounge | bar | 39.6961,-104.8957 | 1/1 | 12-24 21:00 Karaoke Night @  | http://highlinelounge303.com/
 listing https://homebrewersassociation.org/ https://homebrewersassociation.org/aha-events/aha-bjcp-sanctioned-competition/ https://homebrewersassociation.org/homebrew-con-2027/ https://homebrewersassociation.org/aha-events/home-fermentation-day/ | Great American Beer Festival | arts | 39.7437,-104.9956 | 1/1 | 01-20 23:59 Got brewing knowledge to share? @  | https://www.beertown.org
@@ -43,7 +42,6 @@ tribe https://friendsofchambermusic.com | Friends Of Chamber Music | theater | 3
 tribe https://hudsongardens.org | The Hudson Gardens and Event Center | garden | 39.6047,-105.0221 | 44/71 | 12-24 17:00 Hudson Holidays   Christmas Eve: Pajama Night @  | http://www.hudsongardens.org/
 tribe https://lgbtqcolorado.org | LGBTQ Colorado | community | 39.7402,-104.9705 | 32/49 | 12-24 17:30 Virtual Queer Conversation @ Virtual | https://lgbtqcolorado.org/
 tribe https://methodandmusespirits.com | Method & Muse Spirits | bar | 39.7995,-105.0807 | 2/6 | 12-30 18:00 Trivia Night: Method & Muse Spirits @  | https://methodandmusespirits.com/
-tribe https://micasaresourcecenter.org | Mi Casa Resource Center | hall | 39.7221,-104.9889 | 17/29 | 12-29 16:00 OPEN ENROLLMENT @ Mi Casa Resource Center | http://www.micasaresourcecenter.org
 tribe https://nationalwesterncenter.com | National Western Center | hall | 39.7856,-104.97 | 2/2 | 01-27 17:00 CAC+ Community & EQC Taskforce Meeting @ National Western Center | https://nationalwesterncenter.com
 tribe https://petespubdenver.com | Pete's Pub | bar | 39.7298,-104.9411 | 13/13 | 12-24 19:00 Open Mic Night @ Pete’s Pub | https://petespubdenver.com/
 tribe https://slammersbingo.com | Slammers Bingo | games | 39.6826,-105.0794 | 39/85 | 12-24 19:30 Lakewood Performing Arts Council @ Lakewood Performing Arts Council – Progr | http://slammersbingo.com/

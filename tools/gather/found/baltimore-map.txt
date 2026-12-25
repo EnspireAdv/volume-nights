@@ -14,7 +14,6 @@ spothopper https://baltimoresbestwings.com/events | Kislings Tavern | bar | 39.2
 spothopper https://racerscafeparkville.com/events | Racers' Cafe | bar | 39.3737,-76.5432 | 18/21 | 12-31 20:00 Baltimore Ravens vs Cincinnati Bengals @  | https://www.racerscafeparkville.com/
 squarespace https://www.micheleblu.yoga/upcomingclasses | Michele Blu Yoga | market | 39.2861,-76.556 | 15/22 | 12-24 18:30 Kemetic Yoga @ Michele blu yoga & art studio @ Michele Blu Art & Yoga Studio | http://www.micheleblu.yoga/
 tribe http://oldmajorbaltimore.com | Old Major | bar | 39.282,-76.6373 | 30/35 | 01-07 18:30 Baltimore Silent Book Club @ Old Major | http://oldmajorbaltimore.com/
-tribe https://baltimore.penthouseclubs.com | The Penthouse Club - Baltimore | club | 39.2975,-76.6101 | 37/109 | 12-24 19:00 DJ Spice @  | https://baltimore.penthouseclub.com/
 tribe https://jewishmuseummd.org | Jewish Museum of Maryland | museum | 39.2904,-76.6012 | 2/4 | 01-06 18:00 Cozy Crafting: B’samim Spice Box Art + Blend Making @ Jewish Museum of Maryland | http://www.jewishmuseummd.org
 tribe https://monumentcitybrewing.com | Monument City Brewing Company | brewery | 39.2926,-76.5622 | 9/10 | 01-08 17:00 The Mercenary Chef @ Monument City Brewing | http://www.MonumentCityBrewing.com/
 tribe https://scholacooks.com | Schola | arts | 39.2781,-76.5783 | 12/24 | 12-24 16:00 Private Event @ Schola | http://www.scholacooks.com/

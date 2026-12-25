@@ -363,3 +363,30 @@ Ticketed nights
 Guest Event
 WhatsApp|Facebook|LinkedIn|Pinterest|Twitter|Email|Tweet|Reddit|Telegram
 Experience Entertainment
+No items? found.*
+Photo Gallery
+Press Release
+Crack\. Dip\. Repeat
+Food \(.* only\)
+((mon|tues|wednes|thurs|fri|satur|sun)days?|daily|weekly|weekday|weeknight|weekend|nightly|drink|food|bar|kitchen|dinner|lunch)('s)?( (drink|food|bar|kitchen|dinner|lunch|night))* specials?( at .*)?
+(special |more |new )?(events?|shows?|dates?|details|information|menu|tickets) coming soon.*
+((the|our|all|day|evening|night|(1/2|half)[- ]?(price|off)|late[- ]?night|daily|weekday|\w+days?|best|extended|reverse|discover .* best|social|bar|weekly) )*happy hours?( (ever|in|at|from|daily|every|specials?|menu|mon|tue|wed|thu|fri|sat|sun)\b.*|: (mon|tue|wed|thu|fri|sat|sun|daily|every|\d).*)?
+Bands Trade .*
+Events - .*
+Book Event
+Classes ?/ ?Workshops
+(.*, )?\d{2,5} ([NSEW]{1,2}\.? )?([\w.']+ ){1,3}(st|street|ave|avenue|blvd|boulevard|rd|road|dr|drive|way|pkwy|ln|lane)\.?( [NSEW]{1,2})?\.?
+.*\bpre-?orders are open\b.*
+(meeting|class|session|week|part) \d+ of \d+
+\d+ \(\d+ events?\)
+taprooms? clos(ing|ed).*
+come and take it productions
+an evening( with)?
+every \w+day \W+ \W* next
+(america|us)/[a-z_]+
+(today|tomorrow|tonight) \W+ (et|ct|mt|pt)
+(park|room|hall|venue|space|private event) rentals?
+event (overview|details?|info(rmation)?)
+explore specials
+events for MONTH
+(get|buy|find) ?tickets

@@ -169,6 +169,8 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
             finds = [f for f in (sift(e, place, source, first, nights, why) for e in got) if f]
             if reader in READ:
                 finds = pick.turned(pick.named(finds), name)
+            if reader == "written":
+                finds = pick.on_its_day(finds, first)
             if reader == "written" and kind not in ("cinema", "comedy"):
                 finds = pick.once(finds)
             state[mark] = [today, [[str(first + timedelta(f[0][0])), *f] for f in finds]]

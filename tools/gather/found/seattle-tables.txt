@@ -8,7 +8,6 @@ squarespace https://www.sheridanmkt.com/events-calendar | Sheridan Market and Ro
 tribe https://candpcoffee.com | C & P Coffee Company | cafe | 47.5517,-122.3869 | 17/36 | 12-28 16:30 Reserved for Private Party @ C & P Coffee | http://www.candpcoffee.com/
 tribe https://www.themissingpiecegames.com | The Missing Piece | cafe | 47.561,-122.3874 | 48/73 | 12-24 17:30 Dungeons & Dragons @ The Missing Piece | http://www.themissingpiecegames.com/
 weekly https://www.sheridanmkt.com/ https://www.sheridanmkt.com/events-calendar | Sheridan Market and Roadhouse | cafe | 47.7409,-122.2882 | 7/7 | 12-25 18:00 Live music @  | http://www.sheridanmkt.com/
-written http://www.gabrielacondrea.com http://www.gabrielacondrea.com/tango/events.html | Gabriela Condrea | restaurant | 47.6139,-122.3448 | 15/15 | 01-06 19:00 The Vocalist Studio @  | http://www.gabrielacondrea.com
 written http://www.verasballard.com/ | Vera's Pizza and Bar | restaurant | 47.6683,-122.385 | 14/14 | 12-24 17:00 Trivia @  | http://www.verasballard.com/
 written https://benparis.com/ https://benparis.com/specials/ | Ben Paris | restaurant | 47.6094,-122.3393 | 14/14 | 12-25 16:00 Supper Club @  | http://benparis.com/
 written https://caferedseattle.com/ https://caferedseattle.com/events/ | Cafe Red | restaurant | 47.5375,-122.2811 | 6/6 | 12-30 19:00 Jazz Jam @  | http://www.caferedseattle.com/
@@ -29,7 +28,6 @@ written https://www.hamdiseattle.com/ | Hamdi | restaurant | 47.6564,-122.3621 |
 written https://www.hoodfamousbakeshop.com/ https://www.hoodfamousbakeshop.com/events | Hood Famous Bakeshop (Chinatown-ID) | cafe | 47.598,-122.3275 | 1/1 | 12-30 17:00 Holiday pre orders are open! @  | http://hoodfamousbakeshop.com/
 written https://www.maximilienrestaurant.com/ https://www.maximilienrestaurant.com/events https://www.maximilienrestaurant.com/events-list/new-year-eve https://www.maximilienrestaurant.com/events-list/christmas-eve-dinner-2026 | Maximilien | restaurant | 47.6084,-122.3406 | 9/9 | 12-31 17:30 New Year's Eve Dinner and Rouge Cabaret @  | https://www.maximilienrestaurant.com/
 written https://www.meimeicafeseattle.com/ | Mei Mei Cafe | restaurant | 47.6652,-122.3171 | 1/1 | 12-24 22:45 ASAP Later Later @  | http://www.meimeicafeseattle.com
-written https://www.naragrille.com/ https://www.naragrille.com/west-bloomfield/events | Nara Grill | restaurant | 47.6141,-122.3404 | 2/3 | 12-31 21:00 New Year's Eve: Ticket to Japan @  | https://naragrille.com
 written https://www.postpikebar.com/ https://www.postpikebar.com/events | Post Pike Georgetown | cafe | 47.5512,-122.3191 | 25/25 | 12-29 20:00 Bingo @  | http://www.postpikebar.com/
 written https://www.primosbellevue.com/ https://www.primosbellevue.com/entertainment https://www.primosbellevue.com/perform https://www.primosbellevue.com/copy-of-entertainment-events | Primo's Bellevue | restaurant | 47.6201,-122.2012 | 21/21 | 12-24 17:30 LIVE ENTERTAINMENT @  | https://www.primosbellevue.com/
 written https://www.talaricospizza.com/ https://www.talaricospizza.com/event | Talarico's Pizzeria | restaurant | 47.5605,-122.3866 | 37/37 | 12-28 22:00 Karaoke @  | https://www.talaricospizza.com/

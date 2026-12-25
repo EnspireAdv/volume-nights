@@ -49,7 +49,6 @@ tribe https://pdxmetroarts.org | Portland Metro Arts | arts | 45.5193,-122.5712 
 tribe https://portlandartmuseum.org | Whitsell Auditorium | theater | 45.5162,-122.6835 | 27/57 | 01-02 16:00 Teen Wolf @ PAM CUT’s Tomorrow Theater | http://www.nwfilm.org
 tribe https://snugpdx.com | The Snug | bar | 45.5347,-122.593 | 18/18 | 12-26 20:00 Stone Pepper, Squallop @ The Snug | http://www.snugpdx.com/
 tribe https://theheadlinersclub.com | The Headliners Club | music | 45.3955,-122.7428 | 32/32 | 12-24 19:00 Cornhole Thursdays @ The Headliners Club | https://theheadlinersclub.com/events
-tribe https://velvetropepdx.com | TVR The Velvet Rope | community | 45.4969,-122.6231 | 21/21 | 12-25 20:00 CLOSED FOR CHRISTMAS DAY – OPEN SATURDAY & SUNDAY! @  | http://www.velvetropepdx.com/
 tribe https://vinegogh.com | Vine Gogh Artist Bar | gallery | 45.4663,-122.6528 | 2/2 | 01-16 18:30 Northern Lights @ Sherwood Center for the Arts | http://www.vinegogh.com/
 tribe https://worldforestry.org | World Forestry Center | museum | 45.5107,-122.7179 | 5/11 | 12-26 16:00 Pre-Zoo Lights at the Discovery Museum @ Discovery Museum, World Forestry Center | http://www.worldforestry.org/
 tribe https://www.moviemadness.org | Movie Madness | museum | 45.5164,-122.6172 | 1/1 | 12-28 18:00 Severin Presents – VIY @ Movie Madness Miniplex | http://moviemadness.org/

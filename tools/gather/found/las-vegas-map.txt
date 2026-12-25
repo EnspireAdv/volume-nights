@@ -65,7 +65,6 @@ written https://millerstavernvegas.com/ | Miller's Tavern | bar | 36.2108,-115.2
 written https://mrdssportsbar.com/ | Mr D's Sports Bar and Grill | bar | 36.1513,-115.2427 | 1/2 | 12-31 21:00 Burgundy Dream live – Wristband: $80 pre-pay / $90 at the do @  | http://www.mrdssportsbar.com/
 written https://ratpackisback.com/ | The Rat Pack is Back | music | 36.1716,-115.1462 | 2/2 | 12-25 19:30 The Copa Room at the Tuscany @  | http://www.ratpackisback.com
 written https://rebarlv.com/ | ReBAR | bar | 36.1566,-115.1536 | 6/6 | 12-28 19:00 TRIVIA @  | http://rebarlv.com/
-written https://redrooster.vegas/ https://redrooster.vegas/events/ | Red Rooster Vegas | club | 36.0959,-115.0331 | 33/33 | 12-30 20:00 Live Entertainment @  | https://www.redrooster.vegas
 written https://rira.com/las-vegas/ https://rira.com/las-vegas/whats-on/ | Rí Rá Las Vegas | bar | 36.0935,-115.1766 | 2/2 | 12-31 16:00 DOUBLE NEW YEAR'S EVE 2026 @  | http://www.rira.com/las-vegas/
 written https://shallweplaygames.com/ https://shallweplaygames.com/pages/calendar https://shallweplaygames.com/products/weekly-event-battletech-monday https://shallweplaygames.com/collections/shall-we-play-events | Comic Oasis, NV | books | 36.2165,-115.2428 | 7/7 | 12-24 18:00 Game Night @  | http://www.comicoasis.com/
 written https://sivaslv.com/ https://sivaslv.com/events https://sivaslv.com/live-music-dinner-las-vegas | Sivas Vegas | bar | 36.1167,-115.2065 | 15/15 | 12-31 21:00 Book New Year's Eve @  | http://www.sivaslasvegas.com/

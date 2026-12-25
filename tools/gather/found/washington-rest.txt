@@ -51,7 +51,6 @@ written https://www.2fiftybbq.com/ | 2fifty’s | restaurant | 38.9086,-76.9975 
 written https://www.acquaal2dc.com/ https://www.acquaal2dc.com/eventsdc | Acqua al 2 - DC | restaurant | 38.8869,-76.9959 | 2/2 | 12-31 17:00 New Year's Eve Dinner @  | http://www.acquaal2dc.com
 written https://www.beelinerdiner.com/ | BeeLiner Diner | restaurant | 38.8283,-77.0916 | 7/7 | 12-24 18:30 Nights Bingo @  | http://www.beelinerdiner.com/
 written https://www.cordeliadc.com/ https://www.cordeliadc.com/events-happy-hour/ | Cordelia | restaurant | 38.9075,-76.9987 | 7/7 | 12-24 19:30 Live Music @  | https://www.cordeliadc.com/
-written https://www.crabboss.com https://www.crabboss.com/events/ https://www.crabboss.com/pullups/ | Crab Boss | restaurant | 38.9001,-76.9925 | 4/10 | 12-27 18:00 NEPTUNE CITY, NJ PULL UP @  | https://www.crabboss.com
 written https://www.creativecauldron.org/ https://www.creativecauldron.org/visit.html https://www.creativecauldron.org/workshops.html https://www.creativecauldron.org/buy-tickets.html | Creative Cauldron | theater | 38.8803,-77.1778 | 1/1 | 01-04 19:30 ON STAGE IN JANUARY @  | http://www.creativecauldron.org
 written https://www.desertfivespot.com/dc | Desert 5 Spot | restaurant | 38.9079,-76.9997 | 1/1 | 12-31 17:30 Weekly Shindigs @  | http://www.desertfivespot.com/dc
 written https://www.dlenadc.com/?utm_source=extnet&utm_medium=Yext https://www.dlenadc.com/happenings | dLeña DC | restaurant | 38.9022,-77.0187 | 33/33 | 12-30 17:00 Live Jazz @  | https://www.dlenadc.com/?utm_source=extnet&utm_medium=Yext

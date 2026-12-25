@@ -3,6 +3,7 @@ than anyone could look through keeps its best finds, spread over kinds of evenin
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import timedelta
 
 from words import SMALL
 
@@ -87,6 +88,27 @@ def once(finds):
     for (day, _, _, title, *_, link, start, _), *_ in finds:
         starts[day, title, link].add(start)
     return [f for f in finds if (e := f[0])[8] - min(starts[e[0], e[3], e[7]]) > 4 or e[8] == min(starts[e[0], e[3], e[7]])]
+
+
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+IN_LINK = re.compile(r"(?<![a-z])(?P<month>jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*-(?P<day>\d{1,2})(st|nd|rd|th)?-(?P<year>202\d)(?!\d)|(?<!\d)(?P<y>202\d)[-/](?P<m>\d\d)[-/](?P<d>\d\d)(?!\d)", re.I)
+
+
+def day_of(link):
+    """The day that the address of a page names, "...-party-december-31-2026", as a text like 2026-12-31, or ""."""
+    m = IN_LINK.search(link.split("?")[0])
+    if not m:
+        return ""
+    return f"{m['year']}-{MONTHS.index(m['month'][:3].lower()) + 1:02d}-{int(m['day']):02d}" if m["month"] else f"{m['y']}-{m['m']}-{m['d']}"
+
+
+def on_its_day(finds, first):
+    """What one page holds, without the evening after the one that a link names, where the page ran the two together."""
+    days, told = defaultdict(set), {}
+    for (day, *_, link, _, _), *_ in finds:
+        days[link].add(str(first + timedelta(day)))
+        told[link] = told.get(link) or day_of(link)
+    return [f for f in finds if told[f[0][7]] not in days[f[0][7]] or str(first + timedelta(f[0][0])) == told[f[0][7]]]
 
 
 def told_twice(x, y):

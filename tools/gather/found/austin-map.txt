@@ -15,7 +15,6 @@ spothopper https://vincentspub.com/austin-vincent-s-sports-pub-events | Vincent'
 tribe https://austinfilmfestival.com | Austin Film Festival | cinema | 30.2788,-97.7218 | 1/1 | 01-21 20:00 First 3 Pages, Live! @ Coldtowne Theater | https://austinfilmfestival.com/
 tribe https://carousellounge.com | Carousel Lounge | bar | 30.3098,-97.7082 | 37/38 | 12-25 17:00 Jahpa @ Carousel Lounge | http://carousellounge.net/
 tribe https://flamingocantina.com | Flamingo Cantina | club | 30.2665,-97.7378 | 8/8 | 12-26 21:00 Boxing Day Jamaican Fundraiser w/ DJ Bellaz + DJ Fercho @ Flamingo Cantina | https://www.flamingocantina.com/
-tribe https://gsaustin.org | Austin, TX | market | 30.2969,-97.7691 | 55/161 | 12-24 19:30 Carols for Christmas – The Hill @ The Hill | https://gsaustin.org/good-shepherd-farmers-market/
 tribe https://knomadbar.com | Knomad Bar | bar | 30.3126,-97.7048 | 8/9 | 12-26 16:00 Saturday Music Matinee: Warpony, Mikey2Hats, Kathy McCarty @  | http://knomadbar.com/
 tribe https://reveriebooks.com | Reverie Books | books | 30.2177,-97.7965 | 1/1 | 01-25 19:00 Odd Pages Book Club: The Botany of Madness by Leon Engler @ Reverie Books | https://www.reveriebooks.com/
 tribe https://soundspaceatx.com | Soundspace at Captain Quack's | music | 30.2179,-97.7965 | 5/5 | 01-06 19:00 The Austin Song Social with Barbara Nesbitt & Ben Jones feat @ Captain Quack’s Soundspace | http://soundspaceatx.com/
