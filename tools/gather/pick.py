@@ -11,14 +11,18 @@ from .find import ELSEWHERE
 
 # Which telling wins when two calendars hold the same event: read by hand, the place itself, tickets, everyone else.
 TRUST = {"hand": 5, "place": 4, "tickets": 3, "civic": 2, "search": 1}
-EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show"}
+EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show", "la", "el", "le", "les", "los", "las", "de", "del"}
 # Words that half of all venues carry, and that say nothing about which one it is.
 USUALLY = {"open", "mic", "trivia", "quiz", "quizzo", "quizzes", "team", "dj", "djs", "craft", "crafts", "poker", "potluck", "burlesque", "cabaret", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
            "paint", "sip", "drag", "brunch", "bottomless", "run", "sound", "bath", "wine", "beer", "tasting", "tastings", "dinner", "poetry", "reading", "swing", "tango", "country", "latin", "blues", "rock", "acoustic", "piano", "pianos", "dueling", "vinyl", "movie", "band", "bands", "dj", "djs",
            "speed", "dating", "friending", "singles", "dungeons", "dragons", "magic", "gathering", "board", "chess", "first", "last", "walk", "happy", "hour", "industry", "ladies", "taco", "tacos", "wing", "wings", "down", "funday", "free", "weekly", "tournament", "league", "poker", "darts", "pinball",
-           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "holiday", "christmas", "nye", "kids", "family", "group", "meeting", "jam", "session", "knit", "knitting", "crochet"}
+           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "holiday", "christmas", "nye", "kids", "family", "group", "meeting", "jam", "session", "knit", "knitting", "crochet",
+           "geeks", "who", "drink", "jeopardy", "small", "batch", "nyc", "sporcle", "singo", "call", "bar", "day"}
+# Of these, the ones that say nothing about what goes on there: "Chess Club" and "Book Club" are two things.
+WEAK = {"club", "group", "meeting", "class", "lesson", "lessons", "first", "last", "stand", "up", "down", "team", "line", "free", "weekly", "happy", "hour", "ladies", "social", "session", "beginner", "holiday", "christmas", "nye", "kids", "family",
+        "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "bar", "day", "who", "call", "small", "batch", "nyc", "league"}
 COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall", "house", "room", "lounge", "ballroom", "auditorium", "stage", "main", "downtown", "cafe", "coffee", "brewery", "brewing", "company", "co", "library", "branch", "public", "park", "arena",
-                  "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "st", "avenue", "ave", "road", "rd", "blvd", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom"}
+                  "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "st", "avenue", "ave", "road", "rd", "blvd", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom", "comedy"}
 
 
 # Lists that give every bar a page of its own: two pages are two bars, however much their names are alike.
@@ -44,12 +48,20 @@ def house(link):
     return "" if ELSEWHERE.search(host) else ".".join(host.split(".")[-2:])
 
 
+def head(venue, told):
+    """The first word that tells a venue from others: "origins", of "Origins Sports Bar" and of "Origins Bar (Wash Park)"."""
+    return next((w for w in re.sub(r"[^a-z0-9 -]", "", venue.lower()).replace("-", " ").split() if w in told), "")
+
+
 def same(a, b):
     """Whether two rows of one night tell of the same thing. Each: (row, title words, venue words)."""
     (x, t1, v1), (y, t2, v2) = a, b
     if x[7] != y[7] and (one := APART.search(x[7])) and (other := APART.search(y[7])) and one[1] == other[1]:
         return False
-    t, v, near = len(t1 & t2), len(v1 & v2), abs(x[8] - y[8])
+    both = t1 & t2
+    if not both - USUALLY and (head(x[4], v1) != head(y[4], v2) or both and both <= WEAK and x[3].lower() != y[3].lower()):
+        return False  # quizzes at two sports bars: what they have in common, every bar has
+    t, v, near = len(both), len(v1 & v2), abs(x[8] - y[8])
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 - USUALLY and house(x[7]) and house(x[7]) == house(y[7]):
         return True  # three museums of one university tell of the same evening
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 and not t1 & USUALLY:

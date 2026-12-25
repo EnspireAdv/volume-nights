@@ -1231,3 +1231,9 @@ detroit/https://tsdmaac.org | @ Tsdmaac | = | The Sanctuary (TSDMAAC)
 stoopstorytelling.com | Begin Again.* | = | Pikesville Armory
 conventionforce.com | Ring in 2027.* | - | -
 visitdetroit.com | Candlelight: Tribute to Queen.* | = | Christ Church Detroit
+samueladams.com | @ Samuel Adams Boston Tap Room | = | Sam Adams Downtown Boston
+topsecretcomedyclub.com | @ 44-46 Avenue A | = | Top Secret Comedy Club
+experiencescottsdale.com | (.*) at (Riot House|Cake|Whiskey Row) | = | \2
+experiencescottsdale.com | El Hefe on (Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s? | = | El Hefe
+experiencecolumbus.com | Twofer Tuesday Crowdwork Show | - | =
+fuelseattle.com | All day | - | =

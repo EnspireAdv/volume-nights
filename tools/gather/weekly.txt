@@ -758,3 +758,32 @@ columbus | http://clubdiversity.com/entertainment-events/ | Wed | 19:00 | Wednes
 columbus | http://clubdiversity.com/entertainment-events/ | Sun | 19:00 | Sunday Karaoke | Club Diversity
 columbus | http://clubdiversity.com/entertainment-events/ | Thu | 21:00-23:00 | Thomas Crumley | Club Diversity
 columbus | http://clubdiversity.com/entertainment-events/ | 2nd Mon | 18:00-20:00 | Monday Munchies | Club Diversity
+columbus | https://www.unioncafe.com/ | out | .*
+columbus | https://www.unioncafe.com/ | Mon | 22:00 | Monday Karaoke | Union Cafe
+columbus | https://www.unioncafe.com/ | Tue | 19:00 | Tuesday Trivia Night with Blonde Vanity | Union Cafe
+columbus | https://www.unioncafe.com/ | Wed | 22:00 | Wednesdays are a Drag | Union Cafe
+columbus | https://www.unioncafe.com/ | Sun | 20:00 | Showtunes Sunday | Union Cafe
+columbus | https://www.cavanirishpub.com/ | out | .*
+columbus | https://www.cavanirishpub.com/ | Mon | 20:30 | Musical Mondays | Cavan Irish Pub
+columbus | https://www.cavanirishpub.com/ | Wed Fri | 22:00 | Karaoke | Cavan Irish Pub
+columbus | https://www.cavanirishpub.com/ | Thu | 21:00 | Trivia | Cavan Irish Pub
+columbus | https://stadzpizzeria.com/ | out | .*
+columbus | https://stadzpizzeria.com/ | Mon | 17:30-20:00 | Open Mic Night | Stadz Pizzeria, Blacklick
+columbus | https://stadzpizzeria.com/ | Fri | 18:00-20:00 | Live Music | Stadz Pizzeria, Blacklick
+columbus | https://stadzpizzeria.com/ | Sat | 17:30-20:00 | Live Music | Stadz Pizzeria, Blacklick
+columbus | https://sequoiaprobowl.com/specials/ | out | .*(Karaoke|Rockin|DJ).*
+columbus | https://sequoiaprobowl.com/specials/ | Fri Sat | 20:00-00:00 | Karaoke | Sequoia Pro Bowl | Free
+columbus | https://sequoiaprobowl.com/specials/ | Fri Sat | 22:00-00:00 | Rockin' Bowl | Sequoia Pro Bowl | $12
+columbus | https://www.eupouria.com/ | out | .*
+columbus | https://www.eupouria.com/ | Thu | 19:30 | Trivia | Eupouria
+columbus | https://www.eupouria.com/ | Thu | 22:00 | Karaoke | Eupouria
+columbus | https://www.sweeneystavern.com/events | out | .*
+columbus | https://www.sweeneystavern.com/events | Mon | 19:00 | So You Think You're a Comedian? | Sweeney's Tavern
+columbus | https://www.sweeneystavern.com/events | Wed | 19:00 | The Legendary Open Mic | Sweeney's Tavern
+fort-worth | https://lowdoubtbar.com/ | out | .*
+fort-worth | https://lowdoubtbar.com/ | Wed | 21:00-02:00 | Low Doubt Karaoke | Low Doubt Bar
+fort-worth | https://lowdoubtbar.com/ | Sun | 16:00-21:00 | Sungay Social with Ty | Low Doubt Bar
+fort-worth | https://offtheclockbars.com/ | out | .*
+fort-worth | https://www.lot12tcu.com/ | out | .*
+fort-worth | https://www.lot12tcu.com/ | Wed | 20:00-22:00 | Karaoke Night | Lot 12 Rooftop Bar
+fort-worth | https://www.lot12tcu.com/ | Fri Sat | 20:00-23:00 | DJ Night | Lot 12 Rooftop Bar
