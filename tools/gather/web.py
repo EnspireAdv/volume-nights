@@ -140,11 +140,11 @@ class Web:
         try:
             with self._house(url), self.opener.open(request, timeout=self.wait) as a:
                 body = a.read(cap + 1)
+                self.told["bytes"] += len(body)
                 if len(body) > cap:
                     raise Broken("too big")
                 if a.headers.get("Content-Encoding", "").lower() == "gzip":
                     body = zlib.decompressobj(31).decompress(body, 8 * cap)
-                self.told["bytes"] += len(body)
                 return a.status, a.url, a.headers.get("Content-Type", ""), body
         except urllib.error.HTTPError as e:
             with e:

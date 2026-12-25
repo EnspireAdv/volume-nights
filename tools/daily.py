@@ -1,0 +1,162 @@
+"""The daily reading, on a computer of our own: fetches the latest program and the last reading, reads every calendar, and puts the new
+nights on the branch "nights", where the app looks for them.
+
+    python -X utf8 tools/daily.py         stops at once before five in the morning, when today's reading is there already, or after the last morning
+    python -X utf8 tools/daily.py --try   reads only Monterey and keeps it on this computer, to see whether everything is in place
+
+On Windows, tools/daily.ps1 sets it all up and lets it start by itself. Elsewhere it takes pip install -r tools/requirements.txt and a git
+that may push here. Its own things lie in work/. How every morning went is in work/log.txt, and in mornings.txt beside the nights.
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+ROOT = TOOLS.parent
+WORK = ROOT / "work"
+PAGE, OUT = WORK / "nights", WORK / "out"  # the branch "nights" as it is, and what this morning finds
+LAST = date(2027, 1, 24)  # the last morning that was agreed on
+BY = ["-c", "user.name=Morning reading", "-c", "user.email=reading@volume-nights.invalid"]  # nobody's own name on a public page
+
+
+class Failed(Exception):
+    pass
+
+
+def plain(text):
+    """The end of what a program said, on one line and without the folders of this computer, because it goes on a public page."""
+    for place in (ROOT, Path.home()):
+        text = text.replace(str(place), "...")
+    return re.sub(r"//[^/@\s]+@", "//", " ".join(text.split()))[-300:]
+
+
+def run(*command, at=ROOT, minutes=10):
+    """Runs a program without a window or a question to anybody, and returns what it said."""
+    try:
+        done = subprocess.run([str(x) for x in command], cwd=at, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=60 * minutes, encoding="utf-8", errors="replace",
+                              env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    except (OSError, subprocess.TimeoutExpired) as e:
+        raise Failed(plain(f"{type(e).__name__}: {e}")) from None
+    if done.returncode:
+        raise Failed(plain(done.stdout) or f"{command[0]} ended with {done.returncode}")
+    return done.stdout
+
+
+def online(*command, at=ROOT):
+    """Git over a line that may still be waking up together with the computer."""
+    for wait in (10, 30, 60, 120, 240, 0):
+        try:
+            return run("git", *command, at=at)
+        except Failed:
+            if not wait:
+                raise
+            time.sleep(wait)
+
+
+def fetch():
+    online("fetch", "-q", "origin", "+refs/heads/main:refs/remotes/origin/main", "+refs/heads/nights:refs/remotes/origin/nights")
+
+
+def stay_awake():
+    """Windows puts a computer that it woke for a task back to sleep after two minutes, unless the program says that it is still at work."""
+    if os.name == "nt":
+        import ctypes
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)  # the system is needed, until this program ends
+
+
+def things(folder):
+    return sum(len(json.loads(f.read_text(encoding="utf-8"))) for f in folder.glob("*.json") if f.name != "index.json")
+
+
+def note(line, file):
+    """Adds how it went to a list of the last sixty times."""
+    lines = file.read_text(encoding="utf-8").splitlines() if file.exists() else []
+    file.write_text("\n".join([*lines[-59:], f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC  {line}"]) + "\n", encoding="utf-8")
+
+
+def ready():
+    """The latest program in place, and the last reading in PAGE."""
+    fetch()
+    run("git", "merge", "-q", "--ff-only", "origin/main")
+    if not (PAGE / ".git").exists():
+        run("git", "worktree", "prune")
+        run("git", "worktree", "add", "-q", "--force", "--detach", PAGE, "origin/nights")
+    run("git", "reset", "-q", "--hard", "origin/nights", at=PAGE)
+
+
+def read(*only):
+    """Reads the forecasts and the calendars, and returns the line that sums it up."""
+    try:
+        run(sys.executable, "-X", "utf8", "weather.py", at=TOOLS)
+    except Failed as e:
+        print("No new forecasts:", e)
+    shutil.rmtree(OUT, ignore_errors=True)
+    return run(sys.executable, "-X", "utf8", "-m", "gather", "nights", "--out", OUT, "--before", PAGE, *only, at=TOOLS, minutes=150).splitlines()[0]
+
+
+def publish(line):
+    """One more commit on the branch, on top of whatever has come there since this morning."""
+    fetch()
+    run("git", "reset", "-q", "--soft", "origin/nights", at=PAGE)
+    note(line, PAGE / "mornings.txt")
+    run("git", "add", "-A", at=PAGE)
+    run("git", *BY, "commit", "-q", "-m", f"Read on {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC", at=PAGE)
+    online("push", "-q", "origin", "HEAD:refs/heads/nights", at=PAGE)
+
+
+def due():
+    """Whether this morning still needs its reading."""
+    now = datetime.now().astimezone()
+    five = now.replace(hour=5, minute=0, second=0, microsecond=0)
+    at = datetime.fromisoformat(json.loads((PAGE / "index.json").read_text(encoding="utf-8"))["at"].replace("Z", "+00:00"))
+    return at < five <= now
+
+
+def morning():
+    ready()
+    if not due():
+        return "nothing to do, it is not five yet or today's reading is there"
+    before = things(PAGE)
+    try:
+        line = read()
+        if things(OUT) * 2 < before:
+            line = f"far less than last time, so the last reading stays: {line}"
+        else:
+            shutil.copytree(OUT, PAGE, dirs_exist_ok=True)
+    except Failed as e:
+        line = f"no reading: {e}"
+    publish(line)
+    return line
+
+
+def trial():
+    ready()
+    line = read("--only", "monterey")
+    online("push", "-q", "--dry-run", "origin", "HEAD:refs/heads/nights", at=PAGE)
+    return f"a try, nothing sent: {line}, and git may push"
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--try", dest="trial", action="store_true", help="only Monterey, and nothing leaves this computer")
+    a = p.parse_args()
+    WORK.mkdir(exist_ok=True)
+    stay_awake()
+    try:
+        line = trial() if a.trial else morning() if date.today() <= LAST else f"nothing to do, the last morning was {LAST}"
+    except Failed as e:
+        line = f"stopped: {e}"
+    note(line, WORK / "log.txt")
+    print(line)
+    return line.startswith(("stopped", "no reading", "far less"))
+
+
+if __name__ == "__main__":
+    sys.exit(main())
