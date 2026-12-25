@@ -43,14 +43,15 @@ def title(text, venue, city, top=46):
     t = re.sub(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+\d{1,2}(st|nd|rd|th)?\s+(?=[a-z\d]{3})|(?<=\w{3})\s+(poster|flyer|flier|[-\u2013|(\s]*\$\d+\)?)$", "", t, flags=re.I)
     t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)|(?<=\w)[\s,(|-]+\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\s*[-\u2013]\s*\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\)?$", "", t, flags=re.I)  # "w/ Megan Bernstein 7p-10p"
     t = re.sub(r"(?<=[\w)])[\s,|\u2013-]+\d{1,2}/\d{1,2}(/(20)?\d\d)?$|,? advance tickets.*$|(\s*:|\s+[\u2013-])\s*(on|at|in|with|and|of|the|for|by)$|\s+(has |have )?moved to\b.*$", "", t, flags=re.I)  # "Jack Nichols 1/16"
-    t = re.sub(rf"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/\d{{2,4}})?\s*[.:|\u2013-]\s*((s[\u00e1a]bado|domingo|viernes|jueves|mi[\u00e9e]rcoles|martes|lunes)\s*[:\u2013-]\s*)?(?=\D{{4}})|(?<=[\w!?).]{{2}})([\s(,|:\u2013-]+(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?,?)?(\s*[(,|\u2013-]+\s*|\s+){MONTH} (\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?|20\d\d)\)?$|^\d{{1,2}}\.\d{{1,2}}\.(20)?\d\d\s+(?=\w{{3}})", "", t, flags=re.I)  # "12/25. D\u00eda de Navidad"
-    t = re.sub(rf"^\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]* {MONTH}\s+(?=\w{{3}})", "", t, flags=re.I)  # "26 sat Dec Living Room"
-    t = re.sub(r"^(#?special event:?|(learn|read) more about|go ?to page|link to|(exhibit(ion)?s? )?(now )?on view:?)\s+(?=\w{3})|(?<=\w{3})[\s,:|\u2013-]+(doors?( open)? (at\b|\d).*|\(?no cover( charge)?\)?|(first|last|second|early|late) seating|(?<=[|\u2013-] )(book|buy|get|reserve|rsvp)( now| here| tickets?| a table)?)$", "", t, flags=re.I)  # "Erik Martini Doors at & Show"
+    t = re.sub(rf"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/\d{{2,4}})?\s*[.:|\u2013-]\s*((s[\u00e1a]bado|domingo|viernes|jueves|mi[\u00e9e]rcoles|martes|lunes)\s*[:\u2013-]\s*)?(?=\D{{4}})|(?<=[\w!?).]{{2}})([\s(,|:\u2013\u2014-]+(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?,?)?(\s*[(,|\u2013-]+\s*|\s+){MONTH} (\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?|20\d\d)\)?$|^\d{{1,2}}\.\d{{1,2}}\.(20)?\d\d\s+(?=\w{{3}})", "", t, flags=re.I)  # "12/25. D\u00eda de Navidad"
+    t = re.sub(rf"^\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]* {MONTH}\s+(?=\w{{3}})|^{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?\s*[:|\u2013\u2014-]\s*(?=[^\W\d]{{3}})", "", t, flags=re.I)  # "26 sat Dec Living Room"
+    t = re.sub(r"^(#?special event:?|save the date( for)?( our)?:?|(learn|read) more about|go ?to page|link to|(exhibit(ion)?s? )?(now )?on view:?)\s+(?=\w{3})|(?<=\w{3})[\s,:|\u2013-]+(doors?( open)? (at\b|\d).*|\(?no cover( charge)?\)?|(first|last|second|early|late) seating|(?<=[|\u2013-] )(book|buy|get|reserve|rsvp)( now| here| tickets?| a table)?)$", "", t, flags=re.I)  # "Erik Martini Doors at & Show"
     t, label = re.subn(r"^(view )?(more )?details (about|for)\s+(?=\w)", "", t, flags=re.I)
     t = re.sub(r"\s+on$", "", t) if label else t  # what a button says to those who cannot see it: "View more details about Sam Baker on"
     t = re.sub(rf"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?\s*[:|\u2013-]\s*(?=\w{{3}})|^view\s+(?!(from|of|to|in|on)\b)(?=\w{{3}})|^(mo|tu|we|th|fr|sa|su),\s*[\u2013-]\s*(?=\w{{3}})", "", t, flags=re.I)  # "Friday January 1: Chicago's Best Comedy Show"
     t = re.sub(r"(?<=\w{2})[\s,@|\u2013-]+(at\s+)?\d{2,5} ([NSEW]\.? )?[\w.]+ ([\w.]+ )?(st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|pkwy|parkway)\b\.?( [NS][EW]\b)?(,.*)?$"
                r"|\s*\(\d{1,2}(:\d\d?)?\s*[\u2013-]\s*\d{1,2}(:\d\d?)?[\])\s]*$|\s+\d{1,2}:?\d\d\s?[ap]m?$|(\s+(at|@))?\s+\d{1,2}\s?[ap]\.?m\.?$|(?<!\bthe)(?<!\bof)(?<!\bopen)(?<!\bclosed)\s+doors$|[\s?]+(book|buy|reserve|register|rsvp) now$", "", t, flags=re.I)  # "Kur Kur 740 Water St SW, Washington, DC"
+    t = re.sub(r"^\d{1,2}(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(?=\w{3})|(\s*[\u00b7\u2022|\[(]\s*)+(to)?$|(?<=[a-z])(?-i:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day$", "", t, flags=re.I)  # "26decsat Ideas", "Jump Ensemble ["
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
     top += 12 * bool(re.search(r" vs\.? ", t))
@@ -98,6 +99,7 @@ def title(text, venue, city, top=46):
 
 def room(text, city, top=32):
     v = re.sub(r"\((soft open|[^)]*21[^)]*)\)", "", squash(text))
+    v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", re.sub(r"^(AT|@)\s+(?=[A-Z])", "", v))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
     v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
     if len(v) > top:

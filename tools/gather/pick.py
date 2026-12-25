@@ -11,7 +11,7 @@ MOST = {4: 72, 5: 80}  # Fridays and Saturdays hold a little more
 USUAL_MOST = 60
 EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show"}
 # Words that half of all venues carry, and that say nothing about which one it is.
-USUALLY = {"open", "mic", "trivia", "quiz", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
+USUALLY = {"open", "mic", "trivia", "quiz", "quizzo", "quizzes", "team", "dj", "djs", "craft", "crafts", "poker", "potluck", "burlesque", "cabaret", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
            "paint", "sip", "drag", "brunch", "bottomless", "run", "sound", "bath", "wine", "beer", "tasting", "tastings", "dinner", "poetry", "reading", "swing", "tango", "country", "latin", "blues", "rock", "acoustic", "piano", "pianos", "dueling", "vinyl", "movie", "band", "bands", "dj", "djs",
            "speed", "dating", "friending", "singles", "dungeons", "dragons", "magic", "gathering", "board", "chess", "first", "last", "walk", "happy", "hour", "industry", "ladies", "taco", "tacos", "wing", "wings", "down", "funday", "free", "weekly", "tournament", "league", "poker", "darts", "pinball",
            "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "holiday", "christmas", "nye", "kids", "family", "group", "meeting", "jam", "session", "knit", "knitting", "crochet"}
@@ -40,11 +40,18 @@ def same(a, b):
     t, v, near = len(t1 & t2), len(v1 & v2), abs(x[8] - y[8])
     if near < 0.1 and x[3].lower() == y[3].lower() and t1 - USUALLY and house(x[7]) and house(x[7]) == house(y[7]):
         return True  # three museums of one university tell of the same evening
+    if near < 0.1 and x[3].lower() == y[3].lower() and t1 and not t1 & USUALLY:
+        return True  # "Slander", at the hall and again at the stadium that the hall belongs to
     if v and v >= min(len(v1), len(v2)) * 0.5:
         return near < 1.6 and x[3].lower() == y[3].lower() or near < 1.1 and (t >= 2 or t == 1 and min(len(t1), len(t2)) <= 2)
     if near < 0.1 and len((t1 & t2) - USUALLY) >= 2 and (t1 <= t2 or t2 <= t1):
         return True  # "Elf the Musical", at the theater and again at the company that brings it
     return near < 0.6 and t >= 3 and t >= 0.75 * min(len(t1), len(t2))
+
+
+def told_twice(x, y):
+    """Whether two rows are what one website says of several of its rooms: "Craft Night", in each of the four bars around a square."""
+    return abs(x[8] - y[8]) < 0.1 and x[3].lower() == y[3].lower() and house(x[7]) != "" and house(x[7]) == house(y[7])
 
 
 def join(finds, city=""):
@@ -61,7 +68,7 @@ def join(finds, city=""):
             t, v = words(row[3]), whereabouts(row[4], city)
             twin = None
             for n in {n for w in t | v for n in by[w]}:
-                if (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
+                if where == kept[n][3] == "place" and told_twice(row, kept[n][0]) or (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
                     twin = kept[n]
                     break
             if twin:

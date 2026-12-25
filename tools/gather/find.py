@@ -46,6 +46,7 @@ SIGNS = {"BentoBox": "getbento|bentobox", "Popmenu": "popmenu", "SpotHopper": "s
 # What stands on a site whose address was sold to someone else.
 SOLD = ("slot gacor", "slot online", "slot dana", "slot 88", "situs slot", "situs judi", "situs toto", "judi bola", "judi online", "togel", "sbobet", "online casino", "casino online", "casino bonus", "casino en ligne", "no deposit bonus", "free spins", "betting site", "nhà cái", "trực tiếp bóng đá", "xem bóng đá", "soi kèo", "kubet", "xoilac", "tructiepbong",
         "essay writing service", "viagra", "cialis", "replica watches")
+ABROAD = re.compile(r"\.(ca|uk|au|nz|ie)$")  # the namesakes of our bars and theaters
 DISTRICT = re.compile(r"\b(community benefit|improvement district|business (district|association)|merchants'? association|downtown (association|partnership|alliance)|chamber of commerce|main street (program|association))\b", re.I)  # they tell of other people's houses
 PARKED = ("domain is for sale", "domain may be for sale", "buy this domain", "domain name is for sale")
 PLAIN = set("""the and of at in on for bar bars club cafe coffee restaurant grill grille kitchen company shop house studio studios center centre theatre theater gallery inc llc dance museum brewery brewing beer wine winery pub tavern lounge room hall art arts music food pizza
@@ -68,7 +69,7 @@ def left_alone(address, city=""):
     if address.count("/") < 2:
         return False
     house = address.split("/")[2].split(":")[0].lower().removeprefix("www.")
-    return house in NOT or f"{city}/{house}" in NOT or bool(TERMS.search(house))
+    return house in NOT or f"{city}/{house}" in NOT or bool(TERMS.search(house) or ABROAD.search(house))
 
 
 def told_apart(name, city=""):
@@ -168,10 +169,10 @@ def inside(text, at):
         for who in urllib.parse.parse_qs(unescape(unescape(q))).get("src", []):
             if "holiday" not in who and "#" not in who:
                 out.append(("ical", f"https://calendar.google.com/calendar/ical/{urllib.parse.quote(who, safe='')}/public/basic.ics#{at}"))
-    for link in re.findall(r"href=[\"']((?:webcal|https?)://[^\"']+)[\"']", text):
+    for link in re.findall(r"href=[\"']((?:webcal|https?)(?:://|&#x3A;)[^\"']+)[\"']", text):
         link = unescape(link)
-        if re.search(r"\.ics(\?|$)|[?&]ical=1|ical_subscribe|/ical/?$", link) and not re.search(r"/events?/[^?]+/\?ical|outlook|addevent", link):
-            out.append(("ical", re.sub("^webcal", "https", link) + f"#{at}"))
+        if re.search(r"\.ics(\?|$)|[?&]ical=1|ical_subscribe|/ical/?$|action=export_events&no_html=true$", link) and not re.search(r"/events?/[^?]+/\?ical|outlook|addevent", link):
+            out.append(("ical", re.sub("^(webcal|http)(?=:)" if at.startswith("https") else "^webcal", "https", link) + f"#{at}"))
     return list(dict.fromkeys(out))
 
 

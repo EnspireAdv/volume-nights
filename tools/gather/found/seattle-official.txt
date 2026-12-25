@@ -4,3 +4,4 @@ tribe https://www.visitballard.com | Ballard | civic | 47.61,-122.33 | 92/109 | 
 trumba kalendaro | Seattle Public Library | library | 47.61,-122.33 | 39/185 | 12-29 16:00 Pokémon Club @ NewHolly Branch | https://www.spl.org/event-calendar
 trumba sea_campus | University of Washington | university | 47.61,-122.33 | 24/189 | 01-07 16:30 HCDE in Practice Speaker Series: Christopher Sim (OpenAI) @  | https://www.washington.edu/calendar/
 trumba seattlegov-city-wide | City of Seattle | civic | 47.61,-122.33 | 24/173 | 12-28 18:30 Domestic Workers Standards Board Public Meeting @ Visit | https://www.seattle.gov/event-calendar
+written https://westseattleblog.com/2026/11/teriyaki-won-him-an-award-but-not-for-cooking-it/ https://westseattleblog.com/events/ | West Seattle Blog | civic | 47.5776,-122.4109 | 235/347 | 12-24 17:00 Game Night at The Good Society @ | https://westseattleblog.com/2026/11/teriyaki-won-him-an-award-but-not-for-cooking-it/

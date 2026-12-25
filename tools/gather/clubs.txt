@@ -197,7 +197,7 @@ Lindy and Blues | dance | https://www.lindyandblues.com
 First Person Arts | words | https://firstpersonarts.org
 Thirsty Dice | games | https://www.thirstydice.com
 Queen and Rook | games | https://www.queenandrookcafe.com
-Philadelphia Folksong Society | music | https://folksongsociety.org
+Philadelphia Folksong Society | music | https://pfs.org
 Laurel Hill | garden | https://laurelhillphl.com
 Philly Roller Derby | sport | https://phillyrollerderby.com
 Rittenhouse Astronomical Society | garden | https://www.rittenhouseastronomicalsociety.org

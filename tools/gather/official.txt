@@ -333,6 +333,7 @@ Factory Obscura | square | https://www.factoryobscura.com/events
 Full Circle Bookstore | books | https://www.fullcirclebooks.com/event
 Arts Council Oklahoma City | civic | https://www.artscouncilokc.com/events/
 @philadelphia
+Old City District | civic | https://www.oldcitydistrict.org/things-do/upcoming-events
 Visit Philadelphia | civic | https://www.visitphilly.com/events/
 Center City District | civic | https://centercityphila.org/explore/upcoming-events/
 Free Library of Philadelphia | library | https://libwww.freelibrary.org/calendar/
@@ -489,6 +490,7 @@ Mountain View | civic | https://www.mountainview.gov/our-city/events
 SPLU | civic | https://splu.org/events
 Local Color | square | https://www.localcolorsj.org/events
 @seattle
+West Seattle Blog | civic | https://westseattleblog.com/events/
 Visit Seattle | civic | https://visitseattle.org/events/
 City of Seattle | civic | https://www.seattle.gov/event-calendar
 Seattle Public Library | library | https://www.spl.org/event-calendar

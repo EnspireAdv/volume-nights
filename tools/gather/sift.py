@@ -6,6 +6,7 @@ Beside each row stands how good a find it is, for nights that hold more than any
 import re
 import zlib
 from dataclasses import replace
+from datetime import timedelta
 from pathlib import Path
 
 from words import MONTH, NO, NOWHERE, clock, noise, price, room, title
@@ -34,7 +35,7 @@ FAR = re.compile(r"\b(online|virtual|zoom|webinar|livestream|web ?ex|teams meeti
 OUT = re.compile(r"\b(lights|zoo|garden|hike|parade|fireworks|drive[- ]thru|ice rink|skating|stargazing|walk|bike ride|run club|night market|farmers'? market|outdoors?)\b", re.I)
 WEEKLY = re.compile(r"\b(weekly|every (mon|tues|wednes|thurs|fri|satur|sun)day|(mon|tues|wednes|thurs|fri|satur|sun)days|(monday|tuesday|wednesday|thursday) nights?)\b", re.I)
 # A room of a house, and words that stand where the name of a house should.
-ROOM = re.compile(r"\b(rooms?|stage|galler(y|ies)|pavilion|plaza|lounge|patio|tap ?room|upstairs|downstairs|rooftop|terrace|lobby|studio|auditorium|floor|level|foyer|courtyard|classroom|library|cellar|basement|mezzanine|education center|back ?yard|(living|front|back) room|parlor|loft|garage)\b", re.I)
+ROOM = re.compile(r"\b(rooms?|stage|screen|galler(y|ies)|pavilion|plaza|lounge|patio|tap ?room|upstairs|downstairs|rooftop|terrace|lobby|studio|auditorium|floor|level|foyer|courtyard|classroom|library|cellar|basement|mezzanine|education center|back ?yard|(living|front|back) room|parlor|loft|garage)\b", re.I)
 HERE = re.compile(r"in[- ]?(store|person)|place|venue|location|main|here|on ?site|(our|the) (store|shop|bar|club|venue|gallery|theat(er|re)|brewery|taproom|museum)", re.I)
 CALLED = [[x.strip() for x in line.split(" | ")] for line in (Path(__file__).parent / "called.txt").read_text().splitlines() if line.count(" | ") == 3 and not line.startswith("#")]
 FAR_OFF = re.compile(r"(?:[(,@|\u2013-]|\b(?:in|at)\b|\d{4})\s*(?P<town>[A-Z][\w .'\u2019-]{2,24}), (A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|P[AR]|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
@@ -45,14 +46,26 @@ HOUSE = re.compile(r".*\b(church|cathedral|synagogue|temple|chapel|hall|theat(er
 NAMELESS = re.compile(r"\W*((buy|get) )?(tickets?|rsvp|event details?|register( now)?|(more )?info(rmation)?|details|event|untitled( event)?|t\.?b\.?[ad]\.?|to be announced|test|new event|sold out|event (title|name)|\d+ events?|(full |monthly )?(events? )?calendar|(special event|holiday|regular|normal|extended) hours|terms (and|&) conditions|terms of (use|service)|privacy policy)\W*", re.I)
 # Lines that stand beside events and tell about the house, the door, the kitchen or the page.
 HOLLOW = re.compile(rf"""\W*(@[\w.]+|here|book|reserve( (now|here))?|opening|experiences?|early show|late show|matin[e\u00e9]e|next show|other info(rmation)?|festive season|office 365|loyalty cards?|what is|later|(the )?(back ?yard|(living|main|front|back) room|upstairs|downstairs|rooftop|patio|terrace|main (stage|floor|space))( (at|in) .*)?|(?-i:[Tt]hrough( [a-z]\w*)+)|.*\b(restaurant|bar|kitchen|doors?|patio|venue|museum|lounge|club|house)( is| re-?)? ?(opens?|closes?)\b.*|enter( (site|here))?|this (class|event|workshop|series)\b.*|this show (is|starts|begins|runs)\b.*|this year\b.*|(we('| a)re )?open( (today|tonight|now|late|daily|every ?day))?|(see |view )?(the |our )?(full )?(class |show )?schedules?
-|(spring|summer|fall|autumn|winter|{MONTH})( 20\d\d)? (class |show )?schedule|(monthly|weekly|nightly|daily)?( on)? ?(every|each) ((first|second|third|fourth|last|1st|2nd|3rd|4th|other) )?(mon|tues|wednes|thurs|fri|satur|sun)days?( night)?|{MONTH} \d{{1,2}}(st|nd|rd|th)?\b\W.*\d.*|(the )?(first|last|second|early|late)? ?seatings?\b.*|\d+ ([\w-]+ )?(seats?|spots?|courses?)|\(gmt.*|\([^()]*\)
+|(spring|summer|fall|autumn|winter|{MONTH})( 20\d\d)? (class |show )?schedule|(monthly|weekly|nightly|daily)?( on)? ?(every|each) ((first|second|third|fourth|last|1st|2nd|3rd|4th|other) )?(mon|tues|wednes|thurs|fri|satur|sun)days?( night)?|{MONTH} \d{{1,2}}(st|nd|rd|th)?\b\W.*\d.*|(the )?(first|last|second|third|1st|2nd|3rd|early|late)? ?seatings?\b.*|\d+ ([\w-]+ )?(seats?|spots?|courses?)|\(gmt.*|\([^()]*\)
 |(enjoy(?! (the silence|jazz\b|us\b))|featuring|walk-?ins?|sit up front|coming soon|starting at|served|includes?)\b.*|our .*\bmenu\b.*|vip (table )?(reservations?|packages?|tables?)|table (service|reservations?)|bottle service\b.*|passed (appetizers|apps|hors)\b.*|merch( ?andise)?( (shop|store|table))?|what'?s (happening|on|new|up|going on|cooking)( (at|in|this) .*)?|(no|yes)\. .*|(learn more|hosted by)\b.*|(tickets?|pay|price|cost|admission|entry|suggested)\b.*\$\d.*|free (admission|entry)\b.*|.*\b(box office|seating (info|chart|map)|limited menu|taproom (is )?open|no class(es)?|sign[- ]?ups?)\b.*|([\w'&-]+ ){{0,3}}(events?|calendar|schedule) 20\d\d|[\d\s,.&/\u2013-]{{8,}}|.*\bview (photos?|gallery)|.*\b(ribs?|wings?|tacos?|burgers?|oysters?|lobster|steaks?|crab|fish|pasta|pizza|beer|wine|drinks?|food|lunch|dinner|brunch|margaritas?|martinis?|cocktails?|bottle|happy hour) specials?|(a|an|the ultimate|the perfect) (\w+ )?(dining|culinary|buffet) experience\b.*|.*\b(happy hours? every ?day|every ?day happy hours?|late[- ]night menu|join us|(begins?|starts?|ends?|opens?|closes?)( promptly)? (at|on) ((1[0-2]|[1-9])\b(?!\d)|join|noon|midnight|(mon|tues|wednes|thurs|fri|satur|sun)day|{MONTH})|first[- ]come)\b.*
 |this (show|week)|packages?|this week (&|and\b|at\b|on\b).*|do\d{{3}}|days?|session|welcome|on view|(more|full) details\b.*|share this\b.*|registration( is)? open|free event|members only|\d+ (shows?|dates?|performances?|times?) available|(when|where|location):.*|let us (introduce|help|host|know|take|show|make|cook|cater)\b.*|there (are|is) (no|currently)\b.*|.*\b(in observance|\d+ per person|will meet|featured in|don'?t wait|(have|has) all (the )?tvs|come (unwind|relax))\b.*|we('| a)?re (closing|reopening)\b.*|we (offer|reopen|accept)\b.*|(service )?industry( (&|and) patrons?)? night|[\d:]+ is the\b.*|every ?day:.*|.*\bhours open|.*, so (don'?t|come|get)\b.*|(weekly )?(on )?((mon|tues|wednes|thurs|fri|satur|sun)days?( and )?)+( every week| weekly)?|call for (applications|entries|artists|submissions|art)
+|individual events\b.*|this is some text\b.*|\[\w+\]|ticketed events?|official (web)?site|(other )?faqs?|next: .*|([\d:]+ )*table for \d+\b.*|next|view|previous|\W*google maps?|announcements?|(go |back |return )?to (the )?top|(read|see|view|show) (all\b.*|more(?! about)\b.*)|address|(listen|watch|stream) (on|now)\b.*|(weekly|monthly|daily), .*|((see|view|read) )?(the |our )?(refund |return |cancellation |ticket )?polic(y|ies)|\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]*|see (&|and) do|discover( more)?|go ahead|know before you go|dress( code)?|website inputs|eventbrite
+|time( (&|and) (location|place)|: to)?|upcoming (dates?|events?|shows?)|(executive|business|express|power) lunch|(lunch|dinner|brunch): .*|(lunch|dinner|brunch) reservations|(current )?(movie|film) schedule\b.*|ticket sales\b.*|creating memorable\b.*
+|no (public )?((class(es)?|jam|meetings?|trivia|karaoke|tours?|open mic)\b.*|(shows?|music)( (today|tonight|this|on)\b.*)?)|whether you\b.*|(?-i:[A-Z][\w.'-]+( [A-Z][\w.'-]+){{0,2}}, [A-Z]{{2}})|teams? \d+|(.* )?(power ?ball|mega ?millions)|.*\bclos(es|ing) (early|at)\b.*|beer garden events?
+|(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|open level)(( (&|and) |[ /])(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|levels?))*( class(es)?)?|(reverse|late[- ]night|all[- ]day|extended) happy hour
 |(christmas|new year'?s?)( (day|eve))?\W+(we('| a)re )?open\b.*|(we('| a)re )?open\b.*\b(christmas|new year'?s?|thanksgiving)( (day|eve))?|.*\b\d{{2,5}} ([NSEW]\.? )?[\w.]+ ([\w.]+ )?(st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|hwy|highway|pkwy|parkway)\b\.?( [NS][EW]\b)?(,.*)?)\W*""".replace("\n", ""), re.I)
 # Two teams on the screens of a bar are no evening of its own, unless the bar makes one of them.
 TEAM = r"(bills|dolphins|patriots|jets|ravens|bengals|browns|steelers|texans|colts|jaguars|titans|broncos|chiefs|raiders|chargers|cowboys|giants|eagles|commanders|bears|lions|packers|vikings|falcons|panthers|saints|buccaneers|bucs|cardinals|rams|49ers|niners|seahawks|celtics|nets|knicks|76ers|sixers|raptors|bulls|cavaliers|cavs|pistons|pacers|bucks|hawks|hornets|heat|magic|wizards|nuggets|timberwolves|wolves|thunder|blazers|jazz|warriors|clippers|lakers|suns|kings|mavericks|mavs|rockets|grizzlies|pelicans|spurs|bruins|sabres|red wings|canadiens|senators|lightning|maple leafs|hurricanes|blue jackets|devils|islanders|rangers|flyers|penguins|capitals|blackhawks|avalanche|stars|wild|predators|blues|ducks|flames|oilers|sharks|kraken|canucks|golden knights|mammoth)"
 GAME = re.compile(rf"\b(?!(jazz|blues|magic|stars|wild|kings) (at|@|vs?\.?) (the )?(jazz|blues|magic|stars|wild|kings)\b){TEAM} (vs?\.?|at|@) ([\w.]+ ){{0,2}}{TEAM}\b", re.I)
 SCREENS = re.compile(r"\b(ufc|wwe|boxing|fight|watch|viewing|party|trivia|battle|dj|djs|tribute|night|trip|bus|wrestl\w*|roller|derby)\b", re.I)
+# "Thursday Jazz Nights" and "Karaoke Saturdays" say themselves on which day they are; a name such as "Black Sunday" does not.
+DAYS = "monday tuesday wednesday thursday friday saturday sunday".split()
+ACTS = r"(open|jam|live|music|jazz|blues|karaoke|trivia|quiz\w*|bingo|comedy|poker|games?|wine|tacos?|salsa|bachata|tango|swing|acoustic|djs?|happy|social|residency|football|dinner|dance|craft|movie)"
+OF_A_DAY = re.compile(rf"^(the |weekly |every )?(?P<before>{'|'.join(DAYS)})s?( nights?| evenings?| afternoons?)? {ACTS}\b|\b({ACTS}|first|second|third|fourth|last|[1-5](st|nd|rd|th)) (?P<after>{'|'.join(DAYS)})s?\b", re.I)
+# What a holiday is called, and from when to when it may be called that.
+FEASTS = [(re.compile(p, re.I), a, b) for p, a, b in (
+    (r"new year'?s eve|\bnye\b", (12, 29), (1, 2)), (r"christmas eve\b", (12, 23), (12, 25)), (r"christmas (day|dinner|brunch|buffet|morning)\b", (11, 20), (12, 27)),
+    (r"\b(hallowe'?en|friendsgiving|thanksgiving)\b", (9, 1), (12, 1)), (r"\b(gal|val)entine'?s\b", (1, 25), (2, 20)), (r"\bst\.? (patrick|paddy)", (2, 25), (3, 25)))]
 # Towns that are never around the corner, unless they are the one that is asked for.
 AWAY = {bare(p[1]) for p in PLACES} | {bare(x) for x in "Berlin,London,Paris,Madrid,Barcelona,Rome,Milan,Vienna,Munich,Hamburg,Amsterdam,Brussels,Copenhagen,Stockholm,Oslo,Dublin,Edinburgh,Glasgow,Manchester,Tokyo,Osaka,Seoul,Hong Kong,Singapore,Sydney,Melbourne,Toronto,Montreal,Vancouver,Mexico City,Brooklyn,Orlando,Tampa,St. Louis,Kansas City,Minneapolis,Milwaukee,Cleveland,Cincinnati,Pittsburgh,Buffalo,New Orleans,Salt Lake City,Sacramento,Albuquerque,Boise,Honolulu,Raleigh,Richmond,Providence,Hartford,Omaha,Des Moines,Madison,Birmingham,Anchorage,Scottsdale,Aspen,Palm Beach,West Palm Beach,Santa Fe,Palm Springs,Fort Lauderdale,East Hampton,Southampton,Beaumont,Corpus Christi,Bossier City,Shreveport,Lubbock,Amarillo,Waco,Killeen,College Station,Laredo,McAllen,Tulsa,Baton Rouge,Mobile,Tallahassee,Chattanooga,Knoxville,Lexington,Dayton,Toledo,Grand Rapids".split(",")}
 # Nights that are about being with other people come first: they are what this app is for.
@@ -72,6 +85,15 @@ def kind_of(text):
 
 def told_apart(text):
     return set(re.findall(r"[^\W_]+", re.sub(r"['\u2019]", "", text.lower()))) - {"the", "a", "an", "at", "in", "of", "and", "on", "location", "event", "events", "live", "from", "ca"}
+
+
+def misdated(text, night, films=False):
+    """Whether a title names a weekday or a holiday that this night is not."""
+    named = set(re.findall("|".join(DAYS), text.lower()))
+    if len(named) == 1 and (said := OF_A_DAY.search(text)) and (said["before"] or said["after"]).lower() != DAYS[night.weekday()]:
+        return True
+    today = night.month, night.day
+    return not films and any(p.search(text) and not (a <= today <= b if a <= b else today >= a or today <= b) for p, a, b in FEASTS)
 
 
 def sift(e, place, source, first, nights, why):
@@ -115,6 +137,10 @@ def sift(e, place, source, first, nights, why):
         return no("a telephone number")
     if re.search(r"\bsold[ -]?out\b", e.title, re.I):
         return no("sold out")
+    if re.match(r"\W*(full|wait ?list( only)?)\s*[:|\u2013-]", e.title, re.I):
+        return no("sold out")
+    if misdated(e.title, first + timedelta(days=day), source["kind"] == "cinema"):
+        return no("a title for another day")
     if (e.start.hour, e.start.minute) in ((0, 0), (23, 59)) and not re.search("midnight", e.title, re.I):
         return no("no hour")  # midnight is what calendars write when nobody gave one
     if FAR.search(told) or FAR.search(e.venue) or NOWHERE.search(e.venue):
@@ -142,6 +168,8 @@ def sift(e, place, source, first, nights, why):
         return no("too far away")  # "Boca Raton, FL EST"
     if (gone := re.search(r"[@|\u2013-]\s+([A-Z][\w .'\u2019-]{2,24})$", e.title)) and bare(gone[1]) in AWAY - {bare(city)} and bare(gone[1]) not in source["towns"]:
         return no("too far away")  # "80's Night @ Beaumont", at a bar that has houses in five towns
+    if re.search(r"\bNYC\b", e.venue) and city != "New York":
+        return no("too far away")
     miles = apart(place[4], place[5], lat, lon)
     if miles > REACH.get(key, 16) / 1.609 * 1.35 + 3:
         return no("too far away")
@@ -149,7 +177,7 @@ def sift(e, place, source, first, nights, why):
         return no("nobody has touched it in two years")
     if e.again and not source["many"] and re.search(r"\bfest(a|ival)?\b", source["name"], re.I):
         return no("the week of a festival")
-    if (old := re.search(r"^(20\d\d)(?= [a-z])|\b(?:eve|nye|years?|party|celebration|festival|fest|season|christmas|carnival|gala|edition) (20\d\d)$", e.title, re.I)) and int(old[1] or old[2]) < e.start.year - (e.start.month == 1):
+    if (old := re.search(r"^(20\d\d)(?= [a-z])|\b(?:eve|nye|years?|party|celebration|festival|fest|season|christmas|carnival|gala|edition) (20\d\d)$|(?:^|\d)(?:st|nd|rd|th),? (20\d\d)\b", e.title, re.I)) and int(old[1] or old[2] or old[3]) < e.start.year - (e.start.month == 1):
         return no("of a year gone by")
     if h >= 17 and re.search(r"\bbrunch\b", e.title, re.I) and not re.search(r"\b(night|dinner|evening|late|after|nye|eve)\b", e.title, re.I):
         return no("a brunch at night")  # ten in the morning, read as ten at night
