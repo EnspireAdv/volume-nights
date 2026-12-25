@@ -1,0 +1,165 @@
+# What the states themselves put on: their travel offices, parks, museums, historical societies, arts and humanities councils.
+# Read once for all the cities named above a list; only what says that it is in or near one of them is kept there.
+@san-diego los-angeles san-francisco san-jose monterey
+Visit California | state | https://www.visitcalifornia.com/events
+California State Parks | state | https://www.parks.ca.gov/events
+California Humanities | state | https://calhum.org/events
+California Arts Council | state | https://arts.ca.gov/events
+Radio Bilingue and folk arts, ACTA | state | https://actaonline.org/events
+California Native Plant Society | state | https://www.cnps.org/events
+California Historical Society | state | https://californiahistoricalsociety.org/events
+California Bluegrass Association | state | https://californiabluegrass.org/calendar/
+Great Outdoors | state | https://greatoutdoors.wildapricot.org/events
+
+@houston san-antonio dallas austin fort-worth el-paso
+Travel Texas | state | https://www.traveltexas.com/events
+Texas Parks and Wildlife | state | https://tpwd.texas.gov/calendar
+Texas Historical Commission | state | https://thc.texas.gov/events
+Humanities Texas | state | https://www.humanitiestexas.org/events
+Texas Commission on the Arts | state | https://www.arts.texas.gov/events
+Texas Highways events | state | https://texashighways.com/events
+Texas Book Festival | state | https://www.texasbookfestival.org/events
+
+@el-paso
+New Mexico | state | https://www.newmexico.org/events
+New Mexico Culture | state | https://www.newmexicoculture.org/events
+
+@new-york
+I Love New York | state | https://www.iloveny.com/events
+New York State Parks | state | https://parks.ny.gov/events
+Humanities New York | state | https://humanitiesny.org/events
+City Lore | state | https://citylore.org/events
+
+@new-york philadelphia
+Visit New Jersey | state | https://visitnj.org/nj/events
+Discover Jersey Arts | state | https://www.jerseyarts.com/events
+New Jersey Humanities | state | https://njhumanities.org/events
+
+@philadelphia
+Visit Pennsylvania | state | https://www.visitpa.com/events
+Pennsylvania State Parks and Forests | state | https://events.dcnr.pa.gov
+PA Humanities | state | https://pahumanities.org/events
+Delaware State Parks | state | https://destateparks.com/events
+Visit Delaware | state | https://www.visitdelaware.com/events
+
+@chicago
+Enjoy Illinois | state | https://www.enjoyillinois.com/events
+Illinois Department of Natural Resources | state | https://dnr.illinois.gov/events.html
+Illinois Humanities | state | https://www.ilhumanities.org/events
+Illinois Arts Council | state | https://arts.illinois.gov/events.html
+
+@phoenix tucson
+Visit Arizona | state | https://www.visitarizona.com/events
+Arizona State Parks | state | https://azstateparks.com/events
+Arizona Humanities | state | https://azhumanities.org/events
+Arizona Commission on the Arts | state | https://azarts.gov/events
+Arizona Historical Society | state | https://arizonahistoricalsociety.org/events
+Arizona Bluegrass Association | state | http://arizonabluegrass.com/
+
+@jacksonville miami
+Visit Florida | state | https://www.visitflorida.com/events
+Florida State Parks | state | https://www.floridastateparks.org/events
+Florida Humanities | state | https://floridahumanities.org/events
+
+@columbus
+Ohio, The Heart of It All | state | https://ohio.org/things-to-do/events
+Arts in Ohio | state | https://artsinohio.com
+Ohio Department of Natural Resources | state | https://ohiodnr.gov/go-and-do/see-the-sights/events
+Ohio History Connection | state | https://www.ohiohistory.org/events
+Ohio Humanities | state | https://www.ohiohumanities.org/events
+
+@charlotte
+Visit North Carolina | state | https://www.visitnc.com/events
+North Carolina Natural and Cultural Resources | state | https://events.dncr.nc.gov
+North Carolina State Parks | state | https://www.ncparks.gov/events
+North Carolina Humanities | state | https://nchumanities.org/events
+Discover South Carolina | state | https://discoversouthcarolina.com/events
+South Carolina State Parks | state | https://southcarolinaparks.com/programs-and-events
+South Carolina Arts Commission | state | https://www.southcarolinaarts.com/events
+
+@indianapolis louisville
+Visit Indiana | state | https://www.visitindiana.com/events
+State of Indiana | state | https://events.in.gov
+Indiana Humanities | state | https://indianahumanities.org/events
+Indiana Historical Society | state | https://indianahistory.org/events
+
+@louisville
+Kentucky Tourism | state | https://www.kentuckytourism.com/events
+Kentucky State Parks | state | https://parks.ky.gov/events
+Kentucky Historical Society | state | https://history.ky.gov/events
+Kentucky Humanities | state | https://www.kyhumanities.org/events
+Kentucky Arts Council | state | https://artscouncil.ky.gov/events
+
+@seattle portland
+State of Washington Tourism | state | https://stateofwatourism.com/events
+Washington State Parks | state | https://parks.wa.gov/events
+Humanities Washington | state | https://www.humanities.org/events
+Travel Oregon | state | https://traveloregon.com/events
+Oregon State Parks | state | https://stateparks.oregon.gov/index.cfm?do=things.events
+Oregon Humanities | state | https://www.oregonhumanities.org/events
+
+@denver
+Colorado | state | https://www.colorado.com/events
+Colorado Parks and Wildlife | state | https://cpw.state.co.us/events
+History Colorado | state | https://www.historycolorado.org/events
+Colorado Humanities | state | https://coloradohumanities.org/events
+Colorado Creative Industries | state | https://coloradocreativeindustries.org/events
+
+@washington baltimore
+Visit Maryland | state | https://www.visitmaryland.org/events
+Maryland Department of Natural Resources | state | https://dnr.maryland.gov/Pages/calendar.aspx
+Maryland Humanities | state | https://www.mdhumanities.org/events
+Maryland State Arts Council | state | https://msac.org/events
+
+@washington
+Virginia | state | https://www.virginia.org/events
+Virginia State Parks | state | https://www.dcr.virginia.gov/state-parks/find-an-event
+Virginia Humanities | state | https://virginiahumanities.org/events
+
+@nashville memphis
+Tennessee Vacation | state | https://www.tnvacation.com/events
+Tennessee State Parks | state | https://tnstateparks.com/events
+Humanities Tennessee | state | https://www.humanitiestennessee.org/events
+Tennessee State Museum | state | https://tnmuseum.org/calendar-of-events
+Tennessee Arts Commission | state | https://tnartscommission.org/events
+
+@oklahoma-city
+TravelOK | state | https://www.travelok.com/events
+Oklahoma Historical Society | state | https://www.okhistory.org/calendar
+Oklahoma Humanities | state | https://www.okhumanities.org/events
+Oklahoma Arts Council | state | https://arts.ok.gov/events
+
+@boston
+Visit Massachusetts | state | https://www.visitma.com/events
+Massachusetts Conservation and Recreation | state | https://www.mass.gov/orgs/department-of-conservation-recreation/events
+Mass Humanities | state | https://masshumanities.org/events
+Mass Audubon | state | https://www.massaudubon.org/programs
+The Trustees | state | https://thetrustees.org/events
+Mass Cultural Council | state | https://massculturalcouncil.org/events
+
+@las-vegas
+Travel Nevada | state | https://travelnevada.com/events
+Nevada State Parks | state | https://parks.nv.gov/events
+Nevada Humanities | state | https://www.nevadahumanities.org/events
+Nevada State Museum, Las Vegas | state | https://www.lasvegasnvmuseum.org/events
+
+@detroit
+Pure Michigan | state | https://www.michigan.org/events
+Michigan Department of Natural Resources | state | https://www.michigan.gov/dnr/about/calendar
+Michigan Humanities | state | https://www.michiganhumanities.org/events
+Historical Society of Michigan | state | https://hsmichigan.org/events
+
+@atlanta
+Explore Georgia | state | https://www.exploregeorgia.org/events
+Georgia State Parks | state | https://gastateparks.org/events
+Georgia Humanities | state | https://www.georgiahumanities.org/events
+Georgia Council for the Arts | state | https://gaarts.org/events
+
+@little-rock memphis
+Arkansas | state | https://www.arkansas.com/events
+Arkansas State Parks | state | https://www.arkansasstateparks.com/events
+Arkansas Heritage | state | https://www.arkansasheritage.com/events
+Arkansas Humanities Council | state | https://arkansashumanitiescouncil.org/events
+
+@memphis
+Visit Mississippi | state | https://visitmississippi.org/events

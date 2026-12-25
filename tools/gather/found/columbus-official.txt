@@ -1,0 +1,2 @@
+page https://downtowncolumbus.com/events/ | Downtown Columbus | civic | 39.96,-83.0 | 4/8 | 12-25 17:00 FREE Wanderlights @ Columbus Commons | https://downtowncolumbus.com/events/
+written https://www.columbusmuseum.org/events/ https://www.columbusmuseum.org/exhibitions https://www.columbusmuseum.org/the-pizzuti https://www.columbusmuseum.org/events | Columbus Museum of Art | museum | 39.96,-83.0 | 4/10 | 01-22 19:00 Between Us @  | https://www.columbusmuseum.org/events/

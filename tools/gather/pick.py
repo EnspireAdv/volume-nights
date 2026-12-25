@@ -1,0 +1,118 @@
+"""Puts what every calendar said about one city together: the same event told twice counts once, and a night that holds more
+than anyone could look through keeps its best finds, spread over kinds of evening, places and hours."""
+import re
+from collections import Counter, defaultdict
+
+from .find import ELSEWHERE
+
+# Which telling wins when two calendars hold the same event: read by hand, the place itself, tickets, everyone else.
+TRUST = {"hand": 5, "place": 4, "tickets": 3, "civic": 2, "search": 1}
+MOST = {4: 72, 5: 80}  # Fridays and Saturdays hold a little more
+USUAL_MOST = 60
+EMPTY = {"the", "and", "live", "with", "new", "years", "year", "eve", "party", "night", "presents", "feat", "tour", "at", "of", "in", "on", "for", "to", "a", "an", "vs", "music", "show"}
+# Words that half of all venues carry, and that say nothing about which one it is.
+USUALLY = {"open", "mic", "trivia", "quiz", "pub", "karaoke", "bingo", "comedy", "stand", "up", "jazz", "salsa", "bachata", "dance", "dancing", "line", "class", "lesson", "lessons", "yoga", "beginner", "book", "club", "game", "games", "storytime", "social", "craft", "crafts",
+           "paint", "sip", "drag", "brunch", "bottomless", "run", "sound", "bath", "wine", "beer", "tasting", "tastings", "dinner", "poetry", "reading", "swing", "tango", "country", "latin", "blues", "rock", "acoustic", "piano", "pianos", "dueling", "vinyl", "movie", "band", "bands", "dj", "djs",
+           "speed", "dating", "friending", "singles", "dungeons", "dragons", "magic", "gathering", "board", "chess", "first", "last", "walk", "happy", "hour", "industry", "ladies", "taco", "tacos", "wing", "wings", "down", "funday", "free", "weekly", "tournament", "league", "poker", "darts", "pinball",
+           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "mondays", "tuesdays", "wednesdays", "thursdays", "fridays", "saturdays", "sundays", "2026", "2027", "holiday", "christmas", "nye", "kids", "family", "group", "meeting", "jam", "session", "knit", "knitting", "crochet"}
+COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall", "house", "room", "lounge", "ballroom", "auditorium", "stage", "main", "downtown", "cafe", "coffee", "brewery", "brewing", "company", "co", "library", "branch", "public", "park", "arena",
+                  "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom"}
+
+
+def words(text, empty=EMPTY):
+    return {w for w in re.sub(r"[^a-z0-9 ]", "", text.lower().replace("-", " ").replace("/", " ")).split() if len(w) > 1 and w not in empty}
+
+
+def whereabouts(venue, city=""):
+    """What tells one venue from another; a venue named only in common words is its whole name."""
+    return words(venue, COMMON | words(city)) or {re.sub(r"[^a-z0-9]", "", venue.lower().removeprefix("the "))}
+
+
+def house(link):
+    """Whose site a link leads to, or "" for those that sell for everybody."""
+    host = link.split("/")[2].split(":")[0].lower()
+    return "" if ELSEWHERE.search(host) else ".".join(host.split(".")[-2:])
+
+
+def same(a, b):
+    """Whether two rows of one night tell of the same thing. Each: (row, title words, venue words)."""
+    (x, t1, v1), (y, t2, v2) = a, b
+    t, v, near = len(t1 & t2), len(v1 & v2), abs(x[8] - y[8])
+    if near < 0.1 and x[3].lower() == y[3].lower() and t1 - USUALLY and house(x[7]) and house(x[7]) == house(y[7]):
+        return True  # three museums of one university tell of the same evening
+    if v and v >= min(len(v1), len(v2)) * 0.5:
+        return near < 1.6 and x[3].lower() == y[3].lower() or near < 1.1 and (t >= 2 or t == 1 and min(len(t1), len(t2)) <= 2)
+    if near < 0.1 and len((t1 & t2) - USUALLY) >= 2 and (t1 <= t2 or t2 <= t1):
+        return True  # "Elf the Musical", at the theater and again at the company that brings it
+    return near < 0.6 and t >= 3 and t >= 0.75 * min(len(t1), len(t2))
+
+
+def join(finds, city=""):
+    """finds: [(row, good, kind, source kind)] of one city. Gives back the same without doubles, an early and a late show as one."""
+    nights = defaultdict(list)
+    for f in finds:
+        nights[f[0][0]].append(f)
+    out = []
+    for night in nights.values():
+        night.sort(key=lambda f: (-TRUST.get(f[3], 2), f[0][8]))
+        by, kept = defaultdict(list), []
+        for f in night:
+            row, good, kind, where = f
+            t, v = words(row[3]), whereabouts(row[4], city)
+            twin = None
+            for n in {n for w in t | v for n in by[w]}:
+                if (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
+                    twin = kept[n]
+                    break
+            if twin:
+                if not twin[0][5] and row[5]:
+                    twin[0][5] = row[5]
+                twin[1] = max(twin[1], good) + (2 if where != twin[3] else 0)  # two calendars agree: it is on
+                continue
+            n = len(kept)
+            kept.append([list(row), good, kind, where, t, v])
+            for w in t | v:
+                by[w].append(n)
+        # an early and a late show of the same thing are one event with two times
+        first = {}
+        for k in sorted(kept, key=lambda k: k[0][8]):
+            row = k[0]
+            o = first.get((row[3].lower(), row[4].lower()))
+            if o is None:
+                first[row[3].lower(), row[4].lower()] = k
+            elif re.fullmatch(r"[\d:]+", o[0][2]) and re.fullmatch(r"[\d:]+", row[2]) and o[0][2] != row[2]:
+                o[0][2], o[0][9] = f"{o[0][2]} and {row[2]}", max(o[0][9], row[9])
+            else:
+                o[0][9] = max(o[0][9], row[9])
+        # five painters who open together in one gallery are one evening: two of them stand for it
+        crowd = Counter()
+        for k in sorted(first.values(), key=lambda k: -k[1]):
+            spot = k[0][4].lower(), k[0][8]
+            crowd[spot] += 1
+            if crowd[spot] < 3 or k[3] == "hand":
+                out.append(tuple(k[:4]))
+    return out
+
+
+def best(finds, weekday, before=()):
+    """At most a screenful a night. Every further event of one kind, or at one place, has to be a little better than the last."""
+    nights, out, dropped = defaultdict(list), [], 0
+    for f in finds:
+        nights[f[0][0]].append(f)
+    for day, night in nights.items():
+        most = MOST.get(weekday(day), USUAL_MOST)
+        if len(night) > most:
+            night = [(f, f[1] + 4 * ((f[0][3], f[0][4]) in before) + 100 * (f[3] == "hand")) for f in night]
+            night.sort(key=lambda x: -x[1])
+            kinds, rooms, hours, ranked = Counter(), Counter(), Counter(), []
+            for f, good in night:
+                k, r, h = f[2], f[0][4].lower(), int(f[0][8] * 2)
+                ranked.append((good - (2.2 if k == "karaoke" else 1.1) * kinds[k] - 9 * rooms[r] - 0.35 * hours[h], f))
+                kinds[k] += 1
+                rooms[r] += 1
+                hours[h] += 1
+            ranked.sort(key=lambda x: -x[0])
+            dropped += len(ranked) - most
+            night = [f for _, f in ranked[:most]]
+        out += [f[0] for f in night]
+    return sorted(out, key=lambda e: (e[0], e[1], e[3])), dropped

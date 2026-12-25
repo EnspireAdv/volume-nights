@@ -1,0 +1,4 @@
+communico https://centralarkansaslibrarysystemcals.libnet.info | Central Arkansas Library System | library | 34.75,-92.29 | 142/369 | 12-28 16:00 Rooker Readers @ Rooker Library | https://events.cals.org/events
+livewhale https://events.ualr.edu | UA Little Rock | university | 34.75,-92.29 | 10/57 | 02-04 19:30 Mike Underwood   Faculty Recital @  | https://ualr.edu/calendar/
+placed https://www.arkansas.com/experiences/discover/event-calendar https://www.arkansas.com/experiences/enjoy/events-festivals https://www.arkansas.com/state-parks/experiences/park-events https://www.arkansas.com/plan-your-trip/learn/event-planners | Arkansas | civic | 34.75,-92.29 | 1/2 | 12-31 15:00 When The Clock Strikes Fun @ Main Event Entertainment | https://www.arkansas.com/little-rock/events
+tribe https://arkmfa.org | Arkansas Museum of Fine Arts | museum | 34.75,-92.29 | 13/40 | 12-30 17:00 Bright Nights @  | https://arkmfa.org/events/

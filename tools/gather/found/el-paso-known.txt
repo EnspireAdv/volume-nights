@@ -1,0 +1,7 @@
+listing https://www.utepspecialevents.com https://www.utepspecialevents.com/upcoming-events https://www.utepspecialevents.com/events/yuridiacartassobrelamesatour2027 https://www.utepspecialevents.com/events/michel-gallero | Don Haskins Center | sport | 31.76,-106.49 | 1/1 | 01-30 19:00 Land of the Sweets @ Magoffin Auditorium | https://www.utepspecialevents.com
+page https://www.laff2nite.com | El Paso Comic Strip | comedy | 31.76,-106.49 | 29/29 | 12-26 20:00 Date Night Comedy @ The Comic Strip | https://www.laff2nite.com
+page https://www.laff2nite.com/ | Bart Reed's Comic Strip | comedy | 31.76,-106.49 | 29/29 | 12-26 20:00 Date Night Comedy @ The Comic Strip | https://www.elpasocomicstrip.com
+page https://www.laff2nite.com/ | Bart Reed's Comic Strip | comedy | 31.76,-106.49 | 29/29 | 12-26 20:00 Date Night Comedy @ The Comic Strip | https://www.laff2nite.com
+tribe https://www.epso.org | El Paso Symphony Orchestra | music | 31.76,-106.49 | 2/4 | 01-18 16:00 El Paso Symphony Auditions @ Plaza Theatre | https://www.epso.org
+written https://plazaclassic.com https://plazaclassic.com/tickets https://plazaclassic.com/schedule | El Paso Community Foundation Jewel Box | theater | 31.76,-106.49 | 1/2 | 12-26 18:00 Die Hard @  | https://plazaclassic.com
+written https://www.elpasopromusica.org/ https://www.elpasopromusica.org/shows https://www.elpasopromusica.org/shows/get-your-season-tickets-now | El Paso Pro-Musica | music | 31.76,-106.49 | 7/14 | 01-15 19:30 Canadian Brass @  | https://elpasopromusica.org

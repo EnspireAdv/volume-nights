@@ -1,0 +1,605 @@
+# People who hold nights without a house of their own: dancers, storytellers, poets, players, stargazers, makers, skaters, talks in bars.
+# Name | kind | address. Written down from memory, so the finder checks that a site is really theirs, and near, before it reads it.
+@san-diego
+Nerd Nite San Diego | words | https://sandiego.nerdnite.com
+So Say We All | words | https://www.sosayweallonline.com
+San Diego Writers, Ink | words | https://www.sandiegowriters.org
+San Diego Astronomy Association | garden | https://www.sdaa.org
+San Diego Derby United | sport | https://www.sandiegoderbyunited.com
+Milestone Running | sport | https://milestonerunning.com
+Movin Shoes | sport | https://www.movinshoes.com
+At Ease Games | games | https://www.ateasegames.com
+Villainous Lair | games | https://www.thevillainouslair.com
+San Diego Bachata | dance | https://www.sandiegobachata.com
+Dancetime Center | dance | https://dancetime.com
+Champion Ballroom Academy | dance | https://championballroom.com
+Infinity Dance Sport Center | dance | https://infinitydancesport.com
+San Diego Gay Rodeo Association | dance | https://www.sdgra.org
+San Diego Hash House Harriers | sport | https://sdh3.com/hareline.shtml
+Fleet Feet San Diego | sport | https://www.fleetfeet.com/s/sandiego/events
+San Diego Folk Heritage, contra dance | dance | https://sdfolkheritage.org/contradance/
+San Diego Bluegrass Society | music | https://www.socalbluegrass.org
+BLUSD, Blues Lovers United of San Diego | music | https://www.blusd.org
+San Diego Track Club | sport | https://www.sdtc.org
+Front Runners & Walkers San Diego | sport | https://frwsd.org
+San Diego Chess Club | games | https://sandiegochessclub.org
+San Diego Tango | dance | https://www.sandiegotango.com
+Zydeco San Diego | dance | https://www.icajundance.com
+San Diego International Folk Dance Club | dance | https://www.sdfolkdancers.com
+San Diego County Bicycle Coalition | sport | https://sdbikecoalition.org/events/
+Great Outdoors San Diego | sport | https://greatoutdoors.wildapricot.org/sd-events
+Action Ski Club | sport | https://actionski.clubexpress.com
+San Diego Chess & Social | games | https://chessandsocial.com
+San Diego Mahjong Club | games | https://sandiegomahjong.org
+Two Scientists Walk Into a Bar, Fleet Science Center | words | https://www.fleetscience.org/events/two-scientists-walk-bar
+Let's Play a Game Foundation | games | https://www.letsplayfoundation.org/
+Pacific Puzzlers | games | https://www.pacificpuzzlers.com/
+Not a Run Club | sport | https://www.narunclub.com/
+MoMo Craft Club | arts | https://www.momocraftclub.com
+Crave Community | other | https://cravecommunitysd.com
+Happy Girl Club | other | https://happygirlclub.com
+The Blank Table | food | https://www.theblanktablesd.com/
+GRLSWIRL San Diego | sport | https://www.grlswirl.com/pages/san-diego
+Apres Surf Club | sport | https://www.apressurf.club/
+@new-york
+Nerd Nite NYC | words | https://nyc.nerdnite.com
+Frim Fram Jam | dance | https://www.frimframjam.com
+Swing 46 | dance | https://www.swing46.nyc
+Country Dance New York | dance | https://www.cdny.org
+Big Apple Ranch | dance | https://www.bigappleranch.com
+Brooklyn Contra | dance | https://www.brooklyncontra.org
+Nuyorican Poets Cafe | words | https://www.nuyorican.org
+Bowery Poetry | words | https://www.bowerypoetry.com
+Caveat | words | https://www.caveat.nyc
+QED Astoria | words | https://qedastoria.com
+The Uncommons | games | https://uncommonsnyc.com
+Hex & Company | games | https://www.hexnyc.com
+The Brooklyn Strategist | games | https://thebrooklynstrategist.com
+Marshall Chess Club | games | https://www.marshallchessclub.org
+Amateur Astronomers Association of New York | garden | https://aaa.org
+NYC Resistor | arts | https://www.nycresistor.com
+Gotham Roller Derby | sport | https://gothamrollerderby.com
+Kundiman | words | https://www.kundiman.org
+Story Collider | words | https://www.storycollider.org
+Franklin Park Reading Series | words | https://www.franklinparkbrooklyn.com
+Brooklyn Brainery | words | https://brooklynbrainery.com
+Morbid Anatomy | words | https://www.morbidanatomy.org
+Hash House Harriers of New York | sport | https://hashnyc.com
+Fleet Feet New York | sport | https://www.fleetfeet.com/s/newyork/events
+Painting with a Twist, Forest Hills | arts | https://www.paintingwithatwist.com/studio/queens-forest-hills/calendar/
+The New York Games | games | https://www.thenewyorkgames.com
+Green Tile Social Club | games | https://www.greentilesocialclub.com
+Of All Places | other | https://ofallplaces.live
+Club Chess | games | https://www.clubchess.co
+NYC Backgammon Club | games | https://nycbackgammon.club
+Reading Rhythms | words | https://www.readingrhythms.co
+Lit Club NYC | words | https://www.litclub.nyc
+Grownkid | games | https://www.grownkid.com
+To Be Hosted | food | https://www.tobehosted.com
+St. Daemons Supper Club | food | https://stdaemonssupper.squarespace.com
+PARDES NYC | food | https://www.pardesnyc.co
+@los-angeles
+LindyGroove | dance | https://www.lindygroove.com
+Atomic Ballroom | dance | https://www.atomicballroom.com
+California Dance Co-operative | dance | https://www.caldancecoop.org
+Dynasty Typewriter | comedy | https://www.dynastytypewriter.com
+Da Poetry Lounge | words | https://dapoetrylounge.com
+Los Angeles Derby Dolls | sport | https://derbydolls.com
+Game Haus Cafe | games | https://www.gamehauscafe.com
+Clockshop | arts | https://clockshop.org
+Los Angeles Astronomical Society | garden | https://www.laas.org
+Beyond Baroque | words | https://www.beyondbaroque.org
+Skylight Books | books | https://www.skylightbooks.com
+Center for the Art of Performance UCLA | theater | https://cap.ucla.edu
+Machine Project | arts | https://machineproject.com
+Velaslavasay Panorama | arts | https://panoramaonview.org
+World Stage | music | https://www.theworldstage.org
+The Living Tradition | dance | http://www.thelivingtradition.org/tltbodydance.html
+SCCDC contra dance | dance | https://www.sccdc.org/contra/
+Los Angeles Hash House Harriers | sport | https://www.lahash.com
+Fleet Feet Pasadena | sport | https://www.fleetfeet.com/s/pasadena/events
+Fleet Feet Burbank | sport | https://www.fleetfeet.com/s/burbank/events
+Santa Monica Mountains Bluegrass, BASC | music | https://www.socalbluegrass.com
+Painting with a Twist, Chatsworth | arts | https://www.paintingwithatwist.com/studio/los-angeles-chatsworth/calendar/
+Media Graveyard | games | https://www.mediagrv.com/
+East Never Loses | games | https://www.eastneverloses.com/
+Chess Social | games | https://www.chesssocial.org/home
+WeHo Backgammon Club | games | https://www.wehobackgammon.club/events
+Writers Bloc Presents | words | https://writersblocpresents.com/main/
+Silver Lake Reading Club | words | https://silverlakereadingclub.square.site/
+Grain of Salt | words | https://www.grainofsalt.la/attend
+Active Cultures | food | https://active-cultures.org/
+Women Who Submit | words | https://womenwhosubmitlit.org/
+Script Shuffle, Fake ID Productions | words | https://www.fakeidproductions.com/scriptshuffle
+Lele Dinner Club | food | https://www.leledinnerclub.com/
+Black Mango Supper Club | food | https://www.blackmangosupperclub.com/
+New Arrival Supper Club, Miry's List | food | https://miryslist.org/events
+The LA Girl Dinner Club | food | https://grldinner.club/
+DTLA Dinner Club | food | https://www.dtladinnerclub.com/
+Farm Dinner LA | food | https://farmdinnerla.com/
+@chicago
+Nerd Nite Chicago | words | https://chicago.nerdnite.com
+Chicago Barn Dance Company | dance | https://chicagobarndance.org
+Big City Swing | dance | https://www.bigcityswing.com
+Old Town School of Folk Music | music | https://www.oldtownschool.org
+Story Club Chicago | words | https://www.storyclubchicago.com
+The Paper Machete | words | https://thepapermacheteshow.com
+Bonus Round Game Cafe | games | https://www.bonusroundcafe.com
+Guthrie's Tavern | bar | https://guthriestavern.com
+Pumping Station One | arts | https://pumpingstationone.org
+Windy City Rollers | sport | https://www.windycityrollers.com
+Chicago Tango | dance | https://www.chicagotango.com
+Tango Chicago | dance | https://www.tangochicago.com
+Naperville Astronomical Association | garden | https://naperastro.org
+Chicago Astronomical Society | garden | https://www.chicagoastro.org
+Haymarket House | words | https://haymarkethouse.org
+Odd Obsession | cinema | https://www.oddobsession.com
+Chicago Filmmakers | cinema | https://chicagofilmmakers.org
+UChicago Contra | dance | https://uchicagofac.wixsite.com/contra
+Fox Valley Folklore Society | dance | http://foxvalleyfolk.com/barndance/
+Plank Road Folk Music Society | dance | https://www.plankroad.org/BarnDances.html
+Chicago Hash House Harriers | sport | https://chicagohash.org
+Fleet Feet Chicago | sport | https://www.fleetfeet.com/s/chicago/events
+Painting with a Twist, Lakeview | arts | https://www.paintingwithatwist.com/studio/chicago-lakeview/calendar/
+Painting with a Twist, South Loop | arts | https://www.paintingwithatwist.com/studio/chicago-downtown/calendar/
+The Mahjong Moment | games | https://www.thismahjongmoment.com/
+Chicago Tabletop Gaming Association | games | https://www.chicagotga.org/
+Chi-Town Baggers | sport | https://www.chitownbaggers.com/
+Second City Gaming | games | https://secondcitygaming.gg/
+Chicago Chess | games | https://www.chicagochessevents.com/
+Chicago Backgammon League | games | https://chicagobackgammon.com/
+Sunday Dinner Club | food | https://www.sundaydinnerclub.com/
+Second Helping Supper Club | food | https://www.secondhelpingsupperclub.com/
+Planted Porch Supper Club | food | https://www.plantedporchsupperclub.com/
+Formerly Strangers | food | https://www.formerlystrangers.com/
+Spoon For Two | food | https://spoonfortwo.com/
+@houston
+Nerd Nite Houston | words | https://houston.nerdnite.com
+Houston Swing Dance Society | dance | https://www.hsds.org
+Houston Area Traditional Dance Society | dance | https://hatds.org
+Houston Astronomical Society | garden | https://www.astronomyhouston.org
+Write About Now | words | https://www.wanpoetry.com
+Coral Sword | games | https://coralsword.com
+Houston Roller Derby | sport | https://houstonrollerderby.com
+TXRX Labs | arts | https://www.txrxlabs.org
+Inprint | words | https://inprinthouston.org
+Aurora Picture Show | cinema | https://www.aurorapictureshow.org
+Nameless Sound | music | https://namelesssound.org
+Fleet Feet Houston | sport | https://www.fleetfeet.com/s/houston/events
+Bayou City Bluegrass, BGMA | music | https://www.swbluegrassclub.org
+Painting with a Twist, The Heights | arts | https://www.paintingwithatwist.com/studio/houston-heights/calendar/
+Game Night HTX | games | https://www.thegamenighthtx.com/
+Houston Sport & Social Club | sport | https://www.houstonssc.com/
+The Chess Refinery | games | https://www.thechessrefinery.org/
+Touch Grasss | other | https://touchgrasss.org/
+Transcend Gaming | games | https://transcend-gaming.base44.app/eventscalendar
+That's aMAHJzing | games | https://www.thatsamahjzing.com/
+Marchesa Mahjong | games | https://www.marchesamahjong.com/
+@phoenix
+Phoenix Friends of Old-Time Music and Dance | dance | https://phxtmd.org
+Phoenix Astronomical Society | garden | https://www.pasaz.org
+East Valley Astronomy Club | garden | https://evaconline.org
+HeatSync Labs | arts | https://www.heatsynclabs.org
+Arizona Roller Derby | sport | https://azrollerderby.com
+Snakes and Lattes Tempe | games | https://www.snakesandlattes.com
+Changing Hands Bookstore | books | https://www.changinghands.com
+FilmBar | cinema | https://www.thefilmbarphx.com
+Phoenix Salsa Dance | dance | https://phoenixsalsadance.com
+Phoenix Blues Society | music | https://www.phoenixblues.org
+Painting with a Twist, Phoenix | arts | https://www.paintingwithatwist.com/studio/phoenix/calendar/
+Phoenix Prosocial | other | https://phoenixprosocial.com/
+Sonoran Mahjong Co | games | https://www.sonoranmahjongco.com
+@philadelphia
+Nerd Nite Philadelphia | words | https://philadelphia.nerdnite.com
+Philadelphia Swing Dance Society | dance | https://swingdance.org
+Thursday Night Contra Dance | dance | https://www.thursdaycontra.com
+Lindy and Blues | dance | https://www.lindyandblues.com
+First Person Arts | words | https://firstpersonarts.org
+Thirsty Dice | games | https://www.thirstydice.com
+Queen and Rook | games | https://www.queenandrookcafe.com
+Philadelphia Folksong Society | music | https://folksongsociety.org
+Laurel Hill | garden | https://laurelhillphl.com
+Philly Roller Derby | sport | https://phillyrollerderby.com
+Rittenhouse Astronomical Society | garden | https://www.rittenhouseastronomicalsociety.org
+Hive76 | arts | https://www.hive76.org
+PhillyCAM | arts | https://phillycam.org
+Park Avenue Contra | dance | https://ParkAvenueContra.org
+Fleet Feet Philadelphia | sport | https://www.fleetfeet.com/s/philadelphia/events
+Painting with a Twist, Center City | arts | https://www.paintingwithatwist.com/studio/philadelphia/calendar/
+Painting with a Twist, Jenkintown | arts | https://www.paintingwithatwist.com/studio/jenkintown/calendar/
+@san-antonio
+San Antonio Swing Dance Society | dance | https://www.sasds.org
+San Antonio Astronomical Association | garden | https://www.sanantonioastronomy.org
+Knight Watch Games | games | https://knightwatchgames.com
+Alamo City Roller Derby | sport | https://alamocityrollerderby.com
+10BitWorks | arts | https://10bitworks.org
+Gemini Ink | words | https://geminiink.org
+URBAN-15 | arts | https://www.urban15.org
+SATX Contra | dance | https://www.satxcontra.org
+Fleet Feet San Antonio | sport | https://www.fleetfeet.com/s/sanantonio/events
+Painting with a Twist, Artisan's Alley | arts | https://www.paintingwithatwist.com/studio/sanantonio/calendar/
+Painting with a Twist, Northwest | arts | https://www.paintingwithatwist.com/studio/sanantonio-nw/calendar/
+@dallas
+Nerd Nite Dallas | words | https://dallas.nerdnite.com
+Dallas Swing Dance Society | dance | https://www.dsds.org
+North Texas Traditional Dance Society | dance | https://www.nttds.org
+Common Ground Games | games | https://www.boardgamesdallas.com
+Dallas Makerspace | arts | https://dallasmakerspace.org
+Texas Astronomical Society of Dallas | garden | https://texasastro.org
+Dallas Derby Devils | sport | https://derbydevils.com
+WordSpace | words | https://www.wordspace.us
+Dallas Poetry Slam | words | https://www.dallaspoetryslam.com
+The Writer's Garret | words | https://writersgarret.org
+Assassination City Roller Derby | sport | https://acderby.com
+Painting with a Twist, Dallas | arts | https://www.paintingwithatwist.com/studio/dallas/calendar/
+Painting with a Twist, Richardson | arts | https://www.paintingwithatwist.com/studio/richardson/calendar/
+Sixty Four Squares Chess | games | https://sixtyfoursquareschess.com/upcoming-events
+Crak Queen Mahjong | games | https://crakqueenmahjong.com
+Unplugged Commons | games | https://unpluggedcommons.com
+The Social Greenhouse | arts | https://thesocialgreenhouse.com/dallas
+Dallas Trivia Guy | bar | https://dallastriviaguy.com
+Plants by Viridiana | arts | https://plantsbyviridiana.com
+Don't Be Strangers | other | https://dontbestrangers.club
+Creating With Cree | arts | https://creatingwithcree.com
+KandyAppleTree | arts | https://kandyappletree.com
+@fort-worth
+Fort Worth Astronomical Society | garden | https://www.fortworthastro.com
+Arts Fifth Avenue | dance | https://www.artsfifthavenue.com
+Tarrant County Bluegrass | music | https://www.tarrantcountybluegrass.com
+Painting with a Twist, Fort Worth West | arts | https://www.paintingwithatwist.com/studio/fortworthwest/calendar/
+Painting with a Twist, Arlington | arts | https://www.paintingwithatwist.com/studio/arlington/calendar/
+@jacksonville
+Northeast Florida Astronomical Society | garden | https://www.nefas.org
+Babs' Lab | words | https://www.babslab.org
+Jacksonville Roller Derby | sport | https://jacksonvillerollerderby.com
+Jax Lindy Hop | dance | https://www.jaxlindyhop.com
+Jax Contra | dance | http://JaxContra.org
+Painting with a Twist, San Marco | arts | https://www.paintingwithatwist.com/studio/jacksonville/calendar/
+@austin
+Nerd Nite Austin | words | https://austin.nerdnite.com
+Austin Swing Syndicate | dance | https://www.austinswingsyndicate.org
+Austin Friends of Traditional Music | music | https://aftm.us
+Austin Barn Dancers | dance | https://www.austinbarndancers.org
+Testify | words | https://www.testifyatx.com
+Austin Poetry Slam | words | https://www.austinpoetryslam.com
+Emerald Tavern Games | games | https://www.emeraldtaverngames.com
+Dragon's Lair Austin | games | https://dlair.net
+Vigilante Gastropub and Games | games | https://www.vigilantebar.com
+Austin Astronomical Society | garden | https://austinastro.org
+Texas Roller Derby | sport | https://www.txrd.com
+ATX Hackerspace | arts | https://atxhs.org
+Neon Rainbows | dance | https://www.neonrainbowsatx.com
+Austin Bike Social | sport | https://socialcyclingaustin.com
+Go Dance Studio | dance | https://godancestudio.com
+TAADA contra dance | dance | https://taada.us/wp/events/
+Austin Hash House Harriers | sport | https://www.austinh3.org
+Fleet Feet Austin | sport | https://www.fleetfeet.com/s/austin/events
+Painting with a Twist, North Austin | arts | https://www.paintingwithatwist.com/studio/northaustin/calendar/
+Painting with a Twist, Southpark Meadows | arts | https://www.paintingwithatwist.com/studio/austin-southpark-meadows/calendar/
+Pitch-A-Friend | words | https://pitch-a-friend.com
+Girls World 512 | other | https://www.girlsworld512.com
+Other Racket Social Club | sport | https://otherracquet.com
+Hyperreal Film Club | cinema | https://hyperrealfilm.club
+Do More Stuff Austin | other | https://domorestuff.com
+@san-jose
+Wednesday Night Hop | dance | https://www.wednesdaynighthop.com
+Bay Area Country Dance Society | dance | https://www.bacds.org
+San Jose Astronomical Association | garden | https://www.sjaa.net
+Game Kastle | games | https://gamekastle.com
+Guildhouse | games | https://www.guildhousesj.com
+Poetry Center San Jose | words | https://www.pcsj.org
+Silicon Valley Roller Derby | sport | https://svrollerderby.org
+San Jose Bike Party | sport | https://sjbikeparty.org
+Peninsula Astronomical Society | garden | https://pastro.org
+Painting with a Twist, Campbell | arts | https://www.paintingwithatwist.com/studio/campbell/calendar/
+@charlotte
+Nerd Nite Charlotte | words | https://charlotte.nerdnite.com
+Charlotte Folk Society | music | https://folksociety.org
+SlamCharlotte | words | https://www.slamcharlotte.com
+Your Local Game Store | games | https://yourlocalgamestore.com
+Charlotte Amateur Astronomers Club | garden | https://www.charlotteastronomers.org
+Abari Game Bar | games | https://www.abarigamebar.com
+Charlotte Roller Derby | sport | https://charlotterollerderby.com
+Charlotte Lit | words | https://www.charlottelit.org
+Charlotte Is Creative | arts | https://charlotteiscreative.com
+Swing Charlotte | dance | https://www.swingcharlotte.com
+Charlotte Contra Dance | dance | https://www.charlottecontradance.org/
+Fleet Feet Charlotte | sport | https://www.fleetfeet.com/s/charlotte/events
+Painting with a Twist, Indian Trail | arts | https://www.paintingwithatwist.com/studio/indian-trail/calendar/
+Charlotte Chess Center | games | https://www.charlottechesscenter.org/events/adultchess
+@columbus
+Nerd Nite Columbus | words | https://columbus.nerdnite.com
+SwingColumbus | dance | https://swingcolumbus.com
+Big Scioty Contra Dance | dance | https://bigscioty.com
+Kingmakers | games | https://kingmakersgames.com
+Columbus Astronomical Society | garden | https://columbusastronomy.org
+Wild Goose Creative | arts | https://www.wildgoosecreative.com
+Ohio Roller Derby | sport | https://ohiorollerderby.com
+Columbus Folk Music Society | music | https://columbusfolkmusicsociety.org
+First UU Columbus, All Soles contra dance | dance | https://firstuucolumbus.org/connection/all-soles/
+Fleet Feet Columbus | sport | https://www.fleetfeet.com/s/columbus/events
+@indianapolis
+Nerd Nite Indianapolis | words | https://indy.nerdnite.com
+Indy Contra | dance | https://www.indycontra.org
+Naptown Stomp | dance | https://naptownstomp.org
+Storytelling Arts of Indiana | words | https://storytellingarts.org
+Indiana Astronomical Society | garden | https://iasindy.org
+Naptown Roller Derby | sport | https://naptownrollerderby.com
+Indy Reads | books | https://indyreads.org
+Indiana Writers Center | words | https://www.indianawriters.org
+Painting with a Twist, Indianapolis | arts | https://www.paintingwithatwist.com/studio/indianapolis/calendar/
+Painting with a Twist, Carmel | arts | https://www.paintingwithatwist.com/studio/carmel/calendar/
+@san-francisco
+Nerd Nite San Francisco | words | https://sf.nerdnite.com
+Cat's Corner | dance | https://www.catscornersf.com
+The 9:20 Special | dance | https://920special.com
+Sundance Saloon | dance | https://www.sundancesaloon.org
+Bay Area Country Dance Society | dance | https://www.bacds.org
+Litquake | words | https://www.litquake.org
+Porchlight | words | https://www.porchlightsf.com
+Bawdy Storytelling | words | https://bawdystorytelling.com
+Mortified | words | https://getmortified.com
+Game Parlour | games | https://www.gameparlour.com
+Mechanics' Institute | words | https://www.milibrary.org
+Noisebridge | arts | https://www.noisebridge.net
+San Francisco Amateur Astronomers | garden | https://www.sfaa-astronomy.org
+B.A.D. Roller Derby | sport | https://www.bayareaderby.com
+San Francisco Free Folk Festival | music | https://www.sffolkfest.org
+San Francisco Folk Music Club | music | https://www.sffolk.org
+Queer LGBTQ Contra Dance SF | dance | https://lcfd.org
+SF Bay Contra | dance | https://sfbaycontra.org/
+Circle Left, queer contra dance | dance | http://www.queercontradance.org/circleleft.html
+San Francisco Hash House Harriers | sport | https://www.sfh3.com
+Fleet Feet San Francisco | sport | https://www.fleetfeet.com/s/sanfrancisco/events
+The Mahjong Social Club | games | https://themahjongsocial.club/
+The Commons | other | https://www.thesfcommons.com
+Euro Gaming League of San Francisco | games | https://www.sfegl.com
+Spinsters of San Francisco | other | https://www.sfspinsters.com
+@seattle
+Nerd Nite Seattle | words | https://seattle.nerdnite.com
+Century Ballroom | dance | https://www.centuryballroom.com
+Savoy Swing Club | dance | https://www.savoyswing.org
+HepCat Swing | dance | https://hepcatswing.com
+Seattle Folklore Society | dance | https://www.seafolklore.org
+Hugo House | words | https://hugohouse.org
+Town Hall Seattle | words | https://townhallseattle.org
+Mox Boarding House | games | https://www.moxboardinghouse.com
+Seattle Astronomical Society | garden | https://www.seattleastro.org
+Rat City Roller Derby | sport | https://www.ratcityrollerderby.com
+Seattle Poetry Slam | words | https://www.seattlepoetryslam.org
+Fremont Abbey | music | https://www.fremontabbey.org
+Ada's Technical Books | books | https://www.adasbooks.com
+Point83 | sport | https://point83.com
+Washington Blues Society | music | https://wablues.org
+Fleet Feet Seattle | sport | https://www.fleetfeet.com/s/seattle/events
+Seattle Hash House Harriers | sport | https://www.seattlehash.org
+@denver
+Nerd Nite Denver | words | https://denver.nerdnite.com
+Denver Turnverein | dance | https://www.denverturnverein.com
+Colorado Friends of Old-Time Music and Dance | dance | https://www.cfootmad.org
+Mercury Cafe | dance | https://www.mercurycafe.com
+Stories on Stage | words | https://storiesonstage.org
+The Narrators | words | https://www.thenarrators.org
+Slam Nuba | words | https://www.slamnuba.com
+Board Game Republic | games | https://www.boardgamerepublic.com
+Denver Astronomical Society | garden | https://denverastro.org
+Lighthouse Writers Workshop | words | https://www.lighthousewriters.org
+Denver Roller Derby | sport | https://denverrollerderby.org
+La Rumba | dance | https://www.larumba-denver.com
+Swallow Hill Music | music | https://swallowhillmusic.org
+Denver Open Mic | music | https://denveropenmic.pages.dev
+Colorado Bluegrass Music Society | music | https://coloradobluegrass.org
+Colorado Blues Society | music | https://www.coblues.org
+Fleet Feet Denver | sport | https://www.fleetfeet.com/s/denver/events
+Painting with a Twist, Lakewood | arts | https://www.paintingwithatwist.com/studio/denver-lakewood/calendar/
+@oklahoma-city
+Scissortail Traditional Dance Society | dance | https://www.scissortail.org
+Oklahoma City Astronomy Club | garden | https://okcastroclub.com
+Oklahoma City Roller Derby | sport | https://okcrollerderby.com
+Prairie Surf | arts | https://prairiesurfstudios.com
+Painting with a Twist, The Village | arts | https://www.paintingwithatwist.com/studio/oklahoma-city/calendar/
+@nashville
+Nerd Nite Nashville | words | https://nashville.nerdnite.com
+Nashville Country Dancers | dance | https://nashvillecountrydancers.org
+Game Point Cafe | games | https://www.gamepointcafe.com
+Tenx9 Nashville | words | https://tenx9nashville.com
+Barnard-Seyfert Astronomical Society | garden | https://bsasnashville.com
+Southern Word | words | https://www.southernword.org
+Nashville Roller Derby | sport | https://nashvillerollerderby.com
+The Porch | words | https://www.porchtn.org
+Music City Bluegrass | music | https://www.nashvillebluegrass.org
+Plaza Mariachi | dance | https://plazamariachi.com
+Nashville Folk | dance | https://nashvillefolk.weebly.com/events.html
+Fleet Feet Nashville | sport | https://www.fleetfeet.com/s/nashville/events
+Painting with a Twist, Charlotte Avenue | arts | https://www.paintingwithatwist.com/studio/nashville-charlotte-ave/calendar/
+Nashville Social | other | https://www.nashvillesocial.org/events
+Music City Mahjong | games | https://www.musiccitymahjong.com
+Missy Mahjong | games | https://www.missymahjong.com
+@washington
+Nerd Nite DC | words | https://dc.nerdnite.com
+Glen Echo Park | dance | https://glenechopark.org
+Friday Night Dancers | dance | https://www.fridaynightdance.org
+Folklore Society of Greater Washington | dance | https://www.fsgw.org
+Gottaswing | dance | https://gottaswing.com
+Story District | words | https://www.storydistrict.org
+Busboys and Poets | words | https://www.busboysandpoets.com
+The Board Room | games | https://boardroomdc.com
+Labyrinth Games | games | https://www.labyrinthdc.com
+Profs and Pints | words | https://www.profsandpints.com
+DC Rollergirls | sport | https://dcrollerderby.com
+National Capital Astronomers | garden | https://www.capitalastronomers.org
+Capital Swing Dancers | dance | https://www.capitalswingdancers.org
+DC Public Skating | sport | https://districtroller.com
+Carpe Diem Arts | dance | https://carpediemarts.org/dance-with-us
+DC Bluegrass Union | music | https://dcbu.org
+DC Blues Society | music | https://dcblues.org
+EWH3, Everyday is Wednesday Hash House Harriers | sport | https://www.ewh3.com
+@el-paso
+Sun City Astronomers | garden | https://suncityastronomers.net
+El Paso Roller Derby | sport | https://elpasorollerderby.com
+BorderSenses | words | https://bordersenses.com
+@las-vegas
+Las Vegas Astronomical Society | garden | https://www.lvastronomy.com
+The Writer's Block | books | https://www.thewritersblock.org
+Meepleville | games | https://meepleville.com
+SYN Shop | arts | https://synshop.org
+Sin City Roller Derby | sport | https://sincityrollerderby.com
+Las Vegas Contra Dance | dance | https://www.lasvegascontradance.org
+Painting with a Twist, Las Vegas | arts | https://www.paintingwithatwist.com/studio/las-vegas/calendar/
+@boston
+Boston Swing Central | dance | https://www.bostonswingcentral.org
+Boston Lindy Hop | dance | https://www.bostonlindyhop.com
+New England Folk Festival Association | dance | https://www.neffa.org
+BIDA | dance | https://www.bidadance.org
+Knight Moves Cafe | games | https://www.knightmovescafe.com
+Boston Poetry Slam | words | https://bostonpoetryslam.com
+GrubStreet | words | https://grubstreet.org
+Club Passim | music | https://www.passim.org
+Artisans Asylum | arts | https://www.artisansasylum.com
+Boston Roller Derby | sport | https://www.bostonrollerderby.com
+Amateur Telescope Makers of Boston | garden | https://www.atmob.org
+Boylston Chess Club | games | https://boylstonchess.org
+Tango Society of Boston | dance | https://bostontango.org
+The Folk Arts Center of New England | dance | https://www.facone.org
+Many Strings Contra Dance | dance | https://dance.manystrings6.com/
+Monday Contras | dance | http://mondaycontras.com/
+Boston Bluegrass Union | music | https://www.bbu.org
+Boston Hash House Harriers | sport | https://www.bostonhash.com
+Mahj Boston | games | https://www.mahjboston.com/
+Boston Chess Social | games | https://bostonchesssocial.com/
+@detroit
+Ann Arbor Community for Traditional Music and Dance | dance | https://www.aactmad.org
+Secret Society of Twisted Storytellers | words | https://twistedstorytellers.org
+Detroit Roller Derby | sport | https://detroitrollerderby.com
+i3Detroit | arts | https://www.i3detroit.org
+Warren Astronomical Society | garden | https://www.warrenastro.org
+Swing Detroit | dance | https://swingdetroit.com
+Nerd Nite Ann Arbor | words | https://annarbor.nerdnite.com
+Oakland County Traditional Dance Society | dance | https://octdsmi.org/
+Detroit Blues Society | music | https://www.detroitbluessociety.org
+Painting with a Twist, Downtown Detroit | arts | https://www.paintingwithatwist.com/studio/detroit-downtown/calendar/
+Painting with a Twist, Ferndale | arts | https://www.paintingwithatwist.com/studio/ferndale/calendar/
+@portland
+Portland Country Dance Community | dance | https://www.portlandcountrydance.org
+Norse Hall | dance | https://norsehall.org
+Viscount Dance Studio | dance | https://www.viscountstudio.com
+Back Fence PDX | words | https://www.backfencepdx.com
+Literary Arts | words | https://literary-arts.org
+Rose City Astronomers | garden | https://www.rosecityastronomers.org
+Guardian Games | games | https://ggportland.com
+Rose City Rollers | sport | https://www.rosecityrollers.com
+Portland Poetry Slam | words | https://portlandpoetryslam.com
+Science on Tap | words | https://scienceontaporwa.org
+Shift to Bikes | sport | https://www.shift2bikes.org
+Portland Lindy Society | dance | https://www.portlandlindysociety.org
+Joyride contra dance | dance | http://joyride.erikweberg.com/first-wednesdays/
+Contra Remix | dance | http://contraremix.com/
+Cascade Blues Association | music | https://cascadebluesassociation.org
+Oregon Bluegrass Association | music | https://oregonbluegrass.org
+Painting with a Twist, Portland | arts | https://www.paintingwithatwist.com/studio/portland/calendar/
+Meeting Mutuals | other | https://www.meetingmutuals.com/
+mahjPDX | games | https://www.mahjpdx.com/
+@louisville
+Nerd Nite Louisville | words | https://louisville.nerdnite.com
+Louisville Country Dancers | dance | https://louisvillecountrydancers.org
+Louisville Astronomical Society | garden | https://louisville-astro.org
+LVL1 | arts | https://www.lvl1.org
+Derby City Roller Derby | sport | https://derbycityrollerderby.com
+Louisville Literary Arts | words | https://www.louisvilleliteraryarts.org
+Fleet Feet Louisville | sport | https://www.fleetfeet.com/s/louisville/events
+Kentuckiana Blues Society | music | https://www.kbsblues.org
+@memphis
+Memphis Astronomical Society | garden | https://www.memphisastro.org
+Spillit | words | https://spillitmemphis.org
+Memphis Roller Derby | sport | https://memphisrollerderby.com
+Board to Beers | games | https://www.boardtobeers.com
+Midsouth Makers | arts | https://www.midsouthmakers.org
+Memphis Bop Club | dance | https://www.memphisbopclub.org
+Memphis Blues Society | music | https://www.memphisbluessociety.com
+Painting with a Twist, Germantown | arts | https://www.paintingwithatwist.com/studio/germantown/calendar/
+@baltimore
+Nerd Nite Baltimore | words | https://baltimore.nerdnite.com
+Baltimore Folk Music Society | dance | https://www.bfms.org
+Charm City Swing | dance | https://www.charmcityswing.com
+Stoop Storytelling | words | https://stoopstorytelling.com
+No Land Beyond | games | https://nolandbeyond.com
+Baltimore Node | arts | https://baltimorenode.org
+Baltimore Astronomical Society | garden | https://baltimoreastro.org
+Charm City Roller Derby | sport | https://charmcityrollerderby.com
+Baltimore Improv Group | comedy | https://bigimprov.org
+Mobtown Ballroom | dance | https://www.mobtownballroom.com
+Fleet Feet Baltimore | sport | https://www.fleetfeet.com/s/baltimore/events
+Baltimore Blues Society | music | https://www.mojoworkin.com
+Painting with a Twist, Lutherville | arts | https://www.paintingwithatwist.com/studio/baltimore-lutherville/calendar/
+@atlanta
+Nerd Nite Atlanta | words | https://atlanta.nerdnite.com
+Hot Jam Atlanta | dance | https://www.hotjamatlanta.com
+Atlanta Swing Era Dance Association | dance | https://www.aseda.org
+Chattahoochee Country Dancers | dance | https://www.contradance.org
+Battle and Brew | games | https://www.battleandbrew.com
+Joystick Gamebar | games | https://www.joystickgamebar.com
+Atlanta Astronomy Club | garden | https://www.atlantaastronomy.org
+Atlanta Roller Derby | sport | https://atlantarollerderby.com
+Freeside Atlanta | arts | https://www.freesideatlanta.org
+Write Club Atlanta | words | https://www.writeclubatlanta.com
+Atlanta Contra Dance | dance | https://www.atlantacontra.org
+Academy Ballroom | dance | https://www.academyballroom.com
+Atlanta Hash House Harriers | sport | https://www.atlantahash.com
+Atlanta Blues Society | music | https://www.atlantabluessociety.org
+SEBA, SouthEastern Bluegrass Association | music | https://www.sebabluegrass.org
+Painting with a Twist, Sandy Springs | arts | https://www.paintingwithatwist.com/studio/atlanta-sandy-springs/calendar/
+Friendliest Games | games | https://friendliestgames.com
+My Magnolia Mahjongg | games | https://mymagnoliamahjongg.com
+Atlanta Checkmate Club | games | https://atlantacheckmateclub.com
+Atlanta Pathfinder & Starfinder Society | games | https://atlantapfs.org
+OutWorlders | games | https://wiki.outworlders.org
+Eating With Erica Supper Club | food | https://www.eatingwitherica.com
+Brown Butter Supper Club | food | https://thebrownbuttersupperclub.com
+Gathered Grounds | food | https://gatheredgroundsatl.com
+Rough Draft Dinner Club | food | https://roughdraft.dnnr.io
+The Atlanta Craft Club | arts | https://atlantacraftclub.com
+Scraplanta | arts | https://scraplanta.org
+Pastry Plug | food | https://pastryplug.com
+Boopos Blank Puppets | arts | https://booposblanks.com
+@monterey
+Monterey Institute for Research in Astronomy | garden | https://www.mira.org
+Monterey Contra Dance | dance | https://www.montereycontradance.org
+Monterey Bay Swing | dance | https://www.montereybayswing.com
+Santa Cruz Contra Dance | dance | https://www.santacruzdance.org
+Monterey County Theatre Alliance | theater | https://www.montereycountytheatre.org
+Fort Ord Rec Trail and Greenway | sport | https://fortag.org
+@little-rock
+Arkansas Country Dance Society | dance | https://www.arkansascountrydance.org
+Little Rock Bop Club | dance | https://www.littlerockbopclub.com
+Central Arkansas Astronomical Society | garden | https://www.caasastro.org
+The Yarn | words | https://www.theyarnstorytelling.com
+Arkansas Regional Innovation Hub | arts | https://www.arhub.org
+Argenta Reading Series | words | https://www.argentareadingseries.com
+Rock City Roller Derby | sport | https://rockcityrollerderby.com
+Little Rock Folk Club | music | https://littlerockfolkclub.org
+Fleet Feet Little Rock | sport | https://www.fleetfeet.com/s/littlerock/events
+Painting with a Twist, West Little Rock | arts | https://www.paintingwithatwist.com/studio/west-little-rock/calendar/
+@tucson
+Nerd Nite Tucson | words | https://tucson.nerdnite.com
+Tucson Friends of Traditional Music | dance | https://www.tftm.org
+Swing Tucson | dance | https://www.swingtucson.com
+Odyssey Storytelling | words | https://www.odysseystorytelling.com
+Tucson Amateur Astronomy Association | garden | https://tucsonastronomy.org
+Tucson Roller Derby | sport | https://www.tucsonrollerderby.com
+Xerocraft Hackerspace | arts | https://xerocraft.org
+Tucson Poetry Festival | words | https://tucsonpoetryfestival.org
+University of Arizona Poetry Center | words | https://poetry.arizona.edu
+Tucson Contra Dancers | dance | https://tucsoncontradancers.org/
+Desert Bluegrass Association | music | https://www.desertbluegrass.org
+Fleet Feet Tucson | sport | https://www.fleetfeet.com/s/tucson/events
+@miami
+Nerd Nite Miami | words | https://miami.nerdnite.com
+Lip Service | words | https://www.lipservicestories.com
+O, Miami | words | https://www.omiami.org
+Southern Cross Astronomical Society | garden | https://www.scas.org
+Moonlighter FabLab | arts | https://moonlighterfablab.com
+Vice City Rollers | sport | https://vicecityrollers.com
+Tigertail | arts | https://www.tigertail.org
+Critical Mass Miami | sport | https://themiamibikescene.com
+Painting with a Twist, Coral Gables | arts | https://www.paintingwithatwist.com/studio/miami-coral-gables/calendar/
+Painting with a Twist, Kendall | arts | https://www.paintingwithatwist.com/studio/miami-kendall/calendar/

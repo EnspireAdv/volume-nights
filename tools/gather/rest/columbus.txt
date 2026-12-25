@@ -1,0 +1,376 @@
+"L'appat patisserie cafe" | cafe | http://www.lappatcafe.com/ | 39.9626 | -82.9692
+101 Beer Kitchen | bar | http://101CraftKitchen.com/ | 40.0518 | -82.8643
+1124 Business Operations, Llc | restaurant | https://bristolrepublic.com | 39.9853 | -83.005
+3 Brothers Diner | restaurant | https://3brothersdinerpowell.toast.site/ | 39.8915 | -83.0843
+400 West Rich | arts | https://www.400westrich.com/ | 39.9564 | -83.0109
+A Blessed Cookie Co | cafe | https://www.ablessedcookie.com | 39.9681 | -83.0026
+Agni | restaurant | https://www.dineatagni.com/ | 39.9475 | -82.9976
+Agora Brewing Company | brewery | http://www.agorabrewing.com/ | 39.946 | -82.9863
+Ambrose and Eve | restaurant | http://ambroseandevecolumbus.com/ | 39.9475 | -82.9975
+Ange's Pizza | restaurant | http://www.angespizza.com/ | 40.0849 | -82.9765
+Anthony's Pizzeria | restaurant | http://www.anthonys-pizzeria.com/ | 39.956 | -82.9361
+Arepazo Tapas & Wine | bar | http://www.elarepazolatingrill.com/ | 40.02 | -82.8784
+Arthur's Bakery | cafe | https://arthurbakery.com/arthurs | 40.0635 | -82.9524
+Artisan Dance Studio | dance | http://www.artisandancestudio.com/ | 40.0491 | -82.9993
+Ash & Em | restaurant | https://www.ashemmenu.com | 39.9507 | -82.9982
+Asher Royal Foods | cafe | https://a1partyscv.net | 40.0827 | -82.945
+Asian Buffet | restaurant | http://columbusasianbuffet.com | 39.9524 | -83.1515
+Asian Festival | arts | https://asian-festival.org | 39.9651 | -82.9553
+Athena's Gyro House | restaurant | http://www.athenasgyro.com/ | 39.8401 | -83.0802
+B & K Smoke House | restaurant | https://www.bksmokehousebbq.com | 39.9579 | -82.9696
+Bake Me Happy | cafe | http://bakemehappygf.com/ | 39.9443 | -82.9835
+Bakery 7 | cafe | http://www.bakery7.com | 39.8618 | -82.9238
+Bangkok Grocery & Restaurant | restaurant | http://www.bangkokcolumbus.com | 39.9171 | -82.9138
+Bar Italia | restaurant | https://www.baritalia.com/columbus | 40.0534 | -82.9156
+Barry's Grill & Pub | bar | http://depotgolfcenter.com | 39.997 | -82.8449
+Bazemore Pizza Company | restaurant | http://www.bazemorepizzaco.com/ | 39.9952 | -83.0722
+Bendi Wok and Bar | restaurant | http://bendiwoknbar.com/ | 39.9524 | -82.9911
+Bento GoGo | restaurant | http://bentogogo.com/ | 39.9977 | -83.0076
+Betty's Bar | bar | http://www.bettyscolumbus.com | 39.9676 | -83.0136
+Bistrolino Old World Kitchen & Bar | bar | http://bistrolino614.com/ | 39.9525 | -82.9946
+Black Art Plus | gallery | http://blackartplus.com/ | 39.9633 | -82.9817
+Black Pony Pizza | restaurant | https://blackponypizza.com | 39.9828 | -83.0049
+Black Sheep Events | music | https://www.blcksheepkitchen.com/home | 39.9853 | -83.005
+Bobcat Sports Bar | bar | http://www.bobcatgrandview.com/ | 39.9796 | -83.0339
+Bon Vie Easton | restaurant | http://www.bon-vie.com/index.html | 40.0528 | -82.915
+Boni Filipino Street Food | restaurant | http://www.bonifacio614.com/boniatbudd/ | 39.9853 | -82.9984
+Bono Pizza | restaurant | http://bonotogo.com | 39.9862 | -83.0341
+Bottoms Up Coffee | cafe | http://www.bottomsupcoffee.com | 39.9586 | -83.0291
+Brewcadia | bar | http://www.barleysbrewcadia.com | 39.9719 | -83.0028
+Buckeye Deli | restaurant | https://whitestonecounselingofnewhampshire.com | 39.9643 | -82.9969
+Buns & Brews | restaurant | https://www.bunsandbrews.com | 39.9439 | -82.9829
+CCT (Columbus Children's Theatre) | theater | http://www.columbuschildrenstheatre.org/ | 39.9685 | -82.9967
+Cafe Istanbul Bexley | restaurant | https://www.cafeistanbulbexley.com | 39.9568 | -82.9332
+Cafe Overlook | cafe | http://cafeoverlook.org/ | 39.9539 | -82.9992
+Caffe DaVinci | restaurant | http://www.caffedavinciua.com/ | 40.0193 | -83.0622
+Capital Baking Co. | cafe | http://www.capitalbakingco.com/ | 39.9075 | -83.0572
+Capital Ramen | restaurant | http://www.capitalramen.com/ | 39.942 | -82.9739
+Card Castle Games | games | http://cardcastlegames.com/ | 40.0608 | -83.0412
+Cardinal Knife Service Inc | restaurant | https://oralarts.net | 40.0516 | -83.0457
+Carissa restaurant and bar , nepali and Indian cuisine | restaurant | http://carissarestaurantandbarnepalia.godaddysites.com/ | 39.9535 | -83.113
+Casa Hacienda Birrieria and Taco Shop | restaurant | http://www.casahacienda.com/ | 40.0586 | -82.9395
+Casa Oaxaca | restaurant | https://casaoaxacamexicangrill.com/ | 40.0667 | -83.0961
+Cazuelas Grill and Cantina  Reynoldsburg   | bar | http://www.cazuelasmexicancantina.com/ | 39.98 | -82.8331
+Central Community House | community | http://www.cchouse.org/ | 39.9579 | -82.9686
+Central Ohio Fire Museum | museum | http://www.centralohiofiremuseum.com/ | 39.9682 | -82.9971
+Century Body | dance | http://CenturyBody.com/ | 40.0496 | -83.0516
+Chaos Contemporary Craft | gallery | http://www.chaoscontemporarycraft.com/ | 39.964 | -83.0008
+Charritos Restaurante Taqueria | restaurant | https://charritosmexicangrill.com/ | 40.053 | -83.0666
+Chef Hiro | restaurant | http://www.chefhiro.com | 39.9369 | -82.9837
+Chile Verde | restaurant | https://chileverdecafe.com | 40.0677 | -83.092
+China City Buffet | restaurant | http://www.chinacitybuffetcolumbus.com/ | 39.8866 | -82.9984
+China Dynasty Chinese Restaurant | restaurant | https://www.chinadynasty161.com | 40.0874 | -82.9661
+Cinco Tacos | restaurant | http://www.cincotacos.com | 39.9619 | -83.001
+Cinema City at Market Place Movie Tavern | cinema | http://marketplaceoftheamericas.blogspot.com/ | 39.9279 | -82.8362
+Classic Pizza | restaurant | http://classicpizza.biz/ | 40.0887 | -82.9475
+Clinton Reno World Headquarters | gallery | http://www.clintonreno.com | 39.9842 | -83.0305
+Cluckadoodledoo | restaurant | https://cluckadoodledoo.com | 39.9969 | -83.0067
+Cobra | bar | http://www.cobrabarcolumbus.com | 39.9479 | -82.9976
+Coffee Underground | cafe | http://www.coffeeunderground.org/ | 40.0068 | -83.0034
+Cohen Film Collection | cinema | http://www.cohenfilmcollection.net | 39.9873 | -83.0068
+Columbus Cars & Coffee | cafe | http://columbuscarsandcoffee.net/ | 39.9967 | -83.0274
+Columbus Civic Theater | theater | http://www.columbuscivic.org | 40.0426 | -83.0005
+Columbus Dance Theatre | dance | http://www.columbusdancetheatre.com/ | 39.9583 | -82.9837
+Columbus Fall Brew Fest | bar | https://www.columbusfallbeerfest.com | 39.9693 | -83.0119
+Columbus Hibachi House | restaurant | https://columbushibachihouse.com/ | 40.0592 | -82.9599
+Columbus Historical Society | museum | http://www.columbushistory.org/ | 39.956 | -83.0191
+Columbus Keto Treats | cafe | http://www.columbusketotreats.com | 39.883 | -83.0909
+Columbus Summer Beerfest | arts | http://www.columbusoktoberfest.com | 39.9698 | -83.0101
+Columbus Tavern Group | bar | https://www.columbustaverngroup.com | 39.972 | -83.0029
+Community Grounds | cafe | http://www.mycommunitygrounds.com/ | 39.9419 | -82.9829
+Confluence Park | restaurant | http://www.confluenceparkrestaurant.com/confluenceparkrestaurant | 39.9648 | -83.0183
+Courthouse Pub & Grill | bar | http://www.thejuryroomcolumbus.com | 39.9551 | -82.9985
+Crafted Culture Brewing | brewery | https://craftedculturebrew.com | 39.9566 | -82.9943
+Crazzy Greek 2 | restaurant | http://crazzygreek2.com/ | 40.0259 | -83.1601
+Creekside Grill | restaurant | http://www.creeksidegrillazle.com | 40.0188 | -82.8796
+Crescent Cafe & Bakery | cafe | http://www.crescentbakery.com | 40.0498 | -83.0517
+Crimson Cup Coffee Shop - Upper Arlington | cafe | https://www.crimsoncup.com/about/location/upper-arlington | 40.007 | -83.0577
+Cup O' Joe | cafe | http://cupojoe.com/ | 40.0231 | -83.0135
+D & S Lounge | bar | http://dandslounge.com | 39.946 | -82.8778
+Dance Edge | dance | http://www.mydanceedge.com | 39.9757 | -83.051
+Danceville U.s.a. | dance | http://www.dancevilleusa.com | 39.9741 | -83.0102
+DiMarco's | bar | http://www.demarcoip.com | 40.0651 | -83.0564
+Diaspora | restaurant | https://bonzingskateboards.com | 40.0056 | -83.0089
+Dirty Frank's Hot Dog Palace | restaurant | http://dirtyfrankscolumbus.com/ | 39.9575 | -82.9951
+Domo Sushi Kitchen & Bar | restaurant | http://Domoskb.com/ | 39.9822 | -83.0043
+Dough Mama | cafe | http://www.dough-mama.com/ | 40.0302 | -83.0156
+Dragonfly Neo-V | restaurant | http://www.dragonflyneov.com/ | 39.9903 | -83.013
+E and E Tea Company | cafe | http://eeteaco.com/ | 39.934 | -82.9084
+Earth's Crust | restaurant | http://earthscrust.blogspot.com | 40.0341 | -83.0167
+East African Coffee House | cafe | http://www.eastafricancoffeehouse.com/ | 40.0558 | -82.8839
+Eastland Lanes | games | http://eastlandlanes.com | 39.9178 | -82.896
+Easy Street Cafe | bar | http://www.theeasystreetcafe.com | 39.957 | -82.9218
+Echo Spirits Distilling Co. | bar | https://echospirits.com/the-bar-at-echo-spirits | 39.9891 | -83.0327
+El Canon Mexican Restaurant | restaurant | https://www.elcanonrestaurants.com/ | 39.8397 | -83.0782
+El Vaquero Mexican Restaurant | restaurant | https://www.mexicanrestaurantriverview.com/ | 40.0266 | -83.0267
+El Vaquero Mexican Restaurant | restaurant | https://www.mexicanrestaurantupperarlington.com/ | 39.9998 | -83.077
+Eldorado's Food & Spirits | bar | http://www.EldoradosBar.com/ | 40.0635 | -83.019
+Elevator Brewery and Draught Haus | brewery | http://www.elevatorbrewing.com/ | 39.9657 | -83.0014
+Elia Athenian Grill | restaurant | http://www.eliaatheniangrill.com/ | 39.9628 | -83.0006
+Emelio's Restaurant | restaurant | http://www.emelioscatering.com | 39.9411 | -83.1117
+Endeavor Brewing and Spirits | brewery | https://endeavorbrewingco.com | 39.988 | -83.0303
+Eupouria Bar & Patio | bar | http://www.eupouria.com/ | 39.9941 | -83.0063
+Everest Cuisine | restaurant | http://www.everestcuisineohio.com/ | 40.0871 | -83.0178
+FLUX + FLOW Dance and Movement Center | dance | http://flux-flow.com/ | 40.0225 | -83.0078
+Fat Bro's Burgers | bar | https://fatbrosburgers.mycloveronline.com | 39.9441 | -82.8477
+Fay’s Crepes | restaurant | http://www.fayscrepes.com/ | 40.0495 | -82.9151
+Firefly Play Cafe | cafe | http://fireflyplaycafe.com | 40.0609 | -83.0193
+Fireproof Restaurant | restaurant | https://fireproofcolumbus.com | 39.9831 | -83.0044
+Five Guys | restaurant | http://order.fiveguys.com/ | 39.9949 | -83.0073
+Flavors Eatery | restaurant | http://flavorseatery.com/ | 39.9511 | -82.9365
+Food For Good Thought | cafe | http://foodforgoodthought.com | 40.0473 | -83.0204
+Food Street | restaurant | https://food-street.us/foodstreetcolumbus | 40.0309 | -83.0159
+Forty Deuce Burlesque & Speakeasy | club | https://www.fortydeuce.com | 40.0547 | -82.9123
+Franklinton Produce Market | market | https://www.franklintonfarms.org | 39.9557 | -83.0267
+Fred Astaire Dance Studio Columbus Northwest | dance | https://columbusnorthwestdancestudio.com | 40.0628 | -83.0482
+Fujiyama Steak House Of Japan | cafe | http://www.fujiyamaonline.com | 40.0878 | -82.9514
+G. Michael’s Bistro & Bar | bar | https://gmichaelsbistroandbar.com/ | 39.9502 | -82.9958
+GCGC | garden | http://highlandyouthgarden.org/ | 39.954 | -83.0611
+Gallo's on High | bar | http://gallosonhigh.com | 40.048 | -83.0206
+Game Arena | games | http://game-arena.co/ | 39.994 | -83.006
+Ganthers Place | community | http://weareganthersplace.com/ | 39.9435 | -82.9823
+Gemut Biergarten | brewery | http://gemutbiergarten.com/ | 39.9634 | -82.981
+German Village Farmers Market | market | https://markets.farmland.org/markets/314026 | 39.951 | -82.996
+Ginza Go | restaurant | http://www.ginzago.com | 40.0598 | -82.9696
+Golden Chopsticks | restaurant | http://Www.golden-chopsticks.net/ | 39.9925 | -83.1526
+Golden Delight Bakery | cafe | http://www.goldendelightbakery.net/ | 40.0652 | -83.0594
+Good Cafe | cafe | http://Www.goodcafeEaston.com/ | 40.0453 | -82.9106
+Good Night John Boy | bar | https://goodnightjb.com/columbus | 39.981 | -83.0041
+Good Sign Coffee | cafe | https://goodsigncoffee.co | 39.9576 | -82.9665
+Grain + Grape | bar | http://www.grain-grape.net/ | 39.957 | -82.9243
+Grand China | restaurant | http://hilliardgrandchina.com/ | 40.0331 | -83.1428
+Grandma's Pizza & Pasta | restaurant | http://www.grandmaspizzacolumbus.com | 39.9589 | -83.0276
+Grandview Avenue Farmers Market | market | http://pearlalleygrowers.blogspot.com/ | 39.9857 | -83.0449
+Grandview Grind | cafe | http://grandviewgrind.com/ | 39.9868 | -83.0451
+Grandview Salsa | club | http://www.grandviewsalsa.com/ | 39.9849 | -83.0639
+Graze | restaurant | http://www.grazecolumbus.com | 39.9613 | -82.9995
+Great Wall Chinese Restaurant | restaurant | https://greatwallclinton.com | 40.0374 | -82.9651
+Greek Express | restaurant | http://www.greekexpressfamily.com/ | 39.9886 | -83.0358
+Green|House | bar | https://www.liveatgreenhouse.com/?utm_knock=g | 39.9816 | -83.0053
+Gresso's | bar | http://www.gressosbar.com/ | 39.9424 | -82.997
+Grove City Brewing Company | brewery | http://www.grovecitybrewingco.com/ | 39.8838 | -83.0921
+HTH Farm Market | market | http://www.farmersmarketcolumbus.com/ | 40.0907 | -83.0528
+Hadley's Bar + Kitchen | restaurant | http://www.hadleysbar.com/contact/ | 39.9573 | -82.9951
+Halal Burgers (Hilliard, Columbus) | restaurant | https://www.halalburgers.co/online-ordering/ | 40.0305 | -83.1142
+Happy Greek Restaurant | restaurant | https://www.happygreek.com | 39.9759 | -83.0031
+Happy House Chinese Restaurant | restaurant | https://www.columbushappyhouse.com | 39.9884 | -83.0401
+Harrison's On Third | bar | https://harrisonsonthird.com | 39.9836 | -83.0139
+Heart State Brewing | brewery | https://heartstatebrewing.com | 39.9967 | -82.8332
+Helen Asian Kitchen | restaurant | http://www.helenasiankitchenoh.com/ | 40.0886 | -82.9894
+Hendoc's Pub | bar | http://hendocspub.bzzp.net | 40.0107 | -83.0105
+High Bank Distillery | bar | https://www.highbankco.com | 39.9743 | -83.0314
+Hilliard Ohio Historical Society | museum | http://www.hilliardohiohistoricalsociety.com/ | 40.0344 | -83.158
+Hiro Ramen & Tea | restaurant | http://www.hiroramentea.com/ | 40.0671 | -83.0926
+Hoggy's BBQ and Catering | restaurant | http://www.hoggys.com | 40.0635 | -83.041
+Honest Friend Brewing | brewery | http://www.honestfriendbrewing.com/ | 39.9188 | -82.9952
+Hoppy's Pizza | restaurant | http://hoppyspizzacolumbus.com | 39.8906 | -82.9876
+Hot Dawgs | restaurant | http://www.hot-dawgs.com | 39.8772 | -83.063
+Hot Dog Wally's | restaurant | http://www.hotdogwallys.com | 40.0065 | -83.0166
+House Beer | bar | http://www.myhousebeer.com | 39.9796 | -83.0041
+Hunan Lion | restaurant | http://www.hunanlion614.com/ | 40.0653 | -83.0712
+Huong Vietnamese Restaurant | restaurant | http://huongvr.blogspot.com/ | 40.0617 | -82.9851
+Ichiban Japanese Steakhouse | restaurant | http://ichibanusa.net/ | 40.0663 | -83.0229
+Iron Grill Llc | restaurant | https://irongrillbbqbrew.com | 40.0704 | -83.0194
+J P's Barbecue Ribs | restaurant | http://www.jpsbbq.com/ | 39.905 | -83.1377
+Jed's Fireballs & Brew | restaurant | http://jedsbarbequeandbrew.com | 40.0322 | -83.1201
+Jeddo Kabab | restaurant | http://jeddokabab.net/jeddo_menu_12_1_14_no_taboli.pdf | 40.086 | -82.9586
+Jibarito Latin Food | restaurant | https://restauranteljibarito.com | 39.9433 | -82.8295
+Johnnie's Tavern | bar | https://johnniestavern614.com/ | 39.9933 | -83.0903
+Jumbo Pizza | restaurant | http://www.campusfood.com/restaurant.asp?campusid=76&mlid=18301 | 40.0161 | -83.0024
+Jung Association Of Central Ohio | gallery | https://jungcentralohio.org | 39.9838 | -83.0066
+Just Papa's Baking Company | cafe | http://justpapas.com/ | 40.0531 | -82.874
+Kabob Mediterranean Grill | restaurant | https://www.kabobgrillcolombus.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 39.9528 | -83.107
+Katalina's, Too! | restaurant | https://www.katalinas.com | 40.0441 | -83.0189
+Kay's Soul Food Kitchen | restaurant | https://kaysoulfoodkitchen.com | 39.9222 | -82.8775
+Kings Grill & Bar | restaurant | https://www.kingsgrillbar.com/ | 39.9545 | -82.8124
+Kooma Sushi | restaurant | http://www.koomacolumbus.com | 39.9714 | -83.0034
+Kraft Foods | restaurant | http://www.kraftfoods.com | 39.8371 | -82.9416
+Kristina Isabelle Dance Co | dance | http://kristinaisabelledance.com | 39.9656 | -82.9852
+La Bamba | restaurant | http://www.labambaburritos.com/default.asp | 39.9381 | -83.1134
+La Chaveta Cigar Lounge | bar | http://www.lachavetacigars.com/ | 40.0293 | -83.0154
+La Michoacana Market | restaurant | http://www.michoacanamarket.com | 39.9124 | -82.8796
+La Patrona | restaurant | http://lapatronacolumbus.com | 40.0229 | -83.0138
+Laura Paul Gallery | gallery | http://laurapaulgallery.com | 39.9771 | -82.9336
+Lavash Cafe | restaurant | http://www.lavashcafe.com/ | 40.0231 | -83.0138
+Law Bird | bar | https://www.lawbirdbar.com | 39.947 | -82.9976
+Legion Of Doom | music | http://columbusDIY.org/ | 39.995 | -83.003
+Leyshon's Books Etc | books | http://railroadbooks.com | 40.0427 | -83.0096
+Lieu's Asian Cuisine | restaurant | https://lieusasiancuisinecolumbus.com | 40.0708 | -83.0187
+Lineage Dance Co. | dance | http://www.lineagedanceco.com/ | 39.9961 | -83.0355
+Little Dragons Chinese Restaurant | restaurant | http://www.littledragonscolumbus.com/ | 40.0617 | -82.9791
+Little Eater | restaurant | http://www.littleeater.com | 40.048 | -83.0206
+Lola & Giuseppe's Trattoria | restaurant | http://www.lolaandgiuseppes.com/ | 40.0191 | -82.8776
+Longs Bookstore | books | http://www.longs.bkstore.com | 39.9996 | -83.0075
+Loralie's Baking Company | cafe | http://www.loraliesbrownies.com/ | 40.1007 | -82.9926
+Los Mariachis Mexican Restaurant | restaurant | http://losmariachismexicanrestaurant.food74.com/ | 39.8532 | -82.8919
+Lumin Sky Bar | bar | https://www.luminskybar.com | 39.9726 | -83.0048
+MaiThai Street Food | restaurant | http://Maithaicolumbus.com/ | 39.9902 | -82.9872
+Main Moon | restaurant | http://www.gomainmoon.com | 40.0897 | -83.0484
+Mainline Bar + Courtyard | bar | https://www.mainlinebarcourtyardoh.com/ | 39.9569 | -82.9936
+Manna Cafe @ Broad St. UMC | cafe | http://broadstreetumc.net/ | 39.9633 | -82.9872
+Margarita Mamas | restaurant | https://www.themargaritamomma.com | 39.9695 | -83.01
+Masa Mexican Grill | restaurant | https://www.masamexicangrill.com | 39.9624 | -82.9581
+Mezzacello Urban Farm | garden | https://www.mezzacello.org/ | 39.9662 | -82.9739
+Mia Hookah Cafe | bar | http://www.miahookahcafe.com | 39.9871 | -83.0018
+Mid City Garage | bar | http://midcitygarage.com/ | 39.9386 | -82.991
+Milestone 229 | restaurant | https://milestone229.com | 39.9567 | -83.0036
+Milo Arts | gallery | http://www.miloarts.com/ | 39.9833 | -82.9881
+Minelli's Pizza | restaurant | http://www.minellispizza.com/ | 39.9775 | -83.1021
+Mosley's Eats and Treats | restaurant | http://www.mosleysmeatmarket.com | 40.0006 | -83.1528
+Movies 11 Dine-in at Mill Run | cinema | http://www.movies11.us/ | 40.0304 | -83.1136
+Natural Talent LLC | dance | http://naturaltalentstudio.com/ | 39.9556 | -83.0632
+New Asian Wok | restaurant | https://asianwokdelivery.com | 39.943 | -83.0918
+Nile Vegan | restaurant | http://www.nilevegan.com/ | 39.9745 | -83.0364
+Ninja Grill | restaurant | http://ninjagrillusa.com/ | 40.006 | -83.0088
+Nostalgia Brewing | bar | http://www.nostalgiabrewing.com/ | 40.0199 | -82.8797
+Nu Flavor Gourmet Kitchen | restaurant | https://nuflavagourmetkitchen.com | 39.9319 | -82.9837
+OX-B's Chicken | restaurant | https://oxbs.com | 39.9863 | -83.0055
+Oddfellows Liquor Bar | bar | http://www.oddfellowsliquorbar.com | 39.9836 | -83.0047
+Ohio Designer Craftsmen | gallery | http://www.ohiocraft.org/ | 39.989 | -83.0504
+Ohioana Book Festival | arts | https://ohioanabookfestival.org | 39.96 | -82.9978
+Open Door | gallery | https://opendoorcolumbus.org | 39.9746 | -83.0314
+Oscar's | restaurant | http://hdrestaurants.com/ | 39.9641 | -83.0009
+Pacific Eatery | restaurant | http://www.pacificeatery.com | 40.0511 | -83.0494
+Pacifico Mexican Salvadorean Bar and Grill | bar | https://www.mexicangrillcolumbus.com | 39.9717 | -82.9127
+Palle by Moretti | bar | http://www.pallebymoretti.com/ | 39.988 | -83.0332
+Papa Giorgios | restaurant | http://papagiorgiosohio.com | 40.0644 | -83.0602
+Papa Joe's Pizza | restaurant | http://www.yohanpizza.com | 39.9519 | -82.9952
+Pattycake Bakery | cafe | http://www.pattycakebakery.com/ | 40.041 | -83.0182
+Phlex Fitness | dance | http://www.phlexfitness.com | 39.9947 | -82.8543
+Pink Pistachio Cafe | cafe | http://pinkpistachio.co | 39.973 | -83.0441
+Pinnell Dance Centre | dance | http://www.pinnelldancecentre.com/ | 40.0194 | -82.8881
+Pistacia Vera | cafe | http://www.pistaciavera.com/ | 39.9513 | -82.996
+Pizzanos Express | restaurant | http://pizzanosexpress.com/ | 39.9474 | -82.9824
+Pj Chicken and Fish | restaurant | http://pjchickenfish.amlnk.com/ | 39.9308 | -82.9645
+Pocket Produce | restaurant | http://www.pocketproduce.com | 40.0334 | -83.016
+Poke Bunny | restaurant | http://www.pokebunnyllc.com/ | 39.964 | -82.9981
+Post Time Lounge | restaurant | https://www.posttimelounge.com | 39.8774 | -83.0556
+Pride Meat | restaurant | http://www.pridemeatco.com/2016 | 39.9793 | -82.8754
+Qahwah House Coffee - Columbus | cafe | http://www.qahwahhouse.com | 39.9566 | -82.9942
+Racing Line | games | http://www.racinglinecbus.com/ | 39.9677 | -82.9975
+Random Precision Brewing Company | brewery | https://www.randomprecisionbrewing.com | 40.0899 | -83.0535
+Ray Ray's Hog Pit Franklinton | restaurant | https://rayrayshogpit.com/links | 39.9579 | -83.0115
+Red Chili Asian Kitchen | restaurant | https://redchiliasiankitchen.com/ | 40.0021 | -83.0084
+Red Door BBQ | restaurant | http://www.reddoorbbq.com | 39.9552 | -83.0287
+Red Snapper West Indian & American Restaurant | restaurant | http://www.columbuscvb.org | 39.9576 | -82.9491
+Red White And Boom | arts | https://redwhiteandboom.org | 39.9802 | -83.0147
+Reed Arts | gallery | http://www.reedarts.com/ | 39.9844 | -83.0304
+Renovo Fitness | restaurant | http://www.renovofitness.com | 40.0311 | -83.1267
+Restaurant Silla | restaurant | http://www.restaurantsilla.com/ | 40.0563 | -83.0678
+Roadhouse Grill | restaurant | http://www.roadhousegrill.com | 39.8873 | -82.9981
+Rockwell | bar | https://lawrockwell.com/ | 39.96 | -82.9996
+Roger's Cafe | cafe | http://rogerscafe.com | 39.9623 | -83.0019
+Round II | bar | https://www.cafesround2.com | 39.9845 | -83.0445
+Royal Flamingo Coffee House | cafe | http://royalflamingocoffee.com/ | 39.9909 | -83.0319
+SGT Coffee Co. | cafe | http://sgtcoffee.co/ | 40.0212 | -82.878
+Saba | restaurant | https://sabacolumbus.com | 39.9625 | -82.9579
+Sacred Palm | bar | https://www.sacred-palm.com/ | 39.9717 | -83.0027
+San Francisco Oven | restaurant | http://sanfranciscooven.com/ | 39.9599 | -82.9984
+Sassafras Bakery | cafe | https://sassafrasbakery.com | 40.0873 | -83.0188
+Satori Ramen Bar | restaurant | https://www.satoriramenbar.com/ | 39.9717 | -83.0045
+Savor Bar & Grill | bar | https://www.savorbarandgrill.com | 39.9149 | -82.8611
+Schwebel's Bakery | cafe | https://www.schwebels.com | 39.9868 | -82.9091
+Scioto Arts Market | market | https://www.sciotoartsmarket.com/ | 39.9581 | -83.0127
+Scores Columbus | bar | http://www.scorescolumbus.net | 40.0655 | -83.0943
+Scotty's Cafe | restaurant | https://www.cafecolumbusoh.com | 39.9715 | -82.9214
+Scramblers Restaurants | restaurant | http://www.scramblermaries.com | 39.9933 | -83.1511
+Screens At The Continent | cinema | https://www.screens8.net | 40.0941 | -82.9919
+Seitan's Realm | restaurant | http://seitansrealm.com/ | 40.0334 | -83.0162
+Seoul Food On The Go | restaurant | http://www.seoulfoodonthego.com | 39.985 | -83.0637
+Seven Little Sliders | restaurant | http://sevenlittlesliders.com | 40.1029 | -83.0148
+Sexton's Burger Bar | restaurant | http://www.sextonsburgerbar.com/ | 40.042 | -82.8634
+Shang Shan | Chinese | restaurant | https://www.shangshanoh.com | 39.964 | -82.9814
+Shining Diamonds Dance Studio | dance | http://shiningdiamondsds.com/ | 39.9208 | -82.8787
+Shrimp Lips Seafood and Chicken | restaurant | http://Www.shrimplips.com/ | 39.9302 | -82.9839
+Signature Wines LLC | winery | http://www.signaturewinesofohio.com/ | 39.9422 | -82.8941
+Slap'n Macs Soul Food & Seafood Llc | restaurant | http://slapnmacssoulfoodandseafood.godaddysites.com | 39.9242 | -82.8292
+Slapping Wings | restaurant | http://slappingwingsllc.com | 40.0318 | -82.9704
+Smoked On High BBQ | restaurant | http://www.smokedonhigh.com/ | 39.9467 | -82.9979
+Soluna Cafe Bakery | cafe | http://www.solunacafe.com | 39.96 | -82.9918
+South Of Lane | cafe | http://www.southoflanecafe.com | 40.0 | -83.062
+Southern Cafe | restaurant | https://www.southerncafecolumbus.com/ | 39.9903 | -82.9869
+Speakeasy Bakery | cafe | http://www.speakeasybaker.com/ | 39.9625 | -82.9569
+Speckled Hen Farm | market | http://www.speckledhenfarm.com | 40.0875 | -83.0185
+Spice Theory | restaurant | http://spicetheory.net/ | 39.9966 | -82.8331
+Spicy Cup Cafe & Bakery | cafe | https://www.spicycupcafe.com | 40.086 | -82.965
+Spud's | bar | http://www.iwaynet.net | 40.0561 | -83.0678
+St. Stephen's Community House | community | https://saintstephensch.org | 40.0007 | -82.9679
+Stadium Sports Bar & Grill | restaurant | http://stadiumsportsgrillsd.com/spfshmenu.htm | 40.0045 | -83.1527
+Star Kitchen Cafe | cafe | http://www.starkitchencafe.com/ | 39.9319 | -82.9963
+Stauf's Coffee | cafe | http://www.staufs.com | 39.9887 | -83.0131
+Stonebrick Cafe | cafe | http://stonebrickcafe.com | 40.0631 | -83.0453
+Studio Glow Fitness | dance | http://studioglowfitness.com/ | 40.0905 | -83.0505
+Studios on High Gallery | gallery | http://www.studiosonhigh.com/ | 39.9764 | -83.0033
+Surly Girl Saloon | bar | https://surlygirlsaloon.com | 39.9854 | -83.005
+Sycamore | cafe | http://sycamoregv.com/ | 39.9491 | -82.9909
+TES CAFE | restaurant | http://www.1tescafe.com/ | 40.0359 | -82.9649
+Taft’s Brewpourium | bar | https://taftsbeer.com | 39.9611 | -83.0124
+Talita's Southwest Cafe | restaurant | http://talitas.com/ | 39.9799 | -83.0629
+Tammy's Pizza - Hoover At Rt-665 | restaurant | https://tammyspizza.com | 39.8421 | -83.0738
+Taqueria Guadalajara | restaurant | http://taqueriaguadalajaracolumbus.com/ | 40.0985 | -82.9493
+Taste Of Trini | club | http://www.luckysbarandgrille.com | 39.9239 | -82.879
+Teresa's Pizza | restaurant | https://teresaspizza.net | 39.9499 | -82.9728
+The 1126 Restaurant | restaurant | https://the1126columbus.com/ | 39.9854 | -83.0051
+The Bearded Baker | cafe | http://thebeardedbakerllc.com/ | 39.957 | -82.9206
+The Bier Stube | bar | http://www.bier-stube.com | 39.9925 | -83.0071
+The Blarney Stone Tavern | restaurant | http://www.blarneystonetavern.com | 40.0897 | -83.0504
+The Cheesecake Girl | cafe | https://www.thecheesecakegirl.com | 40.0343 | -83.1599
+The Crafty Pint | bar | http://craftypint.net | 40.0903 | -83.0503
+The Discovery District | museum | https://www.discoverydistrictcolumbus.org/ | 39.9634 | -82.991
+The Dry Mill | bar | https://thedrymill.com | 39.961 | -82.9961
+The Fig Room | hall | https://www.figroom.biz | 39.9762 | -83.0028
+The Fives Columbus | hall | https://thefivescolumbus.com | 39.9679 | -83.0154
+The French Loaf - A Cottage Bakery | cafe | http://www.frenchloafbakery.com/ | 39.9632 | -82.9658
+The House Restaurant | restaurant | http://www.idleawhileohio.com | 39.9392 | -82.8317
+The Jubilee Museum | museum | http://jubileemuseum.org/ | 39.959 | -83.0176
+The KING | music | http://www.contrast.church/theking | 39.9911 | -83.0304
+The Laughing Ogre | books | http://www.laughingogrecomics.blogspot.com/ | 40.0489 | -83.0199
+The Light of Seven Matchsticks | restaurant | https://thelightofsevenmatchsticks.com/home | 40.0767 | -83.0194
+The Lounge - Capital University | bar | http://www.momentfeed.com | 39.9567 | -82.9405
+The Market At Ziggy's Place | market | http://marketatziggysplace.com/ | 40.0716 | -82.8917
+The Marketplace on Neil | cafe | http://thecolumbusmarketplace.com/ | 39.994 | -83.0141
+The Mercury Diner | restaurant | http://themercurydiner.com/ | 39.9512 | -82.9827
+The Morning Ritual | cafe | https://www.morningritual.com/ | 39.9576 | -83.0
+The Mug | bar | http://themuggahanna.com | 40.0191 | -82.889
+The Nine | bar | http://thenineplated.com/ | 40.0767 | -83.0194
+The Ohio Taproom | bar | http://theohiotaproom.com/ | 39.9847 | -83.04
+The Olde Towne Tavern | bar | https://www.theoldetownetavern.com/ | 39.9629 | -82.9765
+The Original Goodie Shop | cafe | http://www.TheOriginalGoodieShop.com/ | 40.0142 | -83.0685
+The Pizzuti Collection | hall | http://www.pizzuticollection.org | 39.9751 | -83.0045
+The Point on Main Street | bar | http://www.thepointonmain.com/ | 39.9558 | -82.8498
+The Pour House | bar | http://www.pourhousetavern.com/ | 40.0191 | -82.8798
+The Rossi Kitchen + Bar | bar | https://www.rossikitchenandbar.com/ | 39.9806 | -83.0045
+The Sauce Boiling Seafood Express | restaurant | http://thesaucebse.com | 40.0199 | -82.8668
+The Savoy Club | club | https://www.thesavoyclub.net | 39.9408 | -82.8329
+The Seasoned Farmhouse | arts | http://theseasonedfarmhouse.com/ | 40.037 | -83.0171
+The Stable | brewery | https://www.stablecolumbus.com/ | 39.9208 | -82.9957
+The Thurman Cafe | restaurant | http://www.thethurmancafe.com/ | 39.9395 | -82.9911
+The Vanderelli Room | gallery | http://www.thevanderelliroom.com | 39.9562 | -83.0123
+The Vic Village Tavern | bar | http://thevvtavern.com/ | 39.9872 | -83.0125
+The Whitney House | restaurant | http://thewhitneyhouserestaurant.com/ | 40.0875 | -83.0178
+The Worthington Inn | restaurant | http://www.worthingtoninn.com/ | 40.0869 | -83.0185
+Tipsy Tacos | restaurant | http://tipsy-tacos.com/ | 40.003 | -82.9983
+Tommy's Diner | restaurant | http://www.tommysdiner.com | 39.9594 | -83.025
+Tri-Village Chamber Partnership | community | https://chamberpartnership.org/ | 40.0067 | -83.0564
+Trillium Kitchen | restaurant | http://indian-kitchen.com | 40.0099 | -83.0104
+Union Cafe | club | http://unioncafe.com/ | 39.9784 | -83.0035
+Uss Slater | museum | https://www.ussslater.org | 40.0259 | -83.0581
+Villa Bonita Mexican Restaurant | restaurant | https://villabonitacolumbus.com/ | 40.0662 | -83.0936
+Vino Vino | bar | http://figliopizza.com | 39.9857 | -83.0449
+Wang’s Chinese Kitchen | restaurant | https://wangschinesekitchen.com | 39.9859 | -82.9841
+Watershed Distillery | bar | http://www.watersheddistillery.com/ | 39.9923 | -83.0371
+Welcome To The Farm | bar | https://welcometothefarm.com/columbus | 39.981 | -83.0041
+Whirlwind Dance Company | dance | https://www.whirlwinddance.com/ | 39.9352 | -82.9923
+Windchimes Chinese Restaurant | restaurant | http://www.windchimeschinese.com/ | 40.0709 | -83.1186
+WingDepo | restaurant | https://wingdepo.com | 39.9021 | -83.0782
+Wings & Stuff | restaurant | http://www.wingsandstuff.com/ | 39.9365 | -82.8981
+Winston's Coffee and Waffles | cafe | http://www.winstonscoffeeandwaffles.com/ | 40.0373 | -83.0008
+Woodhouse Vegan | restaurant | https://woodhousevegan.com | 39.9753 | -83.0035
+Worm Zone | music | http://flavors.me/wormzone | 40.0121 | -83.0043
+Worth | cafe | http://eatworth.com | 39.9586 | -82.9645
+Wycliff's Kitchen | restaurant | http://www.wycliffskitchen.com | 40.0984 | -82.9491
+Yellow Springs Brewery Taproom and Kitchen | brewery | https://www.yellowspringsbrewery.com/columbus-private-events | 40.0218 | -83.0023
+Yoshi | restaurant | http://yoshiyum.com/ | 39.993 | -83.0066
+Zoe's Kitchen | restaurant | https://www.zoe-s-kitchen.com | 39.9282 | -82.8787
+sparkspace | hall | http://www.sparkspace.com/ | 39.968 | -83.0053
+火烧云 Fiery Sky Asian Kitchen | restaurant | http://fieryskyasiankitchen.com/ | 40.0642 | -83.0581

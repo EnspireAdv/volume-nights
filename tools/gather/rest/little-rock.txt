@@ -1,0 +1,78 @@
+42 Bar and Table | restaurant | http://www.42barandtable.org/ | 34.7465 | -92.2584
+50/50 sports den | bar | http://littlerock.eventful.com/venues/5050-sports-den-/V0-001-008488403-0 | 34.724 | -92.3226
+500 Grill | restaurant | http://tiny.cc/500Grill | 34.7466 | -92.2893
+@ The Corner Diner- Little Rock | restaurant | http://www.thecornerlr.com | 34.7477 | -92.269
+AR Innovation Hub | community | http://www.arhub.org | 34.7567 | -92.2662
+Allsopp & Chapple Restaurant + Bar | bar | http://allsoppandchapple.com/ | 34.7451 | -92.2649
+Arkansas National Guard Post Exchange | restaurant | https://APEXArkansas.com/ | 34.8235 | -92.2824
+Bamboo Hibachi NLR | restaurant | https://jawy.top/bamboo-hibachi-nlr | 34.7957 | -92.2713
+Bobbie D's Southern Cuisine | restaurant | http://bobbiedcatering.blogspot.com/ | 34.6891 | -92.3128
+Bray Gourmet | restaurant | http://www.braygourmet.com/ | 34.7456 | -92.273
+Brick Oven Pizza Co. | restaurant | http://brickovenonline.com | 34.8039 | -92.4287
+Bruster's Real Ice Cream | restaurant | http://www.brusters.com/localstores/index.asp?storenum=337 | 34.8019 | -92.4365
+Buenos Aires Grill & Cafe | restaurant | http://BuenosAiresGrillCafe.com/ | 34.7474 | -92.2636
+China Express | restaurant | https://americanrestroom.org | 34.8047 | -92.2526
+China Max | restaurant | https://archinamax.com | 34.6615 | -92.4079
+China Taste (Maumelle) | restaurant | http://www.chinatastetown.com/ | 34.8288 | -92.3908
+China Taste | restaurant | https://www.chinatastear.com | 34.7587 | -92.3784
+Chinese Pavilion | restaurant | http://www.chinesepavilionrestaurant.com/ | 34.8281 | -92.2303
+Coffee Beanery | cafe | http://www.coffeebeanery.com | 34.7625 | -92.4537
+Cozymel's | restaurant | http://www.cozymels.com/ | 34.7546 | -92.3964
+Cregeen's Irish Pub | bar | http://www.cregeens.com/ | 34.7561 | -92.2681
+Dancers' Corner | dance | http://www.DancersCornerLR.com/ | 34.7697 | -92.3565
+Dave's Place | restaurant | https://www.davesplacerestaurant.com | 34.7469 | -92.2733
+Draft + Table | restaurant | http://www.draftandtable.com/ | 34.7562 | -92.2679
+El Porton | restaurant | http://www.elportonmexicanrestaurants.com/ | 34.7983 | -92.2187
+Fantastic China | restaurant | http://fantasticchinarestaurant.com | 34.7694 | -92.3396
+Flora Jean's | restaurant | http://eatcleanflorajeans.com | 34.7454 | -92.2663
+Forty Two | restaurant | http://dineatfortytwo.com | 34.7467 | -92.2584
+Gorditas Paty | restaurant | http://gorditaspatylr.com/ | 34.6822 | -92.3433
+Grills On Wheels | restaurant | http://www.grillsonwheels.co | 34.7464 | -92.2851
+Gus's World Famous Fried Chicken | restaurant | http://www.gusfriedchicken.com | 34.7478 | -92.2674
+Hawgs Blues Cafe | restaurant | http://hawgzbluescafe.com | 34.8059 | -92.2512
+Hazel's Public House | restaurant | http://hazelspublichouse.com/ | 34.7477 | -92.2681
+Heights Taco And Tamale Llc | restaurant | https://www.heightstacotamale.com | 34.7625 | -92.3089
+Iriana's Pizza | restaurant | https://irianaspizza.com | 34.7477 | -92.269
+Jazz At The Joint | bar | http://www.jazzatthejoint.org/ | 34.7566 | -92.2679
+Juicy Seafood | restaurant | http://www.juicyseafoodtogo.com/ | 34.7951 | -92.403
+Kris & Sam's | cafe | http://krisandsams.com | 34.7433 | -92.4077
+La Terraza Rum & Lounge | restaurant | https://laterrazahillcrest.com/ | 34.7663 | -92.3396
+Lakewood Fish and Seafood House | restaurant | http://lwfsh.com/ | 34.7996 | -92.239
+Las Palmas Tacos Y Mas | restaurant | http://laspalmas-arkansas.com/ | 34.7949 | -92.216
+Littlefield's Cafe | restaurant | http://littlefields.food74.com | 34.8206 | -92.2369
+Los Cabos Mexican Restaurant | restaurant | https://loscabosmexkitchen.com/ | 34.7977 | -92.4168
+McBride's Cafe | cafe | https://opmap.top/mc-bride-s-cafe | 34.7451 | -92.3796
+McCafferty Irish Arts Center (McCafferty Irish Dance / McCafferty Irish Feis Foundation) | dance | http://mccaffertyacademy.weebly.com/ | 34.7409 | -92.3521
+Mcclard’s Bar-b-q | restaurant | https://mcclards.com | 34.6681 | -92.4194
+Mr. Chen's Authentic Chinese Restaurant | restaurant | http://www.mrchenschinese.com | 34.7156 | -92.3406
+Mr. Hui's | restaurant | https://www.beyondmenu.com/46030/little-rock/mr--hui-s-little-rock-72212.aspx | 34.7928 | -92.4027
+North Little Rock History Commission | museum | http://www.nlrhistory.com | 34.7584 | -92.2675
+Old Mill Bread Bakery and Cafe | cafe | http://www.oldmillbread.com | 34.7524 | -92.4085
+Outdoor Soul Food Cafe LLC | restaurant | https://outdoorsoulfoodcafellc.foodamigos-storefront.com/ | 34.7183 | -92.3503
+Pickled Solutions LLC | community | https://motorclubofamerica.com/vwjackson | 34.7533 | -92.3347
+Premium Refreshment Services | cafe | http://www.premiumrefreshment.com | 34.7752 | -92.2099
+Prospect Sports Bar | bar | https://prospectsportsbar.net/ | 34.77 | -92.3353
+R & M Café | cafe | https://www.rmeaterygroup.com/r-m-cafe | 34.7472 | -92.2727
+Red Door Gallery & Framing Studio | gallery | https://aymag.com/finalists-ays-best-of-2026/#/gallery/?group=537358 | 34.7897 | -92.2605
+Rivera Italian Restaurant | restaurant | http://www.riveralittlerock.com/ | 34.7885 | -92.2143
+Roadhouse Grill | restaurant | http://www.roadhousegrill.com/ | 34.7873 | -92.2264
+Rock City Taco & Margarita Bar | bar | https://www.rockcitytaco.com | 34.7455 | -92.2666
+Rosie's Pot & Kettle Cafe | restaurant | http://Rosiespotandkettle.com/ | 34.7326 | -92.2419
+SAMU Bar Sushi Hibachi | restaurant | https://samubarsushihibachi.netlify.app/ | 34.7698 | -92.4561
+Saddle Creek Woodfired Grill | cafe | https://saddlecreekwoodfiredgrill.com | 34.7968 | -92.2324
+Sharks Fish and Chicken | restaurant | https://www.sharksjohnbarrow.com/ | 34.7105 | -92.3727
+Shotgun Dan's Pizza | restaurant | http://www.shotgundans.com/ | 34.7534 | -92.3958
+Sonny Williams Steak Room | cafe | http://www.sonnywilliamssteakroom.com/ | 34.7475 | -92.2654
+Steak-Out | cafe | http://www.steakout.com/ | 34.7545 | -92.3896
+Sushi Cafe | restaurant | http://sushicaferocks.com | 34.7701 | -92.3393
+Sweet Cheeks Soul Cafe and Dessert Bar | restaurant | http://www.sweetcheekssoul.com/ | 34.7689 | -92.3399
+The Box | restaurant | https://vindy.top/the-box | 34.7437 | -92.283
+The New 610 Center | restaurant | http://610Center.com/ | 34.7431 | -92.2737
+The Purple Cow Restaurant | restaurant | http://www.ilovepurplecow.com/ | 34.748 | -92.4029
+The Tavern Sports Grill | restaurant | http://www.thetavernsportsgrill.com | 34.768 | -92.4593
+Three Fold Noodles and Dumpling | restaurant | http://eat3fold.com | 34.7426 | -92.2713
+Tortas Mexico | restaurant | http://www.tortasmexico.com | 34.7895 | -92.277
+Tower Building of the Little Rock Arsenal | museum | http://www.arkmilitaryheritage.com | 34.7383 | -92.2653
+Verizon Arena | sport | http://www.verizonarena.com/ | 34.7551 | -92.2644
+Westover Hills' Farmers Market | market | http://www.westoverhills.org/ | 34.7708 | -92.3459
+Yeh Mon | restaurant | http://Yehmonrestaurant.com/ | 34.7558 | -92.4068

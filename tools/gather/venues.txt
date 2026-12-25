@@ -1,0 +1,1841 @@
+# Places to go out that the open map often misses or has without a website. The finder looks at each one's own site for a calendar.
+# @city, then: name | kind | address
+@san-diego
+Casbah | music | https://www.casbahmusic.com
+Belly Up | music | https://www.bellyup.com
+Soda Bar | music | https://www.sodabarmusic.com
+Music Box | music | https://musicboxsd.com
+Brick by Brick | music | https://www.brickbybrick.com
+Observatory North Park | music | https://www.observatorysd.com
+Humphreys Backstage Live | music | https://www.humphreysbackstagelive.com
+Humphreys Concerts | music | https://humphreysconcerts.com
+Winstons | music | https://www.winstonsob.com
+The Holding Company | music | https://www.theholdingcompanyob.com
+The Sound | music | https://thesoundsd.com
+Quartyard | music | https://quartyardsd.com
+Ramona Mainstage | music | https://www.ramonamainstage.com
+The Rady Shell | music | https://www.theshell.org
+San Diego Symphony | theater | https://www.sandiegosymphony.org
+Dizzy's | music | https://www.dizzysjazz.com
+Tio Leo's | music | https://www.tioleos.com
+Navajo Live | bar | https://navajolive.com
+Whistle Stop | bar | https://www.whistlestopbar.com
+The Ould Sod | bar | https://www.theouldsod.com
+Seven Grand | bar | https://sevengrandbars.com/san-diego
+Moonshine Flats | club | https://moonshineflats.com
+Moonshine Beach | club | https://moonshinebeachsd.com
+Spin | club | https://spinnightclub.com
+Rich's | club | https://www.richssandiego.com
+Urban Mo's | bar | https://urbanmos.com
+Gossip Grill | bar | https://www.gossipgrill.com
+Flicks | bar | https://www.sdflicks.com
+Kava Lounge | club | https://kavalounge.com
+Coin-Op | games | https://www.coinopsd.com
+American Comedy Co. | comedy | https://www.americancomedyco.com
+The Comedy Store La Jolla | comedy | https://thecomedystore.com/la-jolla
+Mic Drop Comedy | comedy | https://www-micdropcomedysandiego-com.seatengine.com/events
+National Comedy Theatre | comedy | https://www.nationalcomedy.com
+Mockingbird Improv | comedy | https://www.mockingbirdimprov.com
+Finest City Improv | comedy | https://www.finestcityimprov.com
+Diversionary Theatre | theater | https://www.diversionary.org
+The Old Globe | theater | https://www.theoldglobe.org
+La Jolla Playhouse | theater | https://lajollaplayhouse.org
+Cygnet Theatre | theater | https://cygnettheatre.org
+Lamb's Players Theatre | theater | https://www.lambsplayers.org
+New Village Arts | theater | https://newvillagearts.org
+North Coast Rep | theater | https://northcoastrep.org
+Moxie Theatre | theater | https://moxietheatre.com
+San Diego Musical Theatre | theater | https://sdmt.org
+Broadway San Diego | theater | https://www.broadwaysd.com
+San Diego Theatres | theater | https://sandiegotheatres.org
+The Conrad | theater | https://theconrad.org
+San Diego Opera | theater | https://www.sdopera.org
+California Center for the Arts | theater | https://artcenter.org
+Queen Bee's | dance | https://www.queenbeessd.com
+Cafe Sevilla | restaurant | https://www.cafesevilla.com/san-diego
+San Diego Folk Heritage | dance | https://sdfolkheritage.org
+The NAT | museum | https://www.sdnat.org
+Fleet Science Center | museum | https://www.fleetscience.org
+Mingei Museum | museum | https://mingei.org
+Museum of Contemporary Art San Diego | museum | https://mcasd.org
+Museum of Us | museum | https://museumofus.org
+Birch Aquarium | museum | https://aquarium.ucsd.edu
+San Diego Botanic Garden | garden | https://sdbg.org
+Japanese Friendship Garden | garden | https://www.niwa.org
+Digital Gym Cinema | cinema | https://digitalgym.org
+Pechanga Arena | sport | https://www.pechangaarenasd.com
+Frontwave Arena | sport | https://www.frontwavearena.com
+Snapdragon Stadium | sport | https://snapdragonstadium.com
+Sycuan | music | https://www.sycuan.com
+Viejas | music | https://viejas.com
+Stone Brewing | brewery | https://www.stonebrewing.com
+Societe Brewing | brewery | https://societebrewing.com
+Karl Strauss | brewery | https://www.karlstrauss.com
+Fall Brewing | brewery | https://fallbrewingcompany.com
+Thorn Brewing | brewery | https://thorn.beer
+Novo Brazil | brewery | https://novobrew.com
+Eppig Brewing | brewery | https://www.eppigbrewing.com
+AleSmith | brewery | https://alesmith.com
+Burning Beard | brewery | https://www.burningbeardbrewing.com
+Coronado Brewing | brewery | https://coronadobrewing.com
+Bay City Brewing | brewery | https://baycitybrewingco.com
+Kilowatt Brewing | brewery | https://kilowatt.beer
+Blind Lady Ale House | bar | https://blindladyalehouse.com
+Pizza Port | brewery | https://www.pizzaport.com
+Verbatim Books | books | https://www.verbatim-books.com
+Mysterious Galaxy | books | https://www.mystgalaxy.com
+The Book Catapult | books | https://www.thebookcatapult.com
+Game Empire | games | https://www.gameempire.com
+ArtPower at UC San Diego | music | https://artpower.ucsd.edu
+San Diego Made | market | https://sandiegomade.org
+Bread and Salt | arts | https://www.breadandsaltsandiego.com
+Tenth Avenue Arts Center | arts | https://tenthavenuearts.com
+Vision Center | music | https://visionsd.com
+San Diego Chess & Social | games | https://www.chessandsocial.com
+San Diego Mahjong Club | games | https://www.sandiegomahjong.org
+Firehouse Swing Dance | dance | https://www.firehouseswingdance.com
+First Saturday Swing | dance | https://firstsaturdayswing.wordpress.com
+San Diego Lindy Circle | dance | https://www.lindycircle.org
+San Diego Swing Dance Club | dance | https://www.sandiegoswingdance.com
+Two Scientists Walk Into a Bar | museum | https://www.fleetscience.org/events/two-scientists-walk-bar
+@new-york
+Baby's All Right | music | https://babysallright.com
+Elsewhere | club | https://www.elsewherebrooklyn.com
+House of Yes | club | https://www.houseofyes.org
+Public Records | club | https://publicrecords.nyc
+Nowadays | club | https://nowadays.nyc
+Good Room | club | https://www.goodroombk.com
+Brooklyn Bowl | music | https://www.brooklynbowl.com/brooklyn
+Music Hall of Williamsburg | music | https://www.musichallofwilliamsburg.com
+Blue Note | music | https://www.bluenotejazz.com/nyc
+Village Vanguard | music | https://villagevanguard.com
+Smalls and Mezzrow | music | https://www.smallslive.com
+Birdland | music | https://www.birdlandjazz.com
+Jazz at Lincoln Center | music | https://jazz.org
+Smoke Jazz Club | music | https://smokejazz.com
+The Iridium | music | https://www.theiridium.com
+City Winery | music | https://citywinery.com/new-york-city
+Le Poisson Rouge | music | https://www.lpr.com
+Joe's Pub | music | https://publictheater.org/joes-pub
+Sony Hall | music | https://sonyhall.com
+Drom | music | https://dromnyc.com
+Nublu | music | https://nublu.net
+Barbes | music | https://www.barbesbrooklyn.com
+Jalopy Theatre | music | https://jalopytheatre.org
+Pianos | music | https://www.pianosnyc.com
+Arlene's Grocery | music | https://www.arlenesgrocerynyc.com
+The Bitter End | music | https://bitterend.com
+Cafe Wha? | music | https://cafewha.com
+Union Pool | music | https://www.union-pool.com
+TV Eye | music | https://tveyenyc.com
+Knockdown Center | club | https://knockdown.center
+Roulette | music | https://roulette.org
+National Sawdust | music | https://www.nationalsawdust.org
+SOB's | music | https://sobs.com
+Racket | music | https://racketnyc.com
+C'mon Everybody | club | https://www.cmoneverybody.com
+3 Dollar Bill | club | https://www.3dollarbillbk.com
+Shrine | music | https://www.shrinenyc.com
+Terraza 7 | music | https://terraza7.com
+Swing 46 | dance | https://www.swing46.nyc
+Comedy Cellar | comedy | https://www.comedycellar.com
+The Stand | comedy | https://thestandnyc.com
+Gotham Comedy Club | comedy | https://gothamcomedyclub.com
+New York Comedy Club | comedy | https://newyorkcomedyclub.com
+Union Hall | comedy | https://www.unionhallny.com
+The Bell House | comedy | https://www.thebellhouseny.com
+Littlefield | comedy | https://littlefieldnyc.com
+Caveat | comedy | https://caveat.nyc
+UCB | comedy | https://ucbcomedy.com
+Asylum NYC | comedy | https://asylumnyc.com
+Magnet Theater | comedy | https://magnettheater.com
+Q.E.D. | comedy | https://qedastoria.com
+BAM | theater | https://www.bam.org
+St. Ann's Warehouse | theater | https://stannswarehouse.org
+Carnegie Hall | music | https://www.carnegiehall.org
+Metropolitan Opera | theater | https://www.metopera.org
+Symphony Space | theater | https://www.symphonyspace.org
+The Town Hall | theater | https://thetownhall.org
+Apollo Theater | theater | https://www.apollotheater.org
+Flushing Town Hall | theater | https://www.flushingtownhall.org
+The Joyce | theater | https://www.joyce.org
+La MaMa | theater | https://www.lamama.org
+Nuyorican Poets Cafe | arts | https://www.nuyorican.org
+Bowery Poetry | arts | https://www.bowerypoetry.com
+92NY | arts | https://www.92ny.org
+Pioneer Works | arts | https://pioneerworks.org
+Strand | books | https://www.strandbooks.com
+McNally Jackson | books | https://www.mcnallyjackson.com
+Greenlight Bookstore | books | https://www.greenlightbookstore.com
+Books Are Magic | books | https://booksaremagic.net
+Film Forum | cinema | https://filmforum.org
+Metrograph | cinema | https://metrograph.com
+IFC Center | cinema | https://www.ifccenter.com
+Film at Lincoln Center | cinema | https://www.filmlinc.org
+Whitney Museum | museum | https://whitney.org
+Guggenheim | museum | https://www.guggenheim.org
+Brooklyn Museum | museum | https://www.brooklynmuseum.org
+Museum of the City of New York | museum | https://www.mcny.org
+Museum of the Moving Image | museum | https://movingimage.org
+Poster House | museum | https://posterhouse.org
+Rubin Museum | museum | https://rubinmuseum.org
+Barclays Center | sport | https://www.barclayscenter.com
+Hex and Company | games | https://www.hexnyc.com
+Brooklyn Brewery | brewery | https://brooklynbrewery.com
+Stonewall Inn | bar | https://thestonewallinnnyc.com
+@los-angeles
+The Troubadour | music | https://troubadour.com
+The Roxy | music | https://www.theroxy.com
+Whisky a Go Go | music | https://whiskyagogo.com
+The Echo and Echoplex | music | https://www.theecho.com
+Lodge Room | music | https://www.lodgeroomhlp.com
+Zebulon | music | https://zebulon.la
+The Moroccan Lounge | music | https://www.themoroccan.com
+Teragram Ballroom | music | https://www.teragramballroom.com
+El Rey Theatre | music | https://www.theelrey.com
+Hotel Cafe | music | https://www.hotelcafe.com
+The Mint | music | https://themintla.com
+The Baked Potato | music | https://www.thebakedpotato.com
+Catalina Jazz Club | music | https://catalinajazzclub.com
+Vibrato | music | https://vibratogrilljazz.com
+Sam First | music | https://www.samfirstbar.com
+The Smell | music | https://www.thesmell.org
+McCabe's | music | https://www.mccabes.com
+The Regent Theater | music | https://www.regenttheater.com
+The Belasco | music | https://www.thebelasco.com
+Exchange LA | club | https://exchangela.com
+Avalon Hollywood | club | https://avalonhollywood.com
+Sound Nightclub | club | https://soundnightclub.com
+Academy LA | club | https://academy.la
+Catch One | club | https://catch.one
+La Cita | club | https://www.lacitabar.com
+The Virgil | bar | https://www.thevirgil.com
+Gold-Diggers | bar | https://www.gold-diggers.com
+Harvelle's | music | https://harvelles.com
+Los Globos | club | https://www.clublosglobos.com
+The Conga Room | dance | https://www.congaroom.com
+El Floridita | dance | https://www.elfloridita.com
+The Comedy Store | comedy | https://thecomedystore.com
+Laugh Factory | comedy | https://www.laughfactory.com/hollywood
+The Groundlings | comedy | https://www.groundlings.com
+UCB | comedy | https://ucbcomedy.com
+Dynasty Typewriter | comedy | https://www.dynastytypewriter.com
+Largo | comedy | https://largo-la.com
+The Elysian | comedy | https://www.elysiantheater.com
+Flappers | comedy | https://www.flapperscomedy.com
+The Ice House | comedy | https://icehousecomedy.com
+Center Theatre Group | theater | https://www.centertheatregroup.org
+Pantages | theater | https://www.broadwayinhollywood.com
+Geffen Playhouse | theater | https://www.geffenplayhouse.org
+Pasadena Playhouse | theater | https://www.pasadenaplayhouse.org
+LA Phil | music | https://www.laphil.com
+The Broad Stage | theater | https://broadstage.org
+The Wallis | theater | https://thewallis.org
+REDCAT | arts | https://www.redcat.org
+Highways | arts | https://highwaysperformance.org
+Getty | museum | https://www.getty.edu
+LACMA | museum | https://www.lacma.org
+Hammer Museum | museum | https://hammer.ucla.edu
+Academy Museum | museum | https://www.academymuseum.org
+Natural History Museum | museum | https://nhm.org
+Huntington | garden | https://www.huntington.org
+Descanso Gardens | garden | https://www.descansogardens.org
+Griffith Observatory | museum | https://griffithobservatory.org
+New Beverly Cinema | cinema | https://thenewbev.com
+American Cinematheque | cinema | https://www.americancinematheque.com
+Vidiots | cinema | https://vidiotsfoundation.org
+The Last Bookstore | books | https://www.lastbookstorela.com
+Skylight Books | books | https://www.skylightbooks.com
+Book Soup | books | https://www.booksoup.com
+Vroman's | books | https://vromansbookstore.com
+Angel City Brewery | brewery | https://angelcitybrewery.com
+Arts District Brewing | brewery | https://artsdistrictbrewing.com
+Crypto.com Arena | sport | https://www.cryptoarena.com
+Hollywood Palladium | music | https://thehollywoodpalladium.com
+The Wiltern | music | https://www.wiltern.com
+The Fonda | music | https://www.fondatheatre.com
+@chicago
+Empty Bottle | music | https://www.emptybottle.com
+Schubas | music | https://lh-st.com
+Metro | music | https://metrochicago.com
+Smartbar | club | https://smartbarchicago.com
+The Hideout | music | https://hideoutchicago.com
+Thalia Hall | music | https://www.thaliahallchicago.com
+Sleeping Village | music | https://sleeping-village.com
+Subterranean | music | https://subt.net
+Bottom Lounge | music | https://bottomlounge.com
+Beat Kitchen | music | https://www.beatkitchen.com
+Martyrs' | music | https://martyrslive.com
+House of Blues Chicago | music | https://chicago.houseofblues.com
+Buddy Guy's Legends | music | https://buddyguy.com
+Kingston Mines | music | https://kingstonmines.com
+Rosa's Lounge | music | https://rosaslounge.com
+B.L.U.E.S. | music | https://chicagobluesbar.com
+Green Mill | music | https://greenmilljazz.com
+Jazz Showcase | music | https://www.jazzshowcase.com
+Winter's Jazz Club | music | https://wintersjazzclub.com
+Andy's Jazz Club | music | https://andysjazzclub.com
+Constellation | music | https://constellation-chicago.com
+SPACE | music | https://www.evanstonspace.com
+Old Town School of Folk Music | music | https://www.oldtownschool.org
+City Winery | music | https://citywinery.com/chicago
+Epiphany Center | music | https://epiphanychi.com
+Fitzgerald's | music | https://www.fitzgeraldsnightclub.com
+Reggies | music | https://www.reggieslive.com
+Cobra Lounge | music | https://cobralounge.com
+Concord Music Hall | music | https://concordmusichall.com
+Park West | music | https://www.parkwestchicago.com
+The Vic | music | https://www.victheatre.com
+The Riviera | music | https://www.rivieratheatre.com
+The Salt Shed | music | https://www.saltshedchicago.com
+Radius | club | https://radius-chicago.com
+Spybar | club | https://www.spybarchicago.com
+Sound-Bar | club | https://sound-bar.com
+PRYSM | club | https://www.prysmchicago.com
+Berlin | club | https://www.berlinchicago.com
+Sidetrack | bar | https://www.sidetrackchicago.com
+Alhambra Palace | dance | https://www.alhambrapalacerestaurant.com
+Second City | comedy | https://www.secondcity.com
+Zanies | comedy | https://chicago.zanies.com
+Laugh Factory | comedy | https://www.laughfactory.com/chicago
+iO Theater | comedy | https://www.ioimprov.com
+The Lincoln Lodge | comedy | https://www.thelincolnlodge.com
+Annoyance Theatre | comedy | https://www.theannoyance.com
+Comedy Bar | comedy | https://comedybarchicago.com
+Den Theatre | comedy | https://thedentheatre.com
+Steppenwolf | theater | https://www.steppenwolf.org
+Goodman Theatre | theater | https://www.goodmantheatre.org
+Lookingglass Theatre | theater | https://lookingglasstheatre.org
+Chicago Shakespeare Theater | theater | https://www.chicagoshakes.com
+Chicago Symphony Orchestra | music | https://cso.org
+Lyric Opera | theater | https://www.lyricopera.org
+Harris Theater | theater | https://www.harristheaterchicago.org
+Auditorium Theatre | theater | https://auditoriumtheatre.org
+Old Town School | dance | https://www.oldtownschool.org/concerts
+Museum of Contemporary Art | museum | https://mcachicago.org
+Art Institute | museum | https://www.artic.edu
+Field Museum | museum | https://www.fieldmuseum.org
+Adler Planetarium | museum | https://www.adlerplanetarium.org
+Shedd Aquarium | museum | https://www.sheddaquarium.org
+Chicago Botanic Garden | garden | https://www.chicagobotanic.org
+Garfield Park Conservatory | garden | https://garfieldconservatory.org
+Music Box Theatre | cinema | https://musicboxtheatre.com
+Gene Siskel Film Center | cinema | https://www.siskelfilmcenter.org
+Women and Children First | books | https://www.womenandchildrenfirst.com
+Unabridged Bookstore | books | https://www.unabridgedbookstore.com
+Seminary Co-op | books | https://www.semcoop.com
+Volumes Bookcafe | books | https://www.volumesbooks.com
+Emporium | games | https://emporiumchicago.com
+Revolution Brewing | brewery | https://revbrew.com
+Half Acre | brewery | https://halfacrebeer.com
+Off Color Brewing | brewery | https://offcolorbrewing.com
+Goose Island | brewery | https://www.gooseisland.com
+United Center | sport | https://www.unitedcenter.com
+@houston
+White Oak Music Hall | music | https://whiteoakmusichall.com
+The Heights Theater | music | https://theheightstheater.com
+The Continental Club | music | https://continentalclub.com/houston
+Last Concert Cafe | music | https://lastconcert.com
+Warehouse Live | music | https://www.warehouselive.com
+House of Blues Houston | music | https://houston.houseofblues.com
+Rockefellers | music | https://rockefellershouston.com
+McGonigel's Mucky Duck | music | https://www.mcgonigels.com
+Dan Electro's | music | https://danelectros.com
+Numbers | club | https://numbersnight.com
+Stereo Live | club | https://stereolivehouston.com
+Bauhaus | club | https://bauhaushouston.com
+Neon Boots | dance | https://neonbootsclub.com
+Goodnight Charlie's | dance | https://www.goodnightcharlies.com
+Axelrad | bar | https://axelradbeergarden.com
+Eighteen Twenty | bar | https://www.1820barhouston.com
+Rudyard's | bar | https://www.rudyards.com
+Under the Volcano | bar | https://underthevolcanohouston.com
+Cezanne | music | https://cezannejazz.com
+Main Street Theater | theater | https://mainstreettheater.com
+Alley Theatre | theater | https://www.alleytheatre.org
+Stages | theater | https://stageshouston.com
+Theatre Under the Stars | theater | https://www.tuts.com
+Hobby Center | theater | https://www.thehobbycenter.org
+Houston Symphony | music | https://houstonsymphony.org
+Houston Grand Opera | theater | https://www.houstongrandopera.org
+Houston Ballet | theater | https://www.houstonballet.org
+Miller Outdoor Theatre | theater | https://www.milleroutdoortheatre.com
+Performing Arts Houston | theater | https://performingartshouston.org
+DiverseWorks | arts | https://www.diverseworks.org
+The Secret Group | comedy | https://thesecretgroup.com
+Punch Line Houston | comedy | https://www.punchlinehtx.com
+The Riot Comedy Club | comedy | https://theriothtx.com
+Museum of Fine Arts Houston | museum | https://www.mfah.org
+Houston Museum of Natural Science | museum | https://www.hmns.org
+Contemporary Arts Museum Houston | museum | https://camh.org
+Menil Collection | museum | https://www.menil.org
+Asia Society Texas | museum | https://asiasociety.org/texas
+Houston Botanic Garden | garden | https://hbg.org
+Discovery Green | civic | https://www.discoverygreen.com
+Brazos Bookstore | books | https://www.brazosbookstore.com
+Murder By The Book | books | https://www.murderbooks.com
+Saint Arnold Brewing | brewery | https://www.saintarnold.com
+8th Wonder Brewery | brewery | https://8thwonder.com
+Buffalo Bayou Brewing | brewery | https://buffbrew.com
+Karbach Brewing | brewery | https://www.karbachbrewing.com
+POST Houston | hall | https://www.posthtx.com
+River Oaks Theatre | cinema | https://theriveroakstheatre.com
+Toyota Center | sport | https://www.toyotacenter.com
+@phoenix
+Crescent Ballroom | music | https://www.crescentphx.com
+Valley Bar | music | https://www.valleybarphx.com
+The Van Buren | music | https://www.thevanburenphx.com
+The Rebel Lounge | music | https://therebellounge.com
+The Nile | music | https://www.theniletheater.com
+Marquee Theatre | music | https://www.luckymanonline.com
+Yucca Tap Room | music | https://www.yuccatap.com
+Rhythm Room | music | https://rhythmroom.com
+Last Exit Live | music | https://lastexitlive.com
+The Nash | music | https://thenash.org
+Musical Instrument Museum | music | https://mim.org
+Pub Rock Live | music | https://www.pubrocklive.com
+Walter Studios | club | https://walterwhere.house
+Handlebar J | dance | https://handlebarj.com
+The Duce | dance | https://www.theducephx.com
+Char's Has the Blues | music | https://charshastheblues.com
+Copper Blues | music | https://copperblueslive.com
+Womack | bar | https://www.thewomack.us
+Tempe Improv | comedy | https://www-tempeimprov-com.seatengine.com/events
+Stand Up Live | comedy | https://phoenix.standuplive.com/events
+CB Live | comedy | https://www.cblive.com
+House of Comedy | comedy | https://az.houseofcomedy.net
+The Bridge Improv | comedy | https://www.thebridgeimprov.com
+Phoenix Theatre | theater | https://phoenixtheatre.com
+Arizona Theatre Company | theater | https://atc.org
+Herberger Theater | theater | https://www.herbergertheater.org
+Orpheum and Symphony Hall | theater | https://www.phoenixconventioncenter.com
+Phoenix Symphony | music | https://www.phoenixsymphony.org
+Mesa Arts Center | theater | https://www.mesaartscenter.com
+Chandler Center for the Arts | theater | https://www.chandlercenter.org
+Scottsdale Center for the Performing Arts | theater | https://scottsdaleperformingarts.org
+Tempe Center for the Arts | theater | https://www.tempecenterforthearts.com
+Arizona Opera | theater | https://azopera.org
+Ballet Arizona | theater | https://balletaz.org
+Phoenix Art Museum | museum | https://phxart.org
+Heard Museum | museum | https://heard.org
+Desert Botanical Garden | garden | https://dbg.org
+Arizona Science Center | museum | https://www.azscience.org
+Changing Hands | books | https://www.changinghands.com
+FilmBar | cinema | https://www.thefilmbarphx.com
+Arizona Wilderness Brewing | brewery | https://azwbeer.com
+Wren House | brewery | https://wrenhousebrewing.com
+Footprint Center | sport | https://www.footprintcenter.com
+Desert Diamond Arena | sport | https://www.desertdiamondarena.com
+Celebrity Theatre | music | https://www.celebritytheatre.com
+Arizona Federal Theatre | music | https://www.arizonafinancialtheatre.com
+@philadelphia
+Johnny Brenda's | music | https://johnnybrendas.com
+Union Transfer | music | https://www.utphilly.com
+World Cafe Live | music | https://worldcafelive.org
+The Foundry and Fillmore | music | https://www.thefillmorephilly.com
+Kung Fu Necktie | music | https://kungfunecktie.com
+MilkBoy | music | https://milkboyphilly.com
+Underground Arts | music | https://undergroundarts.org
+Ortlieb's | music | https://www.ortliebsphilly.com
+PhilaMOCA | arts | https://www.philamoca.org
+South Jazz Kitchen | music | https://www.southjazzkitchen.com
+Chris' Jazz Cafe | music | https://www.chrisjazzcafe.com
+Time | music | https://www.timerestaurant.net
+Ardmore Music Hall | music | https://ardmoremusichall.com
+City Winery | music | https://citywinery.com/philadelphia
+Brooklyn Bowl Philadelphia | music | https://www.brooklynbowl.com/philadelphia
+The Dolphin | club | https://www.thedolphinphilly.com
+Silk City | club | https://silkcityphilly.com
+Warehouse on Watts | club | https://wowphilly.com
+The Trocadero | music | https://www.thetroc.com
+Tattooed Mom | bar | https://www.tattooedmomphilly.com
+L'Etage | bar | https://www.creperie-beaumonde.com
+Tavern on Camac | bar | https://www.tavernoncamac.com
+Helium Comedy Club | comedy | https://philadelphia.heliumcomedy.com/calendar
+Punch Line Philly | comedy | https://www.punchlinephilly.com
+Good Good Comedy | comedy | https://www.goodgoodcomedy.com
+ComedySportz | comedy | https://www.comedysportzphilly.com
+Next In Line Comedy | comedy | https://www.nextinlinecomedy.com
+Arden Theatre | theater | https://ardentheatre.org
+Wilma Theater | theater | https://wilmatheater.org
+Walnut Street Theatre | theater | https://www.walnutstreettheatre.org
+FringeArts | theater | https://fringearts.com
+Philadelphia Theatre Company | theater | https://philatheatreco.org
+Ensemble Arts Philly | theater | https://www.ensembleartsphilly.org
+Penn Live Arts | theater | https://pennlivearts.org
+Opera Philadelphia | theater | https://www.operaphila.org
+Painted Bride | arts | https://paintedbride.org
+Icebox Project Space | arts | https://www.iceboxprojectspace.com
+Philadelphia Museum of Art | museum | https://www.philamuseum.org
+Barnes Foundation | museum | https://www.barnesfoundation.org
+The Franklin Institute | museum | https://fi.edu
+Mutter Museum | museum | https://muttermuseum.org
+Penn Museum | museum | https://www.penn.museum
+Institute of Contemporary Art | museum | https://icaphila.org
+Longwood Gardens | garden | https://longwoodgardens.org
+Morris Arboretum | garden | https://www.morrisarboretum.org
+Philadelphia Film Society | cinema | https://filmadelphia.org
+Lightbox Film Center | cinema | https://lightboxfilmcenter.org
+Head House Books | books | https://www.headhousebooks.com
+A Novel Idea | books | https://www.anovelideaphilly.com
+Uncle Bobbie's | books | https://www.unclebobbies.com
+Yards Brewing | brewery | https://yardsbrewing.com
+Philadelphia Brewing | brewery | https://philadelphiabrewing.com
+Evil Genius | brewery | https://evilgeniusbeer.com
+Love City Brewing | brewery | https://www.lovecitybrewing.com
+Cherry Street Pier | arts | https://www.cherrystreetpier.com
+Delaware River Waterfront | civic | https://www.delawareriverwaterfront.com
+@san-antonio
+Paper Tiger | music | https://papertigersatx.com
+Sam's Burger Joint | music | https://samsburgerjoint.com
+The Rock Box | music | https://therockboxsa.com
+Vibes Underground | music | https://www.vibeseventcenter.com
+Jazz, TX | music | https://jazztx.com
+Aztec Theatre | music | https://www.theaztectheatre.com
+Tobin Center | theater | https://www.tobincenter.org
+Majestic and Empire | theater | https://www.majesticempire.com
+Floore's Country Store | dance | https://www.liveatfloores.com
+Gruene Hall | dance | https://gruenehall.com
+Cowboys Dancehall | dance | https://cowboysdancehall.com
+Leon Springs Dancehall | dance | https://www.leonspringsdancehall.com
+The Bonham Exchange | club | https://bonhamexchange.com
+Limelight | music | https://www.thelimelightsa.com
+Lonesome Rose | music | https://thelonesomerose.com
+Hi-Tones | bar | https://www.hitonessa.com
+Blue Star Brewing | brewery | https://bluestarbrewing.com
+Laugh Out Loud Comedy | comedy | https://www.lolsanantonio.com
+Blind Tiger Comedy | comedy | https://www.magiktheatre.org
+The Public Theater | theater | https://thepublicsa.org
+Classic Theatre | theater | https://www.classictheatre.org
+Woodlawn Theatre | theater | https://www.woodlawntheatre.org
+Guadalupe Cultural Arts Center | arts | https://guadalupeculturalarts.org
+Carver Community Cultural Center | arts | https://www.thecarver.org
+Esperanza Peace and Justice Center | arts | https://esperanzacenter.org
+McNay Art Museum | museum | https://www.mcnayart.org
+San Antonio Museum of Art | museum | https://www.samuseum.org
+Witte Museum | museum | https://www.wittemuseum.org
+Ruby City | museum | https://www.rubycity.org
+San Antonio Botanical Garden | garden | https://www.sabot.org
+Pearl | market | https://atpearl.com
+Hemisfair | civic | https://hemisfair.org
+The Twig Book Shop | books | https://www.thetwig.com
+Nowhere Bookshop | books | https://www.nowherebookshop.com
+Slab Cinema | cinema | https://www.slabcinema.com
+Alamo Beer Company | brewery | https://alamobeer.com
+Freetail Brewing | brewery | https://www.freetailbrewing.com
+Frost Bank Center | sport | https://www.frostbankcenter.com
+@dallas
+The Kessler | music | https://thekessler.org
+Longhorn Ballroom | music | https://longhornballroom.com
+Granada Theater | music | https://granadatheater.com
+Trees | music | https://www.treesdallas.com
+Club Dada | music | https://www.clubdada.com
+Deep Ellum Art Co. | music | https://deepellumart.co
+Three Links | music | https://threelinksdeepellum.com
+Double Wide | music | https://double-wide.com
+The Free Man | music | https://www.freemandallas.com
+Adair's Saloon | music | https://www.adairssaloon.com
+Balcony Club | music | https://balconyclub.com
+The Studio at the Factory | music | https://thefactoryindeepellum.com
+House of Blues Dallas | music | https://dallas.houseofblues.com
+Cheapsteaks | music | https://cheapsteaks.net
+Mama Tried | music | https://www.mamatrieddeepellum.com
+The Balcony Club | music | https://www.balconyclubdallas.com
+It'll Do Club | club | https://itlldoclub.com
+Stereo Live Dallas | club | https://stereolivedallas.com
+Gilley's | dance | https://gilleysdallas.com
+Cowboys Red River | dance | https://www.cowboysdancehall.com
+Round-Up Saloon | dance | https://www.roundupsaloon.com
+Station 4 | club | https://station4dallas.com
+Sue Ellen's | bar | https://www.sueellensdallas.com
+Dallas Comedy Club | comedy | https://www.dallascomedyclub.com
+Hyena's Dallas | comedy | https://www.hyenascomedynightclub.com/dallas
+Addison Improv | comedy | https://improvtx.com/addison
+Four Day Weekend | comedy | https://fourdayweekend.com
+AT&T Performing Arts Center | theater | https://www.attpac.org
+Dallas Theater Center | theater | https://dallastheatercenter.org
+Undermain Theatre | theater | https://undermain.org
+Kitchen Dog Theater | theater | https://www.kitchendogtheater.org
+Theatre Three | theater | https://www.theatre3dallas.com
+Dallas Symphony | music | https://www.dallassymphony.org
+Dallas Opera | theater | https://dallasopera.org
+Broadway Dallas | theater | https://broadwaydallas.org
+Majestic Theatre | theater | https://majestic.dallasculture.org
+Dallas Museum of Art | museum | https://dma.org
+Nasher Sculpture Center | museum | https://www.nashersculpturecenter.org
+Perot Museum | museum | https://www.perotmuseum.org
+Dallas Arboretum | garden | https://www.dallasarboretum.org
+Dallas Contemporary | museum | https://www.dallascontemporary.org
+Klyde Warren Park | civic | https://www.klydewarrenpark.org
+Texas Theatre | cinema | https://thetexastheatre.com
+Deep Vellum | books | https://deepvellum.org
+Interabang Books | books | https://interabangbooks.com
+The Wild Detectives | books | https://www.thewilddetectives.com
+Deep Ellum Brewing | brewery | https://www.deepellumbrewing.com
+Peticolas Brewing | brewery | https://www.peticolasbrewing.com
+Community Beer | brewery | https://communitybeer.com
+Cidercade | games | https://cidercade.com
+American Airlines Center | sport | https://www.americanairlinescenter.com
+@fort-worth
+Billy Bob's Texas | dance | https://billybobstexas.com
+Tannahill's | music | https://www.tannahills.com
+The Post at River East | music | https://thepostatrivereast.com
+Tulips | music | https://www.tulipsftw.com
+Haltom Theater | music | https://haltomtheater.com
+Ridglea Theater | music | https://theridglea.com
+Scat Jazz Lounge | music | https://scatjazzlounge.com
+Magnolia Motor Lounge | music | https://magnoliamotorlounge.com
+Lola's | music | https://www.lolasfortworth.com
+The Rail Club | music | https://railclublive.com
+White Elephant Saloon | music | https://whiteelephantsaloon.com
+Pearl's Dancehall | dance | https://pearlsdancehall.com
+Neon Moon Saloon | dance | https://www.neonmoonsaloon.com
+Stagecoach Ballroom | dance | https://www.stagecoachballroom.com
+Twilite Lounge | music | https://thetwilitelounge.com
+Hyena's Fort Worth | comedy | https://www.hyenascomedynightclub.com/fort-worth
+Big Laugh Comedy | comedy | https://biglaughcomedy.com
+Arlington Improv | comedy | https://improvtx.com/arlington
+Bass Performance Hall | theater | https://www.basshall.com
+Casa Manana | theater | https://www.casamanana.org
+Stage West | theater | https://stagewest.org
+Circle Theatre | theater | https://www.circletheatre.com
+Jubilee Theatre | theater | https://www.jubileetheatre.org
+Fort Worth Symphony | music | https://fwsymphony.org
+Kimbell Art Museum | museum | https://kimbellart.org
+Modern Art Museum of Fort Worth | museum | https://www.themodern.org
+Amon Carter Museum | museum | https://www.cartermuseum.org
+Fort Worth Museum of Science and History | museum | https://www.fwmuseum.org
+Fort Worth Botanic Garden | garden | https://fwbg.org
+Fort Worth Stockyards | civic | https://www.fortworthstockyards.com
+Dickies Arena | sport | https://www.dickiesarena.com
+Grand Berry Theater | cinema | https://www.grandberrytheater.com
+The Dock Bookshop | books | https://www.thedockbookshop.com
+Martin House Brewing | brewery | https://www.martinhousebrewing.com
+Rahr and Sons | brewery | https://www.rahrbrewing.com
+Wild Acre Brewing | brewery | https://wildacrebrewing.com
+@jacksonville
+Jack Rabbits | music | https://jaxlive.com
+Underbelly | music | https://underbellylive.com
+1904 Music Hall | music | https://www.1904musichall.com
+Blue Jay Listening Room | music | https://www.bluejayjax.com
+The Florida Theatre | theater | https://floridatheatre.com
+Ponte Vedra Concert Hall | music | https://www.pvconcerthall.com
+The Amp | music | https://www.theamp.com
+Mudville Music Room | music | https://raylewispresents.com
+Hoptinger | bar | https://hoptinger.com
+Blue Water Daiquiri | bar | https://bluewaterdaiquirishack.com
+Surfer the Bar | music | https://www.surferthebar.com
+Cafe Eleven | music | https://originalcafe11.com
+Murray Hill Theatre | music | https://murrayhilltheatre.com
+Archetype | club | https://www.archetypejax.com
+Myth Nightclub | club | https://mythjax.com
+Comedy Zone Jacksonville | comedy | https://www.comedyzone.com
+Alhambra Theatre | theater | https://alhambrajax.com
+Players by the Sea | theater | https://www.playersbythesea.org
+Theatre Jacksonville | theater | https://theatrejax.com
+FSCJ Artist Series | theater | https://fscjartistseries.org
+Jacksonville Symphony | music | https://www.jaxsymphony.org
+Cummer Museum | museum | https://www.cummermuseum.org
+MOCA Jacksonville | museum | https://mocajacksonville.unf.edu
+MOSH | museum | https://themosh.org
+Jacksonville Zoo | garden | https://www.jacksonvillezoo.org
+Sun-Ray Cinema | cinema | https://www.sunraycinema.com
+San Marco Books | books | https://www.sanmarcobooksandmore.com
+Chamblin Bookmine | books | https://www.chamblinbookmine.com
+Bold City Brewery | brewery | https://www.boldcitybrewery.com
+Intuition Ale Works | brewery | https://www.intuitionaleworks.com
+Aardwolf Brewing | brewery | https://www.aardwolfbrewing.com
+Riverside Arts Market | market | https://www.riversideartsmarket.org
+Veterans Memorial Arena | sport | https://www.vystarveteransarena.com
+@austin
+Antone's | music | https://antonesnightclub.com
+Continental Club | music | https://continentalclub.com/austin
+Mohawk | music | https://mohawkaustin.com
+Stubb's | music | https://www.stubbsaustin.com
+Empire Control Room | music | https://empireatx.com
+Parker Jazz Club | music | https://www.parkerjazzclub.com
+Elephant Room | music | https://elephantroom.com
+Saxon Pub | music | https://thesaxonpub.com
+Broken Spoke | dance | https://www.brokenspokeaustintx.net
+White Horse | dance | https://www.thewhitehorseaustin.com
+Sagebrush | dance | https://www.sagebrushtexas.com
+Donn's Depot | dance | https://www.donnsdepot.com
+Hole in the Wall | music | https://www.holeinthewallaustin.com
+Hotel Vegas | music | https://texashotelvegas.com
+Chess Club | music | https://www.chessclubaustin.com
+Cactus Cafe | music | https://cactuscafe.org
+Scoot Inn | music | https://www.scootinnaustin.com
+Emo's | music | https://www.emosaustin.com
+ACL Live | music | https://www.acllive.com
+3TEN | music | https://3tenaustin.com
+Geraldine's | music | https://www.geraldinesaustin.com
+C-Boy's Heart and Soul | music | https://cboys.com
+Far Out Lounge | music | https://www.thefaroutaustin.com
+Radio Coffee and Beer | music | https://radiocoffeeandbeer.com
+Meanwhile Brewing | brewery | https://www.meanwhilebeer.com
+Speakeasy | club | https://www.speakeasyaustin.com
+Kingdom | club | https://kingdomnightclub.com
+Elysium | club | https://www.elysiumonline.net
+Cheer Up Charlies | club | https://cheerupcharlies.com
+Cap City Comedy | comedy | https://www.capcitycomedy.com
+Comedy Mothership | comedy | https://comedymothership.com
+The Creek and the Cave | comedy | https://www.creekandcave.com
+Esther's Follies | comedy | https://www.esthersfollies.com
+ColdTowne Theater | comedy | https://www.coldtownetheater.com
+Fallout Theater | comedy | https://www.falloutcomedy.com
+Hideout Theatre | comedy | https://www.hideouttheatre.com
+East Austin Comedy | comedy | https://eastaustincomedy.com
+ZACH Theatre | theater | https://zachtheatre.org
+Long Center | theater | https://thelongcenter.org
+Paramount Theatre | theater | https://www.austintheatre.org
+Texas Performing Arts | theater | https://texasperformingarts.org
+Austin Symphony | music | https://austinsymphony.org
+Blanton Museum | museum | https://blantonmuseum.org
+The Contemporary Austin | museum | https://thecontemporaryaustin.org
+Mexic-Arte Museum | museum | https://mexic-artemuseum.org
+Bullock Museum | museum | https://www.thestoryoftexas.com
+Austin Film Society | cinema | https://www.austinfilm.org
+BookPeople | books | https://bookpeople.com
+BookWoman | books | https://www.ebookwoman.com
+Vigilante | games | https://www.vigilantebar.com
+Pinballz | games | https://www.pinballz.com
+Jester King | brewery | https://jesterkingbrewery.com
+Austin Beerworks | brewery | https://austinbeerworks.com
+Central Machine Works | brewery | https://www.cmwbrewery.com
+Cosmic Coffee | bar | https://www.cosmichospitalitygroup.com
+Moody Center | sport | https://moodycenteratx.com
+@san-jose
+The Ritz | music | https://theritzsanjose.com
+Art Boutiki | music | https://www.artboutiki.com
+Cafe Stritch | music | https://www.cafestritch.com
+Poor House Bistro | music | https://www.poorhousebistro.com
+Mountain Winery | music | https://www.mountainwinery.com
+The Continental | bar | https://www.thecontinentalbar.com
+San Jose Improv | comedy | https://improv.com/sanjose
+Rooster T. Feathers | comedy | https://www.roostertfeathers.com
+ComedySportz San Jose | comedy | https://www.cszsanjose.com
+City Lights Theater | theater | https://cltc.org
+San Jose Stage | theater | https://www.thestage.org
+Hammer Theatre | theater | https://hammertheatre.com
+San Jose Theaters | theater | https://sanjosetheaters.org
+Broadway San Jose | theater | https://broadwaysanjose.com
+Opera San Jose | theater | https://www.operasj.org
+Symphony San Jose | music | https://symphonysanjose.org
+San Jose Jazz | music | https://sanjosejazz.org
+Montalvo Arts Center | arts | https://montalvoarts.org
+Mountain View Center for the Performing Arts | theater | https://www.mvcpa.com
+TheatreWorks | theater | https://theatreworks.org
+Stanford Live | theater | https://live.stanford.edu
+San Jose Museum of Art | museum | https://sjmusart.org
+The Tech Interactive | museum | https://www.thetech.org
+Computer History Museum | museum | https://computerhistory.org
+Kepler's | books | https://www.keplers.org
+Books Inc. | books | https://www.booksinc.net
+SoFA Market | market | https://www.sofamarketsj.com
+Hapa's Brewing | brewery | https://www.hapasbrewing.com
+Camino Brewing | brewery | https://www.caminobrewing.com
+Clandestine Brewing | brewery | https://www.clandestinebrewing.com
+MiniBoss | games | https://www.minibosssj.com
+Guildhouse | games | https://www.guildhousesj.com
+Agenda Lounge | dance | https://www.agendalounge.com
+SAP Center | sport | https://www.sapcenter.com
+Guild Theatre | music | https://guildtheatre.com
+Shoreline | music | https://mountainviewamphitheater.com
+@charlotte
+Neighborhood Theatre | music | https://neighborhoodtheatre.com
+Visulite Theatre | music | https://visulite.com
+The Evening Muse | music | https://eveningmuse.com
+Snug Harbor | music | https://snugrock.com
+The Underground and Fillmore | music | https://www.fillmorenc.com
+The Milestone | music | https://www.themilestone.club
+Amos' Southend | music | https://amossouthend.com
+Petra's | music | https://www.petraspianobar.com
+Middle C Jazz | music | https://middlecjazz.com
+Heist Brewery | brewery | https://heistbrewery.com
+Coyote Joe's | dance | https://coyote-joes.com
+Blackbox Theater | club | https://www.blackboxtheaterclt.com
+World Nightclub | club | https://www.worldclt.com
+The Scorpio | club | https://www.thescorpio.com
+Puerta | club | https://puertaclt.com
+The Comedy Zone | comedy | https://www-cltcomedyzone-com.seatengine.com/events
+Charlotte Comedy Theater | comedy | https://charlottecomedytheater.com
+Blumenthal Arts | theater | https://www.blumenthalarts.org
+Theatre Charlotte | theater | https://theatrecharlotte.org
+Actor's Theatre of Charlotte | theater | https://www.atcharlotte.org
+Children's Theatre of Charlotte | theater | https://www.ctcharlotte.org
+Booth Playhouse | theater | https://www.blumenthalarts.org/events
+Charlotte Symphony | music | https://www.charlottesymphony.org
+Opera Carolina | theater | https://operacarolina.org
+Charlotte Ballet | theater | https://charlotteballet.org
+Mint Museum | museum | https://mintmuseum.org
+Bechtler Museum | museum | https://bechtler.org
+Harvey B. Gantt Center | museum | https://www.ganttcenter.org
+Levine Museum of the New South | museum | https://www.museumofthenewsouth.org
+Discovery Place | museum | https://discoveryplace.org
+McColl Center | arts | https://mccollcenter.org
+Daniel Stowe Garden | garden | https://www.dsbg.org
+The Independent Picture House | cinema | https://independentpicturehouse.org
+Camp North End | hall | https://camp.nc
+Park Road Books | books | https://www.parkroadbooks.com
+Main Street Books | books | https://www.mainstreetbooksdavidson.com
+NoDa Brewing | brewery | https://nodabrewing.com
+Olde Mecklenburg Brewery | brewery | https://www.oldemeckbrew.com
+Resident Culture | brewery | https://www.residentculturebrewing.com
+Birdsong Brewing | brewery | https://www.birdsongbrewing.com
+Free Range Brewing | brewery | https://www.freerangebrewing.com
+Salud Cerveceria | brewery | https://www.saludcerveceria.com
+Lucky Dog Bark and Brew | bar | https://luckydogbarkandbrew.com
+Spectrum Center | sport | https://www.spectrumcentercharlotte.com
+Bojangles Coliseum | sport | https://www.boplex.com
+@columbus
+Ace of Cups | music | https://www.aceofcupsbar.com
+Rumba Cafe | music | https://columbusrumbacafe.com
+Newport Music Hall | music | https://promowestlive.com/columbus/newport-music-hall
+KEMBA Live | music | https://promowestlive.com/columbus/kemba-live
+Skully's | music | https://skullys.org
+Natalie's Grandview | music | https://nataliesgrandview.com
+Woodlands Tavern | music | https://woodlandstavern.com
+The Summit | music | https://thesummitcolumbus.com
+Dirty Dungarees | music | https://dirtydungarees.com
+Spacebar | music | https://spacebarcolumbus.com
+Dick's Den | music | https://www.dicksden.com
+Otherworld | arts | https://otherworld.com
+Funny Bone | comedy | https://columbus.funnybone.com/calendar/
+Hashtag Comedy | comedy | https://www.hashtagcomedy.com
+The Attic Comedy Club | comedy | https://www.atticcomedy.com
+Lincoln Theatre and CAPA | theater | https://www.capa.com
+Short North Stage | theater | https://www.shortnorthstage.org
+CATCO | theater | https://www.catco.org
+Shadowbox Live | theater | https://www.shadowboxlive.org
+Columbus Symphony | music | https://www.columbussymphony.com
+BalletMet | theater | https://www.balletmet.org
+Jazz Arts Group | music | https://www.jazzartsgroup.org
+Wexner Center | arts | https://wexarts.org
+Columbus Museum of Art | museum | https://www.columbusmuseum.org
+COSI | museum | https://cosi.org
+Franklin Park Conservatory | garden | https://www.fpconservatory.org
+Gateway Film Center | cinema | https://gatewayfilmcenter.org
+Studio 35 | cinema | https://studio35.com
+Gramercy Books | books | https://www.gramercybooksbexley.com
+The Book Loft | books | https://www.bookloft.com
+Two Dollar Radio | books | https://twodollarradiohq.com
+North Market | market | https://northmarket.org
+Land-Grant Brewing | brewery | https://landgrantbrewing.com
+Seventh Son Brewing | brewery | https://www.seventhsonbrewing.com
+Wolf's Ridge Brewing | brewery | https://www.wolfsridgebrewing.com
+Pins Mechanical | games | https://www.pinsbar.com
+16-Bit Bar | games | https://www.16-bitbar.com
+Kingmakers | games | https://www.kingmakersusa.com
+Union Cafe | bar | https://www.columbusunion.com
+Nationwide Arena | sport | https://www.nationwidearena.com
+@indianapolis
+HI-FI | music | https://hifiindy.com
+The Vogue | music | https://thevogue.com
+Mousetrap | music | https://themousetrapbar.com
+Melody Inn | music | https://www.melodyindy.com
+Slippery Noodle Inn | music | https://www.slipperynoodle.com
+The Jazz Kitchen | music | https://www.thejazzkitchen.com
+Chatterbox Jazz Club | music | https://chatterboxjazz.com
+Irving Theater | music | https://theirvingtheater.com
+Black Circle Brewing | brewery | https://blackcircleindy.com
+State Street Pub | music | https://www.statestreetpub.com
+The Cabaret | music | https://www.thecabaret.org
+Feinstein's | music | https://www.feinsteinshc.com
+Old National Centre | music | https://www.oldnationalcentre.com
+Metro | bar | https://metro-indy.com
+Helium Comedy Club | comedy | https://indianapolis.heliumcomedy.com/calendar
+ComedySportz Indianapolis | comedy | https://www.cszindianapolis.com
+Crackers | comedy | https://www.crackerscomedy.com
+Indiana Repertory Theatre | theater | https://www.irtlive.com
+Phoenix Theatre | theater | https://www.phoenixtheatre.org
+Clowes Memorial Hall | theater | https://butlerartscenter.org
+Indianapolis Symphony | music | https://www.indianapolissymphony.org
+Madam Walker Legacy Center | theater | https://madamwalkerlegacycenter.com
+District Theatre | theater | https://indydistricttheatre.org
+Newfields | museum | https://discovernewfields.org
+Indiana State Museum | museum | https://www.indianamuseum.org
+Eiteljorg Museum | museum | https://eiteljorg.org
+Kan-Kan Cinema | cinema | https://www.kankanindy.com
+Living Room Theaters | cinema | https://ind.livingroomtheaters.com
+Tomorrow Bookstore | books | https://www.tomorrowbookstore.com
+Indy Reads | books | https://indyreads.org
+Sun King Brewery | brewery | https://www.sunkingbrewing.com
+Bottleworks | hall | https://bottleworksdistrict.com
+The Garage | hall | https://www.garageindy.com
+Punch Bowl Social | games | https://punchbowlsocial.com
+Tappers | games | https://tappersarcadebar.com
+Fountain Square Theatre | dance | https://fountainsquareindy.com
+Gainbridge Fieldhouse | sport | https://www.gainbridgefieldhouse.com
+Duckpin Bowling | games | https://www.fountainsquareindy.com
+@san-francisco
+The Independent | music | https://www.theindependentsf.com
+Bottom of the Hill | music | https://www.bottomofthehill.com
+Great American Music Hall | music | https://gamh.com
+The Chapel | music | https://thechapelsf.com
+The Fillmore | music | https://www.thefillmore.com
+August Hall | music | https://www.augusthallsf.com
+Rickshaw Stop | music | https://rickshawstop.com
+Cafe du Nord | music | https://cafedunord.com
+Boom Boom Room | music | https://boomboomroom.com
+The Knockout | bar | https://theknockoutsf.com
+Make-Out Room | bar | https://www.makeoutroom.com
+Neck of the Woods | music | https://www.neckofthewoodssf.com
+Brick and Mortar | music | https://www.brickandmortarmusic.com
+Kilowatt | music | https://www.kilowattbar.com
+Thee Parkside | music | https://www.theeparkside.com
+El Rio | bar | https://www.elriosf.com
+Madrone Art Bar | bar | https://www.madroneartbar.com
+The Saloon | music | https://www.sfblues.net
+Biscuits and Blues | music | https://www.biscuitsandblues.com
+Black Cat | music | https://blackcatsf.com
+SFJAZZ | music | https://www.sfjazz.org
+Bix | music | https://www.bixrestaurant.com
+Keys Jazz Bistro | music | https://keysjazzbistro.com
+Mr. Tipple's | music | https://www.mrtipplessf.com
+Bird and Beckett | books | https://birdbeckett.com
+The Lost Church | music | https://thelostchurch.org
+Public Works | club | https://publicsf.com
+1015 Folsom | club | https://1015.com
+The Midway | club | https://themidwaysf.com
+Audio | club | https://audiosf.com
+Monarch | club | https://monarchsf.com
+Halcyon | club | https://halcyon-sf.com
+DNA Lounge | club | https://www.dnalounge.com
+The Great Northern | club | https://www.thegreatnorthernsf.com
+Underground SF | club | https://www.undergroundsf.com
+F8 | club | https://www.feightsf.com
+Cat Club | club | https://www.sfcatclub.com
+Bissap Baobab | dance | https://www.bissapbaobab.com
+Oasis | club | https://www.sfoasis.com
+The Stud | club | https://www.studsf.com
+The Endup | club | https://theendupsf.com
+Cobb's Comedy Club | comedy | https://www.cobbscomedy.com
+Punch Line | comedy | https://www.punchlinecomedyclub.com
+Cheaper Than Therapy | comedy | https://cttcomedy.com
+BATS Improv | comedy | https://www.improv.org
+Endgames Improv | comedy | https://www.endgamesimprov.com
+The Function | comedy | https://thefunctionsf.com
+Milk Bar | music | https://www.milksf.com
+ODC Theater | dance | https://odc.dance
+American Conservatory Theater | theater | https://www.act-sf.org
+Magic Theatre | theater | https://magictheatre.org
+San Francisco Playhouse | theater | https://www.sfplayhouse.org
+New Conservatory Theatre Center | theater | https://nctcsf.org
+Marsh | theater | https://themarsh.org
+Z Space | theater | https://www.zspace.org
+Broadway SF | theater | https://www.broadwaysf.com
+San Francisco Symphony | music | https://www.sfsymphony.org
+San Francisco Opera | theater | https://www.sfopera.com
+San Francisco Ballet | theater | https://www.sfballet.org
+City Arts and Lectures | arts | https://www.cityarts.net
+Castro Theatre | cinema | https://www.thecastro.com
+Roxie | cinema | https://roxie.com
+Balboa Theater | cinema | https://www.balboamovies.com
+Gray Area | arts | https://grayarea.org
+Counterpulse | arts | https://counterpulse.org
+SOMArts | arts | https://somarts.org
+de Young and Legion of Honor | museum | https://www.famsf.org
+Conservatory of Flowers | garden | https://gggp.org
+Contemporary Jewish Museum | museum | https://www.thecjm.org
+Mechanics' Institute | books | https://www.milibrary.org
+The Booksmith | books | https://www.booksmith.com
+Omnivore Books | books | https://omnivorebooks.myshopify.com
+Emporium | games | https://emporiumsf.com
+Standard Deviant Brewing | brewery | https://www.standarddeviantbrewing.com
+Fort Mason Center | arts | https://fortmason.org
+Chase Center | sport | https://www.chasecenter.com
+Yoshi's | music | https://www.yoshis.com
+The Freight | music | https://thefreight.org
+Fox Theater | music | https://thefoxoakland.com
+Starline Social Club | music | https://www.starlinesocialclub.com
+Ashkenaz | dance | https://www.ashkenaz.com
+American Bach Soloists | music | https://americanbach.org
+@seattle
+The Crocodile | music | https://www.thecrocodile.com
+Neumos | music | https://www.neumos.com
+Barboza | music | https://www.thebarboza.com
+Tractor Tavern | music | https://tractortavern.com
+Nectar Lounge | music | https://nectarlounge.com
+High Dive | music | https://www.highdiveseattle.com
+Sunset Tavern | music | https://sunsettavern.com
+The Showbox | music | https://www.showboxpresents.com
+Chop Suey | music | https://chopsuey.com
+Jazz Alley | music | https://www.jazzalley.com
+The Triple Door | music | https://thetripledoor.net
+The Royal Room | music | https://theroyalroomseattle.com
+Sea Monster Lounge | music | https://www.seamonsterlounge.com
+Conor Byrne Pub | music | https://www.conorbyrnepub.com
+Hidden Hall | music | https://hiddenhall.com
+Egan's Ballard Jam House | music | https://www.ballardjamhouse.com
+Substation | music | https://www.substationseattle.com
+Kremwerk | club | https://www.kremwerk.com
+Q Nightclub | club | https://qnightclub.com
+Monkey Loft | club | https://www.themonkeyloft.com
+Supernova | club | https://www.supernovaseattle.com
+Century Ballroom | dance | https://centuryballroom.com
+Little Red Hen | dance | https://littleredhen.com
+Dance Underground | dance | https://www.dancegroundseattle.com
+Emerald City Comedy | comedy | https://www-emeraldcitycomedy-com.seatengine.com/events
+Laughs Comedy Club | comedy | https://www.laughscomedyclub.com
+Unexpected Productions | comedy | https://www.unexpectedproductions.org
+Jet City Improv | comedy | https://www.jetcityimprov.org
+Seattle Rep | theater | https://www.seattlerep.org
+ACT Contemporary Theatre | theater | https://acttheatre.org
+5th Avenue Theatre | theater | https://www.5thavenue.org
+Seattle Theatre Group | theater | https://www.stgpresents.org
+Intiman | theater | https://www.intiman.org
+On the Boards | theater | https://www.ontheboards.org
+Seattle Symphony | music | https://www.seattlesymphony.org
+Seattle Opera | theater | https://www.seattleopera.org
+Pacific Northwest Ballet | theater | https://www.pnb.org
+Town Hall Seattle | arts | https://townhallseattle.org
+Hugo House | books | https://hugohouse.org
+Elliott Bay Book Company | books | https://www.elliottbaybook.com
+Third Place Books | books | https://www.thirdplacebooks.com
+Museum of Pop Culture | museum | https://www.mopop.org
+Seattle Art Museum | museum | https://www.seattleartmuseum.org
+Frye Art Museum | museum | https://fryemuseum.org
+MOHAI | museum | https://mohai.org
+Pacific Science Center | museum | https://pacificsciencecenter.org
+Chihuly Garden and Glass | museum | https://www.chihulygardenandglass.com
+SIFF | cinema | https://www.siff.net
+Northwest Film Forum | cinema | https://nwfilmforum.org
+Grand Illusion Cinema | cinema | https://grandillusioncinema.org
+Mox Boarding House | games | https://www.moxboardinghouse.com
+Fremont Brewing | brewery | https://www.fremontbrewing.com
+Reuben's Brews | brewery | https://reubensbrews.com
+Climate Pledge Arena | sport | https://climatepledgearena.com
+Fremont Abbey | arts | https://www.fremontabbey.org
+Clock-Out Lounge | music | https://clockoutlounge.com
+@denver
+Hi-Dive | music | https://hi-dive.com
+Larimer Lounge | music | https://larimerlounge.com
+Globe Hall | music | https://globehall.com
+Lost Lake | music | https://lost-lake.com
+Bluebird Theater | music | https://www.bluebirdtheater.net
+Ogden Theatre | music | https://www.ogdentheatre.com
+Gothic Theatre | music | https://www.gothictheatre.com
+Marquis | music | https://www.marquistheater.com
+Cervantes' | music | https://www.cervantesmasterpiece.com
+Meow Wolf | music | https://meowwolf.com/visit/denver
+Skylark Lounge | music | https://www.skylarklounge.com
+Mercury Cafe | dance | https://www.mercurycafe.com
+Swallow Hill Music | music | https://swallowhillmusic.org
+Dazzle | music | https://www.dazzledenver.com
+Nocturne | music | https://www.nocturnejazz.com
+Herb's | music | https://www.herbsbar.com
+El Chapultepec | music | https://www.elchapultepec.com
+The Oriental Theater | music | https://www.theorientaltheater.com
+Levitt Pavilion | music | https://www.levittdenver.org
+Soiled Dove Underground | music | https://www.soileddove.com
+Grizzly Rose | dance | https://grizzlyrose.com
+Stampede | dance | https://stampedeclub.net
+La Rumba | dance | https://larumba-denver.com
+Club Vinyl | club | https://coclubs.com
+Beta | club | https://www.betanightclub.com
+The Black Box | club | https://blackboxdenver.co
+Tracks | club | https://tracksdenver.com
+Temple | club | https://templedenver.com
+Comedy Works | comedy | https://www.comedyworks.com
+Denver Comedy Underground | comedy | https://www-denvercomedyunderground-com.seatengine.com/events
+Rise Comedy | comedy | https://risecomedy.com
+Bovine Metropolis | comedy | https://www.bovinemetropolis.com
+Chaos Bloom | comedy | https://www.chaosbloomtheater.com
+Denver Center for the Performing Arts | theater | https://www.denvercenter.org
+Curious Theatre | theater | https://www.curioustheatre.org
+Buntport Theater | theater | https://buntport.com
+Su Teatro | theater | https://suteatro.org
+Lakewood Cultural Center | theater | https://www.lakewood.org
+Arvada Center | theater | https://arvadacenter.org
+Colorado Symphony | music | https://coloradosymphony.org
+Opera Colorado | theater | https://www.operacolorado.org
+Newman Center | theater | https://newmancenterpresents.com
+Denver Art Museum | museum | https://www.denverartmuseum.org
+Denver Museum of Nature and Science | museum | https://www.dmns.org
+MCA Denver | museum | https://mcadenver.org
+Clyfford Still Museum | museum | https://clyffordstillmuseum.org
+History Colorado | museum | https://www.historycolorado.org
+Denver Botanic Gardens | garden | https://www.botanicgardens.org
+Denver Zoo | garden | https://denverzoo.org
+Sie FilmCenter | cinema | https://www.denverfilm.org
+Tattered Cover | books | https://www.tatteredcover.com
+BookBar | books | https://www.bookbardenver.com
+Petals and Pages | books | https://www.petalsandpagesdenver.com
+Improper City | bar | https://www.impropercity.com
+Ratio Beerworks | brewery | https://ratiobeerworks.com
+Great Divide | brewery | https://greatdivide.com
+Denver Beer Co | brewery | https://denverbeerco.com
+Ball Arena | sport | https://www.ballarena.com
+Mission Ballroom | music | https://www.missionballroom.com
+Fiddler's Green | music | https://www.fiddlersgreenamp.com
+Red Rocks | music | https://www.redrocksonline.com
+@oklahoma-city
+Beer City Music Hall | music | https://www.beercitymusichall.com
+Tower Theatre | music | https://www.towertheatreokc.com
+Ponyboy | music | https://www.ponyboyokc.com
+The Jones Assembly | music | https://www.thejonesassembly.com
+Diamond Ballroom | music | https://www.diamondballroom.com
+The Criterion | music | https://www.criterionokc.com
+89th Street | music | https://www.89thstreetokc.com
+Blue Door | music | https://bluedoorokc.com
+Resonant Head | music | https://www.resonanthead.com
+The Deli | music | https://www.thedeli.us
+Opolis | music | https://opolis.org
+VZD's | music | https://www.vzds.com
+Cowboys OKC | dance | https://www.cowboysokc.com
+Bricktown Comedy Club | comedy | https://bricktowncomedy.com
+Loony Bin | comedy | https://www.loonybincomedy.com
+OKC Improv | comedy | https://www.okcimprov.com
+Civic Center Music Hall | theater | https://www.okcciviccenter.com
+OKC Broadway | theater | https://www.okcbroadway.com
+Lyric Theatre | theater | https://lyrictheatreokc.com
+OKC Rep | theater | https://www.okcrep.org
+Oklahoma City Philharmonic | music | https://www.okcphil.org
+Oklahoma City Ballet | theater | https://okcballet.org
+Jewel Box Theatre | theater | https://jewelboxokc.org
+Oklahoma City Museum of Art | museum | https://www.okcmoa.com
+National Cowboy Museum | museum | https://nationalcowboymuseum.org
+Oklahoma Contemporary | museum | https://oklahomacontemporary.org
+First Americans Museum | museum | https://famok.org
+Science Museum Oklahoma | museum | https://www.sciencemuseumok.org
+Factory Obscura | arts | https://www.factoryobscura.com
+Myriad Botanical Gardens | garden | https://myriadgardens.org
+Oklahoma City Zoo | garden | https://www.okczoo.org
+Scissortail Park | civic | https://scissortailpark.org
+Rodeo Cinema | cinema | https://rodeocinema.org
+Full Circle Books | books | https://www.fullcirclebooks.com
+COOP Ale Works | brewery | https://coopaleworks.com
+Stonecloud Brewing | brewery | https://stonecloudbrewing.com
+Vanessa House Beer | brewery | https://vanessahousebeerco.com
+FlashBack RetroPub | games | https://www.flashbackretropub.com
+Paycom Center | sport | https://www.paycomcenter.com
+@nashville
+The Basement | music | https://www.thebasementnashville.com
+The 5 Spot | music | https://www.the5spot.club
+Exit/In | music | https://www.exitin.com
+Station Inn | music | https://stationinn.com
+The Bluebird Cafe | music | https://bluebirdcafe.com
+3rd and Lindsley | music | https://www.3rdandlindsley.com
+Ryman Auditorium | music | https://ryman.com
+Grand Ole Opry | music | https://www.opry.com
+Marathon Music Works | music | https://marathonmusicworks.com
+The Listening Room Cafe | music | https://www.listeningroomcafe.com
+City Winery | music | https://citywinery.com/nashville
+Rudy's Jazz Room | music | https://rudysjazzroom.com
+Nashville Jazz Workshop | music | https://www.nashvillejazz.org
+Brooklyn Bowl Nashville | music | https://www.brooklynbowl.com/nashville
+The East Room | music | https://www.theeastroom.com
+Drkmttr | music | https://drkmttrcollective.com
+The End | music | https://www.endnashville.com
+Dee's Country Cocktail Lounge | music | https://deeslounge.com
+American Legion Post 82 | dance | https://www.legionpost82.com
+Robert's Western World | music | https://robertswesternworld.com
+Acme Feed and Seed | music | https://acmefeedandseed.com
+Analog at Hutton Hotel | music | https://www.analognashville.com
+Eastside Bowl | music | https://www.eastsidebowl.com
+Bourbon Street Blues | music | https://www.bourbonstreetbluesandboogiebar.com
+Wildhorse Saloon | dance | https://wildhorsesaloon.com
+Play Dance Bar | club | https://playdancebar.com
+Tribe | bar | https://www.tribenashville.com
+The Lipstick Lounge | bar | https://www.thelipsticklounge.com
+Zanies | comedy | https://nashville.zanies.com
+Third Coast Comedy Club | comedy | https://www.thirdcoastcomedy.club
+The Lab at Zanies | comedy | https://www.thelabatzanies.com
+Nashville Symphony | music | https://www.nashvillesymphony.org
+Tennessee Performing Arts Center | theater | https://www.tpac.org
+Nashville Rep | theater | https://nashvillerep.org
+Nashville Children's Theatre | theater | https://nashvillect.org
+Studio Tenn | theater | https://studiotenn.com
+OZ Arts | arts | https://www.ozartsnashville.org
+Nashville Opera | theater | https://www.nashvilleopera.org
+Nashville Ballet | theater | https://www.nashvilleballet.com
+Schermerhorn | music | https://www.nashvillesymphony.org/tickets
+Frist Art Museum | museum | https://fristartmuseum.org
+Country Music Hall of Fame | museum | https://countrymusichalloffame.org
+National Museum of African American Music | museum | https://www.nmaam.org
+Tennessee State Museum | museum | https://tnmuseum.org
+Cheekwood | garden | https://cheekwood.org
+Belcourt Theatre | cinema | https://www.belcourt.org
+Parnassus Books | books | https://www.parnassusbooks.net
+The Bookshop | books | https://www.thebookshopnashville.com
+Jackalope Brewing | brewery | https://jackalopebrew.com
+Yazoo Brewing | brewery | https://yazoobrew.com
+Tennessee Brew Works | brewery | https://www.tnbrew.com
+Game Galaxy | games | https://www.gamegalaxyarcade.com
+Bridgestone Arena | sport | https://www.bridgestonearena.com
+@washington
+9:30 Club | music | https://www.930.com
+The Anthem | music | https://theanthemdc.com
+The Atlantis | music | https://theatlantis.com
+Lincoln Theatre | music | https://thelincolndc.com
+Black Cat | music | https://www.blackcatdc.com
+DC9 | music | https://dc9.club
+Songbyrd | music | https://www.songbyrddc.com
+Pie Shop | music | https://www.pieshopdc.com
+Union Stage | music | https://www.unionstage.com
+Pearl Street Warehouse | music | https://www.pearlstreetwarehouse.com
+The Hamilton | music | https://live.thehamiltondc.com
+City Winery | music | https://citywinery.com/washington-dc
+Blues Alley | music | https://bluesalley.com
+Bethesda Blues and Jazz | music | https://bethesdabluesjazz.com
+Takoma Station | music | https://www.takomastation.com
+JoJo | music | https://www.jojodc.com
+Madam's Organ | music | https://www.madamsorgan.com
+The Birchmere | music | https://www.birchmere.com
+Wolf Trap | music | https://www.wolftrap.org
+Jammin Java | music | https://jamminjava.com
+The State Theatre | music | https://www.thestatetheatre.com
+The Howard Theatre | music | https://thehowardtheatre.com
+Echostage | club | https://echostage.com
+Flash | club | https://www.flashdc.com
+Soundcheck | club | https://soundcheckdc.com
+Decades | club | https://decadesdc.com
+Zebbie's Garden | club | https://www.zebbiesgarden.com
+Cafe Citron | dance | https://www.cafecitrondc.com
+Glen Echo Park | dance | https://glenechopark.org
+Clarendon Ballroom | dance | https://www.clarendonballroom.com
+JR.'s | bar | https://www.jrsbar-dc.com
+DC Improv | comedy | https://dcimprov-com.seatengine.com/events
+DC Comedy Loft | comedy | https://www.dccomedyloft.com
+Washington Improv Theater | comedy | https://witdc.org
+Room 808 | comedy | https://www.room808dc.com
+Arlington Cinema and Drafthouse | comedy | https://arlingtondrafthouse.com
+Kennedy Center | theater | https://www.kennedy-center.org
+Arena Stage | theater | https://www.arenastage.org
+Woolly Mammoth | theater | https://www.woollymammoth.net
+Studio Theatre | theater | https://www.studiotheatre.org
+Shakespeare Theatre Company | theater | https://www.shakespearetheatre.org
+Signature Theatre | theater | https://www.sigtheatre.org
+Folger Shakespeare Library | theater | https://www.folger.edu
+Ford's Theatre | theater | https://www.fords.org
+Atlas Performing Arts Center | theater | https://www.atlasarts.org
+GALA Hispanic Theatre | theater | https://www.galatheatre.org
+Dance Place | dance | https://www.danceplace.org
+Warner Theatre | theater | https://www.warnertheatredc.com
+National Theatre | theater | https://www.broadwayatthenational.com
+Sixth and I | arts | https://www.sixthandi.org
+National Gallery of Art | museum | https://www.nga.gov
+Smithsonian | museum | https://www.si.edu
+The Phillips Collection | museum | https://www.phillipscollection.org
+Planet Word | museum | https://planetwordmuseum.org
+International Spy Museum | museum | https://www.spymuseum.org
+National Building Museum | museum | https://www.nbm.org
+National Museum of Women in the Arts | museum | https://nmwa.org
+Hillwood | garden | https://hillwoodmuseum.org
+Politics and Prose | books | https://politics-prose.com
+Busboys and Poets | books | https://www.busboysandpoets.com
+Kramers | books | https://www.kramers.com
+Loyalty Bookstore | books | https://www.loyaltybookstores.com
+AFI Silver | cinema | https://silver.afi.com
+Suns Cinema | cinema | https://sunscinema.com
+Board Room | games | https://www.boardroomdc.com
+Dacha | bar | https://www.dachadc.com
+DC Brau | brewery | https://dcbrau.com
+Right Proper Brewing | brewery | https://www.rightproperbrewing.com
+Bluejacket | brewery | https://www.bluejacketdc.com
+Capital One Arena | sport | https://www.capitalonearena.com
+@el-paso
+Lowbrow Palace | music | https://lowbrowpalace.com
+Rockhouse | music | https://www.rockhousebarandgrill.com
+Speaking Rock | music | https://www.speakingrockentertainment.com
+Plaza Theatre | theater | https://elpasolive.com
+Abraham Chavez Theatre | theater | https://elpasolive.com/events
+El Paso County Coliseum | sport | https://www.elpasocountycoliseum.com
+Don Haskins Center | sport | https://www.utepspecialevents.com
+UTEP Union Dinner Theatre | theater | https://www.utep.edu/liberalarts/udt
+El Paso Symphony Orchestra | music | https://www.epso.org
+El Paso Pro-Musica | music | https://elpasopromusica.org
+El Paso Community Foundation Jewel Box | theater | https://plazaclassic.com
+El Paso Comic Strip | comedy | https://www.laff2nite.com
+Bart Reed's Comic Strip | comedy | https://www.elpasocomicstrip.com
+El Paso Museum of Art | museum | https://epma.art
+El Paso Museum of History | museum | https://history.elpasotexas.gov
+El Paso Zoo | garden | https://www.elpasozoo.org
+Chamizal National Memorial | arts | https://www.nps.gov/cham
+Literarity Book Shop | books | https://www.literaritybookshop.com
+DeadBeach Brewery | brewery | https://www.deadbeachbrewery.com
+Old Sheepdog Brewery | brewery | https://www.oldsheepdogbrewery.com
+Alamo Drafthouse El Paso | cinema | https://drafthouse.com/el-paso
+La Nube | museum | https://la-nube.org
+Downtown El Paso | civic | https://downtownelpaso.com
+@las-vegas
+Brooklyn Bowl | music | https://www.brooklynbowl.com/las-vegas
+House of Blues Las Vegas | music | https://lasvegas.houseofblues.com
+Backstage Bar and Billiards | music | https://www.backstagebarlv.com
+The Space | music | https://www.thespacelv.com
+Fremont Country Club | music | https://www.fremontcountryclublasvegas.com
+Bunkhouse Saloon | music | https://bunkhousedowntown.com
+Sand Dollar Lounge | music | https://thesanddollarlv.com
+The Dispensary Lounge | music | https://www.thedispensarylounge.com
+Myron's and Reynolds Hall | theater | https://thesmithcenter.com
+Red Dwarf | bar | https://www.reddwarflv.com
+Triple B | music | https://www.triplebvegas.com
+The Griffin | bar | https://www.thegriffinlv.com
+Gilley's | dance | https://gilleyslasvegas.com
+Stoney's Rockin' Country | dance | https://stoneysrockincountry.com
+XS and Encore Beach Club | club | https://www.wynnsocial.com
+Omnia | club | https://taogroup.com
+Zouk | club | https://zoukgrouplv.com
+Marquee | club | https://taogroup.com/venues/marquee-nightclub-las-vegas
+Piranha | club | https://www.piranhavegas.com
+Wiseguys | comedy | https://town-square.wiseguyscomedy.com/events
+LA Comedy Club | comedy | https://www.lacomedyclub.com
+Delirious Comedy Club | comedy | https://www.deliriouscomedyclub.com
+Comedy Cellar | comedy | https://www.comedycellar.com/las-vegas
+Jokesters | comedy | https://www.jokesterslasvegas.com
+Majestic Repertory Theatre | theater | https://www.majesticrepertory.com
+Las Vegas Little Theatre | theater | https://www.lvlt.org
+A Public Fit | theater | https://www.apublicfit.org
+Vegas Theatre Company | theater | https://theatre.vegas
+Las Vegas Philharmonic | music | https://lvphil.org
+Nevada Ballet Theatre | theater | https://nevadaballet.org
+Mob Museum | museum | https://themobmuseum.org
+Neon Museum | museum | https://www.neonmuseum.org
+Barrick Museum of Art | museum | https://www.unlv.edu/barrickmuseum
+Springs Preserve | garden | https://www.springspreserve.org
+The Beverly Theater | cinema | https://thebeverlytheater.com
+The Writer's Block | books | https://www.thewritersblock.org
+Able Baker Brewing | brewery | https://www.ablebakerbrewing.com
+Nevada Brew Works | brewery | https://nevadabrewworks.com
+AREA15 | arts | https://area15.com
+Fremont Street Experience | civic | https://vegasexperience.com
+Downtown Summerlin | civic | https://summerlin.com
+T-Mobile Arena | sport | https://www.t-mobilearena.com
+Westgate | music | https://www.westgateresorts.com
+@boston
+The Sinclair | music | https://www.sinclaircambridge.com
+Paradise Rock Club | music | https://crossroadspresents.com
+Brighton Music Hall | music | https://crossroadspresents.com/pages/brighton-music-hall
+Roadrunner | music | https://roadrunnerboston.com
+Royale | music | https://royaleboston.com
+The Middle East | music | https://www.mideastoffers.com
+Lizard Lounge | music | https://www.lizardloungeclub.com
+Toad | music | https://www.toadcambridge.com
+Passim | music | https://www.passim.org
+The Burren | music | https://burren.com
+O'Brien's Pub | music | https://www.obrienspubboston.com
+Great Scott | music | https://www.greatscottboston.com
+Sally O'Brien's | music | https://www.sallyobriensbar.com
+The Jungle | music | https://www.thejungleclub.com
+Crystal Ballroom | music | https://www.crystalballroomboston.com
+Arts at the Armory | arts | https://artsatthearmory.org
+Regattabar | music | https://www.regattabarjazz.com
+Scullers Jazz Club | music | https://www.scullersjazz.com
+Wally's Cafe | music | https://www.wallyscafe.com
+The Beehive | music | https://www.beehiveboston.com
+Bill's Bar | music | https://www.billsbar.com
+City Winery | music | https://citywinery.com/boston
+Big Night Live | club | https://bignightlive.com
+The Grand | club | https://www.thegrandboston.com
+Havana Club | dance | https://www.havanaclubsalsa.com
+Phoenix Landing | club | https://www.phoenixlandingbar.com
+Club Cafe | club | https://www.clubcafe.com
+ManRay | club | https://manrayclub.com
+Laugh Boston | comedy | https://laughboston.com
+Nick's Comedy Stop | comedy | https://nickscomedystop.com
+The Comedy Studio | comedy | https://www.thecomedystudio.com
+Improv Asylum | comedy | https://improvasylum.com
+Rozzie Square Theater | comedy | https://www.rozziesquaretheater.com
+ImprovBoston | comedy | https://www.improvboston.com
+Huntington Theatre | theater | https://www.huntingtontheatre.org
+American Repertory Theater | theater | https://americanrepertorytheater.org
+SpeakEasy Stage | theater | https://speakeasystage.com
+Boch Center | theater | https://www.bochcenter.org
+Emerson Colonial Theatre | theater | https://www.emersoncolonialtheatre.com
+Boston Symphony Orchestra | music | https://www.bso.org
+Celebrity Series | music | https://www.celebrityseries.org
+Berklee | music | https://www.berklee.edu/events
+Boston Ballet | theater | https://www.bostonballet.org
+Museum of Fine Arts | museum | https://www.mfa.org
+Isabella Stewart Gardner Museum | museum | https://www.gardnermuseum.org
+Institute of Contemporary Art | museum | https://www.icaboston.org
+Museum of Science | museum | https://www.mos.org
+New England Aquarium | museum | https://www.neaq.org
+Harvard Art Museums | museum | https://harvardartmuseums.org
+Brattle Theatre | cinema | https://brattlefilm.org
+Coolidge Corner Theatre | cinema | https://coolidge.org
+Somerville Theatre | cinema | https://www.somervilletheatre.com
+Brookline Booksmith | books | https://www.brooklinebooksmith.com
+Harvard Book Store | books | https://www.harvard.com
+Porter Square Books | books | https://www.portersquarebooks.com
+Trident Booksellers | books | https://www.tridentbookscafe.com
+Knight Moves | games | https://knightmovescafe.com
+Aeronaut Brewing | brewery | https://www.aeronautbrewing.com
+Night Shift Brewing | brewery | https://nightshiftbrewing.com
+Trillium | brewery | https://trilliumbrewing.com
+Lamplighter Brewing | brewery | https://www.lamplighterbrewing.com
+TD Garden | sport | https://www.tdgarden.com
+@detroit
+El Club | music | https://elclubdetroit.com
+Magic Stick and Majestic | music | https://www.majesticdetroit.com
+Saint Andrew's Hall | music | https://www.saintandrewsdetroit.com
+The Magic Bag | music | https://themagicbag.com
+Cliff Bell's | music | https://www.cliffbells.com
+Baker's Keyboard Lounge | music | https://theofficialbakerskeyboardlounge.com
+Aretha's Jazz Cafe | music | https://www.musichall.org
+Dirty Dog Jazz Cafe | music | https://dirtydogjazz.com
+Blue Llama | music | https://www.bluellamaclub.com
+The Ark | music | https://theark.org
+Blind Pig | music | https://www.blindpigmusic.com
+Outer Limits Lounge | music | https://www.outerlimitslounge.com
+Small's | music | https://smallsbardetroit.com
+PJ's Lager House | music | https://pjslagerhouse.com
+The Loving Touch | music | https://thelovingtouchferndale.com
+Trinosophes | music | https://trinosophes.com
+Marble Bar | club | https://www.themarblebar.com
+Spot Lite | club | https://www.spotlitedetroit.com
+TV Lounge | club | https://www.tvloungedetroit.com
+Leland City Club | club | https://www.lelandcityclub.com
+Menjo's | club | https://www.menjoscomplex.com
+Tangent Gallery | arts | https://tangentgallery.com
+Mark Ridley's Comedy Castle | comedy | https://comedycastle.com/events/
+Detroit House of Comedy | comedy | https://detroit.houseofcomedy.net
+Planet Ant | comedy | https://www.planetant.com
+One Night Stans | comedy | https://www.onenightstans.club
+Go Comedy | comedy | https://www.gocomedy.net
+Detroit Opera | theater | https://detroitopera.org
+Detroit Symphony Orchestra | music | https://www.dso.org
+Detroit Repertory Theatre | theater | https://detroitreptheatre.com
+Hilberry Gateway | theater | https://theatreanddanceatwayne.com
+Meadow Brook Theatre | theater | https://www.mbtheatre.com
+The Music Hall | theater | https://www.musichall.org/events
+Fox Theatre and arenas | theater | https://www.313presents.com
+Detroit Institute of Arts | museum | https://dia.org
+MOCAD | museum | https://mocadetroit.org
+Charles H. Wright Museum | museum | https://www.thewright.org
+Detroit Historical Museum | museum | https://www.detroithistorical.org
+Michigan Science Center | museum | https://www.mi-sci.org
+Cranbrook | museum | https://cranbrookartmuseum.org
+Redford Theatre | cinema | https://redfordtheatre.com
+Cinema Detroit | cinema | https://www.cinemadetroit.org
+Senate Theater | cinema | https://www.senatetheater.com
+Source Booksellers | books | https://www.sourcebooksellers.com
+27th Letter Books | books | https://www.27thletterbooks.com
+Batch Brewing | brewery | https://www.batchbrewingcompany.com
+Eastern Market | market | https://easternmarket.org
+Eastern Market Brewing | brewery | https://easternmarket.beer
+Belle Isle Conservancy | garden | https://www.belleisleconservancy.org
+The Garden Bowl | games | https://www.majesticdetroit.com/garden-bowl
+Downtown Detroit | civic | https://downtowndetroit.org
+@portland
+Doug Fir Lounge | music | https://www.dougfirlounge.com
+Mississippi Studios | music | https://mississippistudios.com
+Revolution Hall | music | https://www.revolutionhall.com
+Wonder Ballroom | music | https://www.wonderballroom.com
+Crystal Ballroom and McMenamins | music | https://www.crystalballroompdx.com
+Aladdin Theater | music | https://www.aladdin-theater.com
+Holocene | club | https://www.holocene.org
+Star Theater | music | https://startheaterportland.com
+Dante's | music | https://www.danteslive.com
+Alberta Street Pub | music | https://www.albertastreetpub.com
+Laurelthirst | music | https://laurelthirst.com
+Goodfoot | music | https://www.thegoodfoot.com
+The Get Down | music | https://www.thegetdownpdx.com
+Jack London Revue | music | https://jacklondonrevue.com
+The 1905 | music | https://www.the1905.org
+Mano Oculta | dance | https://www.dossalonroom.com
+Alberta Rose Theatre | music | https://albertarosetheatre.com
+Alberta Abbey | arts | https://www.albertaabbey.org
+Polaris Hall | music | https://www.polarishall.com
+Bunk Bar | music | https://www.bunksandwiches.com
+Kelly's Olympian | music | https://www.kellysolympian.com
+The Six | music | https://www.thesixpdx.com
+Turn Turn Turn | music | https://turnturnturnpdx.com
+The Fixin' To | music | https://www.thefixintopdx.com
+45 East | club | https://www.45eastpdx.com
+Rose City Comedy | comedy | https://www.rosecitycomedy.com
+Helium Comedy Club | comedy | https://portland.heliumcomedy.com/calendar
+Curious Comedy Theater | comedy | https://curiouscomedy.org
+ComedySportz Portland | comedy | https://www.portlandcomedy.com
+Kickstand Comedy | comedy | https://www.kickstandcomedy.org
+The Siren Theater | comedy | https://sirentheater.com
+Portland Center Stage | theater | https://www.pcs.org
+Artists Repertory Theatre | theater | https://artistsrep.org
+Portland'5 | theater | https://www.portland5.com
+Portland Playhouse | theater | https://portlandplayhouse.org
+Oregon Symphony | music | https://www.orsymphony.org
+Portland Opera | theater | https://www.portlandopera.org
+Oregon Ballet Theatre | theater | https://www.obt.org
+Portland Art Museum | museum | https://portlandartmuseum.org
+Oregon Historical Society | museum | https://www.ohs.org
+OMSI | museum | https://omsi.edu
+Lan Su Chinese Garden | garden | https://lansugarden.org
+Portland Japanese Garden | garden | https://japanesegarden.org
+Hollywood Theatre | cinema | https://hollywoodtheatre.org
+Cinema 21 | cinema | https://www.cinema21.com
+Clinton Street Theater | cinema | https://cstpdx.com
+Powell's Books | books | https://www.powells.com
+Annie Bloom's | books | https://www.annieblooms.com
+Guardian Games | games | https://ggportland.com
+Ground Kontrol | games | https://groundkontrol.com
+Breakside Brewery | brewery | https://breakside.com
+Great Notion | brewery | https://greatnotion.com
+Norse Hall | dance | https://www.norsehall.org
+Moda Center | sport | https://www.rosequarter.com
+@louisville
+Zanzabar | music | https://zanzabarlouisville.com
+Headliners Music Hall | music | https://headlinerslouisville.com
+Mercury Ballroom | music | https://www.mercuryballroom.com
+Kaiju | music | https://kaijulouisville.com
+Stevie Ray's Blues Bar | music | https://stevieraysbluesbar.com
+Jimmy Can't Dance | music | https://www.jimmycantdance.com
+Gravely Brewing | brewery | https://gravelybrewing.com
+The Whirling Tiger | music | https://www.whirlingtigerlouisville.com
+Nachbar | music | https://nachbarlouisville.com
+Portal | music | https://www.portalky.com
+Clifton Center | music | https://cliftoncenter.org
+Art Sanctuary | arts | https://www.art-sanctuary.org
+Play Louisville | club | https://playdancebar.com/louisville
+Louisville Comedy Club | comedy | https://www-louisvillecomedy-com.seatengine.com/events
+The Caravan | comedy | https://www.thecaravancomedy.com
+Actors Theatre | theater | https://www.actorstheatre.org
+Kentucky Performing Arts | theater | https://www.kentuckyperformingarts.org
+Louisville Palace | theater | https://www.louisvillepalace.com
+Louisville Orchestra | music | https://louisvilleorchestra.org
+Louisville Ballet | theater | https://www.louisvilleballet.org
+Kentucky Opera | theater | https://www.kyopera.org
+Iroquois Amphitheater | theater | https://iroquoisamphitheater.com
+Speed Art Museum | museum | https://www.speedmuseum.org
+KMAC | museum | https://www.kmacmuseum.org
+Frazier History Museum | museum | https://fraziermuseum.org
+Muhammad Ali Center | museum | https://alicenter.org
+Kentucky Derby Museum | museum | https://www.derbymuseum.org
+Yew Dell | garden | https://yewdellgardens.org
+Waterfront Botanical Gardens | garden | https://waterfrontgardens.org
+Carmichael's | books | https://www.carmichaelsbookstore.com
+Against the Grain | brewery | https://atgbrewery.com
+Falls City Beer | brewery | https://fallscitybeer.com
+Monnik Beer | brewery | https://monnikbeer.com
+Recbar | games | https://www.recbarlouisville.com
+Paristown | hall | https://paristown.com
+KFC Yum! Center | sport | https://www.kfcyumcenter.com
+@memphis
+Hi Tone | music | https://www.hitonememphis.com
+Growlers | music | https://growlersmemphis.com
+Minglewood Hall | music | https://www.minglewoodhall.com
+Lafayette's Music Room | music | https://lafayettes.com/memphis
+B.B. King's Blues Club | music | https://blueshallofmemphis.com
+Rum Boogie Cafe | music | https://rumboogie.com
+Blues City Cafe | music | https://www.bluescitycafe.com
+Railgarten | music | https://www.railgarten.com
+Overton Park Shell | music | https://overtonparkshell.org
+Bar DKDC | music | https://www.bardkdc.com
+B-Side | music | https://www.bsidememphis.com
+Lamplighter Lounge | music | https://www.lamplighterlounge.com
+Black Lodge | music | https://www.blacklodgememphis.com
+Crosstown Arts | arts | https://crosstownarts.org/calendar/
+Atomic Rose | club | https://www.atomicrosememphis.com
+Chuckles Comedy Club | comedy | https://memphis.chucklescomedyhouse.com
+Orpheum Theatre | theater | https://orpheum-memphis.com
+Playhouse on the Square | theater | https://playhouseonthesquare.org
+Theatre Memphis | theater | https://theatrememphis.org
+Hattiloo Theatre | theater | https://hattiloo.org
+Germantown Performing Arts Center | theater | https://gpacweb.com
+Buckman Arts Center | theater | https://www.buckmanartscenter.com
+Memphis Symphony Orchestra | music | https://www.memphissymphony.org
+Opera Memphis | theater | https://www.operamemphis.org
+Brooks Museum | museum | https://www.brooksmuseum.org
+Dixon Gallery and Gardens | museum | https://www.dixon.org
+National Civil Rights Museum | museum | https://www.civilrightsmuseum.org
+Stax Museum | museum | https://staxmuseum.org
+Metal Museum | museum | https://www.metalmuseum.org
+Museum of Science and History | museum | https://moshmemphis.com
+Memphis Botanic Garden | garden | https://membg.org
+Malco Studio on the Square | cinema | https://www.malco.com
+Novel | books | https://www.novelmemphis.com
+Burke's Book Store | books | https://www.burkesbooks.com
+Wiseacre Brewing | brewery | https://wiseacrebrew.com
+Crosstown Brewing | brewery | https://crosstownbeer.com
+Memphis Made | brewery | https://memphismadebrewing.com
+Graceland Live | music | https://gracelandlive.com
+FedExForum | sport | https://www.fedexforum.com
+@baltimore
+Ottobar | music | https://theottobar.com
+Baltimore Soundstage | music | https://www.baltimoresoundstage.com
+Rams Head Live | music | https://www.ramsheadlive.com
+Metro Gallery | music | https://metrogallery.net
+The 8x10 | music | https://www.the8x10.com
+Keystone Korner | music | https://keystonekornerbaltimore.com
+An die Musik | music | https://andiemusiklive.com
+Cat's Eye Pub | music | https://catseyepub.com
+Creative Alliance | arts | https://creativealliance.org
+Current Space | arts | https://currentspace.com
+The Crown | music | https://www.thecrownbaltimore.com
+Mobtown Ballroom | dance | https://www.mobtownballroom.com
+Baltimore Center Stage | theater | https://www.centerstage.org
+Everyman Theatre | theater | https://everymantheatre.org
+Hippodrome Theatre | theater | https://www.france-merrickpac.com
+Chesapeake Shakespeare Company | theater | https://www.chesapeakeshakespeare.com
+Vagabond Players | theater | https://www.vagabondplayers.org
+Fells Point Corner Theatre | theater | https://www.fpct.org
+Baltimore Symphony Orchestra | music | https://www.bsomusic.org
+Lyric Baltimore | theater | https://www.lyricbaltimore.com
+Magooby's Joke House | comedy | https://www-magoobysjokehouse-com.seatengine.com/events
+Baltimore Improv Group | comedy | https://www.bigimprov.org
+Port Comedy | comedy | https://www.portcomedy.com
+Baltimore Museum of Art | museum | https://artbma.org
+The Walters | museum | https://thewalters.org
+American Visionary Art Museum | museum | https://www.avam.org
+Reginald F. Lewis Museum | museum | https://www.lewismuseum.org
+Maryland Science Center | museum | https://www.mdsci.org
+National Aquarium | museum | https://aqua.org
+Maryland Center for History and Culture | museum | https://www.mdhistory.org
+Rawlings Conservatory | garden | https://www.rawlingsconservatory.org
+The Charles Theatre | cinema | https://thecharles.com
+The Senator Theatre | cinema | https://thesenatortheatre.com
+Parkway Theatre | cinema | https://mdfilmfest.com
+The Ivy Bookshop | books | https://www.theivybookshop.com
+Red Emma's | books | https://redemmas.org
+Greedy Reads | books | https://www.greedyreads.com
+No Land Beyond | games | https://www.nolandbeyond.com
+Union Craft Brewing | brewery | https://www.unioncraftbrewing.com
+Peabody Heights Brewery | brewery | https://www.peabodyheightsbrewery.com
+Guinness Open Gate Brewery | brewery | https://www.guinnessopengate.com
+Checkerspot Brewing | brewery | https://checkerspotbrewing.com
+CFG Bank Arena | sport | https://www.cfgbankarena.com
+Waterfront Partnership | civic | https://www.waterfrontpartnership.org
+@atlanta
+The Earl | music | https://badearl.com
+Terminal West | music | https://terminalwestatl.com
+Variety Playhouse | music | https://www.variety-playhouse.com
+The Eastern | music | https://www.easternatl.com
+Tabernacle | music | https://www.tabernacleatl.com
+The Masquerade | music | https://www.masqueradeatlanta.com
+Eddie's Attic | music | https://eddiesattic.com
+Smith's Olde Bar | music | https://www.sobatl.com
+Aisle 5 | music | https://www.aisle5atl.com
+Center Stage | music | https://www.centerstage-atlanta.com
+City Winery | music | https://citywinery.com/atlanta
+Blind Willie's | music | https://blindwilliesblues.com
+Northside Tavern | music | https://www.northsidetavern.com
+Red Light Cafe | music | https://redlightcafe.com
+Star Community Bar | music | https://www.starbaratlanta.com
+Boggs Social | music | https://www.boggssocial.com
+Altar | music | https://www.masqueradeatlanta.com/events
+Believe Music Hall | club | https://www.believemusichall.com
+District Atlanta | club | https://www.districtatlanta.com
+Ravine | club | https://ravineatl.com
+Johnny's Hideaway | dance | https://johnnyshideaway.com
+Sanctuary | dance | https://www.sanctuarynightclub.com
+Blake's on the Park | bar | https://www.blakesontheparkatlanta.com
+My Sister's Room | bar | https://www.mysistersroom.com
+Sister Louisa's Church | bar | https://www.sisterlouisaschurch.com
+Punchline Atlanta | comedy | https://www.punchline.com
+Laughing Skull Lounge | comedy | https://laughingskulllounge.com
+Helium Atlanta | comedy | https://atlanta.heliumcomedy.com/calendar
+Uptown Comedy Corner | comedy | https://uptowncomedy.net
+Dad's Garage | comedy | https://dadsgarage.com
+Whole World Improv | comedy | https://www.wholeworldtheatre.com
+Alliance Theatre | theater | https://www.alliancetheatre.org
+Horizon Theatre | theater | https://www.horizontheatre.com
+7 Stages | theater | https://www.7stages.org
+Fox Theatre | theater | https://www.foxtheatre.org
+Shakespeare Tavern | theater | https://www.shakespearetavern.com
+Theatrical Outfit | theater | https://www.theatricaloutfit.org
+Atlanta Symphony | music | https://www.aso.org
+Atlanta Opera | theater | https://www.atlantaopera.org
+Rialto Center | theater | https://rialto.gsu.edu
+Ferst Center | theater | https://arts.gatech.edu
+High Museum | museum | https://high.org
+Atlanta Contemporary | museum | https://atlantacontemporary.org
+Atlanta History Center | museum | https://www.atlantahistorycenter.com
+Fernbank | museum | https://www.fernbankmuseum.org
+Center for Puppetry Arts | arts | https://puppet.org
+Atlanta Botanical Garden | garden | https://atlantabg.org
+Plaza Theatre | cinema | https://plazaatlanta.com
+Tara Theatre | cinema | https://taraatlanta.com
+Charis Books | books | https://charisbooksandmore.com
+A Cappella Books | books | https://www.acappellabooks.com
+Little Shop of Stories | books | https://littleshopofstories.com
+Joystick Gamebar | games | https://www.joystickgamebar.com
+Monday Night Brewing | brewery | https://mondaynightbrewing.com
+SweetWater Brewing | brewery | https://www.sweetwaterbrew.com
+Orpheus Brewing | brewery | https://orpheusbrewing.com
+Ponce City Market | market | https://poncecitymarket.com
+State Farm Arena | sport | https://www.statefarmarena.com
+@monterey
+Golden State Theatre | theater | https://goldenstatetheatre.com
+Sunset Center | theater | https://www.sunsetcenter.org
+Folktale Winery | winery | https://www.folktalewinery.com
+Alvarado Street Brewery | brewery | https://www.asb.beer
+Other Brother Beer | brewery | https://www.otherbrotherbeer.com
+Peter B's Brewpub | brewery | https://www.peterbsbrewpub.com
+Dust Bowl Brewing Monterey | brewery | https://www.dustbowlbrewing.com
+Cibo | music | https://www.cibo.com
+Pierce Ranch Vineyards | winery | https://piercevineyards.com
+Barmel | music | https://www.barmelcarmel.com
+Sly McFly's | music | https://www.slymcflys.net
+Lallapalooza | bar | https://www.lalla-palooza.com
+East Village Coffee Lounge | music | https://eastvillagecoffeelounge.com
+Planet Ultra Lounge | comedy | https://www.planetgemini.com
+Midici Monterey | music | https://www.midicimonterey.com
+Salty Seal | bar | https://www.saltyseal.com
+Puma Road | winery | https://pumaroad.com
+Carmel Valley Trail and Saddle Club | dance | https://www.trailandsaddleclub.com
+Henry Miller Library | arts | https://henrymiller.org
+Big Sur River Inn | music | https://www.bigsurriverinn.com
+Esalen | arts | https://www.esalen.org
+Western Stage | theater | https://www.westernstage.com
+Pacific Repertory Theatre | theater | https://www.pacrep.org
+Paper Wing Theatre | theater | https://www.paperwing.com
+ARIEL Theatrical | theater | https://www.arieltheatrical.org
+The Forest Theater | theater | https://foresttheatercarmel.com
+Monterey Symphony | music | https://www.montereysymphony.org
+Carmel Bach Festival | music | https://www.bachfestival.org
+Chamber Music Monterey Bay | music | https://www.chambermusicmontereybay.org
+Monterey Jazz Festival | music | https://montereyjazzfestival.org
+Monterey Museum of Art | museum | https://www.montereyart.org
+Monterey Bay Aquarium | museum | https://www.montereybayaquarium.org
+National Steinbeck Center | museum | https://steinbeck.org
+Pacific Grove Museum | museum | https://www.pgmuseum.org
+Pacific Grove Art Center | arts | https://www.pgartcenter.org
+Carl Cherry Center | arts | https://carlcherrycenter.org
+Center for Photographic Art | arts | https://photography.org
+Osio Theater | cinema | https://osiotheater.com
+Lighthouse Cinema | cinema | https://www.srmoviesoffers.com
+River House Books | books | https://www.riverhousebookscarmel.com
+Bookworks | books | https://www.bookworkspg.com
+Downtown Book and Sound | books | https://www.downtownbookandsound.com
+Old Monterey Farmers Market | market | https://www.oldmonterey.org
+Salinas City Center | civic | https://salinascitycenter.com
+Moe's Alley | music | https://moesalley.com
+The Catalyst | music | https://catalystclub.com
+Kuumbwa Jazz | music | https://www.kuumbwajazz.org
+Felton Music Hall | music | https://www.feltonmusichall.com
+WeatherTech Raceway | sport | https://www.co.monterey.ca.us/laguna-seca
+Salinas Sports Complex | sport | https://www.carodeo.com
+Monterey County Fairgrounds | hall | https://www.montereycountyfair.com
+Carmel Music Society | music | https://www.carmelmusic.org
+@little-rock
+White Water Tavern | music | https://whitewatertavern.com
+Stickyz | music | https://www.stickyz.com
+Rev Room | music | https://www.revroom.com
+Vino's | music | https://vinosbrewpub.com
+The Hall | music | https://littlerockhall.com
+South on Main | music | https://southonmain.com
+Four Quarter Bar | music | https://www.fourquarterbar.com
+Cajun's Wharf | music | https://www.cajunswharf.com
+Discovery | club | https://latenightdisco.com
+Club 27 | dance | https://www.club27lr.com
+Triniti | club | https://www.trinitinightclub.com
+Loony Bin | comedy | https://www.loonybincomedy.com
+The Joint | comedy | https://www.thejointargenta.com
+Robinson Center | theater | https://www.robinsoncentersecondact.com
+Arkansas Repertory Theatre | theater | https://www.therep.org
+The Studio Theatre | theater | https://www.studiotheatrelr.com
+Murry's Dinner Playhouse | theater | https://murrysdp.com
+Weekend Theater | theater | https://www.weekendtheater.org
+Argenta Community Theater | theater | https://argentacommunitytheater.org
+Celebrity Attractions | theater | https://www.celebrityattractions.com
+Arkansas Symphony Orchestra | music | https://www.arkansassymphony.org
+Ballet Arkansas | theater | https://www.balletarkansas.org
+Wildwood Park for the Arts | arts | https://www.wildwoodpark.org
+Arkansas Museum of Fine Arts | museum | https://arkmfa.org
+Clinton Presidential Center | museum | https://www.clintonpresidentialcenter.org
+Mosaic Templars Cultural Center | museum | https://www.mosaictemplarscenter.com
+Historic Arkansas Museum | museum | https://www.arkansasheritage.com
+Museum of Discovery | museum | https://museumofdiscovery.org
+Riverdale 10 | cinema | https://www.riverdale10.com
+Ron Robinson Theater | cinema | https://ronrobinsontheater.org
+WordsWorth Books | books | https://www.wordsworthbookstore.com
+Lost Forty Brewing | brewery | https://www.lost40brewing.com
+Stone's Throw Brewing | brewery | https://www.stonesthrowbeer.com
+Diamond Bear Brewing | brewery | https://www.diamondbear.com
+Flyway Brewing | brewery | https://www.flywaybrewing.com
+Simmons Bank Arena | sport | https://www.simmonsbankarena.com
+@tucson
+Rialto Theatre | music | https://rialtotheatre.com
+191 Toole | music | https://rialtotheatre.com/191-toole
+Hotel Congress | music | https://hotelcongress.com
+La Rosa | music | https://larosatucson.com
+Monterey Court | music | https://www.montereycourtaz.com
+Che's Lounge | music | https://www.cheslounge.com
+Royal Sun Lounge | music | https://www.royalsuntucson.com
+The Rock | music | https://rocktucson.com
+Encore | music | https://encoretucson.com
+Groundworks | music | https://groundworkstucson.com
+The Century Room | music | https://hotelcongress.com/the-century-room
+The Maverick | dance | https://tucsonmaverick.com
+Laffs Comedy Caffe | comedy | https://www.laffstucson.com
+Tucson Improv Movement | comedy | https://www.tucsonimprov.com
+Unscrewed Theater | comedy | https://unscrewedtheater.org
+Fox Tucson Theatre | theater | https://foxtucson.com
+Arizona Theatre Company | theater | https://atc.org
+Invisible Theatre | theater | https://www.invisibletheatre.com
+Rogue Theatre | theater | https://theroguetheatre.org
+Gaslight Theatre | theater | https://thegaslighttheatre.com
+Live Theatre Workshop | theater | https://www.livetheatreworkshop.org
+Borderlands Theater | theater | https://www.borderlandstheater.org
+Centennial Hall and Arizona Arts Live | theater | https://arizonaartslive.com
+Tucson Symphony | music | https://www.tucsonsymphony.org
+Tucson Museum of Art | museum | https://www.tucsonmuseumofart.org
+MOCA Tucson | museum | https://moca-tucson.org
+Center for Creative Photography | museum | https://ccp.arizona.edu
+Tucson Botanical Gardens | garden | https://tucsonbotanical.org
+Tohono Chul | garden | https://tohonochul.org
+Arizona-Sonora Desert Museum | garden | https://www.desertmuseum.org
+Flandrau Planetarium | museum | https://flandrau.org
+The Loft Cinema | cinema | https://loftcinema.org
+Antigone Books | books | https://www.antigonebooks.com
+Borderlands Brewing | brewery | https://borderlandsbrewing.com
+Barrio Brewing | brewery | https://www.barriobrewing.com
+Dragoon Brewing | brewery | https://dragoonbrewing.com
+Pueblo Vida Brewing | brewery | https://www.pueblovidabrewing.com
+MSA Annex | market | https://www.mercadodistrict.com
+Tucson Convention Center | sport | https://tucsonconventioncenter.com
+Casino del Sol | music | https://www.casinodelsol.com
+Tucson Folk | dance | https://www.tucsontangofestival.com
+Tucson Jazz Festival | music | https://tucsonjazzfestival.org
+@miami
+Ball and Chain | music | https://ballandchainmiami.com
+Gramps | music | https://www.gramps.com
+Lagniappe | music | https://www.lagniappehouse.com
+Las Rosas | music | https://www.lasrosasbar.com
+Churchill's Pub | music | https://www.churchillspub.com
+Miami Beach Bandshell | music | https://www.miamibeachbandshell.com
+Club Space | club | https://www.clubspace.com/shows
+The Ground | club | https://thegroundmiami.com
+Floyd | club | https://www.floydmiami.com
+Do Not Sit On The Furniture | club | https://www.donotsitonthefurniture.com
+Treehouse | club | https://www.treehousemiami.com
+LIV | club | https://www.livnightclub.com
+E11EVEN | club | https://www.11miami.com
+Domicile | club | https://www.domicilemiami.com
+Factory Town | club | https://www.factorytown.com
+Medium Cool | music | https://www.mediumcoolmiami.com
+Hoy Como Ayer | dance | https://hoycomoayer.us
+Cafe La Trova | dance | https://www.cafelatrova.com
+Mango's | dance | https://www.mangos.com
+Twist | club | https://www.twistsobe.com
+Miami Improv | comedy | https://www.miamiimprov.com
+Villain Theater | comedy | https://www.villaintheater.com
+Just the Funny | comedy | https://www.justthefunny.com
+Arsht Center | theater | https://www.arshtcenter.org
+Actors' Playhouse | theater | https://www.actorsplayhouse.org
+GableStage | theater | https://www.gablestage.org
+Colony Theatre | theater | https://www.colonymb.org
+The Fillmore Miami Beach | music | https://www.fillmoremb.com
+Olympia Theater | theater | https://www.olympiatheater.org
+Miami Theater Center | theater | https://www.mtcmiami.org
+New World Symphony | music | https://www.nws.edu
+Miami City Ballet | theater | https://www.miamicityballet.org
+Florida Grand Opera | theater | https://fgo.org
+Dennis C. Moss Cultural Arts Center | theater | https://www.mosscenter.org
+Miami-Dade County Auditorium | theater | https://www.miamidadecountyauditorium.org
+Perez Art Museum Miami | museum | https://www.pamm.org
+ICA Miami | museum | https://icamiami.org
+The Bass | museum | https://thebass.org
+Frost Science | museum | https://www.frostscience.org
+Wolfsonian | museum | https://wolfsonian.org
+Vizcaya | garden | https://vizcaya.org
+Fairchild Garden | garden | https://fairchildgarden.org
+Coral Gables Art Cinema | cinema | https://gablescinema.com
+O Cinema | cinema | https://www.o-cinema.org
+Books and Books | books | https://www.booksandbooks.com
+Wynwood Walls | arts | https://thewynwoodwalls.com
+Oasis Wynwood | music | https://oasiswynwood.com
+Wynwood Brewing | brewery | https://wynwoodbrewing.com
+Tank Brewing | brewery | https://www.thetankbrewing.com
+J. Wakefield Brewing | brewery | https://jwakefieldbrewing.com
+The Underline | civic | https://www.theunderline.org
+Kaseya Center | sport | https://www.kaseyacenter.com/events

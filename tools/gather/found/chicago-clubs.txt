@@ -1,0 +1,5 @@
+ical https://naperastro.org/calendar.ics#https://naperastro.org/events/ | Naperville Astronomical Association | garden | 41.88,-87.63 | 9/9 | 01-02 19:00 Observatory Public Night @ NAA Astronomy Education Center, 3712 Pla | https://naperastro.org
+squarespace https://www.windycityrollers.com/events | Windy City Rollers | sport | 41.88,-87.63 | 1/1 | 01-16 18:00 Home team season   Game 3 @ The Rink | https://www.windycityrollers.com
+tribe https://haymarkethouse.org | Haymarket House | words | 41.88,-87.63 | 2/2 | 01-15 18:30 Stride: How I Walked Away from Trauma Toward Healing with Av @  | https://haymarkethouse.org
+written https://chicagofilmmakers.org https://chicagofilmmakers.org/event-calendar https://chicagofilmmakers.org/upcoming-screenings-and-events | Chicago Filmmakers | cinema | 41.88,-87.63 | 7/7 | 01-06 18:30 CINEMATOGRAPHY AND LIGHTING   ( -2/24) @  | https://chicagofilmmakers.org
+written https://www.guthriestavern.com/ https://www.guthriestavern.com/events https://www.guthriestavern.com/book-your-event https://www.guthriestavern.com/trivia | Guthrie's Tavern | bar | 41.88,-87.63 | 6/6 | 12-29 19:00 Trivia @  | https://guthriestavern.com

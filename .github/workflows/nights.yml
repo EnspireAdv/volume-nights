@@ -1,0 +1,61 @@
+# Reads what is on, every morning, and keeps it on the branch "nights", which always holds only the latest reading.
+name: Nights
+
+on:
+  schedule:
+    - cron: "23 10 * * *" # 4:23 in the morning in Chicago, when the day has turned everywhere
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nights
+
+env:
+  UNTIL: "2027-01-24" # the last morning. After it this wakes up and does nothing
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Look at the date
+        id: day
+        run: if [[ "$(date -u +%F)" > "$UNTIL" ]]; then echo "The last morning was $UNTIL"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v7
+        if: steps.day.outputs.go
+
+      - name: Read
+        if: steps.day.outputs.go
+        shell: bash
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" "$RUNNER_TEMP/before"
+          pip install -q lxml
+          git fetch -q --depth 1 origin nights && git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/before" || echo "The first reading"
+          cd tools
+          python3 weather.py | tail -c 300 || echo "No forecasts today"
+          python3 -u -m gather nights --out "$RUNNER_TEMP/out" --before "$RUNNER_TEMP/before" 2>&1 | tail -n 40
+
+      - name: Keep it
+        if: steps.day.outputs.go
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          things() { python3 -c 'import json, pathlib, sys; print(sum(len(json.loads(f.read_text())) for f in pathlib.Path(sys.argv[1]).glob("*.json") if f.name != "index.json"))' "$1"; }
+          now=$(things "$RUNNER_TEMP/out") before=$(things "$RUNNER_TEMP/before")
+          echo "$now things to do, $before in the last reading"
+          if [ "$now" -eq 0 ] || [ $((now * 2)) -lt "$before" ]; then
+            echo "::warning::Far less than last time, so the last reading stays"
+            exit 0
+          fi
+          cd "$RUNNER_TEMP/out"
+          git init -q -b nights
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Read on $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" nights

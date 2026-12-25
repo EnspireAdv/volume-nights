@@ -1,0 +1,545 @@
+# Calendars that the open map does not lead to: tourism offices, cities, downtown groups, universities, libraries, museums.
+# One a line: name | kind | address. "find" looks at each and keeps the ones that hold events a program can read.
+@atlanta
+Atlanta Downtown | civic | https://www.atlantadowntown.com/events
+Downtown ATL | civic | https://downtownatl.com/events/
+Discover Atlanta | civic | https://discoveratlanta.com/events/all/
+Atlanta BeltLine | civic | https://beltline.org/events/
+Midtown Alliance | civic | https://www.midtownatl.com/events
+Georgia State University | university | https://calendar.gsu.edu
+Georgia Tech | university | https://calendar.gatech.edu
+Emory University | university | https://www.emory.edu/home/events/index.html
+Fulton County Library | library | https://fulcolibrary.bibliocommons.com/v2/events
+DeKalb County Library | library | https://events.dekalblibrary.org/events
+Piedmont Park | square | https://piedmontpark.org/calendar/
+High Museum of Art | museum | https://high.org/events/
+Ponce City Market | market | https://www.poncecitymarket.com/events
+Atlanta Contemporary | square | https://atlantacontemporary.org/calendar
+Center for Puppetry Arts | theater | https://puppet.org/calendar/
+Atlanta Botanical Garden | garden | https://atlantabg.org/calendar/
+@austin
+Visit Austin | civic | https://www.austintexas.org/events/
+City of Austin | civic | https://www.austintexas.gov/events
+Downtown Austin | civic | https://downtownaustin.com/events/
+University of Texas | university | https://calendar.utexas.edu
+St. Edward's University | university | https://events.stedwards.edu
+Austin Public Library | library | https://library.austintexas.gov/events
+Waterloo Greenway | square | https://waterloogreenway.org/events/
+Blanton Museum of Art | museum | https://blantonmuseum.org/events/
+Zilker Botanical Garden | garden | https://zilkergarden.org/events/
+BookPeople | books | https://www.bookpeople.com/events
+The Contemporary Austin | museum | https://thecontemporaryaustin.org/events/
+Now Playing Austin | civic | https://nowplayingaustin.com/event/
+City of Austin, arts and culture | civic | https://www.austintexas.gov/arts-culture/events
+@baltimore
+Visit Baltimore | civic | https://baltimore.org/events/
+Enoch Pratt Free Library | library | https://calendar.prattlibrary.org
+Creative Alliance | square | https://creativealliance.org/events/
+Downtown Baltimore | civic | https://godowntownbaltimore.com/events/
+Baltimore Waterfront | civic | https://baltimorewaterfront.com/events/
+Johns Hopkins University | university | https://events.jhu.edu
+Towson University | university | https://events.towson.edu
+Baltimore Museum of Art | museum | https://artbma.org/events/
+The Walters Art Museum | museum | https://thewalters.org/events/
+American Visionary Art Museum | museum | https://www.avam.org/events
+The Ivy Bookshop | books | https://www.theivybookshop.com/event
+Visit Maryland | civic | https://www.visitmaryland.org/events-calendar
+@boston
+City of Boston | civic | https://www.boston.gov/events
+Boston Public Library | library | https://bpl.bibliocommons.com/v2/events
+Meet Boston | civic | https://www.meetboston.com/events/
+MIT | university | https://calendar.mit.edu
+Northeastern University | university | https://calendar.northeastern.edu
+Tufts University | university | https://events.tufts.edu
+Boston University | university | https://www.bu.edu/calendar/
+Boston College | university | https://events.bc.edu
+Harvard | university | https://www.harvard.edu/events/
+Harvard Square | civic | https://www.harvardsquare.com/events/
+Central Square | civic | https://www.centralsquarecambridge.com/events
+Downtown Boston | civic | https://www.downtownboston.org/events
+Isabella Stewart Gardner Museum | museum | https://www.gardnermuseum.org/calendar
+Harvard Book Store | books | https://www.harvard.com/events
+Brookline Booksmith | books | https://www.brooklinebooksmith.com/events
+ArtsBoston | civic | https://calendar.artsboston.org/
+Roaring Jelly | dance | https://trillian.mit.edu/~jc/rj/index.cgi
+Contra at the Knights of Columbus, Arlington | dance | https://www.kofc109.com/contra
+@charlotte
+UNC Charlotte | university | https://campusevents.charlotte.edu
+Charlotte's Got a Lot | civic | https://www.charlottesgotalot.com/events
+Charlotte Center City | civic | https://www.charlottecentercity.org/events
+Charlotte Mecklenburg Library | library | https://www.cmlibrary.org/calendar
+Mint Museum | museum | https://www.mintmuseum.org/events/
+Davidson College | university | https://events.davidson.edu
+City of Charlotte | civic | https://www.charlottenc.gov/Events-directory
+NoDa | civic | https://noda.org/events/
+@chicago
+Choose Chicago | civic | https://www.choosechicago.com/events/
+Chicago Public Library | library | https://chipublib.bibliocommons.com/v2/events
+City of Chicago | civic | https://www.chicago.gov/city/en/depts/dca/provdrs/chicago_culturalcenter/events.html
+University of Chicago | university | https://events.uchicago.edu
+Northwestern University | university | https://planitpurple.northwestern.edu
+Loyola University | university | https://events.luc.edu
+DePaul University | university | https://events.depaul.edu
+Loop Chicago | civic | https://loopchicago.com/events/
+Navy Pier | square | https://navypier.org/events/
+Museum of Contemporary Art | museum | https://visit.mcachicago.org/calendar/
+Lincoln Square | civic | https://www.lincolnsquare.org/events
+Wicker Park Bucktown | civic | https://www.wickerparkbucktown.com/events
+Chicago Botanic Garden | garden | https://www.chicagobotanic.org/calendar
+@columbus
+Experience Columbus | civic | https://www.experiencecolumbus.com/events/
+Columbus Recreation and Parks | civic | https://columbusrecparks.com/calendar/
+Columbus Metropolitan Library | library | https://events.columbuslibrary.org/events
+Ohio State University | university | https://events.osu.edu
+Wexner Center | square | https://wexarts.org/calendar
+Columbus Museum of Art | museum | https://www.columbusmuseum.org/events/
+Franklin Park Conservatory | garden | https://www.fpconservatory.org/events/
+Downtown Columbus | civic | https://downtowncolumbus.com/events/
+Short North | civic | https://shortnorth.org/events/
+COSI | museum | https://cosi.org/events
+@dallas
+Visit Dallas | civic | https://www.visitdallas.com/events/
+Dallas Public Library | library | https://dallaslibrary.librarymarket.com/events/upcoming
+UT Dallas | university | https://calendar.utdallas.edu
+SMU | university | https://calendar.smu.edu
+Downtown Dallas | civic | https://downtowndallas.com/events/
+Klyde Warren Park | square | https://www.klydewarrenpark.org/upcoming-events
+AT&T Performing Arts Center | theater | https://www.attpac.org/events
+Dallas Museum of Art | museum | https://dma.org/events
+Deep Ellum | civic | https://deepellumtexas.com/events/
+Dallas Arboretum | garden | https://www.dallasarboretum.org/events-activities/
+The Wild Detectives | books | https://thewilddetectives.com/events/
+Art&Seek | civic | https://artandseek.org/calendar/
+@denver
+Visit Denver | civic | https://www.denver.org/events/
+Denver Arts and Venues | civic | https://www.artsandvenuesdenver.com/events
+University of Denver | university | https://calendar.du.edu
+Denver Public Library | library | https://www.denverlibrary.org/events
+Downtown Denver | civic | https://www.downtowndenver.com/events/
+RiNo Art District | civic | https://rinoartdistrict.org/events
+Santa Fe Art District | civic | https://denversartdistrict.org/events
+Denver Botanic Gardens | garden | https://www.botanicgardens.org/events
+Tattered Cover | books | https://www.tatteredcover.com/events
+Museum of Contemporary Art Denver | museum | https://mcadenver.org/events
+Dairy Block | square | https://dairyblock.com/events/
+@detroit
+Downtown Detroit | civic | https://downtowndetroit.org/events/
+Visit Detroit | civic | https://visitdetroit.com/events/
+Wayne State University | university | https://events.wayne.edu
+Detroit Public Library | library | https://detroitpubliclibrary.org/events
+Eastern Market | market | https://easternmarket.org/events/
+Detroit Institute of Arts | museum | https://dia.org/events
+Midtown Detroit | civic | https://midtowndetroitinc.org/events/
+Motown Museum | museum | https://www.motownmuseum.org/events/
+Pewabic | square | https://pewabic.org/pages/events
+@el-paso
+Visit El Paso | civic | https://visitelpaso.com/events
+El Paso Live | theater | https://www.elpasolive.com/events
+UTEP | university | https://events.utep.edu
+Downtown El Paso | civic | https://downtownelpaso.com/events/
+El Paso Public Library | library | https://www.elpasolibrary.org/events
+El Paso Museum of Art | museum | https://epma.art/events
+@fort-worth
+Visit Fort Worth | civic | https://www.fortworth.com/events/
+Fort Worth Stockyards | square | https://fortworthstockyards.org/events
+TCU | university | https://calendar.tcu.edu
+Sundance Square | square | https://www.sundancesquare.com/events
+City of Fort Worth | civic | https://www.fortworthtexas.gov/calendar
+Fort Worth Public Library | library | https://fortworthlibrary.org/events
+Kimbell Art Museum | museum | https://kimbellart.org/events
+Modern Art Museum | museum | https://www.themodern.org/events
+Near Southside | civic | https://www.nearsouthsidefw.org/events
+Arlington | civic | https://www.arlington.org/events/
+Art&Seek | civic | https://artandseek.org/calendar/
+@houston
+Visit Houston | civic | https://www.visithoustontexas.com/events/
+Discovery Green | square | https://www.discoverygreen.com/upcoming-events/
+Rice University | university | https://events.rice.edu
+University of Houston | university | https://calendar.uh.edu
+Downtown Houston | civic | https://www.downtownhouston.org/events/
+Houston Public Library | library | https://houstonlibrary.org/events
+Performing Arts Houston | theater | https://performingartshouston.org/events/
+Museum of Fine Arts | museum | https://www.mfah.org/calendar
+Miller Outdoor Theatre | theater | https://www.milleroutdoortheatre.com/events/
+Brazos Bookstore | books | https://www.brazosbookstore.com/event
+Buffalo Bayou Park | square | https://buffalobayou.org/events/
+City of Houston | civic | https://houstontx.gov/events
+HouCalendar | civic | https://houcalendar.com/
+@indianapolis
+Downtown Indy | civic | https://downtownindy.org/events/calendar
+Visit Indy | civic | https://www.visitindy.com/events/
+Indianapolis Public Library | library | https://attend.indypl.org/events
+Butler University | university | https://events.butler.edu
+Indiana University Indianapolis | university | https://events.iu.edu
+Newfields | museum | https://discovernewfields.org/calendar
+Indy Arts Council | civic | https://indyartscouncil.org/events/
+Phoenix Theatre | theater | https://phoenixtheatre.org/events
+Indy Arts Guide | civic | https://www.indyartsguide.org/event/
+@jacksonville
+Visit Jacksonville | civic | https://www.visitjacksonville.com/events/
+City of Jacksonville | civic | https://events.jacksonville.gov/all-events
+Jax Events | sport | https://www.jaxevents.com/events-tickets/
+Downtown Jacksonville | civic | https://dtjax.com/events/
+University of North Florida | university | https://calendar.unf.edu
+Jacksonville Public Library | library | https://jaxpubliclibrary.org/events
+Cummer Museum | museum | https://www.cummermuseum.org/events
+MOCA Jacksonville | museum | https://mocajacksonville.unf.edu/events
+@las-vegas
+Las Vegas-Clark County Library | library | https://events.thelibrarydistrict.org/events
+City of Las Vegas | civic | https://www.lasvegasnevada.gov/Residents/Events
+UNLV | university | https://www.unlv.edu/calendar
+The Writer's Block | books | https://www.thewritersblock.org/events
+Fremont Street Experience | square | https://vegasexperience.com/events/
+The Smith Center | theater | https://thesmithcenter.com/events
+Downtown Container Park | square | https://downtowncontainerpark.com/events/
+Henderson | civic | https://www.cityofhenderson.com/our-city/community-events
+@little-rock
+Little Rock | civic | https://www.littlerock.com/events/
+Arkansas | civic | https://www.arkansas.com/little-rock/events
+Central Arkansas Library System | library | https://events.cals.org/events
+UA Little Rock | university | https://ualr.edu/calendar/
+Downtown Little Rock | civic | https://www.downtownlr.com/events
+Arkansas Museum of Fine Arts | museum | https://arkmfa.org/events/
+North Little Rock | civic | https://www.northlittlerock.org/events/
+Little Rock Chamber | civic | https://www.littlerockchamber.com/events/
+Clinton Center | museum | https://www.clintonfoundation.org/clinton-presidential-center/events/
+@los-angeles
+Discover Los Angeles | civic | https://www.discoverlosangeles.com/events
+Los Angeles Public Library | library | https://www.lapl.org/events
+USC | university | https://calendar.usc.edu
+Loyola Marymount University | university | https://calendar.lmu.edu
+UCLA | university | https://www.ucla.edu/events
+Downtown Los Angeles | civic | https://downtownla.com/events
+Department of Cultural Affairs | civic | https://culture.lacity.gov/events/
+Santa Monica | civic | https://www.santamonica.com/events/
+Hammer Museum | museum | https://hammer.ucla.edu/programs-events
+Skylight Books | books | https://www.skylightbooks.com/event
+The Last Bookstore | books | https://www.lastbookstorela.com/events
+Pasadena | civic | https://www.visitpasadena.com/events/
+Long Beach | civic | https://www.visitlongbeach.com/events/
+Grand Park | square | https://grandparkla.org/event/
+Union Station | square | https://www.unionstationla.com/happenings
+FolkWorks | civic | https://folkworks.org/events/
+City of Los Angeles | civic | https://calendar.lacity.org
+@louisville
+Louisville Tourism | civic | https://www.gotolouisville.com/events-calendar/
+Louisville Downtown | civic | https://louisvilledowntown.org/all-events/
+University of Louisville | university | https://events.louisville.edu
+Louisville Free Public Library | library | https://events.lfpl.org/events/month
+Bellarmine University | university | https://events.bellarmine.edu
+Speed Art Museum | museum | https://www.speedmuseum.org/calendar/
+Carmichael's Bookstore | books | https://www.carmichaelsbookstore.com/event
+Kentucky Center | theater | https://www.kentuckyperformingarts.org/events
+@memphis
+Memphis Travel | civic | https://www.memphistravel.com/events
+Memphis Public Libraries | library | https://memphis.librarycalendar.com/events/upcoming
+Crosstown Concourse | square | https://crosstownconcourse.com/events
+Downtown Memphis | civic | https://downtownmemphis.com/events/
+University of Memphis | university | https://calendar.memphis.edu
+Rhodes College | university | https://events.rhodes.edu
+Overton Park Shell | music | https://overtonparkshell.org/events
+Memphis Botanic Garden | garden | https://membg.org/events/
+Dixon Gallery and Gardens | museum | https://www.dixon.org/events
+Novel | books | https://www.novelmemphis.com/event
+Overton Square | square | https://www.overtonsquare.com/events
+Museum of Science and History | museum | https://moshmemphis.com/events/
+@miami
+Greater Miami | civic | https://www.miamiandbeaches.com/events
+Miami Beach | civic | https://events.miamibeachfl.gov/
+University of Miami | university | https://events.miami.edu
+Florida International University | university | https://calendar.fiu.edu
+Miami-Dade Public Library | library | https://mdpls.org/events
+Books & Books | books | https://booksandbooks.com/events/
+Coconut Grove | civic | https://coconutgrove.com/events/
+Pérez Art Museum | museum | https://www.pamm.org/en/events/
+Downtown Miami | civic | https://www.miamidda.com/events/
+Wynwood | civic | https://wynwoodmiami.com/events/
+Vizcaya | museum | https://vizcaya.org/events/
+Coral Gables | civic | https://www.coralgables.com/events
+Miami Beach Botanical Garden | garden | https://mbgarden.org/events/
+@monterey
+What's Up Monterey | civic | https://whatsupmonterey.com/events
+See Monterey | civic | https://www.seemonterey.com/events/
+Arts Council for Monterey County | civic | https://arts4mc.org/events/
+County of Monterey | civic | https://calendar.countyofmonterey.gov/
+Pacific Grove Chamber | civic | https://business.pacificgrove.org/events
+CSU Monterey Bay | university | https://csumb.edu/calendar
+Carmel Chamber | civic | https://www.carmelchamber.org/events/
+Monterey Public Library | library | https://monterey.gov/library
+Old Monterey | civic | https://www.oldmonterey.org/events
+Carmel Valley | civic | https://www.carmelvalleychamber.com/events
+Salinas Valley Chamber | civic | https://www.salinaschamber.com/events/
+Monterey Museum of Art | museum | https://montereyart.org/events/
+National Steinbeck Center | museum | https://steinbeck.org/events/
+Point Lobos | garden | https://www.pointlobos.org/events
+Pacific Repertory Theatre | theater | https://www.pacrep.org
+Sunset Center | theater | https://www.sunsetcenter.org/events
+Folktale Winery | winery | https://www.folktalewinery.com/events
+Carmel Bach Festival | music | https://www.bachfestival.org/events
+Monterey Symphony | music | https://www.montereysymphony.org
+Pacific Grove Library | library | https://www.pacificgrovelibrary.org/events
+Seaside | civic | https://www.ci.seaside.ca.us/calendar.aspx
+Marina | civic | https://www.cityofmarina.org/calendar.aspx
+Salinas | civic | https://www.salinas.gov/Events
+Monterey | civic | https://monterey.gov/events
+Monterey Bay Aquarium | museum | https://www.montereybayaquarium.org/visit/events
+@nashville
+Visit Music City | civic | https://www.visitmusiccity.com/nashville-events
+Nashville Parks | civic | https://www.nashville.gov/departments/parks/events
+Nashville Public Library | library | https://library.nashville.org/events
+Vanderbilt University | university | https://events.vanderbilt.edu
+Belmont University | university | https://www.belmont.edu/calendar/
+Nashville Downtown | civic | https://www.nashvilledowntown.com/events
+Parnassus Books | books | https://parnassusbooks.com/event
+Frist Art Museum | museum | https://fristartmuseum.org/events/
+Cheekwood | garden | https://cheekwood.org/calendar-events/
+Country Music Hall of Fame | museum | https://www.countrymusichalloffame.org/calendar
+Tennessee | civic | https://www.tnvacation.com/events
+Now Playing Nashville | civic | https://www.nowplayingnashville.com/event/
+@new-york
+NYC Parks | civic | https://www.nycgovparks.org/events
+New York Public Library | library | https://www.nypl.org/events/calendar
+Brooklyn Public Library | library | https://www.bklynlibrary.org/calendar
+Queens Public Library | library | https://www.queenslibrary.org/calendar
+New York City Tourism | civic | https://www.nyctourism.com/events/
+City of New York | civic | https://www.nyc.gov/main/events/
+The New School | university | https://event.newschool.edu
+New York University | university | https://events.nyu.edu
+Columbia University | university | https://events.columbia.edu
+CUNY | university | https://events.cuny.edu
+Bryant Park | square | https://bryantpark.org/calendar
+Times Square | civic | https://www.timessquarenyc.org/events
+Downtown Alliance | civic | https://downtownny.com/events/
+Strand Book Store | books | https://www.strandbooks.com/events
+92NY | square | https://www.92ny.org/events
+Prospect Park | square | https://www.prospectpark.org/events/
+Museum of the Moving Image | museum | https://movingimage.org/events/
+The Center | community | https://gaycenter.org/calendar/
+Brooklyn Museum | museum | https://www.brooklynmuseum.org/programs
+@oklahoma-city
+Downtown OKC | civic | https://downtownokc.com/events/
+Visit OKC | civic | https://www.visitokc.com/events/
+City of Oklahoma City | civic | https://www.okc.gov/Events-directory
+Metropolitan Library System | library | https://www.metrolibrary.org/events
+Oklahoma City University | university | https://www.okcu.edu/events
+University of Oklahoma | university | https://calendar.ou.edu
+OKC Fair Park | square | https://okcfairpark.com/schedule/
+Plaza District | civic | https://plazadistrict.org/events/
+Paseo Arts District | civic | https://www.thepaseo.org/events
+Myriad Gardens | garden | https://myriadgardens.org/events/
+Oklahoma City Museum of Art | museum | https://www.okcmoa.com/events/
+Scissortail Park | square | https://scissortailpark.org/events/
+Factory Obscura | square | https://www.factoryobscura.com/events
+Full Circle Bookstore | books | https://www.fullcirclebooks.com/event
+Arts Council Oklahoma City | civic | https://www.artscouncilokc.com/events/
+@philadelphia
+Visit Philadelphia | civic | https://www.visitphilly.com/events/
+Center City District | civic | https://centercityphila.org/explore/upcoming-events/
+Free Library of Philadelphia | library | https://libwww.freelibrary.org/calendar/
+Temple University | university | https://events.temple.edu
+University of Pennsylvania | university | https://penntoday.upenn.edu/events
+Drexel University | university | https://drexel.edu/events
+City of Philadelphia | civic | https://www.phila.gov/the-latest/events/
+Penn Museum | museum | https://www.penn.museum/calendar/
+Philadelphia Museum of Art | museum | https://www.visitpma.org/calendar
+Delaware River Waterfront | civic | https://www.delawareriverwaterfront.com/events
+Cherry Street Pier | square | https://www.cherrystreetpier.com/events
+University City District | civic | https://www.universitycity.org/events
+InLiquid | square | https://www.inliquid.org/calendar
+Fishtown | civic | https://fishtowndistrict.com/events/
+@phoenix
+Visit Phoenix | civic | https://www.visitphoenix.com/events/
+Downtown Phoenix | civic | https://dtphx.org/events/
+City of Phoenix | civic | https://www.phoenix.gov/calendar.html
+Phoenix Public Library | library | https://www.phoenixpubliclibrary.org/events
+Arizona State University | university | https://asuevents.asu.edu
+Roosevelt Row | civic | https://rooseveltrow.org/events/
+Desert Botanical Garden | garden | https://dbg.org/events/
+Changing Hands Bookstore | books | https://www.changinghands.com/event
+Musical Instrument Museum | music | https://mim.org/events/
+Phoenix Art Museum | museum | https://phxart.org/calendar/
+Experience Scottsdale | civic | https://www.experiencescottsdale.com/events/
+Scottsdale Arts | square | https://scottsdalearts.org/events/
+Tempe | civic | https://www.tempetourism.com/events/
+Mesa Arts Center | theater | https://www.mesaartscenter.com/events
+Downtown Tempe | civic | https://www.downtowntempe.com/events
+@portland
+Travel Portland | civic | https://www.travelportland.com/events/
+Multnomah County Library | library | https://multcolib.bibliocommons.com/v2/events
+City of Portland | civic | https://www.portland.gov/events
+Portland State University | university | https://www.pdx.edu/events
+Reed College | university | https://events.reed.edu
+Lewis & Clark College | university | https://college.lclark.edu/live/events
+Powell's Books | books | https://www.powells.com/events
+Literary Arts | books | https://literary-arts.org/events/
+Portland Art Museum | museum | https://portlandartmuseum.org/events/
+Oregon | civic | https://traveloregon.com/things-to-do/events/
+Expo Center | square | https://www.expocenter.org/calendar
+OMSI | museum | https://omsi.edu/events/
+Downtown Portland | civic | https://downtownportland.org/events/
+McMenamins | music | https://www.mcmenamins.com/events
+XRAY.fm | civic | https://www.xray.fm/events
+@san-antonio
+Visit San Antonio | civic | https://www.visitsanantonio.com/events/
+River Walk | civic | https://www.thesanantonioriverwalk.com/events/
+UT San Antonio | university | https://events.utsa.edu
+Trinity University | university | https://events.trinity.edu
+San Antonio Public Library | library | https://mysapl.org/events
+City of San Antonio | civic | https://www.sa.gov/Directory/Events
+Pearl | square | https://atpearl.com/events/
+Hemisfair | square | https://hemisfair.org/events/
+San Antonio Museum of Art | museum | https://www.samuseum.org/calendar/
+McNay Art Museum | museum | https://www.mcnayart.org/events/
+San Antonio Botanical Garden | garden | https://www.sabot.org/events/
+Tobin Center | theater | https://www.tobincenter.org/events
+Centro San Antonio | civic | https://www.centrosanantonio.org/events
+Blue Star Arts Complex | square | https://bluestarartscomplex.com/events/
+@san-diego
+San Diego Tourism | civic | https://www.sandiego.org/events
+UC San Diego | university | https://calendar.ucsd.edu
+San Diego State University | university | https://calendar.sdsu.edu
+University of San Diego | university | https://www.sandiego.edu/events
+Balboa Park | civic | https://balboapark.org/events/
+Downtown San Diego | civic | https://downtownsandiego.org/events/
+Gaslamp Quarter | civic | https://www.gaslamp.org/events/
+Warwick's | books | https://www.warwicks.com/event
+Liberty Station | square | https://libertystation.com/events/
+Oceanside | civic | https://visitoceanside.org/events/
+San Diego Reader | civic | https://www.sandiegoreader.com/events/
+Museum of Photographic Arts | museum | https://www.sdmart.org/events/
+City of San Diego | civic | https://www.sandiego.gov/events
+City of San Diego, street events | civic | https://www.sandiego.gov/specialevents-filming/calendar/printer/next_year
+San Diego Public Library | library | https://www.sandiego.gov/public-library/concertseries
+San Diego County Library | library | https://sdcl.bibliocommons.com/events
+Carlsbad | civic | https://www.carlsbadca.gov
+Carlsbad Village | civic | https://www.carlsbad-village.com
+Encinitas | civic | https://www.encinitasca.gov
+Encinitas 101 | civic | https://encinitas101.squarespace.com/events
+Escondido | civic | https://escondido.gov/calendar.aspx
+Visit Escondido | civic | https://www.visitescondido.com/events
+El Cajon | civic | https://www.elcajon.gov/i-want-to/view/city-calendar
+Chula Vista | civic | https://www.chulavistaca.gov
+Coronado | civic | https://www.coronado.ca.us
+Discover Coronado | civic | https://discovercoronado.com/events
+Poway | civic | https://poway.org/calendar.aspx
+La Mesa | civic | https://www.cityoflamesa.us/calendar.aspx
+National City | civic | https://www.nationalcityca.gov
+Vista | civic | https://www.vista.gov
+San Marcos | civic | https://www.san-marcos.net
+Santee | civic | https://www.cityofsanteeca.gov
+Imperial Beach | civic | https://www.imperialbeachca.gov
+Solana Beach | civic | https://www.cityofsolanabeach.org
+Del Mar Fairgrounds | square | https://www.delmarfairgrounds.com
+North Park | civic | https://explorenorthpark.com/events
+Ocean Beach | civic | https://oceanbeachsandiego.com/events
+Little Italy | civic | https://www.littleitalysd.com/events
+La Jolla | civic | https://lajollabythesea.com/events
+Pacific Beach | civic | https://www.pacificbeach.org/events
+Hillcrest | civic | https://fabuloushillcrest.com/events
+Old Town | civic | https://www.oldtownsandiego.org/events
+Seaport Village | square | https://seaportvillage.com/events
+Port of San Diego | civic | https://www.portofsandiego.org/events
+County parks | civic | https://www.sdparks.org/content/sdparks/en/events.html
+Cal State San Marcos | university | https://www.csusm.edu/calendar
+Point Loma Nazarene University | university | https://www.pointloma.edu/events
+Vanguard Culture | civic | https://vanguardculture.com/events-calendar/
+East Village | civic | https://eastvillagesandiego.com/events/calendar
+San Diego Public Library Foundation | library | https://libraryfoundationsd.org/events
+KSDS Jazz 88.3 | civic | https://www.jazz88.org/jazzcalendar/
+Adams Avenue | civic | https://www.adamsavenuebusiness.com
+Convoy District | civic | https://convoydistrict.com
+El Cajon Boulevard | civic | https://www.theboulevard.org
+SD Tech Scene | civic | https://sdtechscene.org/calendar/
+City of San Diego, farmers markets | civic | https://www.sandiego.gov/specialevents-filming/calendar/printer/farmers
+San Diego North Business Chamber | civic | https://chamber.sdbusinesschamber.com/events
+
+@san-francisco
+UCSF | university | https://calendar.ucsf.edu
+San Francisco State University | university | https://events.sfsu.edu
+San Francisco Public Library | library | https://sfpl.org/events
+SF Arts | civic | https://www.sfarts.org/calendar/
+Commonwealth Club | square | https://www.commonwealthclub.org/events
+SF Recreation and Parks | civic | https://sfrecpark.org/calendar.aspx
+Exploratorium | museum | https://www.exploratorium.edu/visit/calendar
+California Academy of Sciences | museum | https://www.calacademy.org/events
+City Lights | books | https://citylights.com/events/
+Green Apple Books | books | https://www.greenapplebooks.com/event
+Booksmith | books | https://www.booksmith.com/events
+SFMOMA | museum | https://www.sfmoma.org/events/
+Yerba Buena Center for the Arts | square | https://ybca.org/calendar/
+Yerba Buena District | civic | https://yerbabuena.org/events/calendar
+The Interval | square | https://theinterval.org/events
+Asian Art Museum | museum | https://calendar.asianart.org
+UC Berkeley | university | https://events.berkeley.edu
+Presidio | square | https://presidio.gov/events
+San Francisco | civic | https://www.sf.gov/events
+@san-jose
+San Jose State University | university | https://events.sjsu.edu
+Santa Clara University | university | https://events.scu.edu
+Stanford University | university | https://events.stanford.edu
+San José Public Library | library | https://sjpl.bibliocommons.com/v2/events
+Santa Clara County Library | library | https://sccl.bibliocommons.com/v2/events
+San Jose Downtown | civic | https://sjdowntown.com/dtsj-events/
+Visit San Jose | civic | https://www.sanjose.org/events
+City of San José | civic | https://www.sanjoseca.gov/news-stories/city-calendar
+San José Museum of Art | museum | https://sjmusart.org/calendar
+The Tech Interactive | museum | https://www.thetech.org/events
+Mexican Heritage Plaza | square | https://www.schoolofartsandculture.org/events
+Mountain View | civic | https://www.mountainview.gov/our-city/events
+SPLU | civic | https://splu.org/events
+Local Color | square | https://www.localcolorsj.org/events
+@seattle
+Visit Seattle | civic | https://visitseattle.org/events/
+City of Seattle | civic | https://www.seattle.gov/event-calendar
+Seattle Public Library | library | https://www.spl.org/event-calendar
+King County Library | library | https://kcls.bibliocommons.com/v2/events
+University of Washington | university | https://www.washington.edu/calendar/
+Seattle University | university | https://events.seattleu.edu
+Seattle Center | square | https://www.seattlecenter.com/events
+Downtown Seattle | civic | https://downtownseattle.org/events/
+Town Hall Seattle | square | https://townhallseattle.org/events/
+Elliott Bay Book Company | books | https://www.elliottbaybook.com/events
+Third Place Books | books | https://www.thirdplacebooks.com/events
+Seattle Art Museum | museum | https://www.seattleartmuseum.org/whats-on/events
+Ballard | civic | https://www.visitballard.com/events
+Museum of Pop Culture | museum | https://www.mopop.org/events
+Fremont | civic | https://fremont.com/events/
+Lake City Contra | dance | http://seattledance.org/contra/lakecity
+Emerald City Contra | dance | http://seattledance.org/contra/emeraldcity
+@tucson
+Visit Tucson | civic | https://www.visittucson.org/events/
+City of Tucson | civic | https://www.tucsonaz.gov/Events-directory
+Downtown Tucson | civic | https://downtowntucson.org/events/calendar
+University of Arizona | university | https://events.arizona.edu
+University of Arizona calendar | university | https://calendar.arizona.edu
+Pima County Library | library | https://pima.bibliocommons.com/v2/events
+Tucson Convention Center | theater | https://tucsonconventioncenter.com/events-tickets/
+Tucson Botanical Gardens | garden | https://tucsonbotanical.org/events/
+Tucson Museum of Art | museum | https://www.tucsonmuseumofart.org/events/
+MOCA Tucson | museum | https://moca-tucson.org/events/
+Mercado District | square | https://mercadodistrict.com/events/
+Tohono Chul | garden | https://tohonochul.org/events/
+Fourth Avenue | civic | https://fourthavenue.org/events/
+Antigone Books | books | https://www.antigonebooks.com/event
+The Loft Cinema | cinema | https://loftcinema.org/events/
+@washington
+Destination DC | civic | https://washington.org/find-dc-listings/dc-events
+DC Public Library | library | https://dclibrary.libnet.info/events
+Smithsonian | museum | https://www.si.edu/events
+Library of Congress | library | https://www.loc.gov/events/
+National Gallery of Art | museum | https://www.nga.gov/calendar.html
+Georgetown University | university | https://events.georgetown.edu
+George Washington University | university | https://calendar.gwu.edu
+American University | university | https://www.american.edu/calendar/
+Downtown DC | civic | https://www.downtowndc.org/events/
+The Wharf | square | https://www.wharfdc.com/upcoming-events/
+Capitol Riverfront | civic | https://www.capitolriverfront.org/events
+Politics and Prose | books | https://politics-prose.com/events
+Golden Triangle | civic | https://goldentriangledc.com/events/
+Dupont Circle | civic | https://www.dupontcirclebid.org/events
+Adams Morgan | civic | https://admodc.org/events
+Hill Center | square | https://www.hillcenterdc.org/events/
+Smithsonian Associates | civic | https://smithsonianassociates.org/ticketing/calendar
+Arlington Arts | civic | https://www.arlingtonarts.org/events/
+Alexandria | civic | https://visitalexandria.com/events/
+About Town DC | civic | https://abttown.com/eventscalendar/browse/

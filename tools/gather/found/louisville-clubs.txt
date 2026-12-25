@@ -1,0 +1,2 @@
+listing https://www.lvl1.org https://www.lvl1.org/events/ https://www.lvl1.org/meetup-event/ https://www.lvl1.org/category/events/ | LVL1 | arts | 38.25,-85.76 | 2/2 | 12-29 20:00 Open Meeting and Making @ LVL1 Hackerspace | https://www.lvl1.org
+written https://louisville-astro.org https://louisville-astro.org/events https://louisville-astro.org/status-events https://louisville-astro.org/event-6820250 | Louisville Astronomical Society | garden | 38.25,-85.76 | 8/8 | 01-06 19:00 PALS at Monnik @ Monnik Louisville, 1036 E Burnett Ave Lo | https://louisville-astro.org

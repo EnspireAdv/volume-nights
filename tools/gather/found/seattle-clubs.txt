@@ -1,0 +1,3 @@
+listing https://ratcityrollerderby.com/ https://ratcityrollerderby.com/events/ https://ratcityrollerderby.com/events/butts/ | Rat City Roller Derby | sport | 47.61,-122.33 | 3/3 | 01-10 17:00 Pinkies Bootcamp Spring 2027 @ SDB Warehouse | https://www.ratcityrollerderby.com
+written https://www.seafolklore.org https://www.seafolklore.org/events/ https://www.seafolklore.org/concerts/ https://www.seafolklore.org/concert-committee/ | Seattle Folklore Society | dance | 47.61,-122.33 | 3/3 | 01-23 19:30 Uncle Bonsai @  | https://www.seafolklore.org
+written https://www.seattleastro.org https://www.seattleastro.org/events | Seattle Astronomical Society | garden | 47.61,-122.33 | 4/4 | 01-07 19:00 Eastside Chapter Meet Up @  | https://www.seattleastro.org

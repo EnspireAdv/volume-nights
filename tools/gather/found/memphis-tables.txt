@@ -1,0 +1,8 @@
+tribe https://big-cypress.com | Big Cypress Lodge | restaurant | 35.1565,-90.0517 | 93/100 | 12-24 17:30 Deck the Diamond @ Autozone Park | https://www.big-cypress.com
+written https://andrewmichaelitaliankitchen.com/ | Andrew Michael Italian Kitchen | restaurant | 35.1131,-89.8904 | 1/1 | 12-31 16:00 ANDREW MICHAEL ITALIAN KITCHEN @  | http://www.andrewmichaelitaliankitchen.com/
+written https://guesthousegraceland.com/dining/ https://guesthousegraceland.com/calendar-of-events/ | The Guest House at Graceland | restaurant | 35.0497,-90.0235 | 1/2 | 01-01 19:00 Elvis 30 #1 Hits: An Elvis Tribute Show @ TCB Showroom 3600 Elvis Presley Blvd | https://guesthousegraceland.com/dining
+written https://hogandhominy.com/wp-content/cache/all/index.html | Hog & Hominy | restaurant | 35.1127,-89.8907 | 1/1 | 12-31 22:00 New Year’s Eve Last seating @  | http://www.HogandHominy.com/
+written https://memphis.charrestaurant.com/ https://memphis.charrestaurant.com/live-music/ | Char Restaurant | cafe | 35.1195,-89.946 | 45/45 | 12-28 17:30 Live Music @  | http://memphis.charrestaurant.com/
+written https://www.jemdining.com/ https://www.jemdining.com/events https://www.jemdining.com/events/new-years-eve-wine-dinner | JEM | restaurant | 35.1417,-90.0392 | 1/1 | 12-31 19:00 Dessert @  | https://jemdining.com/
+written https://www.magnoliamay.com/ https://www.magnoliamay.com/new-events | Magnolia & May | restaurant | 35.1113,-89.8951 | 1/2 | 01-25 17:00 House cash prizes for the top two Teams! @  | https://www.magnoliamay.com/
+written https://www.pandagardenmemphis.com/ | Panda Garden | restaurant | 35.149,-89.9364 | 1/1 | 12-26 16:30 Later @  | https://www.pandagardenmemphis.com/

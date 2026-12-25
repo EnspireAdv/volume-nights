@@ -1,0 +1,78 @@
+ABC Party World | restaurant | http://abcpartyworld.com/ | 31.8433 | -106.5804
+Ambar Restaurante | restaurant | https://www.ambarelpaso.com/ | 31.7588 | -106.4886
+Big Boy Restaurant | restaurant | http://www.bigboy.com/ | 31.7696 | -106.4231
+Books Are Gems | books | https://booksaregems.org | 31.7364 | -106.3612
+Bowie Bakery West | cafe | https://www.bowiebakery.com | 31.8424 | -106.5792
+Broken Rules Brewing | brewery | http://www.brokenrulesbrewing.com/ | 31.7657 | -106.4767
+Broker Co | restaurant | https://www.thebrokerrestaurant.com | 31.7584 | -106.4884
+Burritos Crisostomo | restaurant | http://burritocrisostomo.com | 31.8216 | -106.5186
+Burritos Lore's | restaurant | http://www.burritoslores.com | 31.7756 | -106.4139
+Cafe Italia | restaurant | http://www.elpasocafeitalia.com | 31.8338 | -106.5432
+Camike Theaters | cinema | https://www.carmike.com/tx/carmike-16-el-paso-tx | 31.8945 | -106.4377
+Carnitas & Burritos Yoni | restaurant | http://www.carnitasburritosyoni.com | 31.7534 | -106.4845
+Cinco Estrellas Cantina | bar | http://cincoestrellascantina.weebly.com | 31.8802 | -106.406
+Coco Loko | restaurant | https://simplydwell.com | 31.7951 | -106.3596
+Conico | Contemporary Mexican Cuisine | restaurant | http://www.conicococinamexicana.com/ | 31.7622 | -106.4901
+Coronado High School Tbird Band | theater | http://www.tbirdband.org/ | 31.8363 | -106.5467
+Craft Rhythm & Brews | brewery | http://www.craftrhythmandbrews.com | 31.7659 | -106.4767
+Delight | restaurant | http://www.delightep.com/ | 31.7608 | -106.4899
+El Paso Los Angeles Limo Express | restaurant | http://www.eplalimo.com | 31.7738 | -106.4255
+Eloise | restaurant | http://eloiseelpaso.com | 31.8291 | -106.5258
+Flowers Baking Company | cafe | http://www.flowersfoods.com/ | 31.8166 | -106.5285
+Gallegos Montana | restaurant | http://ordergallegosmontana.com/ | 31.7943 | -106.3649
+Gene Roddenberry Planetarium | museum | http://grplanetarium.weebly.com | 31.7935 | -106.3985
+Grand China Buffet | restaurant | http://grandchinabuffet.food74.com/ | 31.7659 | -106.3621
+House of Pizza Downtown | restaurant | http://www.hopdowntown.com/ | 31.7597 | -106.4865
+I Painted That! | arts | http://www.ipaintedthat.com | 31.8151 | -106.5129
+JV's Pizza | restaurant | http://www.jvspizza.com | 31.7293 | -106.3476
+Joe Vinny & Bronsons Bohemian Cafe | bar | https://www.joevinnyandbronsons.com | 31.7824 | -106.4613
+Kee's Teriyaki & Sushi | restaurant | http://keesteriyakiandsushi.com | 31.8117 | -106.4443
+La Malinche Cafe | restaurant | http://eatintakeout.net | 31.8709 | -106.4289
+La Semi Nueva | bar | http://www.laseminueva.com | 31.7613 | -106.4837
+La Taquería Tradicional | restaurant | http://lataqueriatradicional.com | 31.8134 | -106.5559
+Las Palmas Cafe | restaurant | http://laspalmashealth.com | 31.77 | -106.499
+Liu El Paso Llc | restaurant | https://www.lickitupeats.com | 31.7592 | -106.4881
+Los Toreados | restaurant | http://www.lostoreados.com | 31.7855 | -106.3236
+Marie's Pastries & Bake Shop | restaurant | http://www.mariespastries.com | 31.8063 | -106.4545
+McCall Neighborhood Center | community | http://mccallcenter.org/ | 31.781 | -106.4559
+MidiCi The Neapolitan Pizza Company | restaurant | http://www.mymidici.com/locations/texas/el-paso/mesa/ | 31.8255 | -106.5232
+Mirai Bowl | restaurant | https://miraibowlexpress.com | 31.8624 | -106.5584
+Nick's Pizza | restaurant | http://Nickspizzaelpaso.com/ | 31.8478 | -106.6116
+Nomu Cafe | cafe | http://nomu.cafe | 31.7614 | -106.4913
+Offsides Bar & Grill | bar | http://offsidesportsbar.com/ | 31.7998 | -106.4612
+Okazuri Sushi | restaurant | http://www.okazuri.com/ | 31.8583 | -106.5586
+Oven Theory | restaurant | https://oventheorypizza.com | 31.854 | -106.4378
+Paisa Pizza | restaurant | http://www.laterrazamexicanrestaurant.com | 31.7663 | -106.4628
+Panda House | restaurant | https://pandahousetogo.com | 31.8618 | -106.5587
+Pasta Avanti | restaurant | http://www.pastaavanti.com | 31.8398 | -106.5768
+Peter Piper Pizza | restaurant | https://cecentertainment.com | 31.7991 | -106.5127
+Piara Pizza | restaurant | https://piarapizza.com/ | 31.7836 | -106.395
+Pizza Factory | restaurant | http://www.pizzafactoryinc.com/ | 31.8608 | -106.5581
+Poke Bar | restaurant | https://www.ilovepokebar.com | 31.8396 | -106.5731
+Poke Bop | restaurant | http://www.ilovepokebop.com | 31.7857 | -106.395
+Pretzelmaker | cafe | https://www.pretzelmaker.com | 31.7834 | -106.4135
+Puerto Vallarta Grill | restaurant | http://puertovallartasf.com | 31.7735 | -106.4773
+Rainbow Fountain | restaurant | http://www.rainbow-fountain.com | 31.7873 | -106.4099
+Ray's Philly Steaks | restaurant | https://raysphillysteaks.com/ | 31.7906 | -106.5073
+Rockhouse | bar | http://www.therockhouseeptx.com/ | 31.7949 | -106.353
+Royal Chinese Buffet | restaurant | http://royalchinadallas.com | 31.7585 | -106.4855
+SKYLINE Street Bar | bar | http://skylinestreetbar.com/ | 31.8806 | -106.4057
+Savage Goods | cafe | http://savagegoods.com/ | 31.7655 | -106.4946
+Senor Fish | restaurant | https://el-paso.enquira.com/.../griggs-restaurant-l3415.html | 31.7654 | -106.3648
+Singapore Cafe | restaurant | https://www.thesingaporecafe.com | 31.7819 | -106.5061
+Smokey's Pit Stop | restaurant | http://www.smokeysbbqelp.com/ | 31.7731 | -106.3692
+Smoking Skullz Hookah Lounge | bar | http://www.smokingskullz.weebly.com | 31.8066 | -106.4451
+Speedy's Pizza | restaurant | http://www.speedyspizzas.com/ | 31.7541 | -106.4879
+Su Casa Restaurant | restaurant | http://www.su-casa-restaurant.com | 31.7759 | -106.4711
+Taqueria Molino Sunu | restaurant | http://taqueriabigos.blogspot.com/ | 31.7623 | -106.49
+Tequila Mockingbyrd | bar | http://tequilamockingbyrdbar.com/ | 31.8326 | -106.5336
+The Bagel Shop | cafe | http://elpasobagels.com | 31.8305 | -106.371
+The Mayflower Restaurant | restaurant | https://www.themayflowerrestaurant.com/ | 31.7598 | -106.4865
+The Original Great American Land & Cattle | cafe | https://originalgreatamerican.com | 31.8477 | -106.453
+The Secret Garden | music | https://thesecretgarden.bigcartel.com/ | 31.7683 | -106.4239
+Tortas Mexico | restaurant | http://www.tortasmexico.com/ | 31.7662 | -106.3639
+Triple A Group Inc | restaurant | https://www.tripleagroup.com | 31.7613 | -106.488
+Villa Del Mar | restaurant | http://www.villadelmarrestaurants.com/ | 31.7497 | -106.3424
+Vyable Coffee Roasters | cafe | https://www.vyablecoffee.com | 31.769 | -106.4708
+Zino's Greek & Mediterranean Cuisine | restaurant | http://www.zinosgreek.com | 31.8368 | -106.5527
+asian market and sushi restaurant ALL YOU CAN EAT | restaurant | http://www.asianmarketandsushi.com | 31.8296 | -106.4447

@@ -1,0 +1,153 @@
+"""How listings are put into words: shorter titles and venues, what is left out, and how loud a night is likely to be.
+
+Nothing is invented here: titles and venues are only shortened, and the loudness is an estimate from the kind of event and of room.
+"""
+import html
+import re
+
+NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar|zoom|livestream|kids?|children'?s?|toddlers?|playgroup|story ?time|babies|family (event|day|fun)|teens?|youth|senior center
+|bible|worship|prayer|sermon|sunday school|discipleship|support group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
+|pitch|fundraising program|seminar|certification|cpr|training|bootcamp|job fair|career fair|blood drive|open house|orientation|tax|real estate|investor
+|parking|shuttle|2[- ]for[- ]1|giveaway|vip (package|upgrade)|upgrade|add[- ]on|premium seating|club access|suite rental|gift card|season pass|deposit
+|town ?hall|nlh|nl hold ?'?em|plo|no[- ]limit|cash game|lowest rate|cancell?ed|postponed|sold out|private event|closed|tryouts?|practice|rehearsal|class pack|staff meeting|wheelchair|strip club|male revue|acupuncture|playdate|speed dating for)\b""".replace("\n", ""), re.I)
+# A listing without a real place cannot be walked into.
+NOWHERE = re.compile(r"exact location|location (is|will|tb)|\b(tba|tbd|undisclosed|to be announced|register to)\b|^(gowanus/park slope|olympia / south beach)$", re.I)
+NEAR = "RESCHEDULED|NEW DATE|LAST CHANCE|JUST ADDED|TONIGHT|21\\+|18\\+|HOT(?=[!:])"
+SMALL = {"and", "the", "of", "with", "for", "&", "a", "an", "in", "at", "to", "on", "by", "from", "w/", "feat", "ft", "featuring", "presents", "+", "-", "x", "or", "vs", "vs."}
+KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV", "DC", "LA", "SF", "UFC", "NFL", "NBA", "NHL", "WWE", "MMA", "EDM", "II", "III", "IV", "BBQ", "MC", "OKC", "AI", "UK", "US", "ABBA", "AC/DC", "NOLA", "BPM", "ATL", "HQ", "IPA", "TBA", "VR", "3D", "2K", "90S", "80S"}
+
+
+MONTH = r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b\.?"
+
+
+def squash(text):
+    text = html.unescape(html.unescape(text or ""))
+    text = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200b-\u200f\u2060\u00ae\u2122\u00a9~*_<>\"\u201c\u201d]", " ", text)
+    return re.sub(r"\s+", " ", text.replace("\u2019", "'").replace("\u2018", "'")).strip(" -\u2013\u2014|:.,!\u2022")
+
+
+def calm(text):
+    """SHOUTED TITLES become ordinary ones."""
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 6 or sum(c.isupper() for c in letters) < 0.7 * len(letters):
+        return text
+    out = []
+    for w in text.split(" "):
+        bare = re.sub(r"[^\w&/+]", "", w).upper()
+        out.append(w.upper() if bare in KEEP else w[:1].upper() + w[1:].lower())
+    return " ".join(out)
+
+
+def title(text, venue, city, top=46):
+    t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\({2,}\s*([^()]+?)\s*\){2,}", r"\1", squash(text)))  # (((folkYEAH!)))
+    t = re.sub(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+\d{1,2}(st|nd|rd|th)?\s+(?=[a-z\d]{3})|(?<=\w{3})\s+(poster|flyer|flier|[-\u2013|(\s]*\$\d+\)?)$", "", t, flags=re.I)
+    t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)|(?<=\w)[\s,(|-]+\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\s*[-\u2013]\s*\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\)?$", "", t, flags=re.I)  # "w/ Megan Bernstein 7p-10p"
+    t = re.sub(r"(?<=[\w)])[\s,|\u2013-]+\d{1,2}/\d{1,2}(/(20)?\d\d)?$|,? advance tickets.*$|(\s*:|\s+[\u2013-])\s*(on|at|in|with|and|of|the|for|by)$|\s+(has |have )?moved to\b.*$", "", t, flags=re.I)  # "Jack Nichols 1/16"
+    t = re.sub(rf"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/\d{{2,4}})?\s*[.:|\u2013-]\s*((s[\u00e1a]bado|domingo|viernes|jueves|mi[\u00e9e]rcoles|martes|lunes)\s*[:\u2013-]\s*)?(?=\D{{4}})|(?<=[\w!?).]{{2}})([\s(,|:\u2013-]+(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?,?)?(\s*[(,|\u2013-]+\s*|\s+){MONTH} (\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?|20\d\d)\)?$|^\d{{1,2}}\.\d{{1,2}}\.(20)?\d\d\s+(?=\w{{3}})", "", t, flags=re.I)  # "12/25. D\u00eda de Navidad"
+    t = re.sub(rf"^\d{{1,2}} (mon|tue|wed|thu|fri|sat|sun)[a-z]* {MONTH}\s+(?=\w{{3}})", "", t, flags=re.I)  # "26 sat Dec Living Room"
+    t = re.sub(r"^(#?special event:?|(learn|read) more about|go ?to page|link to|(exhibit(ion)?s? )?(now )?on view:?)\s+(?=\w{3})|(?<=\w{3})[\s,:|\u2013-]+(doors?( open)? (at\b|\d).*|\(?no cover( charge)?\)?|(first|last|second|early|late) seating|(?<=[|\u2013-] )(book|buy|get|reserve|rsvp)( now| here| tickets?| a table)?)$", "", t, flags=re.I)  # "Erik Martini Doors at & Show"
+    t, label = re.subn(r"^(view )?(more )?details (about|for)\s+(?=\w)", "", t, flags=re.I)
+    t = re.sub(r"\s+on$", "", t) if label else t  # what a button says to those who cannot see it: "View more details about Sam Baker on"
+    t = re.sub(rf"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?\s*[:|\u2013-]\s*(?=\w{{3}})|^view\s+(?!(from|of|to|in|on)\b)(?=\w{{3}})|^(mo|tu|we|th|fr|sa|su),\s*[\u2013-]\s*(?=\w{{3}})", "", t, flags=re.I)  # "Friday January 1: Chicago's Best Comedy Show"
+    t = re.sub(r"(?<=\w{2})[\s,@|\u2013-]+(at\s+)?\d{2,5} ([NSEW]\.? )?[\w.]+ ([\w.]+ )?(st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|pkwy|parkway)\b\.?( [NS][EW]\b)?(,.*)?$"
+               r"|\s*\(\d{1,2}(:\d\d?)?\s*[\u2013-]\s*\d{1,2}(:\d\d?)?[\])\s]*$|\s+\d{1,2}:?\d\d\s?[ap]m?$|(\s+(at|@))?\s+\d{1,2}\s?[ap]\.?m\.?$|(?<!\bthe)(?<!\bof)(?<!\bopen)(?<!\bclosed)\s+doors$|[\s?]+(book|buy|reserve|register|rsvp) now$", "", t, flags=re.I)  # "Kur Kur 740 Water St SW, Washington, DC"
+    if t.startswith("\u00a1") and "!" not in t:
+        t += "!"  # squash() took its second half
+    top += 12 * bool(re.search(r" vs\.? ", t))
+    t = re.sub(rf"\s*\(\s*{re.escape(city)}[^)]*\)", "", t, flags=re.I)
+    t = re.sub(rf"\s*{re.escape(city)}'s #1.*$", "", t, flags=re.I)
+    t = re.sub(rf"^(({NEAR})\b[:!\s-]*)+(?=.{{6}})", "", t, flags=re.I)
+    if len(t) > 26:
+        t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\s*[\[(][^\])]*[\])]?", " ", t)).strip() or t
+    rest = re.sub(rf"[\s,@|-]*\b(at|@|in|live at|live from)?\s*{re.escape(squash(venue))}.*$", "", t, flags=re.I)
+    if rest != t and rest.lower().endswith(" of"):  # "The Best of [The Secret Group] Comedy Showcase"
+        rest = t
+    while rest != t and " " in rest and rest.split(" ")[-1].lower() in SMALL and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
+        rest = rest.rsplit(" ", 1)[0]
+    if not re.fullmatch(r"(\W|\b(mon|tues|wednes|thurs|fri|satur|sun)days?\b|\b(night|live|the|at|in|on|show|every)\b)*", rest, re.I):
+        t = rest if len(rest) > 5 and " " in rest or len(rest) > 7 else t
+    if len(t) > top:
+        t = re.sub(r"^.{3,50}?\bpresents?\b:?\s+(?=.{8})", "", t, flags=re.I)
+    t = re.sub(r"\s+(tickets|(ft|feat|featuring|w/)\.?|[-|] ages 1?[82][+1]?\+?)$", "", t, flags=re.I)
+    for mark in (" | ", " \u2022 ", " \u00b7 ", " \u2014 ", " \u2013 ", " - ", " // ", " / ", ": "):
+        if mark in t and len(t) > (26 if mark != ": " else top):
+            left = t.split(mark)[0]
+            if len(left) >= (5 if mark == " | " else 9):
+                t = left
+    away = rf"[\s,|-]+(in |at |of )?({re.escape(city)}|{re.escape(city)} [A-Z]{{2}})(,? [A-Z]{{2}})?(\s*20\d\d)?$"
+    t = re.sub(away, "", t, flags=re.I) or t
+    t = calm(re.sub(r"\s+", " ", t)).strip(" -\u2013\u2014|:.,&")
+    if len(t) > top:
+        cut = t[: top + 1].rsplit(" ", 1)[0].split(" ")
+        for i, w in enumerate(cut):
+            if i > 1 and w.lower() in ("featuring", "feat.", "ft.", "with", "w/", "presented", "hosted"):
+                cut = cut[:i]
+                break
+        after = t[len(" ".join(cut)):].split()
+        if len(cut) > 4 and after and re.match(r"[A-Z\d]", after[0]) and re.fullmatch(r"at|@|in|with|by|from|starring|hosted|the", cut[-2], re.I):
+            cut = cut[:-1]  # "Salsa Saturdays at Las [Fuentes Restaurant]"
+        while len(cut) > 1 and cut[-1].lower().strip(",.") in SMALL | {"starring", "hosted", "@"}:
+            cut.pop()
+        if t.count(", ") > 1 and any(w.endswith(",") for w in cut[1:]):  # of a list of names only whole ones
+            while not cut[-1].endswith(","):
+                cut.pop()
+        t = re.sub(away, "", " ".join(cut), flags=re.I)
+        t = re.sub(rf"\s+(in|at|of) {re.escape(city.split()[0])}$", "", t, flags=re.I)
+    return t.strip(" -\u2013\u2014|:.,&@/")
+
+
+def room(text, city, top=32):
+    v = re.sub(r"\((soft open|[^)]*21[^)]*)\)", "", squash(text))
+    v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
+    v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
+    if len(v) > top:
+        v = re.split(r"\s+[-|\u2013(]\s*|, ", v)[0]
+    if len(v) > top:
+        cut = v[: top + 1].rsplit(" ", 1)[0].split(" ")
+        while len(cut) > 1 and cut[-1].lower() in SMALL:
+            cut.pop()
+        v = " ".join(cut)
+    return calm(v).strip(" -,|")
+
+
+def clock(d):
+    h = (d.hour + 11) % 12 + 1
+    return f"{h}:{d.minute:02d}"
+
+
+def price(text, free=False):
+    """What it costs, in the few words there is room for."""
+    c = text or ""
+    n = [float(x.replace(",", "")) for x in re.findall(r"\$\s?(\d[\d,]*(?:\.\d+)?)", c)]
+    if free or re.match(r"\s*free\b", c, re.I) and not n:
+        return "Free"
+    n = [round(x) for x in n if x < 3000]
+    if not n:
+        return ""
+    lo, hi = min(n), max(n)
+    if hi == 0:
+        return "Free"
+    if re.match(r"\s*from", c, re.I) and lo:
+        return f"From ${lo}"
+    return f"${lo}" if lo == hi else f"Free to ${hi}" if lo == 0 else f"${lo} to ${hi}"
+
+
+QUIET = r"\b(chess|board games?|games? night|bridge club|book club|knit\w*|craft\w*|paint\w*|pottery|clay|mahjong|writ(e|ing)|drawing|candle|wreath|yoga|sound bath|kirtan|meditation|stargazing|gallery|museum|exhibit\w*)\b"
+SOUNDS = [
+    (QUIET, 12),
+    (r"\b(dinner|supper|buffet|brunch|tuna|omakase|prix fixe|tasting|cooking|wine|whiskey|food tour|tour|class|workshop)\b", 28),
+    (r"\b(dj|djs|dance party|rave|night ?club|afters|disco|reggaeton|perreo|techno|house music|edm|twerk|new year'?s eve party|nye party|nye bash|glow|foam)\b", 93),
+    (r"\b(new year'?s eve|nye)\b", 80),
+    (r"\b(burlesque|drag|punk|metal|emo|hardcore)\b", 82),
+    (r"\b(symphony|orchestra|quartet|choir|chorus|choral|chamber|organ|candlelight|carols?|messiah|nutcracker|ballet|opera|recital|piano|acoustic|songwriters?)\b", 34),
+    (r"\b(jazz|sextet|trio|swing|blues|soul|bluegrass|americana|big band)\b", 58),
+    (r"\b(open mic|poetry|spoken word|storytelling)\b", 40),
+    (r"\b(film|movie|cinema|screening|matinee|alamo drafthouse)\b|drafthouse$", 22),
+    (r"\b(run club|run|hike|walk|ride)\b", 16),
+    (r"\b(lights?|zoo|garden|lantern|skating|skate|market)\b", 20),
+]
+
+
+def noise(text, usual):
+    """0 a quiet room, 100 the loudest dance floor: what the words say, or else what is usual for this kind of place."""
+    return next((v for p, v in SOUNDS if re.search(p, text)), usual)

@@ -1,0 +1,8 @@
+ical https://aaa.org/events/?ical=1#https://aaa.org | Amateur Astronomers Association of New York | garden | 40.73,-73.98 | 12/12 | 01-06 19:00 Astronomy 102: Stars, Galaxies, Cosmos (2027) @ Zoom | https://aaa.org
+listing https://www.storycollider.org https://www.storycollider.org/shows https://www.storycollider.org/shows/ https://www.storycollider.org/public-workshop-events/spring2027intro | Story Collider | words | 40.73,-73.98 | 1/1 | 01-19 19:00 New York, NY - Flux @ Caveat | https://www.storycollider.org
+squarespace https://frimframjam.com/calendar | Frim Fram Jam | dance | 40.73,-73.98 | 3/3 | 12-24 20:30 Dec 24 - NO FRAM - Happy New Year! @  | https://www.frimframjam.com
+squarespace https://www.brooklyncontra.org/events | Brooklyn Contra | dance | 40.73,-73.98 | 5/5 | 12-31 20:00 A New Years Eve Contra! @ Camp Friendship | https://www.brooklyncontra.org
+squarespace https://www.morbidanatomy.org/events | Morbid Anatomy | words | 40.73,-73.98 | 11/27 | 12-28 19:00 Free Online Talk · The Strange and Haunted History of The Gr @  | https://www.morbidanatomy.org
+wix https://www.bigappleranch.com | Big Apple Ranch | dance | 40.73,-73.98 | 1/1 | 01-09 20:00 January 2027 @ New York | https://www.bigappleranch.com
+written https://brooklynbrainery.com https://brooklynbrainery.com/blog/upcoming-classes https://brooklynbrainery.com/courses | Brooklyn Brainery | words | 40.73,-73.98 | 11/18 | 01-06 20:00 A Month of Watercolor @  | https://brooklynbrainery.com
+written https://www.gothamrollerderby.com/ https://www.gothamrollerderby.com/events https://www.gothamrollerderby.com/tickets | Gotham Roller Derby | sport | 40.73,-73.98 | 2/2 | 01-21 18:00 Comedy Night Fundraiser @  | https://gothamrollerderby.com

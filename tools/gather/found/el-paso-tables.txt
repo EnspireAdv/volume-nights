@@ -1,0 +1,6 @@
+page https://www.hotelpdn.com/events | Hotel Paso Del Norte El Paso | cafe | 31.7578,-106.4894 | 2/6 | 12-28 19:30 The Temptations @ The Plaza Theatre Performing Arts Center | http://www.pasodelnorterestaurants.com/1700-degrees
+spothopper https://lasfuentesrestaurant.com/-events?source=header&spot_id=13121&destination=events&promotion=christmas | Las Fuentes Restaurant | restaurant | 31.8515,-106.5826 | 16/16 | 12-25 21:00 Christmas Day Celebration at Las Fuentes @  | http://www.lasfuentesrestaurant.com
+spothopper https://pacowongs.com/el-paso-west-paco-wong-s-events | Paco Wongs Chinese Restaurant | restaurant | 31.8357,-106.5535 | 1/1 | 12-31 20:30 Annual New Years Eve Party @  | http://www.pacowongs.com/
+wix https://www.versoelpaso.com | Verso | restaurant | 31.7777,-106.503 | 2/3 | 12-25 21:00 Live Music Every Friday!! @ VERSO | https://www.versoelpaso.com
+written https://pacowongs.com/ https://pacowongs.com/el-paso-west-paco-wong-s-events https://pacowongs.com/-events?source=pop_up&spot_id=204435&destination=events&promotion=custom_promotion | Paco Wongs Chinese Restaurant | restaurant | 31.8357,-106.5535 | 1/2 | 12-31 20:30 Annual New Years Eve Party @  | http://www.pacowongs.com/
+written https://www.phoenixpalacetx.com/ | Phoenix Palace | restaurant | 31.7717,-106.4783 | 1/2 | 12-24 21:15 Later @  | http://www.phoenixpalacetx.com

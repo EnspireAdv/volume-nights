@@ -1,0 +1,7 @@
+carried https://calendar.countyofmonterey.gov/ | County of Monterey | civic | 36.6,-121.89 | 1/14 | 12-25 16:00 Seaside - Mending Circle @ Seaside Branch Library | https://calendar.countyofmonterey.gov/
+carried https://folktalewinery.com/whats-on | Folktale Winery | winery | 36.6,-121.89 | 31/31 | 02-06 16:00 Two Rivers @  | https://www.folktalewinery.com/events
+civicplus https://www.cityofmarina.org | Marina | civic | 36.6,-121.89 | 3/5 | 12-24 18:30 Planning Commission @ City Council Chambers | https://www.cityofmarina.org/calendar.aspx
+listing https://www.seemonterey.com/events/ https://www.seemonterey.com/events/annual-events/ https://www.seemonterey.com/events/monterey-events-this-weekend/ https://www.seemonterey.com/events/christmas/ | See Monterey | civic | 36.6,-121.89 | 1/2 | 12-25 15:00 Christmas Dinner Celebration at Jacks Monterey @ Jacks Monterey | https://www.seemonterey.com/events/
+opencities https://www.salinas.gov/Events | Salinas | civic | 36.6,-121.89 | 1/2 | 12-28 17:30 Virtual Yoga Classes @  | https://www.salinas.gov/Events-directory
+page https://whatsupmonterey.com/events | What's Up Monterey | civic | 36.6,-121.89 | 2/15 | 12-31 21:00 Le Rouge New Year’s Eve 2026 @ Courtyard by Marriott, Sand City | https://whatsupmonterey.com/events
+tribe https://arts4mc.org | Arts Council for Monterey County | civic | 36.6,-121.89 | 15/42 | 12-31 20:30 The Beat Goes On New Year’s Eve Bash @ Founders Theatre | https://arts4mc.org/events/

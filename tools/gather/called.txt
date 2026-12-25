@@ -1,0 +1,4 @@
+# What a page or the map calls by a name nobody would understand: site | what it says | what it is, in the page's own words, or = | where
+mfpinball.org | MFP\b.* | Monterey Flipper Pinball, open league | Lynn's Arcade
+mfpinball.org | MFLP\b.* | Monterey Flipper Ladies Pinball | Lynn's Arcade
+johnmartinsmiami.com | .* | = | John Martin's Irish Pub

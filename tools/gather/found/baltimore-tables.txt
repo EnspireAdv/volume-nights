@@ -1,0 +1,26 @@
+listing https://jimmysfamousseafood.com/ https://jimmysfamousseafood.com/famous-events/ https://jimmysfamousseafood.com/product/new-years-eve-concert-dec-31/ | Jimmy's Famous Seafood | restaurant | 39.2725,-76.5348 | 1/2 | 12-31 20:00 New Year's Eve Concert @ (410) 633-4040 | http://www.jimmysfamousseafood.com/
+page https://hardyacht.com/live-events/ | Hard Yacht Cafe | restaurant | 39.251,-76.4889 | 20/30 | 12-26 18:00 RU3 @ RU3 | http://www.hardyacht.com/
+spothopper https://kitchenklassifieds.com/events | Kitchen Klassifieds Cafe | cafe | 39.1645,-76.6254 | 15/15 | 12-26 19:00 The Preacher's Wife @  | http://www.kitchenklassifieds.com/
+spothopper https://zenwest-baltimore.com/baltimore-towson-zen-west-events | Zen West | restaurant | 39.3643,-76.6101 | 3/3 | 12-26 18:30 Retirement Party @  | https://zenwest-baltimore.com/
+tribe https://conradscrabs.com | Don's Crabs | restaurant | 39.399,-76.5567 | 25/31 | 12-26 20:00 Annual Guest Appreciation Ugly Sweater Party @ Conrad’s Seafood Restaurant – Perry Hall | http://www.donscrabs.com
+wix https://www.kestrelcafe.com/ | Kestrel Cafe | cafe | 39.3202,-76.4554 | 1/2 | 01-16 19:00 Mixed Media Drag Show! @ Kestrel Cafe | http://www.kestrelcafe.com/
+wix https://www.skipjackscrabdeck.com/events | Skipjacks Crab House | restaurant | 39.3669,-76.5166 | 7/7 | 12-29 19:30 Trivia Night 7:30pm @ Skipjack's Crab Deck | https://skipjackscrabhouse.com
+written https://ammoora.com/ | Ammoora | restaurant | 39.2808,-76.6068 | 1/1 | 12-24 16:30 See the Evening @  | https://ammoora.com/
+written https://avenuekitchenbar.com/ https://avenuekitchenbar.com/baltimore-hampden-the-avenue-kitchen-and-bar-events | Avenue Kitchen & Bar | restaurant | 39.3311,-76.6318 | 6/7 | 12-28 20:00 Karaoke @  | https://www.avenuekitchenbar.com/
+written https://cookhousecafebar.com/ https://cookhousecafebar.com/events/ | CookHouse | restaurant | 39.3071,-76.626 | 2/2 | 02-03 19:00 The Tasting @  | http://www.cookhousecafebar.com/
+written https://faccirestaurant.com/ | Facci Baltimore | restaurant | 39.2837,-76.6136 | 6/6 | 12-27 16:30 Jazz @  | http://faccirestaurant.com/
+written https://fishmongersdaughter.com/ https://fishmongersdaughter.com/events/ | The Fishmongers Daughter | restaurant | 39.2722,-76.7323 | 1/1 | 01-08 18:30 Bourbon and Blues @ The Fishmonger's Daughter | http://www.fishmongersdaughter.com/
+written https://hubktv.peblla.com/ https://hubktv.peblla.com/sigma/tenant/thehubsakakiizakayabarkaraoke/the-hub-events.html | The Hub Sakaki Izakaya Bar and Karaoke | restaurant | 39.287,-76.762 | 39/39 | 12-28 16:00 Private karaoke @  | https://hubktv.peblla.com/
+written https://jerkatnite.com | Jerk at Nite | restaurant | 39.2959,-76.6647 | 2/2 | 01-09 16:00 Carryout only – Select days @  | https://jerkatnite.com
+written https://jimmysfamousseafood.com/ https://jimmysfamousseafood.com/famous-events/ https://jimmysfamousseafood.com/product/new-years-eve-concert-dec-31/ | Jimmy's Famous Seafood | restaurant | 39.2725,-76.5348 | 9/12 | 12-24 18:30 Trivia @  | http://www.jimmysfamousseafood.com/
+written https://johnnysdownstairs.com https://johnnysdownstairs.com/special-events/ | Johnny's | restaurant | 39.3505,-76.6354 | 3/7 | 12-24 16:00 Dinner Buffet     $55/adult • $29/child @  | https://johnnysdownstairs.com
+written https://watershedbaltimore.com https://watershedbaltimore.com/music/ | Watershed | restaurant | 39.2767,-76.6142 | 21/21 | 12-24 21:30 Live Music @  | https://watershedbaltimore.com
+written https://www.cazbar.com/ https://www.cazbar.com/belly-dancing https://www.cazbar.com/show-photos | Cazbar | restaurant | 39.293,-76.6156 | 25/26 | 12-25 20:30 Crystal @  | http://www.cazbar.pro/
+written https://www.cgeno.com/ https://www.cgeno.com/specials-and-events | Cinghiale | restaurant | 39.2824,-76.6005 | 3/3 | 12-24 16:00 Four-course prix fixe   $85 or $99 per guest @  | https://cgeno.com/
+written https://www.martinscaterers.com/ https://www.martinscaterers.com/corporate-events/ https://www.martinscaterers.com/events-celebrations/ https://www.martinscaterers.com/about-martins-caterers/public-events/ | Martin's Executive Office | restaurant | 39.3214,-76.7463 | 1/1 | 12-31 21:30 Eventbrite @  | http://www.martinscaterers.com
+written https://www.nepenthebrewingco.com/ https://www.nepenthebrewingco.com/blank-1 | Nepenthe Homebrew, Llc | restaurant | 39.3128,-76.6792 | 7/7 | 12-24 19:00 Team Trivia @  | https://nepenthehomebrew.com
+written https://www.sottosoprainc.com/ https://www.sottosoprainc.com/visit | Sotto Sopra | restaurant | 39.2944,-76.6154 | 1/1 | 01-01 17:00 call (410) 625-0534 @  | http://www.sottosoprainc.com/
+written https://www.thebowmanrestaurant.com/ https://www.thebowmanrestaurant.com/events/ | The Bowman | restaurant | 39.3916,-76.5277 | 12/14 | 12-30 19:00 Trivia @  | http://www.thebowmanrestaurant.com/
+written https://www.thecoppershark.com/ https://www.thecoppershark.com/events | Copper Shark | restaurant | 39.2712,-76.6007 | 1/2 | 12-25 22:00 Copper Shark @  | http://thecoppershark.com
+written https://www.theopi.com/ https://www.theopi.com/live-music | Olde Philadelphia Inn | restaurant | 39.3556,-76.4623 | 10/11 | 12-26 18:00 No Boundaries @  | http://theopi.com
+written https://www.timbukturestaurant.com/ | Timbuktu | restaurant | 39.3946,-76.5226 | 14/14 | 12-25 20:30 Karaoke @  | http://www.timbukturestaurant.com

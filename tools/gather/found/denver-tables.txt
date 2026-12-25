@@ -1,0 +1,38 @@
+listing https://www.oliviadenver.com/ https://www.oliviadenver.com/events | Restaurant Olivia | restaurant | 39.7112,-104.9733 | 1/2 | 12-31 17:00 New Year's Eve Dinner @  | https://www.oliviadenver.com/
+spothopper https://hanamatsuridenver.com/glendale-hana-matsuri-omakase-glendale-events | Hana Matsuri Omakase | restaurant | 39.7054,-104.9387 | 1/1 | 01-14 18:00 Whole Bluefin Tuna Carving Dinner @  | http://www.hanamatsuridenver.com/
+spothopper https://rubysgoodshoes.com/events | Ruby's Good Shoes | restaurant | 39.7639,-104.9242 | 21/21 | 12-24 19:00 Ruby’s After Dark @  | https://www.rubysgoodshoes.com/
+spothopper https://twistedbrewpub.com/aurora-a-bit-twisted-brewpub-and-bbq-events | A Bit Twisted Brewery & BBQ | restaurant | 39.6608,-104.8479 | 2/4 | 12-27 17:30 Sunday Night Trivia @  | http://twistedbrewpub.com/
+tribe https://hotelteatro.com | Hotel Teatro | cafe | 39.746,-104.9986 | 7/8 | 12-31 16:00 New Year’s Eve at The Nickel @ The Nickel | http://hotelteatro.com/meetings-events/
+tribe https://ldvcoffeeshop.com | La Dolce Vita | cafe | 39.801,-105.0812 | 8/10 | 12-26 19:00 String Song @  | http://www.ldvcoffeeshop.com/
+tribe https://www.cottonwoodlodge.com | Cottonwood Lodge at Hyland Hills | restaurant | 39.8702,-105.0507 | 4/4 | 12-28 16:00 Happy Hour @  | https://www.cottonwoodlodge.com/
+tribe https://www.mcgregorsquare.com | Milepost Zero | restaurant | 39.7545,-104.9966 | 8/10 | 12-30 17:00 Prophecies at Pearl’s @ Call Me Pearl | https://www.milepostzero.com
+tribe https://zencenterofdenver.org | Zen Restaurant | restaurant | 39.6536,-104.8725 | 23/64 | 12-31 19:00 New Year’s Eve Ceremony @ Zendo | http://www.zencenterofdenver.org
+wix https://www.conviviocafe.com/convivioevents | Convivio Cafe | cafe | 39.7694,-105.0506 | 3/8 | 12-27 17:00 GUITARRIST RODRIGO ARREGUÍN LIVE IN CONCERT @ Convivio Café Northside | http://conviviocafe.com/
+wix https://www.rootsandleaveskava.com/events | Peak Kava - Roots & Leaves | cafe | 39.682,-105.0798 | 13/14 | 12-24 19:00 Pool Tournament-Peak Kava @ Roots and Leaves: Peak Kava | http://www.rootsandleaveskava.com/
+written http://cleaneatz.com/ | Clean Eatz | cafe | 39.7402,-104.9192 | 2/2 | 12-28 23:59 Days @  | http://cleaneatz.com/
+written http://www.potagerrestaurant.com http://www.potagerrestaurant.com/events.html | Potager | restaurant | 39.734,-104.9754 | 1/1 | 01-06 17:00 we reopen @  | http://www.potagerrestaurant.com
+written http://www.thecomfortcafe.net http://www.thecomfortcafe.net/Calendar.html http://www.thecomfortcafe.net/New_Events.html http://www.thecomfortcafe.net/Art_and_Events.html | Comfort Cafe | restaurant | 39.772,-105.0443 | 2/2 | 01-01 18:00 Berkley District's First Friday @  | http://www.thecomfortcafe.net
+written https://3sonsitalian.com/ | Three Sons Italian Restaurant | restaurant | 39.7768,-105.0244 | 1/1 | 01-21 18:00 Every Day: Family Take Out Special @  | http://www.threesons.net
+written https://appaloosagrill.com/ https://appaloosagrill.com/music/ https://appaloosagrill.com/event-tickets/ | Appaloosa Grill | restaurant | 39.7445,-104.9911 | 46/46 | 12-24 21:00 Menus @ CHRISTMAS EVE 2026 - CLOSED - NO LIVE MU | http://www.appaloosagrill.com/
+written https://bistrovendome.com/ https://bistrovendome.com/events/ | Bistro Vendome | restaurant | 39.7505,-104.9177 | 1/1 | 01-20 18:00 135 per person @  | http://www.bistrovendome.com/
+written https://cleatz.com/ | Cleatz | restaurant | 39.7812,-104.8909 | 10/16 | 12-26 16:30 Bengals vs. Colts @  | http://www.cleatz.com
+written https://dasaucepizza.com/ | Da Sauce | restaurant | 39.7586,-104.9975 | 7/7 | 12-26 22:00 Karaoke @  | http://www.dasaucepizza.com/
+written https://izakayaden.net/ | Izakaya Den | restaurant | 39.6896,-104.9808 | 7/7 | 12-24 19:00 2 spots @  | https://www.izakayaden.net
+written https://ocean-prime.com/locations-menus/denver-tech-center/ | Ocean Prime | cafe | 39.6226,-104.8967 | 1/1 | 12-24 16:00 Ocean Prime Denver Tech will be open special hours this holi @  | https://www.ocean-prime.com/locations-menus/denver-tech-center
+written https://ototoden.com/ https://ototoden.com/newsletter/ | OTOTO | restaurant | 39.6893,-104.9805 | 1/1 | 12-25 16:30 OTOTO Featured in 5280 @  | http://www.ototoden.com/
+written https://thekeg.com/en | The Keg Steakhouse + Bar | cafe | 39.7544,-104.9973 | 14/14 | 12-25 20:00 Live DJ @  | http://www.kegsteakhouse.com
+written https://tomswatchbar.com/ | Tom's Urban | restaurant | 39.6854,-104.9415 | 1/1 | 01-14 19:30 Cincinnati @  | http://tomsurban.com/
+written https://walters303.com/location/bow-mar/ https://walters303.com/events/ | Walter's303 Pizzeria and Publik House | restaurant | 39.6225,-105.0348 | 6/7 | 12-29 19:00 Trivia Night @  | https://walters303.com/location/bow-mar/
+written https://www.aknottyhabit.com https://www.aknottyhabit.com/module/events.htm?pageComponentId=2715059&month=12&year=2026 https://www.aknottyhabit.com/module/class/308786/knotty-naughty-knitters-club https://www.aknottyhabit.com/module/class/412512/bead-smocked-cowl-scarf-or-wrap | Sheeps Clothing, Llc | restaurant | 39.7728,-105.011 | 4/13 | 12-26 16:00 Shawl Project Class @  | https://www.aknottyhabit.com
+written https://www.champagnetiger.com/ https://www.champagnetiger.com/eventcalendar/dragmusicbingo | Champagne Tiger | restaurant | 39.7402,-104.9796 | 4/40 | 12-30 17:30 PRE-New Year's Eve Dinner & Show @  | https://www.champagnetiger.com/
+written https://www.coloradosakeco.com/ https://www.coloradosakeco.com/events https://www.coloradosakeco.com/comedy-shows https://www.coloradosakeco.com/events/special/tokyo-midnight-2027-nye-party-2005978572911 | Colorado Sake Co. | restaurant | 39.7679,-104.9736 | 42/43 | 12-31 22:00 Tokyo 2027 - NYE Party @  | https://coloradosakeco.com/
+written https://www.denvermilkmarket.com/ https://www.denvermilkmarket.com/happenings/ | Denver Milk Market | restaurant | 39.7533,-104.997 | 7/13 | 12-24 19:00 Geeks Who Drink Trivia @  | https://www.denvermilkmarket.com/
+written https://www.floradenver.cafe/ https://www.floradenver.cafe/events | Flora | cafe | 39.7351,-104.9928 | 1/2 | 12-31 21:00 Closing @  | http://floradenver.cafe
+written https://www.grillingjerkisland.com/ | Grilling Jerk Island | restaurant | 39.7646,-104.9603 | 1/1 | 12-25 16:00 Event space & catering @  | https://www.grillingjerkisland.com/
+written https://www.playaazuldenver.com/ | Playa Azul | restaurant | 39.6907,-105.0255 | 7/7 | 12-25 20:00 Karaoke @  | http://playaazuldenver.com/
+written https://www.rangedowntown.com/?utm_source=fb&utm_medium=Yext | Range Restaurant | cafe | 39.7473,-104.9933 | 25/25 | 12-28 16:00 Live music @  | https://www.rangedowntown.com/?utm_source=fb&utm_medium=Yext
+written https://www.simmssteakhouse.com/location/simms-steakhouse/ https://www.simmssteakhouse.com/specials/ https://www.simmssteakhouse.com/event/christmas/ https://www.simmssteakhouse.com/event/sake-dinner/ | Simms Steakhouse | cafe | 39.7267,-105.1327 | 1/1 | 01-15 18:00 Sake Dinner @  | https://www.simmssteakhouse.com/location/simms-steakhouse/
+written https://www.sushiden.net/ https://www.sushiden.net/join/ | Sushi Den | restaurant | 39.6896,-104.9806 | 8/11 | 12-24 19:00 2 spots @  | http://www.sushiden.net/
+written https://www.teawithtae.com/ | Tea with Tae Café | cafe | 39.7454,-104.9926 | 2/2 | 12-27 23:59 ⏳ Sale ends in 0 d 00 h 00 m · , MT @  | http://www.twt.cafe/
+written https://www.theplimoth.com/ | The Plimoth | restaurant | 39.757,-104.9589 | 1/1 | 12-29 17:00 New Year’s Week @  | http://www.theplimoth.com/
+written https://www.tulastapas.com/ https://www.tulastapas.com/schedule | Tula's Tapas and Culinary Creations | restaurant | 39.7675,-105.077 | 6/13 | 12-30 16:00 View on map @ Bruz Beers | http://www.tulastapas.com/
