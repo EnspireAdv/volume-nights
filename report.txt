@@ -1,7 +1,7 @@
-45873 things to do in 35 places, 6351 calendars, 5034 of them with something on, {}, 5 seconds
+46782 things to do in 35 places, 6352 calendars, 5035 of them with something on, {}, 6 seconds
 
-== Atlanta: 1334 shown (12 more were found), 1690 from calendars, 0 from Ticketmaster, 67 read by hand or searched, 196 KB
-   nights: 12 53 37 29 31 36 80 20 45 23 20 24 24 32 45 52 21 21 22 26 28 42 40 27 13 22 24 24 48 40 24 23 24 29 28 43 38 22 15 19 22 16 40 30
+== Atlanta: 1352 shown (14 more were found), 1690 from calendars, 0 from Ticketmaster, 101 read by hand or searched, 199 KB
+   nights: 12 53 37 29 31 37 80 20 46 23 20 25 24 33 45 53 22 21 22 26 28 42 40 27 15 23 26 25 48 41 24 23 24 29 28 43 41 23 15 19 23 16 40 30
    tickets left out: {}
    = atlanta written https://www.wyliehotel.com/old-fourth-ward-atlanta-restaurants  Broken: not on the tape; kept 6 from 2026-12-25
    = atlanta written https://www.whitehall-tavern.com/ https://www.whitehall-tavern.com/events/  Broken: not on the tape; kept 0 from 2026-12-25
@@ -176,8 +176,8 @@
    = atlanta biblio fulcolibrary  Broken: not on the tape; kept 64 from 2026-12-25
    - atlanta ical https://calendar.gsu.edu/calendar/1.ics#https://calendar.gsu.edu/  Broken: not on the tape
 
-== Austin: 1876 shown (43 more were found), 2292 from calendars, 0 from Ticketmaster, 62 read by hand or searched, 255 KB
-   nights: 40 77 59 46 60 60 80 30 49 34 31 49 54 49 41 45 30 27 50 57 46 37 50 32 24 37 49 35 30 55 31 26 48 52 41 32 40 33 22 35 47 42 26 38
+== Austin: 1881 shown (43 more were found), 2292 from calendars, 0 from Ticketmaster, 77 read by hand or searched, 255 KB
+   nights: 40 77 60 46 60 60 80 30 50 35 31 49 54 49 41 45 30 27 50 57 46 37 50 32 24 37 49 35 30 55 31 26 48 52 41 32 40 33 22 35 47 42 27 39
    tickets left out: {}
    = austin written https://yamasatx.com/ https://yamasatx.com/austin-yamas-events https://yamasatx.com/-events?source=pop_up&spot_id=400324&destination=events&promotion=nye_party  Broken: not on the tape; kept 1 from 2026-12-25
    = austin written https://www.zanzibaratx.com/ https://www.zanzibaratx.com/happenings  Broken: not on the tape; kept 5 from 2026-12-25
@@ -369,8 +369,8 @@
    - austin page https://readingrhythms.co/events/  Broken: not on the tape
    - austin listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Baltimore: 999 shown (0 more were found), 1149 from calendars, 0 from Ticketmaster, 24 read by hand or searched, 139 KB
-   nights: 4 30 17 17 21 21 39 14 21 15 12 17 18 34 42 43 21 15 20 17 36 37 42 21 14 15 19 30 30 36 17 14 18 18 31 24 30 17 10 11 13 25 26 27
+== Baltimore: 1021 shown (0 more were found), 1149 from calendars, 0 from Ticketmaster, 65 read by hand or searched, 144 KB
+   nights: 4 30 17 17 22 21 38 14 25 17 12 17 19 35 41 44 21 16 21 17 36 36 44 21 14 15 21 32 29 39 17 15 18 19 32 23 31 17 10 12 14 26 25 27
    tickets left out: {}
    = baltimore written https://www.waywardsmoke.com/ https://www.waywardsmoke.com/events/ https://www.waywardsmoke.com/corporate-events/ https://www.waywardsmoke.com/events/new-years-eve/  Broken: not on the tape; kept 1 from 2026-12-25
    = baltimore written https://www.vagabondplayers.org https://www.vagabondplayers.org/gallery/ https://www.vagabondplayers.org/visit/ https://www.vagabondplayers.org/tickets/  Broken: not on the tape; kept 4 from 2026-12-25
@@ -511,8 +511,8 @@
    = baltimore carried https://powerplantlive.com/Events-and-Entertainment  Broken: not on the tape; kept 21 from 2026-12-25
    - baltimore listing https://www.unioncraftbrewing.com https://www.unioncraftbrewing.com/visit https://www.unioncraftbrewing.com/events/pajama-pants-day  Broken: not on the tape
 
-== Boston: 1770 shown (51 more were found), 2043 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 246 KB
-   nights: 22 60 36 36 46 43 80 16 37 22 32 36 34 60 45 40 29 42 46 43 60 46 48 31 30 41 43 60 42 50 26 37 43 39 52 40 48 22 28 34 31 44 40 30
+== Boston: 1794 shown (52 more were found), 2043 from calendars, 0 from Ticketmaster, 60 read by hand or searched, 251 KB
+   nights: 22 60 36 36 46 44 80 17 39 23 32 36 35 60 45 42 29 42 46 43 60 46 50 31 33 41 44 60 42 52 27 37 43 40 52 41 50 22 28 34 32 44 40 32
    tickets left out: {}
    = boston written https://www.wusongroad.com/  Broken: not on the tape; kept 0 from 2026-12-25
    = boston written https://www.winematters.us/ https://www.winematters.us/upcoming-events  Broken: not on the tape; kept 1 from 2026-12-25
@@ -762,8 +762,8 @@
    - boston tribe https://www.downtownboston.org  Broken: not on the tape
    - boston page https://readingrhythms.co/events/  Broken: not on the tape
 
-== Charlotte: 877 shown (0 more were found), 994 from calendars, 0 from Ticketmaster, 47 read by hand or searched, 116 KB
-   nights: 6 24 15 12 22 26 31 11 21 12 9 24 26 28 25 27 13 15 25 28 30 25 25 12 11 18 27 21 21 27 11 13 23 25 26 22 26 9 9 18 23 18 18 19
+== Charlotte: 900 shown (0 more were found), 994 from calendars, 0 from Ticketmaster, 76 read by hand or searched, 120 KB
+   nights: 6 24 15 12 23 26 33 11 23 12 9 25 26 29 25 27 13 16 24 28 31 25 26 12 11 18 28 22 22 29 11 14 24 26 27 22 27 10 9 18 23 19 19 20
    tickets left out: {}
   14 of   14  charlotte written https://visulite.com https://visulite.com/main/eventRequest https://visulite.com/shows/details/showID/11119 https://visulite.com/shows/details/showID/11120  
    = charlotte written https://www.whiskeywarehouse.com/ https://www.whiskeywarehouse.com/events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -898,8 +898,8 @@
    = charlotte biblio cmlibrary  Broken: not on the tape; kept 70 from 2026-12-25
    3 of    9  charlotte written https://www.ganttcenter.org https://ganttcenter.org/calendar/ https://ganttcenter.org/calendar/kwanzaa-2026/ https://ganttcenter.org/calendar/mlk-day-2027/  {'over before the evening': 4, 'no name': 2}
 
-== Chicago: 2525 shown (433 more were found), 3182 from calendars, 0 from Ticketmaster, 22 read by hand or searched, 347 KB
-   nights: 33 80 60 60 60 60 80 36 76 48 38 48 60 60 72 80 56 49 56 60 60 72 80 49 35 52 60 60 72 80 48 46 46 60 60 72 71 43 27 32 57 60 62 49
+== Chicago: 2549 shown (466 more were found), 3182 from calendars, 0 from Ticketmaster, 92 read by hand or searched, 352 KB
+   nights: 33 80 60 60 60 60 80 37 80 49 38 50 60 60 72 80 57 49 57 60 60 72 80 50 36 53 60 60 72 80 50 47 46 60 60 72 75 43 27 33 58 60 62 51
    tickets left out: {}
    = chicago written https://www.zarellachicago.com/  Broken: not on the tape; kept 6 from 2026-12-25
    = chicago written https://www.winifredhaun.org/ https://www.winifredhaun.org/event-details/2027-audition  Broken: not on the tape; kept 0 from 2026-12-25
@@ -1310,8 +1310,8 @@
    = chicago biblio chipublib  Broken: not on the tape; kept 214 from 2026-12-25
    - chicago listing https://sound-bar.com https://sound-bar.com/event-calendar/ https://sound-bar.com/events/mish-at-sound-bar/ https://sound-bar.com/events/kidnap-at-sound-bar/  Broken: not on the tape
 
-== Columbus: 989 shown (0 more were found), 1144 from calendars, 0 from Ticketmaster, 27 read by hand or searched, 137 KB
-   nights: 36 42 33 17 33 38 40 14 29 16 6 15 26 28 25 32 14 12 16 23 25 29 30 18 6 14 22 27 26 33 20 6 13 21 22 23 30 21 5 12 22 24 22 23
+== Columbus: 992 shown (0 more were found), 1144 from calendars, 0 from Ticketmaster, 46 read by hand or searched, 137 KB
+   nights: 36 42 33 17 33 39 40 14 29 16 6 15 26 28 25 32 14 12 16 23 25 29 30 19 6 14 22 27 26 34 20 6 13 21 22 23 30 21 5 12 22 24 22 23
    tickets left out: {}
    = columbus written https://yellowbrickpizza.com/ https://yellowbrickpizza.com/columbus-franklinton-yellow-brick-pizza-events https://yellowbrickpizza.com/-events?source=pop_up&spot_id=126262&destination=events&promotion=nye_party https://yellowbrickpizza.com/columbus-franklinton-yellow-brick-pizza-happy-hours-specials  Broken: not on the tape; kept 1 from 2026-12-25
    = columbus written https://www.wolfsridgebrewing.com https://www.wolfsridgebrewing.com/events https://www.wolfsridgebrewing.com/the-hickory-room  Broken: not on the tape; kept 6 from 2026-12-25
@@ -1450,8 +1450,8 @@
    = columbus carried https://germaniacolumbus.org/event-6901250  Broken: not on the tape; kept 0 from 2026-12-25
    - columbus tnew https://secure.balletmet.org  Broken: not on the tape
 
-== Dallas: 1475 shown (0 more were found), 1611 from calendars, 0 from Ticketmaster, 7 read by hand or searched, 189 KB
-   nights: 21 69 42 30 46 54 62 26 47 29 21 39 45 39 43 48 20 17 27 36 40 43 45 15 17 29 32 36 38 35 21 15 25 33 34 32 34 23 14 26 35 28 34 30
+== Dallas: 1505 shown (0 more were found), 1611 from calendars, 0 from Ticketmaster, 43 read by hand or searched, 194 KB
+   nights: 21 69 42 30 46 54 63 26 47 30 21 40 46 39 44 50 20 17 28 37 41 43 45 15 18 30 32 36 39 38 22 15 26 35 36 33 36 24 14 27 36 28 34 32
    tickets left out: {}
    = dallas written https://ymcadallas.org/turkeytrot https://ymcadallas.org/events https://ymcadallas.org/programs-overview https://ymcadallas.org/schedule-pickleball  Broken: not on the tape; kept 0 from 2026-12-25
    = dallas written https://ymcadallas.org/locations/t-boone-pickens-ymca https://ymcadallas.org/events https://ymcadallas.org/programs-overview https://ymcadallas.org/schedule-pickleball  Broken: not on the tape; kept 0 from 2026-12-25
@@ -1634,8 +1634,8 @@
    1 of    6  dallas written https://trapkaraoke.com/ https://trapkaraoke.com/events/dallas-2-6  {'too far away': 5}
    - dallas listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Denver: 2288 shown (100 more were found), 2897 from calendars, 0 from Ticketmaster, 42 read by hand or searched, 328 KB
-   nights: 16 69 56 42 60 60 80 29 65 36 31 60 60 58 67 73 39 36 60 60 60 72 67 38 30 58 60 60 56 70 34 31 56 60 57 49 52 29 26 51 60 52 50 53
+== Denver: 2293 shown (99 more were found), 2897 from calendars, 0 from Ticketmaster, 79 read by hand or searched, 329 KB
+   nights: 16 69 56 42 60 60 80 29 65 36 31 60 60 58 67 74 39 36 60 60 60 72 68 38 31 58 60 60 56 70 34 31 56 60 57 49 53 29 26 51 60 52 50 54
    tickets left out: {}
    = denver written https://www.zunistreet.com/ https://www.zunistreet.com/food-trucks-and-events  Broken: not on the tape; kept 4 from 2026-12-25
    = denver written https://www.workandclassdenver.com/ https://www.workandclassdenver.com/calendar-1 https://book.perfectvenue.com/venues/carne?_gl=1*mg9gav*_gcl_aw*R0NMLjE3NjE2NTgzMzIuQ2p3S0NBandyOExIQmhCS0Vpd0F5NDd1VW9objNTVjkwUWt5MzJ4aHNsZjcweEZZLTVHNTRuTkhDMDAxNVFhSHZRaWxvVldZbHd6ODJCb0NBQ0VRQXZEX0J3RQ..*_gcl_au*NDE0MTIyMTkyLjE3NjA2NTAyOTMuMTA4MTY5OTMwOC4xNzYwNjUwMzAyLjE3NjA2NTAzNDg.  Broken: not on the tape; kept 0 from 2026-12-25
@@ -1896,8 +1896,8 @@
    - denver placed https://www.artsandvenuesdenver.com/events https://www.artsandvenuesdenver.com/events/signature-events https://www.artsandvenuesdenver.com/programs/denver-public-event-film-permitting https://www.artsandvenuesdenver.com/events/detail/otis-taylor-192651  Broken: not on the tape
    - denver listing https://vinylnightclub.com/ https://vinylnightclub.com/upcoming-denver-colorado-nightlife-club-events-shows-concerts-near-me/ https://vinylnightclub.com/event/nala-denver-2027-january-15/  Broken: not on the tape
 
-== Detroit: 705 shown (0 more were found), 725 from calendars, 0 from Ticketmaster, 63 read by hand or searched, 95 KB
-   nights: 4 45 16 10 12 21 49 8 31 7 6 7 16 13 26 29 9 8 7 14 13 28 30 12 8 6 15 15 29 26 9 7 7 14 15 22 30 8 4 6 12 10 18 23
+== Detroit: 737 shown (0 more were found), 725 from calendars, 0 from Ticketmaster, 95 read by hand or searched, 100 KB
+   nights: 4 45 17 10 12 23 51 9 32 9 6 7 16 15 26 30 10 8 7 14 15 28 31 13 8 7 15 15 30 27 10 8 8 16 15 23 32 9 4 7 13 10 18 24
    tickets left out: {}
    = detroit written https://www.timewilltelldet.com/ https://www.timewilltelldet.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = detroit written https://www.thirdstreetdetroit.com https://www.thirdstreetdetroit.com/events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -2005,8 +2005,8 @@
    - detroit tribe https://www.thelondonchophouse.com  Broken: not on the tape
    - detroit page https://readingrhythms.co/events/  Broken: not on the tape
 
-== El Paso: 235 shown (0 more were found), 255 from calendars, 0 from Ticketmaster, 31 read by hand or searched, 29 KB
-   nights: 3 19 3 2 6 5 10 3 7 3 2 4 7 5 9 9 3 3 4 7 4 11 9 2 2 4 6 4 8 7 1 1 4 8 4 6 12 1 2 5 6 2 6 6
+== El Paso: 247 shown (0 more were found), 255 from calendars, 0 from Ticketmaster, 43 read by hand or searched, 31 KB
+   nights: 3 19 3 2 7 5 10 3 8 3 2 5 8 5 9 10 3 3 5 7 4 11 10 2 2 4 6 4 8 9 1 1 4 9 4 6 13 1 2 5 6 2 6 7
    tickets left out: {}
    = el-paso written https://www.txculinary.com/ https://www.txculinary.com/calendar https://www.txculinary.com/event-list https://www.txculinary.com/our-classes  Broken: not on the tape; kept 17 from 2026-12-25
    = el-paso written https://www.thegarrisonep.com/ https://www.thegarrisonep.com/events https://www.thegarrisonep.com/event-list https://www.thegarrisonep.com/event-details/live-band-performing  Broken: not on the tape; kept 7 from 2026-12-25
@@ -2048,8 +2048,8 @@
    = el-paso challenge all  Broken: not on the tape; kept 0 from 2026-12-25
    - el-paso listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Fort Worth: 974 shown (0 more were found), 1082 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 130 KB
-   nights: 20 49 21 10 24 34 52 14 32 19 6 12 21 17 31 36 17 6 13 17 25 41 32 15 5 15 20 20 37 37 20 5 13 21 22 33 39 16 7 13 17 19 25 26
+== Fort Worth: 1005 shown (0 more were found), 1082 from calendars, 0 from Ticketmaster, 47 read by hand or searched, 135 KB
+   nights: 20 50 21 10 25 34 53 14 33 20 7 13 21 18 32 38 17 6 14 17 26 41 32 15 6 16 20 20 38 39 21 5 14 22 24 34 40 18 7 14 18 19 25 28
    tickets left out: {}
    = fort-worth written https://www.theshotcellar.com/ https://www.theshotcellar.com/events/ https://www.theshotcellar.com/visit/  Broken: not on the tape; kept 29 from 2026-12-25
    = fort-worth written https://www.themodern.org/ https://www.themodern.org/calendar https://www.themodern.org/events-modern https://www.themodern.org/films  Broken: not on the tape; kept 10 from 2026-12-25
@@ -2140,8 +2140,8 @@
    = fort-worth carried https://eclipsecardsandhobby.com/pages/weekly-event  Broken: not on the tape; kept 6 from 2026-12-25
    - fort-worth listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Houston: 1263 shown (0 more were found), 1335 from calendars, 0 from Ticketmaster, 14 read by hand or searched, 169 KB
-   nights: 32 62 31 27 42 32 54 17 32 14 18 34 30 33 32 39 14 17 30 26 32 40 38 17 16 33 28 33 35 43 13 14 24 21 31 36 34 14 11 25 23 31 26 29
+== Houston: 1290 shown (0 more were found), 1335 from calendars, 0 from Ticketmaster, 58 read by hand or searched, 174 KB
+   nights: 32 62 31 27 43 32 54 17 34 14 19 34 31 34 32 40 14 18 30 27 33 40 40 17 16 34 28 34 35 45 13 14 25 21 31 36 37 15 12 25 23 33 26 32
    tickets left out: {}
    = houston written https://www.zon23rooftop.com/ https://www.zon23rooftop.com/events/  Broken: not on the tape; kept 12 from 2026-12-25
    = houston written https://www.txrxlabs.org https://www.txrxlabs.org/calendar/ https://www.txrxlabs.org/visit/ https://www.txrxlabs.org/classes/  Broken: not on the tape; kept 25 from 2026-12-25
@@ -2322,8 +2322,8 @@
    - houston tribe https://www.ossoandkristalla.com  Broken: not on the tape
    - houston listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
 
-== Indianapolis: 871 shown (0 more were found), 946 from calendars, 0 from Ticketmaster, 34 read by hand or searched, 124 KB
-   nights: 6 21 13 15 37 22 25 15 20 10 11 29 20 27 22 22 10 11 26 23 24 30 23 12 10 28 22 27 19 19 14 11 26 20 24 21 21 15 11 27 21 21 25 15
+== Indianapolis: 892 shown (0 more were found), 946 from calendars, 0 from Ticketmaster, 80 read by hand or searched, 128 KB
+   nights: 6 22 13 15 37 23 26 15 21 12 11 29 20 27 22 23 10 11 26 24 25 30 24 12 10 28 22 28 20 20 15 11 26 22 24 20 21 16 11 27 21 23 26 17
    tickets left out: {}
    = indianapolis written https://yazshindy.com/ https://yazshindy.com/events https://yazshindy.com/events?source=pop_up&spot_id=712347&destination=events&promotion=nye_party  Broken: not on the tape; kept 3 from 2026-12-25
    = indianapolis written https://www.whiteriversoundchorus.org/ https://www.whiteriversoundchorus.org/dbpage.php?pg=evlist https://www.whiteriversoundchorus.org/dbpage.php?pg=calendar  Broken: not on the tape; kept 0 from 2026-12-25
@@ -2437,8 +2437,8 @@
    = indianapolis carried https://tickets.cszindianapolis.com/section/other-shows-and-events-tirs  Broken: not on the tape; kept 5 from 2026-12-25
    - indianapolis written https://murphyssteakhouse.com/  Broken: not on the tape
 
-== Jacksonville: 695 shown (0 more were found), 716 from calendars, 0 from Ticketmaster, 34 read by hand or searched, 85 KB
-   nights: 5 17 14 12 17 21 15 4 15 11 8 16 22 22 25 19 14 11 18 23 21 22 17 14 9 16 22 19 18 15 15 8 14 18 19 20 14 13 9 14 21 18 17 13
+== Jacksonville: 723 shown (0 more were found), 716 from calendars, 0 from Ticketmaster, 62 read by hand or searched, 90 KB
+   nights: 5 17 14 13 17 22 18 4 17 11 8 16 22 24 25 23 14 11 18 23 23 22 20 14 9 16 22 19 19 16 16 8 14 18 21 20 17 13 9 14 21 18 18 14
    tickets left out: {}
   15 of   17  jacksonville written https://www.pvconcerthall.com https://www.pvconcerthall.com/events https://www.pvconcerthall.com/events/seating-charts https://www.pvconcerthall.com/events/detail/samara-joy  {'another night': 1, 'no name': 1}
    = jacksonville written https://www.yellowhouseart.org/ https://www.yellowhouseart.org/projects/events-2/  Broken: not on the tape; kept 1 from 2026-12-25
@@ -2522,8 +2522,8 @@
    = jacksonville challenge all  Broken: not on the tape; kept 0 from 2026-12-25
    3 of    3  jacksonville listing https://www.fivejax.com/ https://www.fivejax.com/shows https://www.fivejax.com/shows/detail/kawaii-rave-18  
 
-== Las Vegas: 1178 shown (0 more were found), 1388 from calendars, 0 from Ticketmaster, 28 read by hand or searched, 157 KB
-   nights: 31 60 35 32 38 48 53 34 54 24 16 25 34 33 31 33 15 12 18 28 25 32 31 20 11 16 23 23 29 26 18 12 17 23 24 30 33 15 9 14 23 19 27 24
+== Las Vegas: 1192 shown (0 more were found), 1388 from calendars, 0 from Ticketmaster, 49 read by hand or searched, 159 KB
+   nights: 31 60 35 32 39 49 54 34 56 24 16 25 34 33 31 33 15 12 19 29 25 32 32 20 11 16 24 23 29 27 18 12 17 23 24 30 35 15 9 14 24 19 27 25
    tickets left out: {}
    = las-vegas written https://www.voodoobrewery.vegas/ https://www.voodoobrewery.vegas/events https://www.voodoobrewery.vegas/visit  Broken: not on the tape; kept 0 from 2026-12-25
    = las-vegas written https://www.thegaragelv.com/ https://www.thegaragelv.com/events/events.html  Broken: not on the tape; kept 2 from 2026-12-25
@@ -2659,8 +2659,8 @@
    = las-vegas carried https://www.area15.com/  Broken: not on the tape; kept 3 from 2026-12-25
    = las-vegas carried https://silverstamplv.com/  Broken: not on the tape; kept 2 from 2026-12-25
 
-== Little Rock: 340 shown (0 more were found), 322 from calendars, 0 from Ticketmaster, 44 read by hand or searched, 49 KB
-   nights: 0 9 5 7 9 12 11 3 8 3 7 11 8 10 6 11 4 8 7 8 11 8 10 5 5 8 10 13 4 15 4 8 7 10 12 5 9 5 7 6 10 9 4 8
+== Little Rock: 355 shown (0 more were found), 325 from calendars, 0 from Ticketmaster, 56 read by hand or searched, 52 KB
+   nights: 0 9 5 7 10 12 11 3 8 3 7 12 8 10 7 12 4 8 8 8 11 9 11 5 5 9 10 13 5 15 4 8 8 10 12 6 10 5 7 7 10 9 5 9
    tickets left out: {}
    = little-rock written https://www.wxyz-events.com/ https://www.wxyz-events.com/social-events-calendar https://www.wxyz-events.com/social-happenings-in-wlr https://www.wxyz-events.com/live-music-west-little-rock  Broken: not on the tape; kept 7 from 2026-12-25
    = little-rock written https://www.sullivanssteakhouse.com/little-rock/ https://www.sullivanssteakhouse.com/events/live-music-from-carl-mouton/?occurrence=2026-12-04 https://www.sullivanssteakhouse.com/events/live-music-from-carl-mouton/?occurrence=2026-12-18 https://www.sullivanssteakhouse.com/events/live-music-the-louis-heard-trio/?occurrence=2026-12-03  Broken: not on the tape; kept 1 from 2026-12-25
@@ -2670,6 +2670,7 @@
    = little-rock written https://www.paperheartsbooks.com/ https://www.paperheartsbooks.com/events  Broken: not on the tape; kept 4 from 2026-12-25
    = little-rock written https://www.paintingwithatwist.com/studio/west-little-rock/calendar/ https://www.paintingwithatwist.com/studio/west-little-rock/virtualevent/ https://www.paintingwithatwist.com/studio/west-little-rock/event/4437586/ https://www.paintingwithatwist.com/studio/west-little-rock/event/4451809/  Broken: not on the tape; kept 46 from 2026-12-25
    = little-rock written https://www.littlerockhall.com/ https://www.littlerockhall.com/shows https://www.littlerockhall.com/shows/detail/nardo-wick-1718681 https://www.littlerockhall.com/shows/detail/tyler-kinch-1680088  Broken: not on the tape; kept 2 from 2026-12-25
+   = little-rock written https://www.littlerock.com/blog/weekday-fun-in-the-river-market  Broken: not on the tape; kept 11 from 2026-12-25
    = little-rock written https://www.gallery26.com/  Broken: not on the tape; kept 0 from 2026-12-25
    = little-rock written https://willydspianobar.com/ https://willydspianobar.com/calendar https://willydspianobar.com/calendar?utm_source=chatgpt.com  Broken: not on the tape; kept 35 from 2026-12-25
    = little-rock written https://vfw1316.com/ https://vfw1316.com/post-calendar https://vfw1316.com/upcoming-featured-event-s https://vfw1316.com/entertainment  Broken: not on the tape; kept 0 from 2026-12-25
@@ -2683,15 +2684,15 @@
    = little-rock openmikes Little+Rock-AR North+Little+Rock-AR  Broken: not on the tape; kept 0 from 2026-12-25
    = little-rock nightsky all  Broken: not on the tape; kept 0 from 2026-12-25
    = little-rock mahj all  Broken: not on the tape; kept 0 from 2026-12-25
-   = little-rock livewhale https://events.ualr.edu  Broken: not on the tape; kept 9 from 2026-12-25
+   = little-rock livewhale https://events.ualr.edu  Broken: not on the tape; kept 1 from 2026-12-25
    = little-rock listing https://www.arkansassymphony.org https://www.arkansassymphony.org/concerts-events/concerts/ https://www.arkansassymphony.org/concerts-events/concert-membership/ https://www.arkansassymphony.org/e-lee-ronnel-music-academy/youth-programs/childrens-concert/  Broken: not on the tape; kept 1 from 2026-12-25
    = little-rock listing https://www.arkansas.com/state-parks/experiences/park-events https://www.arkansas.com/experiences/enjoy/events-festivals https://www.arkansas.com/experiences/discover/event-calendar https://www.arkansas.com/plan-your-trip/learn/event-planners  Broken: not on the tape; kept 0 from 2026-12-25
    = little-rock geeks all  Broken: not on the tape; kept 6 from 2026-12-25
    = little-rock communico https://centralarkansaslibrarysystemcals.libnet.info  Broken: not on the tape; kept 46 from 2026-12-25
    = little-rock challenge all  Broken: not on the tape; kept 131 from 2026-12-25
 
-== Los Angeles: 2524 shown (201 more were found), 2994 from calendars, 0 from Ticketmaster, 60 read by hand or searched, 322 KB
-   nights: 37 80 60 50 60 60 80 42 77 39 35 60 60 60 72 79 51 45 60 60 60 70 80 50 37 60 60 60 70 75 50 36 59 60 48 68 68 45 31 54 58 49 56 53
+== Los Angeles: 2574 shown (263 more were found), 2994 from calendars, 0 from Ticketmaster, 179 read by hand or searched, 332 KB
+   nights: 37 80 60 50 60 60 80 43 80 40 36 60 60 60 72 80 52 47 60 60 60 72 80 51 39 60 60 60 72 79 51 36 60 60 54 68 76 45 31 57 60 52 56 58
    tickets left out: {}
    = los-angeles written https://www.zanzabuku.com/  Broken: not on the tape; kept 29 from 2026-12-25
    = los-angeles written https://www.writtenhandla.com/ https://www.writtenhandla.com/event-calendar  Broken: not on the tape; kept 5 from 2026-12-25
@@ -3100,8 +3101,8 @@
    - los-angeles page https://readingrhythms.co/events/  Broken: not on the tape
    - los-angeles listing https://academy.la https://academy.la/edm-shows-la-edm-events-los-angeles-edm-clubs-la-club-events-shows/ https://academy.la/event/zomboy-los-angeles-2027-january-29/  Broken: not on the tape
 
-== Louisville: 451 shown (0 more were found), 589 from calendars, 0 from Ticketmaster, 35 read by hand or searched, 60 KB
-   nights: 3 12 8 10 14 10 19 4 10 5 8 13 10 15 11 8 7 10 12 11 15 11 13 6 8 12 9 17 8 13 6 8 13 9 14 11 11 4 8 12 11 12 10 10
+== Louisville: 534 shown (0 more were found), 589 from calendars, 0 from Ticketmaster, 123 read by hand or searched, 71 KB
+   nights: 3 18 9 10 15 11 20 4 14 6 8 14 11 16 15 12 8 10 13 12 17 15 17 7 8 14 10 20 12 17 7 8 14 10 17 15 15 5 8 14 12 14 14 15
    tickets left out: {}
    = louisville written https://www.vintagefiremuseum.org/ https://www.vintagefiremuseum.org/events https://www.vintagefiremuseum.org/annual-events https://www.vintagefiremuseum.org/events/jeffersonville  Broken: not on the tape; kept 0 from 2026-12-25
    = louisville written https://www.thewhirlingtiger.com/ https://www.thewhirlingtiger.com/events/ https://www.thewhirlingtiger.com/event/whirling-tiger-nye-concert-with-modiste-leggy-buddy-crime/the-whirling-tiger/ https://www.thewhirlingtiger.com/event/otep/the-whirling-tiger/  Broken: not on the tape; kept 9 from 2026-12-25
@@ -3193,8 +3194,8 @@
    = louisville carried https://www.4thstlive.com/  Broken: not on the tape; kept 4 from 2026-12-25
    - louisville written https://www.kentuckyperformingarts.org/events https://www.kentuckyperformingarts.org/rent-our-spaces/event-rental https://www.kentuckyperformingarts.org/events/my-tickets https://www.kentuckyperformingarts.org/events/box-office  Broken: not on the tape
 
-== Memphis: 451 shown (0 more were found), 473 from calendars, 0 from Ticketmaster, 20 read by hand or searched, 61 KB
-   nights: 4 13 6 8 18 21 15 5 11 5 6 15 17 13 12 10 5 5 13 14 15 9 8 6 6 12 14 16 9 9 4 4 13 14 11 12 12 8 3 11 14 11 9 5
+== Memphis: 495 shown (0 more were found), 473 from calendars, 0 from Ticketmaster, 71 read by hand or searched, 67 KB
+   nights: 4 13 6 9 19 23 15 5 11 5 7 16 19 16 12 10 6 6 14 17 18 9 9 6 7 13 17 18 9 10 4 6 14 16 13 12 13 8 4 12 16 13 9 6
    tickets left out: {}
    = memphis written https://www.urbanconsequencebrewing.com/ https://www.urbanconsequencebrewing.com/events  Broken: not on the tape; kept 0 from 2026-12-25
    = memphis written https://www.thesliderinn.com  Broken: not on the tape; kept 16 from 2026-12-25
@@ -3243,8 +3244,8 @@
    = memphis geeks all  Broken: not on the tape; kept 0 from 2026-12-25
    = memphis challenge all  Broken: not on the tape; kept 95 from 2026-12-25
 
-== Miami: 1630 shown (17 more were found), 1802 from calendars, 0 from Ticketmaster, 77 read by hand or searched, 205 KB
-   nights: 31 76 45 26 34 51 80 26 56 24 22 25 40 40 40 53 28 22 31 42 40 42 62 27 16 26 37 43 40 55 27 24 26 39 38 40 66 27 16 20 29 28 30 40
+== Miami: 1653 shown (16 more were found), 1802 from calendars, 0 from Ticketmaster, 110 read by hand or searched, 209 KB
+   nights: 31 76 45 27 35 51 80 26 56 25 23 25 40 41 40 55 28 22 31 42 41 42 64 28 16 26 37 44 40 56 27 24 26 40 39 40 69 28 16 20 29 30 30 42
    tickets left out: {}
    = miami written https://www.villaintheater.com https://www.villaintheater.com/shows https://www.villaintheater.com/all-shows/sg010227 https://www.villaintheater.com/all-shows/sg010927  Broken: not on the tape; kept 19 from 2026-12-25
    = miami written https://www.twistsobe.com https://www.twistsobe.com/events/  Broken: not on the tape; kept 9 from 2026-12-25
@@ -3415,8 +3416,8 @@
    = miami carried https://copperblueslive.com/locations/miami/live-music/  Broken: not on the tape; kept 6 from 2026-12-25
    - miami listing https://www.coralgables.com/events-calendar https://www.coralgables.com/events/music-mcbride-plaza https://www.coralgables.com/events/burgerliscious https://www.coralgables.com/events-calendar?tags=26&page=0  Broken: not on the tape
 
-== Monterey County: 623 shown (0 more were found), 625 from calendars, 0 from Ticketmaster, 81 read by hand or searched, 79 KB
-   nights: 5 20 15 10 9 19 22 8 19 13 8 9 16 15 20 25 14 11 8 17 12 19 21 11 10 9 16 14 15 19 12 10 10 13 13 21 21 10 10 10 14 14 21 15
+== Monterey County: 629 shown (0 more were found), 625 from calendars, 0 from Ticketmaster, 88 read by hand or searched, 80 KB
+   nights: 4 20 15 10 9 19 23 8 20 13 8 9 16 16 20 26 14 11 8 17 12 19 22 11 10 9 16 14 15 19 12 10 10 13 13 21 21 10 10 10 14 15 21 16
    tickets left out: {}
    = monterey written https://zeldasonthebeach.com/ https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-events https://zeldasonthebeach.com/-events?source=pop_up&spot_id=81656&destination=events&promotion=nye_party  Broken: not on the tape; kept 0 from 2026-12-25
    = monterey written https://www.wnlr.org https://www.wnlr.org/weeklyruns  Broken: not on the tape; kept 12 from 2026-12-25
@@ -3490,8 +3491,8 @@
    = monterey carried https://calendar.countyofmonterey.gov/  Broken: not on the tape; kept 0 from 2026-12-25
    - monterey tribe https://detierra.com  Broken: not on the tape
 
-== Nashville: 1293 shown (0 more were found), 1378 from calendars, 0 from Ticketmaster, 28 read by hand or searched, 182 KB
-   nights: 14 72 49 37 37 45 43 16 35 26 26 31 37 34 33 34 24 23 30 39 36 29 29 23 22 31 35 39 25 22 19 22 23 30 32 24 23 16 18 24 27 26 16 17
+== Nashville: 1336 shown (0 more were found), 1378 from calendars, 0 from Ticketmaster, 74 read by hand or searched, 189 KB
+   nights: 14 73 49 37 38 45 44 18 36 26 26 32 38 36 34 36 25 23 32 39 39 29 32 23 23 32 35 41 25 26 20 22 24 31 35 24 26 16 18 24 27 29 16 18
    tickets left out: {}
    = nashville written https://xulbeer.com/ https://xulbeer.com/events/ https://xulbeer.com/events/?event_category=festival https://xulbeer.com/event/9824/  Broken: not on the tape; kept 2 from 2026-12-25
    = nashville written https://www.ziehersmith.com/  Broken: not on the tape; kept 0 from 2026-12-25
@@ -3619,8 +3620,8 @@
    - nashville written https://www.marathonmusicworks.com/ https://www.marathonmusicworks.com/shows https://www.marathonmusicworks.com/shows/detail/chelsea-cutler https://www.marathonmusicworks.com/shows/detail/josh-fawaz-1751712  Broken: not on the tape
    - nashville listing https://www.marathonmusicworks.com/ https://www.marathonmusicworks.com/shows https://www.marathonmusicworks.com/shows/detail/chelsea-cutler https://www.marathonmusicworks.com/shows/detail/josh-fawaz-1751712  Broken: not on the tape
 
-== New York: 2878 shown (2921 more were found), 6516 from calendars, 0 from Ticketmaster, 2 read by hand or searched, 382 KB
-   nights: 68 80 60 60 60 60 80 70 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80
+== New York: 2879 shown (3010 more were found), 6516 from calendars, 0 from Ticketmaster, 128 read by hand or searched, 384 KB
+   nights: 68 80 60 60 60 60 80 71 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80 60 60 60 60 60 72 80
    tickets left out: {}
    = new-york written https://yuandmebooks.com https://yuandmebooks.com/pages/events-at-yu-me-books  Broken: not on the tape; kept 6 from 2026-12-25
    = new-york written https://youngethels.com/ https://youngethels.com/events  Broken: not on the tape; kept 15 from 2026-12-25
@@ -4311,8 +4312,8 @@
    - new-york listing https://www.bam.org https://www.bam.org/bam-patron-events https://www.bam.org/memberevents https://www.bam.org/the-bam-ball  Broken: not on the tape
    - new-york listing https://wmcjazz.com/ https://wmcjazz.com/buy-tickets  Broken: not on the tape
 
-== Oklahoma City: 480 shown (0 more were found), 519 from calendars, 0 from Ticketmaster, 79 read by hand or searched, 67 KB
-   nights: 12 18 9 7 12 16 30 10 13 5 7 9 8 14 13 11 8 6 10 9 16 16 18 8 8 8 7 18 12 12 4 5 7 9 15 11 14 9 5 10 9 11 11 10
+== Oklahoma City: 489 shown (0 more were found), 519 from calendars, 0 from Ticketmaster, 100 read by hand or searched, 69 KB
+   nights: 12 18 9 8 12 16 30 10 13 6 7 9 8 15 13 12 8 6 10 9 16 16 18 8 8 9 7 18 12 12 5 5 7 9 16 11 15 9 5 10 9 12 11 10
    tickets left out: {}
    = oklahoma-city written https://www.secondstorybooksokc.com/ https://www.secondstorybooksokc.com/events https://www.secondstorybooksokc.com/event/fright-club https://www.secondstorybooksokc.com/event/rogue-readers  Broken: not on the tape; kept 7 from 2026-12-25
    = oklahoma-city written https://www.paycomcenter.com https://www.paycomcenter.com/events https://www.paycomcenter.com/events-tickets/upcoming-events/calendar https://www.paycomcenter.com/teams/detail/the-thunder  Broken: not on the tape; kept 6 from 2026-12-25
@@ -4368,8 +4369,8 @@
    = oklahoma-city geeks all  Broken: not on the tape; kept 12 from 2026-12-25
    = oklahoma-city challenge all  Broken: not on the tape; kept 35 from 2026-12-25
 
-== Philadelphia: 1228 shown (0 more were found), 1476 from calendars, 0 from Ticketmaster, 25 read by hand or searched, 166 KB
-   nights: 13 45 30 24 35 28 66 16 36 23 13 22 20 38 42 36 29 11 23 24 39 44 31 24 10 26 24 31 43 39 25 13 22 23 30 43 37 22 12 15 17 25 34 25
+== Philadelphia: 1303 shown (0 more were found), 1476 from calendars, 0 from Ticketmaster, 100 read by hand or searched, 178 KB
+   nights: 13 45 30 24 36 31 66 17 39 24 14 23 23 40 43 40 31 11 25 26 42 45 36 26 12 28 26 32 44 45 26 14 23 26 34 44 41 22 13 15 19 25 35 29
    tickets left out: {}
    = philadelphia written https://yellowbicycle.com/  Broken: not on the tape; kept 2 from 2026-12-25
    = philadelphia written https://www.whitehorsepubnj.com/ https://www.whitehorsepubnj.com/events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -4607,8 +4608,8 @@
    1 of    6  philadelphia written https://trapkaraoke.com/ https://trapkaraoke.com/events/philly-1-29  {'too far away': 5}
    - philadelphia page https://readingrhythms.co/events/  Broken: not on the tape
 
-== Phoenix: 1785 shown (42 more were found), 2202 from calendars, 0 from Ticketmaster, 41 read by hand or searched, 242 KB
-   nights: 35 80 46 27 60 60 80 27 51 16 16 31 38 52 57 63 25 17 36 33 60 63 57 28 15 31 42 49 51 52 18 15 28 37 58 44 50 20 15 30 39 46 42 45
+== Phoenix: 1791 shown (42 more were found), 2202 from calendars, 0 from Ticketmaster, 74 read by hand or searched, 244 KB
+   nights: 35 80 46 27 60 60 80 27 51 16 16 31 38 52 57 63 25 17 36 33 60 63 58 28 15 31 42 49 51 53 19 15 28 37 58 44 52 20 15 30 39 46 42 46
    tickets left out: {}
    = phoenix written https://www.valleybarphx.com https://www.valleybarphx.com/calendar/ https://www.valleybarphx.com/tm-event/super-drive-single-release-show/ https://www.valleybarphx.com/tm-event/tara-clerkin-trio/  Broken: not on the tape; kept 21 from 2026-12-25
    = phoenix written https://www.uat.edu/uat-cafe https://www.uat.edu/events https://www.uat.edu/academic-calendar-undergrad https://www.uat.edu/honors-program  Broken: not on the tape; kept 0 from 2026-12-25
@@ -4841,8 +4842,8 @@
    = phoenix crowdwork neighborhoodcomedytheatre  Broken: not on the tape; kept 37 from 2026-12-25
    = phoenix challenge all  Broken: not on the tape; kept 20 from 2026-12-25
 
-== Portland: 1662 shown (0 more were found), 1925 from calendars, 0 from Ticketmaster, 39 read by hand or searched, 224 KB
-   nights: 4 59 40 27 39 45 64 19 47 34 18 37 37 38 41 59 43 20 35 48 42 46 57 32 21 36 36 41 45 58 31 16 30 40 46 48 59 31 14 24 32 34 44 45
+== Portland: 1684 shown (0 more were found), 1925 from calendars, 0 from Ticketmaster, 72 read by hand or searched, 228 KB
+   nights: 4 59 40 27 39 45 65 19 49 34 18 37 38 40 41 61 43 20 35 48 43 46 59 32 21 36 36 42 45 59 31 17 30 41 48 48 60 31 14 24 33 36 44 46
    tickets left out: {}
   82 of   90  portland written https://www.chopstickskaraoke.com/ https://www.chopstickskaraoke.com/events https://www.chopstickskaraoke.com/events/category-Staff  {'a repeating night on a holiday': 6, 'another night': 2}
   28 of   31  portland written https://ccslaughterspdx.com/  {'a repeating night on a holiday': 3}
@@ -5066,8 +5067,8 @@
    = portland carried https://stardaytavern.com/  Broken: not on the tape; kept 7 from 2026-12-25
    - portland page https://groundkontrol.com/events/  Broken: not on the tape
 
-== San Antonio: 979 shown (0 more were found), 1166 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 140 KB
-   nights: 20 24 14 20 38 42 43 16 11 10 14 35 38 29 19 14 13 16 31 32 25 19 16 13 14 34 32 28 22 14 11 15 25 37 29 18 16 8 12 27 32 25 15 13
+== San Antonio: 1000 shown (0 more were found), 1166 from calendars, 0 from Ticketmaster, 31 read by hand or searched, 144 KB
+   nights: 20 24 14 20 38 42 44 16 11 10 15 35 39 31 19 15 14 17 31 32 25 19 17 14 14 34 32 28 22 15 12 15 25 37 31 18 17 8 13 27 33 27 15 15
    tickets left out: {}
   12 of   12  san-antonio page https://www.riotriverwalk.com/  
    = san-antonio written https://www.therahrahroom.com/ https://www.therahrahroom.com/events-2-1  Broken: not on the tape; kept 2 from 2026-12-25
@@ -5158,8 +5159,8 @@
    - san-antonio listing https://texashighways.com/events/ https://texashighways.com/events/submit-event/ https://texashighways.com/events/results/?keywords=  Broken: not on the tape
    - san-antonio ical https://www.dlair.net/medicalcenter/events/?ical=1#https://www.dlair.net/medicalcenter/  Broken: not on the tape
 
-== San Diego: 2437 shown (144 more were found), 2726 from calendars, 0 from Ticketmaster, 174 read by hand or searched, 319 KB
-   nights: 16 80 60 36 60 60 80 35 80 42 28 58 60 60 72 80 49 31 58 60 60 72 71 49 26 59 60 60 67 80 51 26 51 54 60 64 64 43 27 49 55 52 65 67
+== San Diego: 2444 shown (157 more were found), 2725 from calendars, 0 from Ticketmaster, 207 read by hand or searched, 321 KB
+   nights: 15 80 60 36 60 60 80 35 80 42 28 58 60 60 72 80 50 31 58 60 60 72 72 49 26 59 60 60 67 80 51 26 51 54 60 64 65 44 27 49 55 54 65 69
    tickets left out: {}
    = san-diego written https://zenmodernasian.com/ https://zenmodernasian.com/events  Broken: not on the tape; kept 5 from 2026-12-25
    = san-diego written https://www.woodstockspizza.com/locations/san-diego/ https://www.woodstockspizza.com/locations/san-diego/events/  Broken: not on the tape; kept 8 from 2026-12-25
@@ -5435,7 +5436,7 @@
    = san-diego page https://belchingbeaver.com/  Broken: not on the tape; kept 8 from 2026-12-25
    = san-diego page https://artcenter.org/events/  Broken: not on the tape; kept 8 from 2026-12-25
    = san-diego openmikes San+Diego-CA La+Mesa-CA Oceanside-CA Encinitas-CA Escondido-CA Carlsbad-CA El+Cajon-CA  Broken: not on the tape; kept 28 from 2026-12-25
-   = san-diego nineteen LosAngeles  Broken: not on the tape; kept 70 from 2026-12-25
+   = san-diego nineteen LosAngeles  Broken: not on the tape; kept 69 from 2026-12-25
    = san-diego nightsky all  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego mahj all  Broken: not on the tape; kept 0 from 2026-12-25
    = san-diego listing https://www.topofthehyatt.com/ https://www.topofthehyatt.com/happenings  Broken: not on the tape; kept 0 from 2026-12-25
@@ -5475,8 +5476,8 @@
    - san-diego page https://readingrhythms.co/events/  Broken: not on the tape
    - san-diego listing https://bellyup.com/shows/  Broken: not on the tape
 
-== San Francisco: 2007 shown (51 more were found), 2402 from calendars, 0 from Ticketmaster, 122 read by hand or searched, 265 KB
-   nights: 22 74 57 44 53 56 80 29 55 34 23 41 40 56 70 61 40 27 48 44 59 72 67 46 24 46 42 52 58 64 32 22 37 31 43 59 56 34 20 35 26 40 42 46
+== San Francisco: 2029 shown (51 more were found), 2402 from calendars, 0 from Ticketmaster, 147 read by hand or searched, 269 KB
+   nights: 23 74 58 43 54 57 80 29 57 34 23 41 41 58 70 62 40 27 49 45 60 72 68 46 24 47 42 53 59 65 33 22 37 32 43 59 58 33 21 35 26 40 42 47
    tickets left out: {}
    = san-francisco written https://yoshis.com/ https://yoshis.com/events/calendar https://yoshis.com/events/buy-tickets/antibalas-2/detail https://yoshis.com/events/buy-tickets/jon-b-25/detail  Broken: not on the tape; kept 15 from 2026-12-25
    = san-francisco written https://yerbabuena.org/ https://yerbabuena.org/events/calendar https://yerbabuena.org/events/submit-an-event  Broken: not on the tape; kept 13 from 2026-12-25
@@ -5733,8 +5734,8 @@
    - san-francisco written https://www.sfh3.com/pages/1/runs/next  Broken: not on the tape
    - san-francisco page https://readingrhythms.co/events/  Broken: not on the tape
 
-== San Jose: 618 shown (0 more were found), 653 from calendars, 0 from Ticketmaster, 19 read by hand or searched, 83 KB
-   nights: 1 22 11 11 14 18 13 4 12 10 13 13 19 16 13 14 11 13 14 19 18 12 14 12 6 15 22 24 13 21 9 12 16 24 20 16 16 10 7 11 16 17 13 13
+== San Jose: 640 shown (0 more were found), 653 from calendars, 0 from Ticketmaster, 60 read by hand or searched, 87 KB
+   nights: 1 22 11 11 14 18 13 4 13 10 13 13 20 17 14 17 11 13 14 19 19 12 14 12 7 15 23 26 13 22 9 12 16 25 22 16 18 10 7 11 16 19 13 15
    tickets left out: {}
    = san-jose written https://www.volarestudios.net/ https://www.volarestudios.net/classes.html  Broken: not on the tape; kept 7 from 2026-12-25
    = san-jose written https://www.thetech.org/visit/event-rentals/ https://www.thetech.org/explore/upcoming-events/ https://www.thetech.org/visit/event-rentals/special-events-faqs/  Broken: not on the tape; kept 5 from 2026-12-25
@@ -5826,8 +5827,8 @@
    = san-jose biblio sjpl  Broken: not on the tape; kept 91 from 2026-12-25
    = san-jose biblio sccl  Broken: not on the tape; kept 44 from 2026-12-25
 
-== Seattle: 1860 shown (30 more were found), 2168 from calendars, 0 from Ticketmaster, 40 read by hand or searched, 254 KB
-   nights: 15 69 40 35 60 60 80 31 57 27 26 48 53 60 46 60 37 23 60 49 53 54 50 24 20 49 47 50 43 48 29 22 45 43 41 41 37 22 22 41 39 37 34 33
+== Seattle: 1886 shown (32 more were found), 2168 from calendars, 0 from Ticketmaster, 69 read by hand or searched, 258 KB
+   nights: 15 69 40 36 60 60 80 31 60 28 26 49 54 60 46 62 37 23 60 51 54 54 51 25 21 49 49 51 43 50 29 22 45 44 41 41 39 23 22 41 40 37 34 34
    tickets left out: {}
    = seattle written https://yummycaferestaurant.com/ https://yummycaferestaurant.com/events https://yummycaferestaurant.com/-events?source=pop_up&spot_id=478932&destination=events&promotion=nye_party  Broken: not on the tape; kept 0 from 2026-12-25
    = seattle written https://www.yondercider.com/ https://www.yondercider.com/events  Broken: not on the tape; kept 0 from 2026-12-25
@@ -6089,8 +6090,8 @@
    = seattle biblio kcls  Broken: not on the tape; kept 82 from 2026-12-25
    - seattle written https://westseattleblog.com/events/  Broken: not on the tape
 
-== Tucson: 544 shown (0 more were found), 584 from calendars, 0 from Ticketmaster, 61 read by hand or searched, 75 KB
-   nights: 3 20 14 9 14 12 30 8 17 7 6 9 12 13 14 19 11 4 6 14 17 21 20 14 4 8 15 17 20 19 9 4 6 13 15 19 17 10 5 5 12 9 12 11
+== Tucson: 605 shown (0 more were found), 584 from calendars, 0 from Ticketmaster, 125 read by hand or searched, 86 KB
+   nights: 3 23 16 10 17 13 33 9 19 10 6 13 14 14 18 20 12 4 9 15 17 22 23 15 4 11 16 17 21 20 10 4 9 14 15 20 19 11 5 7 12 9 13 13
    tickets left out: {}
    = tucson written https://yoga4alltucson.org  Broken: not on the tape; kept 1 from 2026-12-25
    = tucson written https://www.woodennickeltavern.com/  Broken: not on the tape; kept 10 from 2026-12-25
@@ -6183,8 +6184,8 @@
    = tucson carried https://hot983.iheart.com/  Broken: not on the tape; kept 0 from 2026-12-25
    = tucson biblio pima  Broken: not on the tape; kept 17 from 2026-12-25
 
-== Washington: 2029 shown (30 more were found), 2482 from calendars, 0 from Ticketmaster, 57 read by hand or searched, 266 KB
-   nights: 16 73 36 36 45 60 80 28 58 24 37 34 51 53 56 61 28 34 37 59 57 56 52 37 34 42 52 60 58 60 24 29 43 48 59 52 58 26 30 36 51 55 53 51
+== Washington: 2083 shown (36 more were found), 2482 from calendars, 0 from Ticketmaster, 137 read by hand or searched, 275 KB
+   nights: 16 74 37 36 46 60 80 28 63 25 37 35 52 54 58 65 29 35 38 60 58 55 55 37 37 44 54 60 59 62 25 30 45 50 60 52 62 26 31 37 54 56 53 53
    tickets left out: {}
    = washington written https://zebbiesgarden.com/ https://zebbiesgarden.com/events/  Broken: not on the tape; kept 4 from 2026-12-25
    = washington written https://www.zeppelindc.com/ https://www.zeppelindc.com/events  Broken: not on the tape; kept 0 from 2026-12-25
