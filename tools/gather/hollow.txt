@@ -336,3 +336,11 @@ cold cut sandos
 a monthly event
 dinner from\W+party
 price per person
+(get|set)( an?| your)? reminders?|remind me
+.*\b(print|donation|art(work)?|toy|food|gift|tree) drop-? ?offs?
+pre-?requisites?\b.*
+(?!.*\bpresents\b).*\bmembers?['’]?[- ](only|preview|party|event|social)\b.*
+synopsis
+non giants home games
+pricing t\.?b\.?a
+reading buddies\b.*

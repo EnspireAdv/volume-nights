@@ -41,6 +41,7 @@ Happy Girl Club | other | https://happygirlclub.com
 The Blank Table | food | https://www.theblanktablesd.com/
 GRLSWIRL San Diego | sport | https://www.grlswirl.com/pages/san-diego
 Apres Surf Club | sport | https://www.apressurf.club/
+Reading Rhythms | words | https://www.readingrhythms.co
 @new-york
 Nerd Nite NYC | words | https://nyc.nerdnite.com
 Frim Fram Jam | dance | https://www.frimframjam.com
@@ -117,6 +118,7 @@ New Arrival Supper Club, Miry's List | food | https://miryslist.org/events
 The LA Girl Dinner Club | food | https://grldinner.club/
 DTLA Dinner Club | food | https://www.dtladinnerclub.com/
 Farm Dinner LA | food | https://farmdinnerla.com/
+Reading Rhythms | words | https://www.readingrhythms.co
 @chicago
 Nerd Nite Chicago | words | https://chicago.nerdnite.com
 Chicago Barn Dance Company | dance | https://chicagobarndance.org
@@ -207,6 +209,7 @@ Park Avenue Contra | dance | https://ParkAvenueContra.org
 Fleet Feet Philadelphia | sport | https://www.fleetfeet.com/s/philadelphia/events
 Painting with a Twist, Center City | arts | https://www.paintingwithatwist.com/studio/philadelphia/calendar/
 Painting with a Twist, Jenkintown | arts | https://www.paintingwithatwist.com/studio/jenkintown/calendar/
+Reading Rhythms | words | https://www.readingrhythms.co
 @san-antonio
 San Antonio Swing Dance Society | dance | https://www.sasds.org
 San Antonio Astronomical Association | garden | https://www.sanantonioastronomy.org
@@ -281,6 +284,7 @@ Girls World 512 | other | https://www.girlsworld512.com
 Other Racket Social Club | sport | https://otherracquet.com
 Hyperreal Film Club | cinema | https://hyperrealfilm.club
 Do More Stuff Austin | other | https://domorestuff.com
+Reading Rhythms | words | https://www.readingrhythms.co
 @san-jose
 Wednesday Night Hop | dance | https://www.wednesdaynighthop.com
 Bay Area Country Dance Society | dance | https://www.bacds.org
@@ -292,6 +296,7 @@ Silicon Valley Roller Derby | sport | https://svrollerderby.org
 San Jose Bike Party | sport | https://sjbikeparty.org
 Peninsula Astronomical Society | garden | https://pastro.org
 Painting with a Twist, Campbell | arts | https://www.paintingwithatwist.com/studio/campbell/calendar/
+Reading Rhythms | words | https://www.readingrhythms.co
 @charlotte
 Nerd Nite Charlotte | words | https://charlotte.nerdnite.com
 Charlotte Folk Society | music | https://folksociety.org
@@ -355,6 +360,7 @@ The Mahjong Social Club | games | https://themahjongsocial.club/
 The Commons | other | https://www.thesfcommons.com
 Euro Gaming League of San Francisco | games | https://www.sfegl.com
 Spinsters of San Francisco | other | https://www.sfspinsters.com
+Reading Rhythms | words | https://www.readingrhythms.co
 @seattle
 Nerd Nite Seattle | words | https://seattle.nerdnite.com
 Century Ballroom | dance | https://www.centuryballroom.com
@@ -434,6 +440,7 @@ Carpe Diem Arts | dance | https://carpediemarts.org/dance-with-us
 DC Bluegrass Union | music | https://dcbu.org
 DC Blues Society | music | https://dcblues.org
 EWH3, Everyday is Wednesday Hash House Harriers | sport | https://www.ewh3.com
+Reading Rhythms | words | https://www.readingrhythms.co
 @el-paso
 Sun City Astronomers | garden | https://suncityastronomers.net
 El Paso Roller Derby | sport | https://elpasorollerderby.com
@@ -467,6 +474,7 @@ Boston Bluegrass Union | music | https://www.bbu.org
 Boston Hash House Harriers | sport | https://www.bostonhash.com
 Mahj Boston | games | https://www.mahjboston.com/
 Boston Chess Social | games | https://bostonchesssocial.com/
+Reading Rhythms | words | https://www.readingrhythms.co
 @detroit
 Ann Arbor Community for Traditional Music and Dance | dance | https://www.aactmad.org
 Secret Society of Twisted Storytellers | words | https://twistedstorytellers.org
@@ -479,6 +487,7 @@ Oakland County Traditional Dance Society | dance | https://octdsmi.org/
 Detroit Blues Society | music | https://www.detroitbluessociety.org
 Painting with a Twist, Downtown Detroit | arts | https://www.paintingwithatwist.com/studio/detroit-downtown/calendar/
 Painting with a Twist, Ferndale | arts | https://www.paintingwithatwist.com/studio/ferndale/calendar/
+Reading Rhythms | words | https://www.readingrhythms.co
 @portland
 Portland Country Dance Community | dance | https://www.portlandcountrydance.org
 Norse Hall | dance | https://norsehall.org

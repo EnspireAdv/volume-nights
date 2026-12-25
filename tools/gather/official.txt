@@ -195,7 +195,6 @@ Downtown Container Park | square | https://downtowncontainerpark.com/events/
 Henderson | civic | https://www.cityofhenderson.com/our-city/community-events
 @little-rock
 Little Rock | civic | https://www.littlerock.com/events/
-Arkansas | civic | https://www.arkansas.com/little-rock/events
 Central Arkansas Library System | library | https://events.cals.org/events
 UA Little Rock | university | https://ualr.edu/calendar/
 Downtown Little Rock | civic | https://www.downtownlr.com/events

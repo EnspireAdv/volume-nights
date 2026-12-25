@@ -1,4 +1,5 @@
 ical https://www.bidadance.org/events.ics#https://www.bidadance.org | BIDA | dance | 42.36,-71.06 | 5/5 | 12-27 16:00 BIDA Afternoon Contra Dance @ Cambridge Masonic Hall, 1950 Massachuset | https://www.bidadance.org
+page https://readingrhythms.co/events/ | Reading Rhythms | words | 42.36,-71.06 | 1/1 | 01-29 18:30 Boston Reading Rhythms @ Boston | https://www.readingrhythms.co
 tribe https://bbu.org | Boston Bluegrass Union | music | 42.36,-71.06 | 88/130 | 12-24 19:00 2nd and 4th Thursdays Bluegrass Jam at Backbeat Brewing in B @ Backbeat Brewing | https://www.bbu.org
 written https://boylstonchess.org https://boylstonchess.org/events https://boylstonchess.org/calendar https://boylstonchess.org/events/1624/herb-healy | Boylston Chess Club | games | 42.36,-71.06 | 7/16 | 12-29 18:30 Holiday Season Six-Week Swiss Online @  | https://boylstonchess.org
 written https://grubstreet.org https://grubstreet.org/events https://grubstreet.org/events/stage https://grubstreet.org/events/calendar | GrubStreet | words | 42.36,-71.06 | 2/3 | 01-12 18:00 Jumpstart Your Writing in 2027 @ Online: Zoom   workshop | https://grubstreet.org

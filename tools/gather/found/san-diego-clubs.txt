@@ -1,4 +1,5 @@
 listing https://actionski.clubexpress.com https://actionski.clubexpress.com/content.aspx?page_id=4001&club_id=468845 | Action Ski Club | sport | 32.72,-117.16 | 1/1 | 01-06 17:30 Arterra Del Mar @ Arterra Del Mar | https://actionski.clubexpress.com
+page https://readingrhythms.co/events/ | Reading Rhythms | words | 32.72,-117.16 | 0/0 |  | https://www.readingrhythms.co
 squarespace https://www.sosayweallonline.com/upcoming-events | So Say We All | words | 32.72,-117.16 | 4/4 | 01-07 19:00 January LONG STORY SHORT - Happy Birthday! @ Little Bird Brewing | https://www.sosayweallonline.com
 written https://frwsd.org https://frwsd.org/schedule/ | Front Runners & Walkers San Diego | sport | 32.72,-117.16 | 9/11 | 12-24 18:00 Sixth Avenue & Laurel Street, Sixth Ave & Laurel St, San Die @  | https://frwsd.org
 written https://greatoutdoors.wildapricot.org/sd-events https://greatoutdoors.wildapricot.org/events https://greatoutdoors.wildapricot.org/SD-events https://greatoutdoors.wildapricot.org/event-6921194 | Great Outdoors San Diego | sport | 32.72,-117.16 | 13/75 | 01-07 18:30 3 registrants @  | https://greatoutdoors.wildapricot.org/sd-events

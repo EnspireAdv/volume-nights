@@ -63,6 +63,8 @@ def calendars(place):
             if same not in seen and not left_alone(address.split(" ")[0], place[0]):
                 seen.add(same)
                 out.append((reader, address, name, kind, *map(float, at.split(","))))
+    fed = {x[1].split("/")[2].removeprefix("www.") for x in out if x[0] == "tribe"}
+    out = [x for x in out if not (x[0] == "ical" and "ical=1" in x[1] and x[1].split("/")[2].removeprefix("www.") in fed)]  # the same calendar once more as a file, sometimes by another clock
     if place[0] in REGIONS:
         out.append(("nineteen", REGIONS[place[0]], "19hz", "electronic", place[4], place[5]))
     out.append(("openmikes", f"{place[1].removesuffix(' County').replace(' ', '+')}-{place[3]} {TOWNS.get(place[0], '')}".strip(), "openmikes.org", "mics", place[4], place[5]))

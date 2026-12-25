@@ -22,9 +22,14 @@ DAYS = [re.compile(p, re.I) for p in (
     rf"(?:\b{_W}[\s,.|(:\u00b7\u2022\u2013\u2014-]*)?(?<![\d/$.-])(?P<m>[01]?\d)[/.](?P<d>[0-3]?\d)(?:[/.](?P<y>(?:20)?\d\d))?(?![\d/%.]|\s*(?:am|pm|off|price)\b){_W2}",  # Fri 1/8/27
     r"\b(?P<y>20\d\d)-(?P<m>\d\d)-(?P<d>\d\d)(?:T(?P<at>\d\d:\d\d))?",
 )]
-LATE = re.compile(r"(?<![\d$:./])(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:pm)?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<end>midnight|close|closing|late)\b", re.I)
-HOUR = re.compile(r"(?<![\d$:.])(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b\.?|\b(?P<noon>noon|midnight)\b(?!['\u2019]|\s+(?!to\b|until\b|till?\b|on\b|and\b)[a-z])", re.I)
-SPAN = re.compile(r"(?<![\d$:./])(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.](?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
+LATE = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:pm)?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<end>midnight|close|closing|late)\b", re.I)
+HOUR = re.compile(r"(?<![\d$:])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b\.?|\b(?P<noon>noon|midnight)\b(?!['\u2019]|\s+(?!to\b|until\b|till?\b|on\b|and\b)[a-z])", re.I)
+SPAN = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.](?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
+# An evening's hours, torn apart by the page: what the first piece ends with, and what the second begins with.
+_FROM = re.compile(r"(?:\d:[0-5]\d|\d\s*[ap]\.?m\.?|^\d{1,2})\s*(?:-|\u2013|\u2014|to|until|till?)$", re.I)
+_UNTIL = re.compile(r"\d{1,2}(?:[:.][0-5]\d)?\s*[ap]\.?\s?m\b", re.I)
+_ALONE = re.compile(r"(?:\d:[0-5]\d|\d\s*[ap]\.?m\.?)$", re.I)
+_DASHED = re.compile(r"(?:-|\u2013|\u2014|to|until|till?)\s*\d{1,2}(?:[:.][0-5]\d)?\s*[ap]\.?\s?m\b", re.I)
 GENERIC = re.compile(r"""^(\S+@\S+\.\w+|\W*(add|save|export) to .*|e-?mail.*|happy holidays\b.*|we (apologi[sz]e|will|have|are)\b.*|.*\b(join us|(christmas|holiday|drink|food|bottle service|daily|weekly) specials?)|pizza|tacos?|burgers?|wings|more( info(rmation)?)?|info|details?|event details?|view( event| details| all| more)?|see (more|details|all).*|(buy|purchase|reserve) .*|get (tickets?|directions|your|info|more|in touch|started|a )\b.*|book (now|online|a|an|your|this|here|tickets?|direct|with|us|private)\b.*|tickets?|rsvp.*|learn more|read more|register.*|sign ?up.*|free( .{0,20})?|sold out|cancell?ed|postponed
 |(upcoming|past|all|our|special|live|private|weekly|monthly|featured|today'?s?|next|latest|recurring)?\s*(events?|shows?|calendar|concerts?|performances?|schedule|line-?up|happenings)( calendar| schedule)?|share|add to .*|google calendar.*|good to know|i ?cal.*|ics|export.*|home|menu|contact.*|about.*|follow.*|subscribe.*|when|where|date|time
 |date (and|&) time|location|venue|doors?.*|show( ?times?)?|(event )?(starts?|begins?|ends?|time|date)|age.*|all ages|21\+?.*|18\+?.*|price|cost|\$.*|cover.*|no cover.*|admission.*|today|tonight|tomorrow|this (week|month|weekend)|on sale.*|directions|map|website|facebook|instagram|photos?|gallery|image|video|close|open|hours?|reservations?|order.*|parking.*|new|n/a|tba|tbd|and|or|the|at|with|(https?:|www\.).*|[\w.-]+\.(com|org|net|edu|gov)|next (date|event|show)|multiple dates|various (dates|times)|see (dates|times).*|(for )?(families|members|adults|everyone|kids|teens)|talks?|lectures?|workshops?( and activities)?|classes|community|music|theat(er|re)|film|comedy|nights?|evenings?|live|tour|description.*|.*\b(will (be )?close[sd]?|(is|are|be) closed)\b.*
@@ -73,13 +78,21 @@ def lines(el):
         out[-1] += gap + (x.text or "")
         for y in x:
             walk(y)
+            if y.tag in ("em", "i", "b", "strong") and re.search(r"[a-z]{2}$", out[-1]) and (y.tail or "")[:1].isupper():
+                out[-1] += " "  # <b>Wed</b>Reg Run Trivia
             out[-1] += y.tail or ""
         out[-1] += gap
         if x.tag in BLOCK and out[-1].strip():
             out.append("")
 
     walk(el)
-    return [s for s in map(squeeze, out) if s]
+    said = []
+    for s in filter(None, map(squeeze, out)):
+        if said and (_FROM.search(said[-1]) and _UNTIL.match(s) or _ALONE.search(said[-1]) and _DASHED.match(s)):
+            said[-1] += " " + s  # "6:00 -" and "10:00pm", each in a box of its own
+        else:
+            said.append(s)
+    return said
 
 
 def day_of(m, first):
@@ -743,16 +756,23 @@ BESIDE = re.compile(r"(TVs?|upcoming|next|new|nightly|tonight|see|more|great|gri
 
 def called(what):
     """A weekly night's name without the sentence it stands in: "Geeks Who Drink Trivia" stays, "TVs and 7pm KARAOKE" is karaoke."""
-    before = []
-    for w in reversed(what["lead"].split()):
+    before, lead = [], what["lead"].split()
+    while lead:
+        w = lead.pop()
+        if w.lower() in ("of", "the") and lead and re.fullmatch(r"[A-Z][a-z'\u2019]+", lead[-1]) and before:  # "Out of Bounds Trivia"
+            before.insert(0, w)
+            continue
         if not re.fullmatch(r"[A-Z][A-Za-z'\u2019&-]*", w) or w.endswith("-") or BESIDE.fullmatch(w):
             break
         before.insert(0, w)
+    while before and before[0].lower() in ("of", "the"):
+        before.pop(0)
     return squeeze(" ".join([*before, what["core"] + (what["rest"] or "")]))
 
 
 # When a house is open says nothing about when something is on in it.
 OPEN = re.compile(r"\b((we'?re|we are|is|are) open|open (daily|every|until|7|seven|mon|tue|wed|thu|fri|sat|sun)\w*|hours|kitchen|happy hour|brunch|breakfast|delivery|pick-?up|reservations?)\b", re.I)
+_OPENS = re.compile(r"\b(opens?|opening|open (daily|every|until)|closed?|hours|kitchen|happy hour|brunch|lunch|dinner|specials?)\W*(?:(?:from|at|on|is|are|:)\W*)*$", re.I)
 
 
 def turns(day, said, first, last):
@@ -765,48 +785,203 @@ def turns(day, said, first, last):
         on += timedelta(7)
 
 
-def weekly(tree, at, first, last):
-    """Nights that come back every week, where the page says so in words and gives an hour."""
-    text, seen = lines(tree), set()
-    heading = lambda n: 0 <= n < len(text) and len(text[n]) < 40 and weekdays(text[n])[0] and not undated(text[n]) and not any(p.search(text[n]) for p in DAYS)
-    told = [(n, s) for n, line in enumerate(text) for s in ([line] if len(line) < 100 else re.split(r"(?<=[.!?;])\s+|\s*[\u2022|]\s*", line))]
-    for n, line in told:
-        what = WEEKLY.search(line)
-        if len(line) > 320 or not what:
-            continue
-        # the line itself, then what stands right below it, as long as it speaks of the same thing, then a day that stands above it as a heading
-        below = text[n + 1:n + 4] if len(line) < 60 else []
-        same = lambda s: (m := WEEKLY.search(s)) is None or telling(m["core"]) & telling(what["core"])
-        below = below[:next((k for k, s in enumerate(below) if len(s) > 220 or not same(s) or OPEN.search(s)), 3)]
-        for near in [line, *(f"{line} | {' | '.join(below[:k])}" for k in range(1, len(below) + 1)), *([f"{text[n - 1]} : {line}", f"{text[n - 1]} : {line} | {' | '.join(below[:1])}"] if heading(n - 1) else [])]:
-            near = re.sub(r"\([^)]*\b(sometimes|some|select|certain|occasional\w*)\b[^)]*\)", " ", near, flags=re.I)  # "Tue-Fri (sometimes Saturdays)"
-            days, again = weekdays(near)
-            again = again or any(_YEARLY.fullmatch(s) for s in text[max(0, n - 6):n])
-            if days and (again or near.startswith(text[n - 1]) and heading(n - 1)) and hours_of(near)[0] is not None:
-                break
+_ANY = _W.replace("?P<w>", "?:")
+_SET = re.compile(rf"\b{_ANY}(?:\s*(?:,?\s*(?:and|or|to|thru|through)\b|[-\u2013\u2014,&+/])\s*{_ANY})*|\b(?:nightly|daily|every (?:single )?(?:night|day|evening)|(?:7|seven) (?:nights|days)(?: a week)?)\b", re.I)
+_AND = re.compile(r"[\s,&+/|\u2013\u2014-]*(?:\b(?:and|or|plus|to|till?|until|n)\b)?[\s,&+/|\u2013\u2014-]*", re.I)
+_PM = re.compile(r"(?:\bat|@)\s*(?P<h>1[01]|[5-9])(?::(?P<n>[0-5]\d))?\b(?![:.]?\d|\s*(?:[ap]\.?m|%|st|nd|rd|th)\b)", re.I)  # "Trivia is on Monday at 7:30"
+_THIS = re.compile(rf"\b(?:this|next|tonight|tomorrow)\b(?:\W+{_ANY})?", re.I)
+_FARE = re.compile(r"\$\s?\d|\b(specials?|cocktails?|beers?|pints?|wings|margaritas?|shots?|buckets?|pitchers?|food|drinks?|tacos?|burgers?|wines?|pizzas?)\b(?!.*\b(starts?|begins?|show|cover|tickets?)\b)", re.I)  # until when the wings are cheap
+_EACH = re.compile(rf"\W*(?:(?:join us|come|held|happens|happening|starts|when|days?|on)\W+){{0,2}}(?:every|each|{_ANY}(?<=s)\b)(?!\s+(?:night|day|evening)\b)", re.I)  # "Join us every Tuesday in the taproom"
+_MANY = re.compile(r"\b(live|acoustic|karaoke|dj|djs|piano|jazz|blues|band|bands|music|entertainment)\b", re.I)  # what a house may well have on most nights
+
+
+def pieces(line):
+    """A line that tells of several nights, "Tuesday trivia 7pm - Thursday karaoke 10pm", cut into one piece for each."""
+    spots = [(m.start(), m.end(), "day") for m in _SET.finditer(line)]
+    for m in WEEKLY.finditer(line):
+        if spots and spots[-1][2] == "what" and not line[spots[-1][1]:m.start("core")].strip():
+            spots[-1] = spots[-1][0], m.end(), "what"  # "First Friday Art Walk"
         else:
+            spots.append((m.start("core"), m.end(), "what"))
+    spots += [(m.start(), m.end(), "hour") for p in (SPAN, LATE, HOUR) for m in p.finditer(line)]
+    joined = []
+    for spot in sorted(spots):
+        if joined and joined[-1][2] == spot[2] and (spot[0] < joined[-1][1] or _AND.fullmatch(line[joined[-1][1]:spot[0]])):
+            joined[-1] = joined[-1][0], max(joined[-1][1], spot[1]), spot[2]
+        else:
+            joined.append(spot)
+    days, whats = ([x for x in joined if x[2] == kind] for kind in ("day", "what"))
+    if not whats:
+        return []
+    if len(days) < 2 and len(whats) < 2:
+        return [line]
+    lead = joined[0][2]
+    if lead == "day" and len(days) > 1:
+        cuts = days
+    elif lead == "hour" and len(whats) > 1 and len(days) > 1:
+        cuts = [x for x in joined if x[2] == "hour"]
+    elif len(whats) > 1:
+        cuts = whats
+    else:
+        return [line]  # one night, and several times when it is on
+    ends = [max((x[1] for x in joined if x[1] <= c[0]), default=0) for c in cuts]  # a name begins right after what was told before it
+    starts = [c[0] if c[2] != "what" else e + len(re.match(r"[\s,.;:!|&\u00b7\u2022\u2013\u2014-]*(?:and\s+)?", line[e:c[0]])[0]) for c, e in zip(cuts, ends)]
+    starts[0] = 0
+    out = [line[a:b] for a, b in zip(starts, [*starts[1:], len(line)])]
+    if len(days) == 1 and cuts is whats and (days[0][1] <= whats[0][0] or days[0][0] >= whats[-1][1]):  # "Thursday: trivia 7pm, karaoke 9pm"
+        own = line[days[0][0]:days[0][1]]
+        out = [x if own in x else f"{own}: {x}" for x in out]
+    return out
+
+
+def hour_in(said):
+    """When something begins and ends, also where it only says "at 7:30": nobody holds a quiz in the morning."""
+    start, end = hours_of(said)
+    if start is None and (m := _PM.search(said)):
+        start = int(m["h"]) * 60 + int(m["n"] or 0) + 720
+    return start, end
+
+
+def weekly(tree, at, first, last):
+    """Nights that come back every week, where the page says so in words and gives an hour.
+
+    Best is a line that names the night, its day and its hour. Where one of them is missing, the lines around it are asked, but only as long
+    as they can mean nothing else: the hours a house is open, another day and another night end the search."""
+    said = [x for line in lines(tree) for x in ([line] if len(line) < 100 else re.split(r"(?<=[.!?;])(?<![ap]\.m\.)\s+", line, flags=re.I)) if x]
+    size = range(len(said))
+    what = [list(WEEKLY.finditer(x)) for x in said]
+    sets = [list(_SET.finditer(x)) for x in said]
+    days = [weekdays(x)[0] if s else set() for x, s in zip(said, sets)]
+    hours = [hour_in(x) for x in said]
+    dated = [any(p.search(x) for p in DAYS[:3]) for x in said]
+    only = [bool(days[k]) and not dated[k] and len(said[k]) < 60 and not undated(said[k]) for k in size]  # nothing but days, and perhaps an hour
+    bare = [only[k] and hours[k][0] is None for k in size]
+    only = [only[k] and not (bare[k] and any(all(j in size and bare[j] for j in three) for three in ((k - 2, k - 1), (k - 1, k + 1), (k + 1, k + 2)))) for k in size]  # "Mon", "Tue", "Wed" on top of a calendar
+    kind = lambda m: {"trivia"} if re.search(r"trivia|quiz", m["core"], re.I) else telling(m["core"]) or {m["core"].lower()}
+    same = lambda k, m: not what[k] or any(kind(x) & kind(m) for x in what[k])
+    # opening hours: lines below each other that also say when it ends, and no night named between them
+    until = [only[k] and (hours[k][1] is not None or bool(LATE.search(said[k]))) for k in size]
+    table = [until[k] and any(j in size and until[j] and days[j] != days[k] and not any(what[i] for i in range(min(j, k), max(j, k) + 1)) for j in (k - 2, k - 1, k + 1, k + 2)) for k in size]
+    clear = lambda k, m: k in size and len(said[k]) <= 220 and not dated[k] and not table[k] and not OPEN.search(said[k]) and not SOMETIMES.search(said[k]) and same(k, m)
+
+    def above(n, m):
+        passed = None  # "Taco Tuesday" below "Tuesday" is still Tuesday
+        for k in range(n - 1, max(-1, n - 7), -1):
+            if days[k] and (only[k] or what[k]):
+                return k if clear(k, m) and len(sets[k]) == 1 and passed in (None, days[k]) else None
+            if days[k] and (len(days[k]) > 1 or passed not in (None, days[k])):
+                return None
+            passed = days[k] or passed
+        return None
+
+    def below(n, m):
+        for k in range(n + 1, n + 4):
+            if not clear(k, m):
+                return None
+            if days[k]:
+                return k if len(sets[k]) == 1 and (only[k] or what[k] or _EACH.match(said[k])) else None
+        return None
+
+    def day_first(n):
+        """Whether the list this line belongs to begins with a day or with a night."""
+        top, gap, k = "night", 0, n - 1
+        while k >= 0 and gap < 5:
+            if only[k] and not table[k]:
+                top, gap = "day", 0
+            elif what[k]:
+                top, gap = "night", 0
+            else:
+                gap += 1
+            k -= 1
+        return top == "day"
+
+    def hour_near(n, m, on, before):
+        """The hour of a night whose day is known: in the lines below, as long as they don't speak of another day, or else between it and its day."""
+        for k in range(n + 1, n + 4):
+            if not clear(k, m) or days[k] - on:
+                break
+            if hours[k][0] is not None and (what[k] or only[k] or not _FARE.search(said[k])):
+                return k
+        if before is not None:
+            return next((k for k in range(n - 1, before, -1) if clear(k, m) and hours[k][0] is not None and not undated(said[k])), None)
+        for k in range(n - 1, max(-1, n - 4), -1):
+            if not clear(k, m) or days[k] != on:
+                return None
+            if hours[k][0] is not None:
+                return k  # "EVERY TUESDAY 6:30-8:30 PM", and below it "Live music every Tuesday"
+        return None
+
+    found = []  # how sure, the night, its days, start and end, the lines that say so
+    for n in size:
+        if not what[n] or len(said[n]) > 320:
             continue
-        if SOMETIMES.search(near) or any(p.search(near) for p in DAYS[:3]) or len(near) > 400:
-            continue
-        start, end = hours_of(near)
-        name = called(what)
+        cut = pieces(said[n])
+        listed = len(sets[n]) > 1 or any(_YEARLY.fullmatch(x) for x in said[max(0, n - 6):n])
+        for part in cut:
+            part = re.sub(r"\([^)]*\b(sometimes|some|select|certain|occasional\w*)\b[^)]*\)", " ", part, flags=re.I)  # "Tue-Fri (sometimes Saturdays)"
+            if SOMETIMES.search(part) or any(p.search(part) for p in DAYS[:3]):
+                continue
+            groups, names = list(_SET.finditer(part)), []
+            for m in WEEKLY.finditer(part):
+                if names and not part[names[-1][0].end():m.start("core")].strip():
+                    names[-1][1] += " " + m["core"] + (m["rest"] or "")  # "J Street Trivia Bingo Night"
+                else:
+                    names.append([m, called(m)])
+            for m, name in names:
+                if len(groups) > 1:  # "Karaoke Thursdays 9pm, Saturdays 10pm"
+                    for g, following in zip(groups, [*groups[1:], None]):
+                        own = part[g.start():following.start() if following else len(part)]
+                        start, end = hour_in(own)
+                        if start is not None and not _OPENS.search(part[:g.start()]) and not OPEN.search(own):
+                            found.append((0, m, name, weekdays(g[0])[0], start, end, own))
+                    continue
+                start, end = hour_in(part)
+                on, again = weekdays(part)
+                if on and start is not None:
+                    if (again or listed or ORDINAL.search(part) or re.search(rf"\b(?:is|are) (?:on|every) {_ANY}|{_ANY}\s+(?:night\s+)?(?:[\w'&-]+\s+)?{re.escape(m['core'])}", part, re.I)) and not _THIS.search(part) and not (_OPENS.search(part[:groups[0].start()]) if groups else False):
+                        found.append((0, m, name, on, start, end, part))
+                    continue
+                if part is not cut[-1] or len(on) > 2 and not _MANY.search(m["core"]):
+                    continue
+                if on:
+                    k = hour_near(n, m, on, None)
+                    if k is not None and not _THIS.search(part):
+                        found.append((1, m, name, on, *hours[k], f"{part} | {said[k]}"))
+                    continue
+                a, b = above(n, m), below(n, m)
+                if a is None or b is not None or n - a > 1:
+                    a, b = (a, None) if day_first(n) else (None, b)
+                day = a if a is not None else b
+                if day is None or len(days[day]) > 2 and not _MANY.search(m["core"]) or _THIS.search(said[day]):
+                    continue
+                if start is not None:
+                    found.append((1, m, name, days[day], start, end, f"{said[day]} | {part}"))
+                    continue
+                k = day if hours[day][0] is not None else hour_near(max(n, day), m, days[day], a)
+                if k is not None:
+                    found.append((2, m, name, days[day], *hours[k], f"{part} | {said[day]} | {said[k]}"))
+    seen = set()
+    for sure, m, name, on, start, end, near in sorted(found, key=lambda f: f[0]):
         name = name[:1].upper() + name[1:]
-        for day in days:
-            key = "live" if re.match("live|acoustic", what["core"], re.I) else name.lower(), day
-            if key in seen:
+        if start < 840 or sure == 2 and len(on) > 1 and any(f[0] < 2 and kind(f[1]) & kind(m) for f in found):
+            continue  # the page says it better elsewhere
+        for day in sorted(on):
+            key = "live" if re.match("live|acoustic", m["core"], re.I) else name.lower(), day
+            if key in seen or any(k[1] == day and k[0] != "live" and telling(k[0]) & kind(m) for k in seen):
                 continue
             seen.add(key)
             for a in turns(day, near, first, last):
                 yield name, a + timedelta(minutes=start), a + timedelta(minutes=end) if end else None, at, "", True, near, "", ""
     # "The Sunday Company Show", and right below it "Sundays @ 7:30pm": opening hours always say when they end, a show only when it begins
+    text = lines(tree)
     for n, line in enumerate(text[1:], 1):
         if len(line) > 60 or not re.search(r"days\b|\bevery\b", line, re.I) or not _TIMES.fullmatch(line) or any(p.search(line) for p in DAYS[:3]):
             continue
-        name, (start, end), (days, _) = fit(text[n - 1]), hours_of(line), weekdays(line)
-        if not name or start is None or end or start < 960 or len(HOUR.findall(line)) > 1 or len(name) > 60 or len(name.split()) > 8 or re.search(r"[.!?:]\s|[,:]$", name) or not re.match(r"[A-Z\d\"'\u201c]", name) or OPEN.search(name) or weekdays(name)[0] and not weekdays(name)[0] & days:
+        name, (start, end), (on, _) = fit(text[n - 1]), hours_of(line), weekdays(line)
+        if not name or start is None or end or start < 960 or len(HOUR.findall(line)) > 1 or len(name) > 60 or len(name.split()) > 8 or re.search(r"[.!?:]\s|[,:]$", name) or not re.match(r"[A-Z\d\"'\u201c]", name) or OPEN.search(name) or weekdays(name)[0] and not weekdays(name)[0] & on:
             continue
-        for day in days:
-            if (name.lower(), day) not in seen:
+        for day in on:
+            if (name.lower(), day) not in seen and not WEEKLY.search(name):
                 seen.add((name.lower(), day))
                 for a in turns(day, line, first, last):
                     yield name, a + timedelta(minutes=start), None, at, "", True, f"{name} | {line}", "", ""

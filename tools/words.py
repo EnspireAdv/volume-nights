@@ -19,6 +19,7 @@ KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV"
 
 # "An Evening with David Ramirez" may be cut short, but not to "An Evening".
 ALONE = re.compile(r"((an?|the|one|in|live|special|artist|author|very|holiday|intimate) )*(evening|night|afternoon|hour|conversation|person|launch event|concert|party|talk|event|dinner|tribute|session)", re.I)
+AGES = re.compile(r"^\(?(18|19|21)\s?\+\)?[\s:|\u2013-]+(?=\S+ \S)|(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((all )?ages? )?(18|19|21)\s?(\+|(&|and) (up|over)\b)(\s(only|event|show))?[)\s]*$", re.I)  # "Emo Nite | 18+": nobody here is younger
 MONTH = r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b\.?"
 
 
@@ -43,6 +44,7 @@ def calm(text):
 
 def title(text, venue, city, top=46):
     t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\({2,}\s*([^()]+?)\s*\){2,}", r"\1", squash(text).replace("\\'", "'")))  # (((folkYEAH!)))
+    t = AGES.sub("", t)
     t = re.sub(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+\d{1,2}(st|nd|rd|th)?\s+(?=[a-z\d]{3})|(?<=\w{3})\s+(poster|flyer|flier|[-\u2013|(\s]*\$\d+\)?)$", "", t, flags=re.I)
     t = re.sub(r"^(w/|feat\.|ft\.)\s*(?=\w)|(?<=\w)[\s,(|-]+\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\s*[-\u2013]\s*\d{1,2}(:\d\d)?\s*[ap]\.?m?\.?\)?$", "", t, flags=re.I)  # "w/ Megan Bernstein 7p-10p"
     t = re.sub(r"(?<=[\w)])[\s,|\u2013-]+\d{1,2}/\d{1,2}(/(20)?\d\d)?$|,? advance tickets.*$|(\s*:|\s+[\u2013-])\s*(on|at|in|with|and|of|the|for|by)$|\s+(has |have )?moved to\b.*$", "", t, flags=re.I)  # "Jack Nichols 1/16"
@@ -80,13 +82,13 @@ def title(text, venue, city, top=46):
     t = re.sub(rf"^(({NEAR})\b[:!\s-]*)+(?=.{{6}})", "", t, flags=re.I)
     if len(t) > 26:
         t = re.sub(r"\s+(?=[,;])", "", re.sub(r"\s*[\[(][^\])]*[\])]?", " ", t)).strip() or t
-    rest = re.sub(rf"[\s,@|-]*\b(at|@|in|live at|live from)?\s*{re.escape(squash(venue))}.*$", "", t, flags=re.I)
+    rest = re.sub(rf"[\s,@|\u2013-]*\b(at|@|in|live at|live from)?\s*{re.escape(squash(venue))}.*$", "", t, flags=re.I)
     if rest != t and rest.lower().endswith(" of"):  # "The Best of [The Secret Group] Comedy Showcase"
         rest = t
     while rest != t and " " in rest and rest.split(" ")[-1].lower() in SMALL | {"en"} and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
         rest = rest.rsplit(" ", 1)[0]
     if not re.fullmatch(r"(\W|\b(mon|tues|wednes|thurs|fri|satur|sun)days?\b|\b(night|live|the|at|in|on|show|every)\b)*", rest, re.I):
-        t = rest if len(rest) > 5 and " " in rest or len(rest) > 7 else t
+        t = rest if len(rest) > 5 and " " in rest or len(rest) > 7 or len(rest) > 2 and re.match(r"\s*[|@\u2013-]\s", t[len(rest):]) else t
     if len(t) > top:
         t = re.sub(r"^.{3,50}?\bpresents?\b:?\s+(?=.{8})", "", t, flags=re.I)
     t = re.sub(r"\s+(tickets|(ft|feat|featuring|w/)\.?|[-|] ages 1?[82][+1]?\+?)$", "", t, flags=re.I)

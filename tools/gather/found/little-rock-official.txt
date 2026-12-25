@@ -1,3 +1,2 @@
-listing https://www.arkansas.com/experiences/discover/event-calendar https://www.arkansas.com/experiences/enjoy/events-festivals https://www.arkansas.com/state-parks/experiences/park-events https://www.arkansas.com/plan-your-trip/learn/event-planners | Arkansas | civic | 34.75,-92.29 | 2/4 | 01-02 17:00 Winter Lights & Market @ Crystal Bridges Museum of American Art | https://www.arkansas.com/little-rock/events
 livewhale https://events.ualr.edu | UA Little Rock | university | 34.75,-92.29 | 10/57 | 12-30 18:00 Men’s Basketball - Little Rock vs. Stetson @ Jack Stephens Center | https://ualr.edu/calendar/
 tribe https://arkmfa.org | Arkansas Museum of Fine Arts | museum | 34.75,-92.29 | 13/40 | 12-30 17:00 Bright Nights @  | https://arkmfa.org/events/

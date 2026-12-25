@@ -44,7 +44,6 @@ tribe https://peninsulabooks.org | Peninsula Books | books | 37.6995,-122.4827 |
 tribe https://philharmonia.org | Philharmonia Baroque Orchestra | music | 37.7796,-122.4207 | 4/5 | 01-30 20:00 Special Concert: Sessions – The Art of the Oud in Berkeley @ The Freight | https://philharmonia.org/
 tribe https://www.emporiumarcadebar.com | Emporium Arcade Bar | games | 37.7753,-122.4377 | 39/40 | 12-24 20:00 Trivia Host Kam / Are you smarter than a BARFLY TRIVIA @ New Orleans | https://emporiumarcadebar.com/locations/san-francisco/
 tribe https://www.goodnewsfl.org | Good News | books | 37.7516,-122.4302 | 31/58 | 12-24 17:00 First Baptist Fort Lauderdale Christmas Eve Candlelight Serv @ First Baptist Fort Lauderdale | http://goodnewsfl.org
-trumba arthur-murray-live-events | Arthur Murray San Francisco | dance | 37.7888,-122.4225 | 45/55 | 01-04 19:30 Country Western - Student Class @  | http://www.arthurmurraylive.com/san-francisco-ca-dance-studio
 trumba ncsda | Foggy City Dancers | community | 37.7638,-122.4306 | 31/33 | 12-25 19:00 New Dancers class with Vaca Valley Ramblers @ Vacaville Veterans Hall 549 Merchant St  | http://foggycity.org
 weekly https://www.dancesf.com/ https://www.dancesf.com/events | DanceSF Salsa Dance Academy | club | 37.783,-122.4637 | 6/6 | 12-28 19:00 Salsa class @  | http://www.dancesf.com
 weekly https://www.sffmc.org/ https://www.sffmc.org/our-events/ https://www.sffmc.org/community-folk-calendar/ | Sf Folk Music Club | music | 37.7655,-122.448 | 18/18 | 12-28 17:00 Open mic @  | http://www.sffmc.org

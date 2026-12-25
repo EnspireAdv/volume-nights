@@ -13,6 +13,8 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from statistics import median
 
+from places import PLACES
+
 from .web import AGENT, Broken
 
 STORE = "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/"
@@ -114,6 +116,7 @@ def around(places, reach):
 
 def sort(places, reach, rows):
     from .find import ELSEWHERE, apart, bare
+    from .sift import out_of_reach
 
     out, hosts, spots, towns = {p[0]: {"map": [], "tables": [], "towns": {}} for p in places}, Counter(), [], defaultdict(list)
     for name, kind, above, sites, sure, state, where, lat, lon in rows:
@@ -135,8 +138,9 @@ def sort(places, reach, rows):
         if name and "." in host and not ELSEWHERE.search(host) and (kind in KINDS or table) and sure > 0.4 and state not in ("permanently_closed", "temporarily_closed"):
             what = KINDS.get(kind) or ("cafe" if re.search("cafe|coffee|tea|bakery", kind) else "restaurant")
             spots.append((near, table, sure, host, (name, what, site, round(lat, 4), round(lon, 4))))
+    others = {(p[0], bare(q[1])) for p in places for q in PLACES if out_of_reach(q[1], p)}
     for (key, town), at in towns.items():
-        if len(at) > 25 and len(town) > 2:
+        if len(at) > 25 and len(town) > 2 and (key, town) not in others:  # some shops in Dallas are filed under Houston
             out[key]["towns"][town] = [round(median(a), 3) for a in zip(*at)]
     seen = set()
     for near, table, sure, host, spot in sorted(spots, key=lambda s: -s[2]):

@@ -28,7 +28,7 @@ tribe https://foreverbalboapark.org | Balboa Park Explorer Pass | museum | 32.73
 tribe https://koizencellars.com | Koi Zen Cellars | winery | 32.9866,-117.0724 | 6/6 | 12-26 17:00 Music Bob Bernstein Dec 26 @  | http://koizencellars.com/
 tribe https://krakencardiff.com | The Kraken | bar | 33.0135,-117.2796 | 6/8 | 12-24 20:00 Christmas Eve @  | http://krakencardiff.com/
 tribe https://madhousecomedyclub.com | Mad House Comedy Club | club | 32.9006,-117.1931 | 59/59 | 12-24 20:00 It’s Christmas Eve and we’re open for laughs! It’s The Mad H @ The World Famous Mad House Comedy Club | http://www.madhousecomedyclub.com
-tribe https://paintingandvino.com | Painting & Vino San Diego | hall | 32.801,-117.0907 | 40/48 | 12-25 18:00 Holiday Paint Party – Create Some Holiday Magic! @ Private Painting Party Venue | http://paintingandvino.com/san-diego
+tribe https://paintingandvino.com | Painting & Vino San Diego | community | 32.801,-117.0907 | 40/48 | 12-25 18:00 Holiday Paint Party – Create Some Holiday Magic! @ Private Painting Party Venue | http://paintingandvino.com/san-diego
 tribe https://projectnewvillage.org | People's Produce Farmers Market | market | 32.711,-117.0862 | 7/58 | 12-24 16:00 People’s Produce @ Thrive Lemon Grove Farmers Market @ Treganza Heritage Parrk | https://www.projectnewvillage.org
 tribe https://thefinestcollective.com | Western Metal Suite | hall | 32.7078,-117.1578 | 2/3 | 12-31 17:00 Proper Festival @ Full Venue | https://www.petcoparkevents.com/venue-detail/western-metal-concourse
 tribe https://thefront.casafamiliar.org | The FRONT Arte Cultura | gallery | 32.5531,-117.0462 | 1/1 | 01-13 18:00 The Curator’s Perspective with Arzu Ozkal @ Virtual | http://thefront.casafamiliar.org/

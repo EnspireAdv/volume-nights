@@ -67,3 +67,73 @@ post460.org | Celebrate New York New Year's at.* | Celebrate New York New Year's
 piazza1909.com/events/a-taste-of-new-years-eve | Price Per Person | A Taste of New Year's Eve | =
 los-angeles/https://www.stonebrewing.com | @ .*Kettner.* | - | -
 san-francisco/https://www.caesars.com/silver-legacy | .* | - | -
+bbu.org | @ (South County Museum|Crook Point Brewing|Loading Dock|The Word Barn|Wright Farm|Whately Town Hall|MrSippy BBQ) | - | -
+baronscreekvineyards.com | @ (Granbury|Fredericksburg|Durango) | - | -
+baronscreekvineyards.com | @ (?:Dallas- ?)?(McKinney|Bishop Arts)(?: District)? | = | Barons Creek Vineyards, \1
+yeehawbrewing.com | @ .*(Johnson City|Greenville|Knoxville|Myrtle|Ocean Drive).* | - | -
+xulbeer.com | @ .*(Hardin Valley|Knoxville).* | - | -
+xulbeer.com | Visit .* | - | -
+lucidbody.com | @ Lambertville .* | - | -
+linesballet.org | @ (?!.*(YBCA|Yerba Buena|LINES|Dance Center|San Francisco)).* | - | -
+rscds-seattle.org | @ Alger .* | - | -
+showboxpresents.com | @ .*(Crystal Ballroom|Morrison Center|First Interstate Center|Roseland|Knitting|Theater of the Clouds|McDonald Theatre|Moda|Portland|Boise|Spokane|Eugene|Vancouver).* | - | -
+doublemountainbrewery.com | @ .*Hood River.* | - | -
+greatoutdoors.wildapricot.org | @ (Palm Springs .*|.*Long Beach.*) | - | -
+greatoutdoors.wildapricot.org | .*Long Beach.* | - | -
+tucsonastronomy.org | @ (Chiricahua|Tumacacori) .* | - | -
+siudyflamenco.org | @ Steinmetz Hall | - | -
+drphillipscenter.org | .* | - | -
+liveatjacks.com | @ Stargazers Theatre | - | -
+phoenix/https://www.miamiimprov.com | .* | - | -
+phoenix/https://www.palmbeachimprov.com | .* | - | -
+phoenix/https://www.improvftl.com | .* | - | -
+paintingandvino.com | @ (Brick & Barrel .*|La Popular Roseville|DiBella's .*|.*\b(Orange|Sunset Beach|Duarte|Irvine|San Clemente|Lincoln|Tucson)\b.*|The Stag Bar.*|Old Spaghetti Factory.*|Artifex .*|Chapman Crafted.*|Zubies .*|Pfeiffer .*|Private Painting Party Venue) | - | -
+botanicgardens.org | @ York Street | = | Denver Botanic Gardens
+events.bc.edu | @ Chestnut.* | = | Conte Forum
+events.miami.edu | .* Canes | - | -
+new-york/https://readingrhythms.co | / .*/events/(austin|boston|palo-alto|washington-dc|toronto|detroit|los-angeles|morristown|philadelphia|san-diego|san-francisco|(south-)?london)/.* | - | -
+austin/https://readingrhythms.co | / (?!.*/events/austin/).* | - | -
+boston/https://readingrhythms.co | / (?!.*/events/boston/).* | - | -
+detroit/https://readingrhythms.co | / (?!.*/events/detroit/).* | - | -
+los-angeles/https://readingrhythms.co | / (?!.*/events/los-angeles/).* | - | -
+philadelphia/https://readingrhythms.co | / (?!.*/events/philadelphia/).* | - | -
+san-diego/https://readingrhythms.co | / (?!.*/events/san-diego/).* | - | -
+san-francisco/https://readingrhythms.co | / (?!.*/events/san-francisco/).* | - | -
+san-jose/https://readingrhythms.co | / (?!.*/events/palo-alto/).* | - | -
+washington/https://readingrhythms.co | / (?!.*/events/washington-dc/).* | - | -
+washington/https://readingrhythms.co | (Reading Rhythms DC) at the National Portrait.* | \1 | National Portrait Gallery
+washington/https://readingrhythms.co | (Reading Rhythms DC) at (?:the )?(.+?)(?: \| .*)? | \1 | \2
+washington/https://readingrhythms.co | (?!Reading Rhythms)(.+) at (?:the )?(.+?)(?: \| .*)? | Reading Rhythms DC: \1 | \2
+dallas/https://trapkaraoke.com | (?!.*\bDallas\b).* | - | -
+new-york/https://trapkaraoke.com | (?!.*\b(Brooklyn|New York|NYC|Queens|Bronx)\b).* | - | -
+philadelphia/https://trapkaraoke.com | (?!.*\bPhiladelphia\b).* | - | -
+trapkaraoke.com | HOB Dallas.* | Trap Karaoke Dallas | House of Blues Dallas
+trapkaraoke.com | ([^,]+?) ?, ?([A-Z]\w+).* | Trap Karaoke \2 | \1
+universe.com | Get Reminder | - | -
+events.sjsu.edu | ((?:Men|Women)'s \w+) - San Jos[eé] State vs\.? (.+) | San Jose State \1 vs. \2 | =
+negociantwinery.com | @ Negociant winery | = | Négociant Winery
+fogodechao.com | @ .* | = | Fogo de Chao Brazilian Steakhouse
+baronscreekvineyards.com | (?:McKinney|Dallas|Bishop Arts)\s*[–-]\s*(.+) | \1 | =
+vanderbilt.alumniq.com | (?!Nashville).* | - | -
+app.punchpass.com/org/19466 | @ (?!Harmony).* | = | Harmony Dance Studio
+eventbrite.com/e/divination-exchange-party | .* | Divination Exchange Party | Barrow's Intense Tasting Room
+eventbrite.com/e/good-riddance-2026 | .* | Good Riddance 2026: NYE Open Mic Party | Barrow's Intense Tasting Room
+eventbrite.com/e/spirited-away-psychic | .* | Spirited Away Psychic | Barrow's Intense Tasting Room
+seetickets.us/event/battle-of-the-fans | @ Rockstars .* | = | 601 Fremont
+goodlife.miami | @ Perla Silva | = | Hooters
+goodlife.miami | @ (DAER.*|5700 Seminole Way) | = | DAER Nightclub
+trumba.com/calendars/ncsda | @ (Vacaville|Sunrise Mobile Home) .* | - | -
+trumba.com/calendars/ncsda | @ (.+?) \d{2,5}( .*)? | = | \1
+frenchlibrary.org | @ Member Event | - | -
+operaphila.org | @ (The )?Academy of Music.* | = | Academy of Music
+crowbaraustin.com | New Year'seve Party | New Year's Eve Party | =
+metrochicago.com | @ All-Building Event | = | Metro
+smartbarchicago.com | @ All-Building Event | = | Metro
+longhornicehouse.com | @ Live Music | = | Longhorn Icehouse
+dsds.org | @ Come Dance with Us | = | Dallas Swing Dance Society
+indiemediastudio.com | @ .* | = | Indie Media Studios
+westsidecomedyclub.com/menu | .* | - | -
+westsidecomedyclub.com | @ .* | = | West Side Comedy Club
+whiskeygirltavern.com/under-construction | (Pool Tables|Stewpendous).* | - | -
+whiskeygirltavern.com/under-construction | Mac Dog | Karaoke | Whiskey Girl Tavern
+ratnermuseum.com | @ (Art|Music) \+ .* | = | Dennis & Phillip Ratner Museum

@@ -8,6 +8,8 @@ import re
 import zlib
 from dataclasses import replace
 from datetime import timedelta
+from functools import lru_cache
+from html import unescape
 from pathlib import Path
 
 from words import MONTH, NO, NOWHERE, clock, noise, price, room, title
@@ -39,8 +41,16 @@ WEEKLY = re.compile(r"\b(weekly|every (mon|tues|wednes|thurs|fri|satur|sun)day|(
 ROOM = re.compile(r"\b(rooms?|stage|screen|galler(y|ies)|pavilion|plaza|lounge|patio|tap ?room|upstairs|downstairs|rooftop|terrace|lobby|studio|auditorium|floor|level|foyer|courtyard|classroom|library|cellar|basement|mezzanine|education center|back ?yard|(living|front|back) room|parlor|loft|garage)\b", re.I)
 HERE = re.compile(r"in[- ]?(store|person)|place|venue|location|main|here|on ?site|(our|the) (store|shop|bar|club|venue|gallery|theat(er|re)|brewery|taproom|museum)", re.I)
 CALLED = [[x.strip() for x in line.split(" | ")] for line in (Path(__file__).parent / "called.txt").read_text().splitlines() if line.count(" | ") == 3 and not line.startswith("#")]
-FAR_OFF = re.compile(r"(?:[(,@|\u2013-]|\b(?:in|at)\b|\d{4})\s*(?P<town>[A-Z][\w .'\u2019-]{2,24}), (A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|P[AR]|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
+FAR_OFF = re.compile(r"(?:[(,@|\u2013-]|\b(?:in|at)\b|\d{4})\s*(?P<town>[A-Z][\w .'\u2019-]{2,24}), ?(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|P[AR]|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
                      r"|Ala|Ariz|Calif|Colo|Conn|Fla|Ill|Ind|Mich|Minn|Neb|Nev|Okla|Tenn|Tex|Wis|Israel|Italy|France|Germany|Spain|Canada|England|UK|Japan|China|Korea|Australia|Mexico|Ireland|Scotland|Portugal|Austria|Switzerland|Netherlands|Belgium|Sweden|Norway|Denmark|Finland|Poland|Greece|Turkey|Brazil|Argentina)\b\.?\)?\s*$")
+# A town where the house should be, as the calendars of universities write it: "Chapel Hill, N.C.", or before the house, "Denver, Colo., Magness Arena".
+STATES = {y: x[:2] for x in (
+    "AL,Ala,Alabama AK,Alaska AZ,Ariz,Arizona AR,Ark,Arkansas CA,Calif,California CO,Colo,Colorado CT,Conn,Connecticut DC DE,Del,Delaware FL,Fla,Florida GA,Ga,Georgia HI,Hawaii ID,Idaho IL,Ill,Illinois IN,Ind,Indiana IA,Iowa "
+    "KS,Kan,Kans,Kansas KY,Ky,Kentucky LA,La,Louisiana ME,Maine MD,Md,Maryland MA,Mass,Massachusetts MI,Mich,Michigan MN,Minn,Minnesota MS,Miss,Mississippi MO,Mo,Missouri MT,Mont,Montana NE,Neb,Nebraska NV,Nev,Nevada NH,NewHampshire "
+    "NJ,NewJersey NM,NewMexico NY,NewYork NC,NorthCarolina ND,NorthDakota OH,Ohio OK,Okla,Oklahoma OR,Ore,Oregon PA,Pa,Pennsylvania RI,RhodeIsland SC,SouthCarolina SD,SouthDakota TN,Tenn,Tennessee TX,Tex,Texas UT,Utah VT,Vt,Vermont "
+    "VA,Va,Virginia WA,Wash,Washington WV,WVa,WestVirginia WI,Wis,Wisconsin WY,Wyo,Wyoming").split() for y in x.split(",")}
+IN_TOWN = re.compile(r"(?P<town>[A-Z][\w .'\u2019-]{2,28}), (?P<state>(?:[A-Z][a-z.]* ?){1,2}|[A-Z]{2})\s*(?:[,/]\s*(?P<house>.+))?")
+SPORT = re.compile(r"\b(basketball|hockey|football|tennis|gymnastics|volleyball|wrestling|swimming|soccer|baseball|softball|lacrosse|golf|track|rowing|squash|fencing)\b", re.I)
 # What stands where the place should: a telephone number, a map's coordinates, an hour, an address on the web, the piece of a sentence.
 VAIN = re.compile(r"\W*(\(?\d{3}\)?[-. ]+\d{3}[-. ]\d{4}|-?\d+\.\d{4,}\W+-?\d+\.\d{4,}|\d{1,2}(:\d\d)?\s*[ap]\.?m\.?|(https?:)?//.*|full venue|location in rsvp|see .*\b(link|description|details|website)\b.*|the .*\bare)\W*", re.I)
 SHUT = re.compile(r"\b(library|city hall|recreation|community (center|room)|senior center|museum)\b", re.I)  # they stay dark on Christmas Day and on New Year's Day, whatever the calendar repeats
@@ -86,6 +96,27 @@ def kind_of(text):
     return next((k for k, p in KIND if re.search(p, text, re.I)), "other")
 
 
+@lru_cache(None)
+def towns():
+    """Where the towns of the country lie, {name: [(state, lat, lon)]}, from a list and from the map around our cities."""
+    out = {}
+    for line in (Path(__file__).parent / "towns.txt").read_text().splitlines():
+        if line[0] != "#":
+            name, _, spots = line.partition("|")
+            out[name] = [(x[:2], *map(float, x[2:].split(","))) for x in spots.split()]
+    for p in PLACES:
+        if (f := Path(__file__).parent / "places" / f"{p[0]}-towns.json").exists():
+            for name, spot in json.loads(f.read_text()).items():
+                out.setdefault(name, []).append((p[3], *spot))
+    return out
+
+
+def out_of_reach(town, place, state=""):
+    """Whether a town lies too far from a city for an evening. One that nobody knows may be a part of the city."""
+    miles = [apart(place[4], place[5], lat, lon) for s, lat, lon in towns().get(bare(town), ()) if not state or s == state]
+    return bool(miles) and min(miles) > max(40, REACH.get(place[0], 16) / 1.609 * 1.35 + 3)
+
+
 MAGIC = re.compile(r"(casual |weekly |competitive )?(modern|pioneer|standard|pauper|c?edh|commander|legacy|vintage|draft|booster draft|sealed)( draft| league| night| tournament| showdown| party)?", re.I)
 
 
@@ -119,15 +150,38 @@ def sift(e, place, source, first, nights, why):
     def no(reason):
         why[reason] += 1
 
+    def elsewhere(gone):  # "Haifa, Israel" is; "Comic Oasis, NV" is no town at all, but a shop in our own state
+        town, state = bare(gone["town"]), STATES.get(gone[2], gone[2])
+        if town in source["towns"] or bare(city) in town:
+            return False
+        return out_of_reach(town, place, state) if any(s == state for s, *_ in towns().get(town, ())) else state != place[3]
+
     if not 0 <= day < nights:
         return no("another night")
+    if "&amp;" in e.url:
+        e = replace(e, url=unescape(e.url))
     for site, says, name, where in CALLED:
-        if site in f"{key}/{e.url}" and (m := re.fullmatch(says, f"@ {e.venue}" if says[:2] == "@ " else e.title)):
+        if site in f"{key}/{e.url}" and (m := re.fullmatch(says, f"@ {e.venue}" if says[:2] == "@ " else f"/ {e.url}" if says[:2] == "/ " else e.title)):
             if name == "-":
                 return no("too far away")
             e = replace(e, title=e.title if name == "=" else m.expand(name), venue=e.venue if where == "=" else m.expand(where))
     if VAIN.fullmatch(e.venue):
         e = replace(e, venue="")
+    only = IN_TOWN.fullmatch(e.venue)
+    state = only and STATES.get(re.sub(r"\W", "", only["state"]))
+    if state and bare(only["town"]) in towns():
+        if out_of_reach(only["town"], place, state):
+            return no("too far away")  # the team plays away
+        e = replace(e, title=e.title.removesuffix(e.venue).rstrip(" ,@|\u2013-") or e.title, venue=only["house"] or (city if source["kind"] == "university" else ""))
+    if source["kind"] == "university":
+        if SPORT.search(e.title) and bare(e.venue) in towns() and bare(e.venue) != bare(city) and out_of_reach(e.venue, place):
+            return no("too far away")
+        if bare(e.title) in AWAY - {bare(city)}:
+            return no("too far away")  # those who once studied here meet in Seattle
+        if bare(e.venue) == bare(city):
+            if re.search(r"\bat [A-Z]", e.title) or SPORT.search(e.title) and not re.search(r"\bvs?\b", e.title):
+                return no("no place")  # in another hall of the city, and nobody says which
+            e = replace(e, venue=source["name"])
     if len(e.title) < 3 or NO.search(e.title) or DULL.search(e.title) or DULL.search(re.sub(r"[-_+]|%20", " ", e.url.split("?")[0].rstrip("/").rsplit("/", 1)[-1])):  # its address often says more than a name cut short
         return no("not an evening out")
     if nameless(e.title):
@@ -186,11 +240,13 @@ def sift(e, place, source, first, nights, why):
         lat, lon = source["towns"].get(bare(town), (0, 0))  # a town the map does not show around here is out of reach
     if source["kind"] in ("electronic", "state") and not town and not (e.lat and e.lon):
         return no("no town")
+    if town and not (e.lat and e.lon) and not source["many"] and bare(town) not in source["towns"] and bare(town) not in bare(f"{city} {source['name']}") and out_of_reach(town, place):
+        return no("too far away")  # some go from town to town: painters, brewers with a second house, an orchestra
     if bare(e.venue) in AWAY - {bare(city)} or bare(e.town) in AWAY - {bare(city)} and not (e.lat and e.lon) and bare(e.town) not in source["towns"]:
         return no("too far away")  # a gallery's other houses, a singer's other towns
-    if (gone := FAR_OFF.search(e.title)) and bare(gone["town"]) not in source["towns"] and bare(city) not in bare(gone["town"]):
+    if (gone := FAR_OFF.search(e.title)) and elsewhere(gone):
         return no("too far away")  # "On the Verge, Dec 26, 2026, Haifa, Israel"
-    if (gone := FAR_OFF.search("@ " + re.sub(r"\s+[ECMP][SD]?T$", "", e.venue))) and bare(gone["town"]) not in source["towns"] and bare(city) not in bare(gone["town"]):
+    if (gone := FAR_OFF.search("@ " + re.sub(r"\s+[ECMP][SD]?T$", "", e.venue))) and elsewhere(gone):
         return no("too far away")  # "Boca Raton, FL EST"
     if (gone := re.search(r"[@|\u2013-]\s+([A-Z][\w .'\u2019-]{2,24})$", e.title)) and bare(gone[1]) in AWAY - {bare(city)} and bare(gone[1]) not in source["towns"]:
         return no("too far away")  # "80's Night @ Beaumont", at a bar that has houses in five towns
