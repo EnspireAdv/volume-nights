@@ -3,7 +3,6 @@ listing http://www.foxtheatersalinas.com/ http://www.foxtheatersalinas.com/new-p
 page https://www.bargetto.com/events/upcoming | Bargetto Winery | bar | 36.6163,-121.9002 | 7/10 | 12-30 18:30 Trivia - ”Lasts” @ Historic Winery & Tasting Room | http://www.bargetto.com
 page https://www.hotelcasamunras.com/events | Casa Munras Garden Hotel & Spa | bar | 36.5954,-121.8932 | 4/6 | 12-28 20:00 The Pacific Jack Band @ Sly McFly's | https://www.hotelcasamunras.com/dining
 squarespace https://www.palenkearts.com/upcoming-events | Palenke Arts | arts | 36.6101,-121.8274 | 1/1 | 01-16 19:00 Warango in concert - AfroPeruvian Music @ Palenke Teen Arts Center | http://www.palenkearts.org/
-tribe http://www.sfzc.org | Tassajara Zen Mountain Center | museum | 36.3699,-121.591 | 59/110 | 12-24 17:30 Thursday Drop-in Practice Session, not meeting 12/24 @  | http://sfzc.org/tassajara/
 tribe https://fernwoodbigsur.com | Fernwood Tavern | bar | 36.2607,-121.7933 | 6/6 | 12-26 22:00 Live Music ft. AfriCali @ Fernwood Resort | http://www.fernwoodbigsur.com/
 wix https://www.corkandforkcapitola.com/music-events | Cork and Fork | bar | 36.9734,-121.9522 | 12/12 | 12-24 18:00 Christmas Holiday - Closed @ Capitola | https://corkandforkcapitola.com
 wix https://www.daisyssaloon.com/events | Daisy's Saloon & Liquor | bar | 36.8443,-121.5366 | 1/1 | 01-23 21:00 DJ JazzyC LIVE @ Daisys's Saloon @ San Juan Bautista | http://www.daisyssaloon.com/
