@@ -1,9 +1,10 @@
-# Reads what is on, every morning, and keeps it on the branch "nights", which always holds only the latest reading.
+# Reads what is on and keeps it on the branch "nights", which always holds only the latest reading.
+# It does not start by itself. GitHub's computers are for building, testing and publishing the software of a repository
+# (https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions), and reading
+# thousands of calendars a day is not that. The daily reading belongs on a computer of our own.
 name: Nights
 
 on:
-  schedule:
-    - cron: "23 10 * * *" # 4:23 in the morning in Chicago, when the day has turned everywhere
   workflow_dispatch:
 
 permissions:

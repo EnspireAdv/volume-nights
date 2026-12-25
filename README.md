@@ -1,6 +1,6 @@
 # The nights ahead
 
-What is on in 35 places in the United States over the next 45 nights, read again every morning. The Volüme app shows it.
+What is on in 35 places in the United States over the next 45 nights. The Volüme app shows it.
 
 Every entry keeps the title its listing gave it and links to that listing. Nothing is described, rated or made up here: if a calendar does not say when and where, the entry stays out.
 
@@ -20,7 +20,7 @@ The reader keeps to what a site's robots.txt and terms ask, says that it is a pr
 
 ## How it runs
 
-- **Nights** (`.github/workflows/nights.yml`), every morning at 4:23 in Chicago: `python3 -m gather nights`. It stops by itself after the day written in `UNTIL`.
+- **Nights** (`.github/workflows/nights.yml`), started by nobody at the moment: `python3 -m gather nights`. The daily reading is to move to a computer of our own, because GitHub's are meant for building and testing software.
 - **Find** (`.github/workflows/find.yml`), by hand: visits places and writes down which of them have a calendar with something on it. The places are in `official.txt`, `venues.txt`, `clubs.txt`, `states.txt` and on the map.
 
 To try things out: `pip install lxml pyarrow numpy`, then in `tools/`: `python3 -m gather nights --only monterey --out /tmp/nights`.
