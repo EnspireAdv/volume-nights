@@ -14,6 +14,7 @@ tribe https://desertgardengallery.com | Desert Garden Gallery | gallery | 32.251
 tribe https://motosonora.com | MotoSonora Brewing Company | brewery | 32.209,-110.9559 | 2/2 | 12-27 18:00 Trivia with Colin! @  | http://www.motosonora.com/
 tribe https://thegardenkitchen.org | The Garden Kitchen | arts | 32.1964,-110.9652 | 13/32 | 12-24 17:00 Discovery Nights at Children’s Museum Tucson @ Children’s Museum Tucson | https://thegardenkitchen.org
 tribe https://tucsondinnertheater.com | Mystery Dinner Theater | theater | 32.1944,-110.8748 | 10/10 | 12-26 18:30 Mystery & Magic Dinner Theater – “Murder at the Magic Show I @ Mystery & Magic Dinner Theater | http://www.tucsondinnertheater.com
+tribe https://whiskeydelbac.com | Hamilton Distillers | bar | 32.2481,-110.9924 | 1/1 | 12-31 16:00 New Year’s Eve Pre-Party 2026 @ La Escondida | http://www.hamiltondistillers.com
 weekly http://brandylion.bar/ | Brandylion | bar | 32.2244,-110.9739 | 13/13 | 12-29 22:00 Live music @  | http://brandylion.bar/
 weekly https://whiskeyroadstucson.com/ https://whiskeyroadstucson.com/tucson-whiskey-roads-events | Whiskey Roads | bar | 32.3392,-111.0154 | 13/13 | 12-30 19:00 Line dance lessons @  | http://www.WhiskeyRoadsTucson.com/
 wix https://www.cuisineclassique.com/ | Cuisine Classique Cooking School | arts | 32.352,-110.9889 | 6/9 | 01-05 18:00 Knife Skills (#37) JAN 5 @ Tucson | http://www.cuisineclassique.com/

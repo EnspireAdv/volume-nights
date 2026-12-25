@@ -13,3 +13,4 @@ bostonhash.com | ([^,]+), \d+ .* | Hash run: Boston Hash House Harriers | \1
 opentapclt.com | Nominated Best Run Club | Run Club | OpenTap
 portland/https://www.mcmenamins.com | @ (Old St\. Francis School|Anderson School|Gearhart Hotel|Elks Temple|Spanish Ballroom.*|Olympic Club.*|Sand Trap.*|Kalama Harbor Lodge|Roadhouse.*|Boon's Treasury|High Street.*|Sunnyside.*|Thompson.*) | - | up to three hours away
 bobbymckeys.com | (Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\b.* | Dueling pianos | =
+cazbar.com | [A-Z][a-z]+ | Belly dancing: \g<0> | Cazbar

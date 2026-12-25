@@ -10,6 +10,7 @@ page https://endgamesimprov.com/shows/ | Endgames Improv | comedy | 37.77,-122.4
 page https://www.feightsf.com/new-events/clownzone | F8 | club | 37.77,-122.42 | 1/1 | 12-26 21:00 CLOWNZONE — F8 - San Francisco Nightclub @ F8 | https://www.feightsf.com
 page https://www.feightsf.com/new-events/strut-and-f8-present-coflo | F8 | club | 37.77,-122.42 | 1/1 | 12-30 21:00 Strut and F8 present Coflo — F8 - San Francisco Nightclub @ F8 | https://www.feightsf.com
 squarespace https://magictheatre.org/calendar | Magic Theatre | theater | 37.77,-122.42 | 2/2 | 01-10 16:00 Magic Theatre MasterClass @  | https://magictheatre.org
+squarespace https://www.dawnclub.com/music | Dawn Club | music | 37.77,-122.42 | 32/32 | 12-24 17:00 Closed For Christmas @  | https://www.dawnclub.com
 squarespace https://www.studsf.com/calendar | The Stud | club | 37.77,-122.42 | 2/2 | 12-31 22:00 HOT GOTH NEW YEAR'S EVE @ The Stud | https://www.studsf.com
 tribe https://birdbeckett.com | Bird and Beckett | books | 37.77,-122.42 | 32/35 | 12-26 19:30 Duncan James Memorial Quintet, featuring guitarist Ned Boynt @ Bird & Beckett Books & Records | https://birdbeckett.com
 tribe https://fortmason.org | Fort Mason Center | arts | 37.77,-122.42 | 1/7 | 01-17 20:00 BATS IMPROV SHOWS 2026 @  | https://fortmason.org
