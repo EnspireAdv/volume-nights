@@ -341,10 +341,10 @@ _DATED = re.compile(r"\b(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec
 
 
 def bygone(text, first):
-    """Whether nobody has looked after a page for years: last changed more than three years ago, or full of days of long ago and none since.
+    """Whether nobody has looked after a page for years: last changed more than two years ago, or full of days of long ago and none since.
     What it says of every Tuesday was true then."""
     changed, days = [int(y) for y in _CHANGED.findall(text)], [int(y) for y in _DATED.findall(text)]
-    return bool(changed) and max(changed) < first.year - 3 or len(days) > 2 and max(days) < first.year - 1
+    return bool(changed) and max(changed) < first.year - 2 or len(days) > 2 and max(days) < first.year - 1
 
 
 def written(text, at, first, last):

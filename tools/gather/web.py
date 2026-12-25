@@ -145,7 +145,8 @@ class Web:
                     raise Broken("too big")
                 if a.headers.get("Content-Encoding", "").lower() == "gzip":
                     body = zlib.decompressobj(31).decompress(body, 8 * cap)
-                return a.status, a.url, a.headers.get("Content-Type", ""), body
+                changed = re.search(r"\b20(?!0[0-4])\d\d\b", a.headers.get("Last-Modified", ""))
+                return a.status, a.url, a.headers.get("Content-Type", "") + (f"; changed={changed[0]}" if changed else ""), body
         except urllib.error.HTTPError as e:
             with e:
                 body = b""
@@ -214,11 +215,14 @@ class Web:
         status, at, kind, body = self.get(url, **k)
         if status != 200:
             raise Broken(f"answered {status}")
-        found = re.search(r"charset=[\"']?([\w-]+)", kind)
+        found, changed = re.search(r"charset=[\"']?([\w-]+)", kind), re.search(r"changed=(\d+)", kind)
         try:
-            return body.decode(found[1] if found else "utf-8", "replace"), at
+            said = body.decode(found[1] if found else "utf-8", "replace")
         except LookupError:
-            return body.decode("utf-8", "replace"), at
+            said = body.decode("utf-8", "replace")
+        if changed and re.search(r"<html|<body", said[:5000], re.I):  # what the server knows about the page's age, where the page would say it itself
+            said += f'<meta property="article:modified_time" content="{changed[1]}">'
+        return said, at
 
     def json(self, url, missing=None, **ask):
         status, _, _, body = self.get(url, accept="application/json,*/*;q=0.5", **ask)

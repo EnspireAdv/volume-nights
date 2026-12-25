@@ -712,3 +712,13 @@ detroit | https://www.hatchart.org/ | 2nd Tue | 18:30-21:30 | Figure Drawing | H
 detroit | https://www.hatchart.org/ | last Mon | 18:30-21:30 | Figure Drawing | Hatch Headquarters
 el-paso | https://neepcollective.com/trivia | out | .*
 el-paso | https://neepcollective.com/trivia | Wed | 19:00 | Trivia | NEEP Collective
+louisville | https://kbsblues.com/events | out | .*
+louisville | https://kbsblues.com/events | Sun | 18:00 | NOLA-style blues/jazz jam | Lou Lou on Market
+louisville | https://kbsblues.com/events | Mon | 18:00 | Jam Night | Mercurio's Music & RestoBar
+louisville | https://kbsblues.com/events | Tue | 18:00 | Blues jam | Bud's Tavern, Jeffersontown
+louisville | https://kbsblues.com/events | Tue | 20:30 | Open stage | BoomBozz Pizza, Bardstown Road
+louisville | https://kbsblues.com/events | Tue | 20:30 | Tuesday night jam | Stevie Ray's Blues Bar
+louisville | https://kbsblues.com/events | Wed | 20:00 | Open jam | Stevie Ray's Blues Bar
+louisville | https://kbsblues.com/events | Wed | 20:00 | Blues jam | Frank's Whiskey Place
+louisville | https://kbsblues.com/events | Thu | 19:00 | Thursday Night Throwdown | Stevie Ray's Blues Bar
+louisville | https://kbsblues.com/events | Thu | 18:30-21:30 | Jam Night | Mercurio's Music & RestoBar
