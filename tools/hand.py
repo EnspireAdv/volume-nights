@@ -125,7 +125,7 @@ def main(what, *rest):
 
 if __name__ == "__main__":
     words = [x for x in sys.argv[1:] if x != "--try"]
-    if len(words) != {"evenings": 3, "weeks": 3, "season": 2}.get(words[0] if words else "", 0):
+    if len(words) != {"evenings": 3, "weeks": 3, "season": 2}.get(words[0] if words else "", -1):
         sys.exit(__doc__)
     made = main(*words)
     if "--try" not in sys.argv:
