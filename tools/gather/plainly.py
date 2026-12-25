@@ -65,6 +65,11 @@ def lines(el):
     """The text of an element, a line for every block in it."""
     out = [""]
 
+    def add(text):
+        if out[-1][-1:].isalnum() and text[:1].isalnum() and (out[-1][-1:].isdigit() or text[:1].isdigit()):
+            out[-1] += " "  # <b>December 26, 2026</b>8:00 PM
+        out[-1] += text
+
     def walk(x):
         if not isinstance(x.tag, str):
             return
@@ -77,12 +82,15 @@ def lines(el):
             out[-1] += "\u2013 "  # Squarespace leaves out what stands between the hours of an evening
         if x.tag in ("em", "small", "i", "b", "strong") and out[-1][-1:].islower() and (x.text or "")[:1].isupper():
             out.append("")  # <a>Ellis Paul &amp; Friends<em>Beatles Singalong Night!</em></a>
-        out[-1] += gap + (x.text or "")
+        if x.tag in ("sup", "sub"):
+            out[-1] += x.text or ""  # 26<sup>th</sup>
+        else:
+            add(gap + (x.text or ""))
         for y in x:
             walk(y)
             if y.tag in ("em", "i", "b", "strong") and re.search(r"[a-z]{2}$", out[-1]) and (y.tail or "")[:1].isupper():
                 out[-1] += " "  # <b>Wed</b>Reg Run Trivia
-            out[-1] += y.tail or ""
+            add(y.tail or "")
         out[-1] += gap
         if x.tag in BLOCK and out[-1].strip():
             out.append("")
@@ -299,6 +307,8 @@ def grown(text):
             x.drop_tag()  # some systems wrap the whole page in one form, and a menu that nobody closed swallows the rest of it
         elif x.tag != "button" and x.getparent() is not None:
             x.drop_tree()
+    for x in tree.iter("br"):
+        x.tail = " " + (x.tail or "")  # or "December 26, 2026<br>8:00 PM to 11:00 PM" would run together, and begin at eleven
     return tree
 
 
@@ -624,7 +634,7 @@ def dated(tree, at, first, last, loose=None):
                 y = y.getnext()
             if name and parts:
                 parts = [block, *parts]
-        told = squeeze(x.text_content())
+        told = " ".join(lines(x))
         clock = hours_of(told) if len(told) < 60 and not re.search(r"\b(doors?|open|from)\b", told, re.I) else (None, None)
         clock = stamped(x, ends.get(x)) if clock[0] is None else clock
         if clock[0] is not None and clock[1] is None and x in ends and (end := hours_of(squeeze(ends[x].text_content()))[0]) is not None:
