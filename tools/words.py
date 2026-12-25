@@ -6,7 +6,7 @@ import html
 import re
 
 NO = re.compile(r"""\b((bottle|dinner|lunch) service|lego|online|virtual|webinar|zoom|livestream|kids?|children'?s?|toddlers?|playgroup|story ?time|babies|family (event|day|fun|films?|movies?)|teens?|youth|senior center
-|bible|worship|prayer|sermon|sunday school|discipleship|support group|(animal|tiger|panda|bear|lion|elephant|giraffe|penguin|dolphin|walrus|orangutan|cheetah|shark|otter|sloth)s? (chat|feeding|encounter|talk)s?|group therapy for|therapy group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
+|bible|worship|prayer|sermon|sunday school|discipleship|support group|friends of bill|\(aa\)|extended day|(animal|tiger|panda|bear|lion|elephant|giraffe|penguin|dolphin|walrus|orangutan|cheetah|shark|otter|sloth)s? (chat|feeding|encounter|talk)s?|wild encounter|group therapy for|therapy group|recovery|alcoholics|narcotics|aa meeting|grief|al-anon
 |pitch|fundraising program|seminar|certification|cpr|training|bootcamp|job fair|career fair|blood drive|open house|orientation|tax|real estate|investor
 |parking|shuttle|2[- ]for[- ]1|giveaway|vip (package|upgrade)|upgrade|add[- ]on|premium seating|club access|suite rental|gift card|season pass|deposit
 |town ?hall|nlh|nl hold ?'?em|plo|no[- ]limit|cash game|lowest rate|cancell?ed|postponed|sold out|private event|closed|tryouts?|practice|rehearsal|class pack|staff meeting|wheelchair|strip club|male revue|acupuncture|playdate|speed dating for)\b""".replace("\n", ""), re.I)
@@ -23,7 +23,7 @@ MONTH = r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|se
 def squash(text):
     text = html.unescape(html.unescape(text or ""))
     text = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200b-\u200f\u2060\u00ae\u2122\u00a9~*_<>\"\u201c\u201d]", " ", text)
-    return re.sub(r"\s+", " ", text.replace("\u2019", "'").replace("\u2018", "'")).strip(" -\u2013\u2014|:.,!\u2022")
+    return re.sub(r"\s+", " ", text.replace("\u2019", "'").replace("\u2018", "'")).strip(" -\u2013\u2014|:.,!\u2022\u00b7")
 
 
 def calm(text):
@@ -56,11 +56,13 @@ def title(text, venue, city, top=46):
     t = re.sub(r"(?<=the new year with us)\b.+$|(?<=\w{3})\s+[\u2022\u00b7|]\s+([\w'&]+ ){0,3}(floor|rooftop|stage|room|patio|lounge|upstairs|downstairs)$", "", t, flags=re.I)
     t = re.sub(r"^copy of\s+(?=\w{3})|(?<=\w{3})\s+(\(copy\)|facebook (page|event))$|[\s(\u2013-]*\bl[o0]w tickets?( alert)?\b[)\s:!]*", "", t, flags=re.I)
     t = re.sub(r"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(?<!9/11)(/\d{2,4})?\s+(?=(\d{1,2}(:\d\d)?\s*[ap]m\s+)?(?-i:[A-Z][a-z]{2})(?!ce\b))", "", t, flags=re.I)  # "1/20 Wine Dinner"
-    t = re.sub(r"^\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s+(?=\w{3})", "", t, flags=re.I)  # "7:30PM Comedy Show"
+    t = re.sub(r"^(\(\d{1,2}/\d{1,2}(/\d{2,4})?\)\s*)?@?\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s+(?=\w{3})|^00:00\s+", "", t, flags=re.I)  # "7:30PM Comedy Show"
+    t = re.sub(r"^(pre-?registration:?|(we are |we're )?open\s*[\u2013-]|(live )?(band|event)s?:|rotating|book(?= new year)|(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s?[\u2013-]\s?(mon|tue|wed|thu|fri|sat|sun)[a-z]*(?= \w+ \w))\s+(?=\w{2})"
+               r"|(?<=[\w!])(\s*[.,!\u2013-]+\s*doors|[\s.,!\u2013-]+(brought to you by\b.*|\u00b7\s*\d+ for \$.*))$|(?<=ass|nce|rty|ial|son) @ (studio|room|suite|hall) \w{1,2}$", "", t, flags=re.I)
     for _ in range(2):  # what stands behind a name to say when it is
-        t = re.sub(r"(?<=\w)[\s,|:(\u2013\u2014-]+(at\s+)?\d{1,2}(:\d\d\s*([ap]\.?m\.?)?|\s*[ap]\.?m\.?)\s*\)?$|(?<=\w{3})\s*[,|:(\u2013\u2014-]+\s*(on\s+)?(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\)?$", "", t, flags=re.I)
         t = re.sub(r"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+\d{1,2}(:\d\d)?\s*([ap]\.?m\.?)?\s*(-|\u2013|to)\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s*\)?$", "", t, flags=re.I)
-        t = re.sub(rf"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?((0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/(20)?\d\d)?|{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?)\)?$", "", t, flags=re.I)
+        t = re.sub(r"(?<=\w)[\s,|:(\u2013\u2014-]+(at\s+)?\d{1,2}(:\d\d\s*([ap]\.?m\.?)?|\s*[ap]\.?m\.?)\s*\)?$|(?<=\w{3})\s*[,|:(\u2013\u2014-]+\s*(on\s+)?(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\)?$", "", t, flags=re.I)
+        t = re.sub(rf"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+((mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?((0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(/(20)?\d\d)?|{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?(,? 20\d\d)?)\)?[\s,]*$", "", t, flags=re.I)
     t = re.sub(r"(?<=[\w)!?'\u2019])[\s:,-]+([Ff]rom|[Aa]t|[Tt]o|on|for|with|and|or|by|@ ?the|@)\W*$", "", t)  # "Wild Out Wednesday From", when the hours are gone
     if t.startswith("\u00a1") and "!" not in t:
         t += "!"  # squash() took its second half
@@ -88,7 +90,8 @@ def title(text, venue, city, top=46):
                 t = left
     away = rf"[\s,|-]+(in |at |of )?({re.escape(city)}|{re.escape(city)} [A-Z]{{2}})(,? [A-Z]{{2}})?(\s*20\d\d)?$"
     t = re.sub(away, "", t, flags=re.I) or t
-    t = calm(re.sub(r"\s+", " ", t)).strip(" -\u2013\u2014|:.,&")
+    t = calm(re.sub(r"\s+", " ", t)).strip(" -\u2013\u2014|:.,&\u00b7")
+    t = re.sub(r"^[a-z][a-z ]+(?= vs\.? [A-Z])", lambda m: m[0].title(), t)  # "trail blazers vs. Boston Celtics"
     if len(t) > top:
         cut = t[: top + 1].rsplit(" ", 1)[0].split(" ")
         for i, w in enumerate(cut):
@@ -105,7 +108,7 @@ def title(text, venue, city, top=46):
                 cut.pop()
         t = re.sub(away, "", " ".join(cut), flags=re.I)
         t = re.sub(rf"\s+(in|at|of) {re.escape(city.split()[0])}$", "", t, flags=re.I)
-    return t.strip(" -\u2013\u2014|:.,&@/")
+    return t.strip(" -\u2013\u2014|:.,&@/\u00b7")
 
 
 def room(text, city, top=32):

@@ -3,6 +3,8 @@ than anyone could look through keeps its best finds, spread over kinds of evenin
 import re
 from collections import Counter, defaultdict
 
+from words import SMALL
+
 from .find import ELSEWHERE
 
 # Which telling wins when two calendars hold the same event: read by hand, the place itself, tickets, everyone else.
@@ -17,8 +19,13 @@ COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall
                   "pub", "tavern", "restaurant", "grill", "kitchen", "hotel", "church", "gallery", "museum", "community", "city", "university", "building", "studio", "studios", "arts", "art", "square", "street", "north", "south", "east", "west", "garden", "gardens", "inn", "taproom"}
 
 
+# Houses where one evening is like the next, whatever is painted: two a night are enough.
+ALIKE = {"paintingwithatwist.com"}
+
+
 def words(text, empty=EMPTY):
-    return {w for w in re.sub(r"[^a-z0-9 ]", "", text.lower().replace("-", " ").replace("/", " ")).split() if len(w) > 1 and w not in empty}
+    text = re.sub(r"\b(band|dj|mic|class|lesson|dance|game|concert)(e?s)\b", r"\1", text.lower())  # "Live Bands" are the "Live Band"
+    return {w for w in re.sub(r"[^a-z0-9 ]", "", text.replace("-", " ").replace("/", " ")).split() if len(w) > 1 and w not in empty}
 
 
 def whereabouts(venue, city=""):
@@ -45,6 +52,21 @@ def same(a, b):
     if near < 0.1 and len((t1 & t2) - USUALLY) >= 2 and (t1 <= t2 or t2 <= t1):
         return True  # "Elf the Musical", at the theater and again at the company that brings it
     return near < 0.6 and t >= 3 and t >= 0.75 * min(len(t1), len(t2))
+
+
+def spoken(name):
+    """Whether a title reads like a sentence, "Keep the holiday weekend going", and not like the name of something."""
+    said = re.findall(r"[^\W\d_][\w'\u2019]*", re.split(r": | [-\u2013\u2014] ", name)[0])
+    if len(said) < 4 or not words(name) - USUALLY:
+        return False
+    later = [w for w in said[1:] if w.lower() not in SMALL]
+    return sum(w[0].islower() for w in later) > 0.6 * len(later)
+
+
+def named(finds):
+    """What one calendar holds, without the sentences that it says about a thing beside the thing itself: same evening, same hour, same place."""
+    has = {(f[0][0], f[0][8], f[0][4]) for f in finds if not spoken(f[0][3])}
+    return [f for f in finds if not spoken(f[0][3]) or (f[0][0], f[0][8], f[0][4]) not in has]
 
 
 def told_twice(x, y):
@@ -92,7 +114,7 @@ def join(finds, city=""):
         # five painters who open together in one gallery are one evening: two of them stand for it
         crowd = Counter()
         for k in sorted(first.values(), key=lambda k: -k[1]):
-            spot = k[0][4].lower(), k[0][8]
+            spot = k[0][4].lower(), k[0][8] if house(k[0][7]) not in ALIKE else ""
             crowd[spot] += 1
             if crowd[spot] < 3 or k[3] == "hand":
                 out.append(tuple(k[:4]))

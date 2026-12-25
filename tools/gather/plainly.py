@@ -68,6 +68,8 @@ def lines(el):
         if x.tag in BLOCK and out[-1].strip():
             out.append("")
         gap = " " if x.tag == "span" else ""  # often drawn apart, though written without a space
+        if x.tag in ("em", "small", "i", "b", "strong") and out[-1][-1:].islower() and (x.text or "")[:1].isupper():
+            out.append("")  # <a>Ellis Paul &amp; Friends<em>Beatles Singalong Night!</em></a>
         out[-1] += gap + (x.text or "")
         for y in x:
             walk(y)
@@ -218,6 +220,9 @@ def venue_of(block, name=""):
         text = undated(squeeze(" ".join(said) if len(said) < 2 or len(said[0]) < 4 else said[0]))
         if 3 <= len(text) <= 90 and text.lower() != name.lower() and re.match(r"[A-Z\d\u201c\"'(]", text) and not GENERIC.match(text) and not NOPLACE.search(text):
             return text
+    for text in lines(block):  # a line of its own that says "at Spanish Ballroom"
+        if (at := re.fullmatch(r"(?:(?:at|@) )+((?:The )?[A-Z][\w'\u2019.&-]+(?: [\w'\u2019.&-]+){0,5})", text)) and not GENERIC.match(at[1]) and not NOPLACE.search(at[1]) and not hours_of(at[1])[0]:
+            return at[1]
     return ""
 
 

@@ -1,0 +1,235 @@
+# Lines that stand beside events and tell about the house, the door, the kitchen or the page, not about a night. One pattern a line, for the whole of a title, in any case of letters.
+# MONTH stands for any month, DAY for any day of the week.
+([\w'&-]+ ){0,3}(events?|calendar|schedule) 20\d\d
+@?\s*\d{1,2} ?[ap]m
+\d{1,2} (mon|tue|wed|thu|fri|sat|sun)[a-z]*
+20[23]\d
+(20\d\d )?(daytime|evening|day|night|timed) admission
+.*\b\d{2,5} ([NSEW]\.? )?[\w.]+ ([\w.]+ )?(st|ave|blvd|rd|dr|street|avenue|road|drive|boulevard|hwy|highway|pkwy|parkway)\b\.?( [NS][EW]\b)?(,.*)?
+[\d\s,.&/\u2013-]{8,}
+(a|an|the ultimate|the perfect) (\w+ )?(dining|culinary|buffet) experience\b.*
+address
+all ages( (are )?welcome\b.*)?
+(all|daily|weekly|food|drink) specials
+all (skill )?levels( are)? welcome
+announcements?
+apa
+[\W\d]*\d[/:]\d\d[\W\d]*([ap]m)?
+.*\bapp (ios|store|android)\b.*
+arriv(ing|als?)
+[\w' -]+ attire
+(?-i:[A-Z][\w.'-]+( [A-Z][\w.'-]+){0,2}, [A-Z]{2})
+become a member\b.*
+beer garden events?
+beers?
+(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|open level)(( (&|and) |[ /])(beginners?|intermediates?|advanced|adults?|juniors?|seniors?|levels?))*( class(es)?)?
+.*\bboneless \w+
+book
+bottle service\b.*
+.*\b(box office|seating (info|chart|map)|limited menu|taproom (is )?open|no class(es)?|sign[- ]?ups?)\b.*
+(breakfast|brunch|lunch|dinner)( ?(&|and|,|/) ?(breakfast|brunch|lunch|dinner))+
+(building|business) hours( -.*)?
+call for (applications|entries|artists|submissions|art)
+cards fly
+((christmas|new year'?s?)( (day|eve))?|gallery|studio|museum|tasting room|kitchen) hours\b.*
+(christmas|new year'?s?)( (day|eve))?\W+(we('| a)re )?open\b.*
+class dates?\b.*
+.*\bclos(es|ing) (early|at)\b.*
+coming up\b.*
+.*[\w.]+@[\w-]+\.(com|net|org)\b.*
+copy (url|link)
+cost: .*
+creating memorable\b.*
+(current )?(movie|film) schedule\b.*
+.*\b(date|time)( (&|and) time)?: tb[ad]\b.*
+(DAY|family|community) dinners?
+days?
+deadline\b.*
+.+ details
+directions to\b.*
+discover( more)?
+do\d{3}
+donation requests?
+don'?t forget\b.*
+dress( code)?
+early show
+[ecmp][sd]?t\b[\W\d]*((and|[ecmp][sd]?t)\b)?
+education
+(enjoy(?! (the silence|jazz\b|us\b))|featuring|walk-?ins?|call now|sit up front|coming soon|starting at|served|includes?)\b.*
+enter( (site|here))?
+eventbrite
+every ?day:.*
+every DAYs? at\b.*
+(executive|business|express|power) lunch
+experiences?
+(explore|discover|hear|learn|read) our (story|history)\b.*
+featured
+featured (performers?|artists?|acts?)
+festive season
+(food|kitchen)\b[\W\d]*(bar\b[\W\d]*)?
+for (assistance|questions|information|reservations)\b.*
+(format|date): .*
+free (admission|entry)\b.*
+free event
+ga\b.*\b(vip|tables?)\b.*
+general admission\b.*
+give the gift\b.*
+\(gmt.*
+go ahead
+(go |back |return )?to (the )?top
+((google|instagram|facebook|fb|its hours|web|home|events?) )?page
+\W*google maps?
+half off\b.*
+half[- ]price (apps?|appetizers?|sandwiches?|pizzas?|burgers?|wings?|entrees?|menu|food)\b.*
+.*\b(happy hours? every ?day|every ?day happy hours?|late[- ]night menu|join us|(begins?|starts?|ends?|opens?|closes?)( promptly)? (at|on) ((1[0-2]|[1-9])\b(?!\d)|join|noon|midnight|(mon|tues|wednes|thurs|fri|satur|sun)day|MONTH)|first[- ]come)\b.*
+hello
+here
+hours\b.*
+.*\bhours open
+.*\(\.ics\).*
+(important )?(event )?info(rmation)?
+individual events\b.*
+.*\b(in observance|\d+ per person|will meet|featured in|don'?t wait|(have|has) all (the )?tvs|come (unwind|relax))\b.*
+[\d:]+ is the\b.*
+(join )?(the |our )?guest ?list
+know before you go
+later
+late show
+(learn more|hosted by)\b.*
+let us (introduce|help|host|know|take|show|make|cook|cater)\b.*
+(listen|watch|stream) (on|now)\b.*
+looking for\b.*\?
+loyalty cards?
+(lunch|dinner|brunch): .*
+(lunch|dinner|brunch) reservations
+matin[e\u00e9]e
+members only
+.*\b(prix[- ]fixe|tasting|chef'?s?|courses?|limited|nye|eve|day|dinner|holiday|special|theat(er|re)|set) menu
+merch( ?andise)?( (shop|store|table))?
+MONTH \d{1,2}(st|nd|rd|th)?\b\W.*\d.*
+(MONTH)[\W\d]*([ap]m)?[\W\d]*
+(monthly|weekly|nightly|daily)?( on)? ?(every|each) ((first|second|third|fourth|last|1st|2nd|3rd|4th|other) )?(mon|tues|wednes|thurs|fri|satur|sun)days?( night)?
+MONTH (mon|tue|wed|thu|fri|sat|sun)
+((mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?s?\b[\W\d]*((to|and|thru|at)\b[\W\d]*)?)+
+(more|full) details\b.*
+next: .*
+next
+next show
+no (free )?tasting\b.*
+no (public )?((class(es)?|jam|meetings?|trivia|karaoke|tours?|open mic)\b.*|(shows?|music)( (today|tonight|this|on)\b.*)?)
+no (take-?out|outside (food|drinks?)|refunds?|cover|pets|smoking|reservations?|wristband)\b.*
+nothing( from)?
+(not|no longer) available
+now playing
+(no|yes)\. .*
+office 365
+official (web)?site
+on stage( in\b.*)?
+on view
+open call( for\b.*)?
+opening
+open\b.*\b(regular|normal|holiday) hours.*
+opens
+(\w+\W+)?open (til|till|until)\b.*
+open( to)?
+(other )?faqs?
+other info(rmation)?
+our .*\bmenu\b.*
+packages?
+passed (appetizers|apps|hors)\b.*
+(.* )?(power ?ball|mega ?millions)
+premium
+.*\bpre-?orders?\b.*
+presented by\b.*
+previous
+programs?
+(quality|great|excellent|exceptional) (service|hospitality)\b.*
+(read|see|view|show) (all\b.*|more(?! about)\b.*)
+registration( is)? open
+(regular|full|limited) menu\b.*
+regular programming
+request (a |an )?(preview|quote|tour|info\w*)
+(?!without)[\w'\u2019 &-]+ reservations
+reservations (are|is|may|can)\b.*
+(.* )?(reservations?|rsvp|tickets?) required
+reserve( (now|here))?
+.*\b(restaurant|bar|kitchen|doors?|patio|venue|museum|lounge|club|house)( is| re-?)? ?(opens?|closes?)\b.*
+(reverse|late[- ]night|all[- ]day|extended) happy hour
+.*\b(ribs?|wings?|tacos?|burgers?|oysters?|lobster|steaks?|crab|fish|pasta|pizza|beer|wine|drinks?|food|lunch|dinner|brunch|margaritas?|martinis?|cocktails?|bottle|happy hour) specials?
+(.* )?seatings?( reserve)?
+\d+ ([\w-]+ )?(seats?|spots?|courses?)
+see (&|and) do
+see the (lounge|space|room|venue|restaurant|bar|menu)
+((see|view|read) )?(the |our )?(refund |return |cancellation |ticket )?polic(y|ies)
+(see |view )?(the |our )?(full )?(class |show )?schedules?
+select page
+(service )?industry( (&|and) patrons?)? night
+session
+share this\b.*
+show \u00b7 .*
+showcase your\b.*
+show info coming soon\b.*
+show(ing|time)s?
+\d+ (shows?|dates?|performances?|times?) available
+.*, so (don'?t|come|get)\b.*
+(spring|summer|fall|autumn|winter|MONTH)( 20\d\d)? (class |show )?schedule
+([\d:]+ )*table for \d+\b.*
+table (service|reservations?)
+(\d+ taprooms )?closing( @.*)?
+teams? \d+
+.*\btemplate
+(the )?(back ?yard|(living|main|front|back) room|upstairs|downstairs|rooftop|patio|terrace|main (stage|floor|space))( (at|in) .*)?
+the evening
+(the )?(first|last|second|third|1st|2nd|3rd|early|late)? ?seatings?\b.*
+(the )?(music|show|class|event|party|dinner|service|fun|games?|tournament|bingo|trivia|karaoke|dancing|lessons?|storytelling|food|live music) (begins?|starts?)
+(the )?next ([\w']+ )?(class|session|course) (starts|begins)\b.*
+there (are|is) (no|currently)\b.*
+this (class|event|workshop|series)\b.*
+this is some text\b.*
+this show (is|starts|begins|runs)\b.*
+this (show|week)
+this week (&|and\b|at\b|on\b).*
+this year\b.*
+(ticketed|special) events?
+(ticket )?pricing
+ticket sales\b.*
+tickets?\W*( for|rsvp|(and )?details|\(.*\))
+(tickets?|pay|price|cost|admission|entry|suggested)\b.*\$\d.*
+time( (&|and) (location|place)|: to)?
+[\d\u00bc-\u00be ]+ to [\d\u00bc-\u00be ]+
+.*\bto be announced
+travel (&|and) logistics
+(?-i:[Tt]hrough( [a-z]\w*)+)
+(\d|two|three)[- ]course ([\w']+ )?menu
+(\d+|two|three|four|five|six|seven|eight|nine|ten|twelve|multi)[- ]course( (dinner|menu|meal|tasting))?
+united states
+up ?coming( (dates?|events?|shows?))?
+up next
+(venue|parking|ticket|event) info(rmation)?
+view
+.*\bview (photos?|gallery)
+((view|see|download) )?((our|the|food|drinks?|full|pdf) )*menus?
+vip (table )?(reservations?|packages?|tables?)
+watch at home
+we('| a)?re (closing|reopening)\b.*
+(we('| a)re )?open\b.*\b(christmas|new year'?s?|thanksgiving)( (day|eve))?
+(we('| a)re )?open( (today|tonight|now|late|daily|every ?day))?
+website inputs
+(weekly|monthly|daily), .*
+(weekly )?(on )?((mon|tues|wednes|thurs|fri|satur|sun)days?( and )?)+( every week| weekly)?
+weeks?
+welcome
+we (offer|reopen|accept)\b.*
+what is
+what'?s (happening|on|new|up|going on|cooking)( (at|in|this) .*)?
+(when|where|location):.*
+whether you\b.*
+.*\bwill be (open|closed)\b.*
+your (party|event)( (here|at\b.*))?
+@[\w.]+
+\([^()]*\)
+\[\w+\]
+your\b.* (starts|begins|awaits)( here)?
+no (tickets?|reservations?|rsvp|partner|experience|purchase|registration|cover( charge)?|wristband) (is |are )?(needed|required|necessary)\b.*
+the (night|evening|party|event)
+\d{1,2} de [a-z]+( de 20\d\d)?

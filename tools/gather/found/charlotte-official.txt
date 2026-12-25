@@ -1,0 +1,4 @@
+biblio cmlibrary | Charlotte Mecklenburg Library | library | 35.23,-80.84 | 157/517 | 12-28 16:00 LEGO Club @ Independence Regional Library | https://www.cmlibrary.org/calendar
+ical https://campusevents.charlotte.edu/calendar/1.ics#https://campusevents.charlotte.edu | UNC Charlotte | university | 35.23,-80.84 | 30/220 | 01-02 16:00 Charlotte Women's Basketball vs. Tulane @ Halton Arena | https://campusevents.charlotte.edu
+placed https://www.davidson.edu/events https://www.davidson.edu/news-events https://www.davidson.edu/events/serious-concert-music-ii-unexpected-soloists | Davidson College | university | 35.23,-80.84 | 1/2 | 01-26 19:30 Archeology Series Presentation Tess Davis, “Blood Antiquitie @ VAC 117 - Semans Lecture Hall | https://events.davidson.edu
+wix https://www.noda.org/noda-events | NoDa | civic | 35.23,-80.84 | 1/2 | 01-05 18:30 NBA Monthly Meeting @ The Chamber by Wooden Robot | https://noda.org/events/

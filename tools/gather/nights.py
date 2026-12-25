@@ -57,6 +57,7 @@ def calendars(place):
             elif not ours:
                 continue
             reader, address = way.split(" ", 1)
+            address = " ".join(x for n, x in enumerate(address.split(" ")) if not n or not left_alone(x, place[0]))
             same = reader, " ".join(x.rstrip("/") for x in address.split())  # one house may stand on the map under two names
             if same not in seen and not left_alone(address.split(" ")[0], place[0]):
                 seen.add(same)
@@ -66,6 +67,8 @@ def calendars(place):
     out.append(("openmikes", f"{place[1].removesuffix(' County').replace(' ', '+')}-{place[3]} {TOWNS.get(place[0], '')}".strip(), "openmikes.org", "mics", place[4], place[5]))
     out.append(("geeks", "all", "Geeks Who Drink", "mics", place[4], place[5]))
     out.append(("mahj", "all", "MAHJ MAHJ", "mics", place[4], place[5]))
+    out.append(("challenge", "all", "Challenge Entertainment", "mics", place[4], place[5]))
+    out.append(("nightsky", "all", "Night Sky Network", "mics", place[4], place[5]))
     if place[0] == "new-york":
         out.append(("nycparks", "all", "NYC Parks", "civic", place[4], place[5]))
         out.append(("nyctrivia", "all", "NYC Trivia League", "mics", place[4], place[5]))
@@ -145,7 +148,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
 
     def ask(reader, address, kind, zone):
         """What a calendar says. One that serves several cities is asked once, and all of them listen."""
-        if kind != "state" and reader not in ("geeks", "mahj"):
+        if kind != "state" and reader not in ("geeks", "mahj", "challenge", "nightsky"):
             return readers.READERS[reader](web, address, first, last, zone)
         with turns.setdefault((reader, address), threading.Lock()):
             if (reader, address) not in heard:
@@ -160,7 +163,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
             got = tape.hear(mark, lambda: ask(reader, address, kind, place[6]))
             if kind in ("bar", "brewery", "winery", "restaurant", "cafe"):
                 source["games"] = len({e.title for e in got if re.search(r"\bvs?\b", e.title) or GAME.search(e.title)})
-            finds = [f for f in (sift(e, place, source, first, nights, why) for e in got) if f]
+            finds = pick.named([f for f in (sift(e, place, source, first, nights, why) for e in got) if f])
             state[mark] = [today, [[str(first + timedelta(f[0][0])), *f] for f in finds]]
             return place, name, kind, finds, f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}"
         except (Broken, Closed) as e:

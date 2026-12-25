@@ -1,0 +1,2 @@
+localist https://events.dncr.nc.gov | North Carolina Natural and Cultural Resources | state | charlotte | 27/244 | 12-24 16:00 Christmas Eve Nature Hike @ Hammocks Beach State Park | https://events.dncr.nc.gov
+tribe https://nchumanities.org | North Carolina Humanities | state | charlotte | 1/4 | 12-31 18:00 First Night at City of Raleigh Museum @ City of Raleigh Museum | https://nchumanities.org/events

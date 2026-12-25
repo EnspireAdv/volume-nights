@@ -1,0 +1,15 @@
+spothopper https://lasfuentesrestaurant.com/-events?source=header&spot_id=13121&destination=events&promotion=christmas | Las Fuentes Taqueria | restaurant | 32.6848,-97.3524 | 16/16 | 12-25 21:00 Christmas Day Celebration at Las Fuentes @  | http://lasfuentesrestaurant.com
+spothopper https://socialhousefortworth.com/fort-worth-west-7th-entertainment-district-at-artisan-circle-the-social-house-fort-worth-events | The Social House | restaurant | 32.7504,-97.3586 | 4/5 | 12-24 17:00 Social Girl Dinner @  | https://www.socialhousefortworth.com/
+wix https://www.thompsons-bookstore.com/ | Thompson's Bookstore Speakeasy | restaurant | 32.7514,-97.3305 | 2/2 | 12-31 19:00 NYE at Thompson's @ Thompson's Bookstore   Speakeasy | https://thompsonsbookstore.com/
+written https://bedfordicehouse.com https://bedfordicehouse.com/live-music/ | Bedford Ice House Llc | restaurant | 32.811,-97.1723 | 26/26 | 12-30 20:00 Open Mic @  | https://bedfordicehouse.com
+written https://emiliasfortworth.com/ https://emiliasfortworth.com/happenings/ | Emilia's | restaurant | 32.7501,-97.3651 | 7/7 | 12-25 18:00 Live Music @  | https://emiliasfortworth.com/
+written https://greasemonkeyburgers.com/ https://greasemonkeyburgers.com/events/ | The Grease Monkey Mobile Kitchen/Food Truck | restaurant | 32.7136,-97.1643 | 1/1 | 12-26 21:00 Max and Landon @  | http://greasemonkeyburgers.com/
+written https://labistrorestaurant.com/ | La Bistro Italian Grill | restaurant | 32.8608,-97.1813 | 14/14 | 12-25 19:00 LIVE PIANO @  | https://labistrorestaurant.com/
+written https://lockwooddistilling.com https://lockwooddistilling.com/pages/events | Lockwood Distilling Company - Magnolia | restaurant | 32.7303,-97.3409 | 5/5 | 01-05 18:30 TRIVIA @  | https://lockwooddistilling.com
+written https://nimtorestaurant.com/ https://nimtorestaurant.com/live-music/ | Nimto Restaurant & Bar | restaurant | 32.8254,-97.1983 | 7/7 | 12-25 20:00 Live music night @  | http://www.nimtorestaurant.com/
+written https://sickiesburgers.com/ https://sickiesburgers.com/specials-events/ | Sickies Garage Burgers and Brews | restaurant | 32.8642,-97.3138 | 13/13 | 12-29 19:00 Trivia @  | http://sickiesburgers.com/
+written https://thekeg.com/en | The Keg Steakhouse & Bar | cafe | 32.6846,-97.4105 | 14/14 | 12-25 20:00 Live DJ @  | http://www.kegsteakhouse.com
+written https://trulucks.com/locations/southlake-texas/ | Trulucks Southlake | restaurant | 32.8966,-97.2487 | 39/39 | 12-29 18:00 Live piano @  | https://trulucks.com/locations/southlake-texas
+written https://www.aticoftworth.com/ https://www.aticoftworth.com/happenings | Ático | restaurant | 32.7865,-97.3495 | 7/7 | 12-24 18:00 Live music @  | http://aticoftworth.com/
+written https://www.italiannishurst.com/ https://www.italiannishurst.com/special-events | Italianni's | restaurant | 32.8419,-97.1869 | 2/2 | 12-24 16:00 Christmas Eve Dinner @  | http://italiannishurst.com
+written https://www.james-provisions.com/ | James Provisions | restaurant | 32.862,-97.1856 | 2/2 | 12-31 16:00 here @  | http://www.james-provisions.com

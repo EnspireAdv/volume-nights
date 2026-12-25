@@ -1,0 +1,16 @@
+listing https://bluebamboojacksonville.com/ https://bluebamboojacksonville.com/event-calendar/ https://bluebamboojacksonville.com/events/ https://bluebamboojacksonville.com/event/holiday-labubu-package/ | Blue Bamboo | restaurant | 30.1945,-81.6243 | 2/3 | 12-31 17:30 blue bamboo @  | https://bluebamboojacksonville.com/
+spothopper https://casaibericajax.com/events | Casa Iberica Fusion Restaurant | restaurant | 30.2457,-81.6011 | 1/1 | 01-22 19:00 Ruperto Y Cachita @  | http://Www.casaibericajax.com/
+tribe https://riversideliquors.biz | Riverside Liquors | restaurant | 30.3117,-81.6941 | 1/1 | 02-06 18:00 RIVERSIDE WINEFEST 2026 #2! @  | http://riversideliquors.biz
+wix https://www.cafesanmarco.com/event-list | Bar San Marco | restaurant | 30.3109,-81.6607 | 2/2 | 12-25 18:00 Jazz Fridays @ Bar   San Marco | http://barsanmarco.com/
+wix https://www.eatalderoak.com/events | Alder & Oak | restaurant | 30.321,-81.6748 | 3/3 | 12-31 21:00 Midnight & Meze at the Beach: New Year's Eve @ Alder & Oak Jax Beach | http://www.eatalderoak.com/
+written http://lolasburritojoint.com/ | Lola's Burrito & Burger Joint | restaurant | 30.31,-81.6934 | 7/7 | 12-24 19:00 Team Trivia @  | http://lolasburritojoint.com/
+written http://moondogpiehouse.com/ | Moon Dog Pie House | restaurant | 30.1239,-81.6238 | 12/12 | 12-29 19:00 Trivia @  | http://moondogpiehouse.com/
+written https://14prime.com/ | 14 Prime | cafe | 30.2442,-81.5208 | 1/2 | 02-01 18:30 An Exclusive Wine Dinner with Chris Carpenter @  | https://14prime.com/
+written https://cafecitojax.com/ https://cafecitojax.com/calendar | cafecito | cafe | 30.3135,-81.6952 | 1/1 | 12-26 20:30 see the lounge @  | http://cafecitojax.com/
+written https://matthewsrestaurant.com/ | Matthew's Restaurant | restaurant | 30.3039,-81.6524 | 2/2 | 12-31 16:30 San marco's best kept secret @  | http://matthewsrestaurant.com
+written https://solunecoffee.com/ | Solune Coffee | cafe | 30.3192,-81.6949 | 24/25 | 01-06 18:00 Thu 3 Bard: Songwriter Support Group @  | http://www.solunecoffee.com/
+written https://terragaucha.com/ https://terragaucha.com/promotions-and-events/ | Terra Gaucha Brazilian Steakhouse | restaurant | 30.2636,-81.5566 | 7/7 | 01-28 18:00 The Prisoner Wine Dinner @  | https://terragaucha.com/
+written https://thesoutherngrilljax.com/ https://thesoutherngrilljax.com/events/ https://thesoutherngrilljax.com/live-music/ | The Southern Grill | restaurant | 30.3177,-81.6575 | 31/31 | 12-28 18:30 Live Music @  | http://southerngrilljax.com/
+written https://www.enzas.net/ https://www.enzas.net/live-music | Enza's Italian Restaurant | restaurant | 30.1861,-81.6265 | 45/45 | 12-28 16:00 Live piano @  | http://www.enzas.net/
+written https://www.gaacafe.com/ https://www.gaacafe.com/events https://www.gaacafe.com/activities---event | Gaa Cafe | cafe | 30.2195,-81.5557 | 28/28 | 12-24 17:00 Karaoke Night @  | http://GaaCafe.com/
+written https://www.thecasbahcafe.com/ https://www.thecasbahcafe.com/events | Casbah Cafe | restaurant | 30.2957,-81.7046 | 19/19 | 12-30 20:00 Trivia @  | http://thecasbahcafe.com/

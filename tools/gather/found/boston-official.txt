@@ -1,0 +1,10 @@
+biblio bpl | Boston Public Library | library | 42.36,-71.06 | 357/1047 | 12-28 16:00 LEGO Club (ages 5-12) @ Codman Square Library | https://bpl.bibliocommons.com/v2/events
+ical https://calendar.mit.edu/calendar.ics#https://calendar.mit.edu/calendar | MIT | university | 42.36,-71.06 | 130/731 | 12-28 16:15 LitTea @ Building 14, 417 | https://calendar.mit.edu
+ical https://events.bc.edu/calendar/1.ics#https://events.bc.edu | Boston College | university | 42.36,-71.06 | 49/117 | 12-31 18:30 Boston College Women's Hockey vs Bemidji State University @ Conte Forum | https://events.bc.edu
+ical https://www.downtownboston.org/event/?ical=1#https://www.downtownboston.org/events/ | Downtown Boston | civic | 42.36,-71.06 | 9/29 | 12-25 19:30 Sister’s Christmas Catechism: The Mystery of the Magi’s Gold @ The Charles Playhouse, 74 Warrenton Stre | https://www.downtownboston.org/events
+localist https://calendar.northeastern.edu | Northeastern University | university | 42.36,-71.06 | 12/18 | 01-07 19:00 Men's Basketball vs. William & Mary @ Solomon Court | https://calendar.northeastern.edu
+simpleview https://www.meetboston.com | Meet Boston | civic | 42.36,-71.06 | 141/254 | 12-24 16:00 Newbury Woods Lighting at Lyrik @ Lyrik Back Bay Boston | https://www.meetboston.com/events/
+tribe https://harvardsquare.com | Harvard Square | civic | 42.36,-71.06 | 137/164 | 12-24 17:00 Live Music @ Noir Bar @ Noir Bar | https://www.harvardsquare.com/events/
+tribe https://www.downtownboston.org | Downtown Boston | civic | 42.36,-71.06 | 46/119 | 12-24 19:30 Sister’s Christmas Catechism: The Mystery of the Magi’s Gold @ The Charles Playhouse | https://www.downtownboston.org/events
+trumba gazette | Harvard | university | 42.36,-71.06 | 7/410 | 12-24 17:00 Christmas Eve Service @ The Memorial Church of Harvard Universit | https://www.harvard.edu/events/
+trumba tufts | Tufts University | university | 42.36,-71.06 | 3/13 | 01-12 17:30 Fresco in Mexico - Tufts SMFA Summer Program @ Zoom: tufts.zoom.us… | https://events.tufts.edu

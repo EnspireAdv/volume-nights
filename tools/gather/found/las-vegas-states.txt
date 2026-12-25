@@ -1,0 +1,3 @@
+listing https://parks.nv.gov/events https://parks.nv.gov/events/P5 https://parks.nv.gov/events/P10 https://parks.nv.gov/events/yoga | Nevada State Parks | state | las-vegas | 1/3 | 12-26 13:00 Pop-Up Paleo Lab @ Ice Age Fossils State Park | https://parks.nv.gov/events
+placed https://www.lasvegasnvmuseum.org/events/ | Nevada State Museum, Las Vegas | state | las-vegas | 1/10 | 12-26 11:00 Discovery Saturdays @ Nevada State Museum, Las Vegas | https://www.lasvegasnvmuseum.org/events
+squarespace https://www.nevadahumanities.org/events | Nevada Humanities | state | las-vegas | 1/2 | 01-06 17:00 Artifacts: A Life Viewed Through the Objects Left Behind — E @ Nevada Humanities Program Gallery | https://www.nevadahumanities.org/events

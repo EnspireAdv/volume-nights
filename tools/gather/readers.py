@@ -1173,6 +1173,47 @@ def mahj(web, _, first, last, zone):
     return out
 
 
+def challenge(web, _, first, last, zone):
+    """Challenge Entertainment: the quizzes, music bingos and polls it holds in bars, for the whole country at once, date by date."""
+    told, out = web.json("https://challengeentertainment.com/wp-content/uploads/ce-shows/shows.json"), []
+    for x in told.get("shows") or []:
+        bar, minutes = x.get("venue") or {}, plainly.hours_of(x.get("time") or "")[0]
+        lat, lon = number(bar.get("lat")), number(bar.get("lng"))
+        if lat is None or lon is None:
+            lat, lon = around_us(bar.get("city") or "", bar.get("state") or "") or (None, None)
+        if minutes is None or lat is None:
+            continue
+        name = plain(((told.get("games") or {}).get(x.get("prod")) or {}).get("label") or re.sub(r"\(.*?\)", "", x.get("pname") or ""))
+        for day in x.get("dates") or []:
+            if not day.get("c") and first <= (on := date.fromisoformat(day["d"])) <= last:  # c: this one is cancelled
+                out.append(Event(name, plain(bar.get("name")), datetime.combine(on, datetime.min.time()) + timedelta(minutes=minutes), None, x.get("url") or "", "", "trivia, bar", "", plain(bar.get("city")), lat, lon, x.get("freq") == "Weekly"))
+    return out
+
+
+def nightsky(web, _, first, last, zone):
+    """NASA's Night Sky Network: the evenings that astronomy clubs all over the country open to everyone, asked for the way its own calendar asks."""
+    out, seen = [], 0
+    while seen < 2000:
+        got = web.json(f"https://nightsky.jpl.nasa.gov/json/events/?view=list&sort=start_date&event_date_begin={first}&event_date_end={last}&location_type=none&offset={seen}&limit=100")
+        rows = got.get("events") or []
+        for e in rows:
+            on, (start, end) = re.search(r"(\d+)/(\d+)/(\d{4})", e.get("date_display") or ""), plainly.hours_of(f"{e.get('start_time_display') or ''} - {e.get('end_time_display') or ''}".strip(" -"))
+            if not on or start is None or e.get("event_status_display") or e.get("end_date_display") or e.get("event_type") not in ("community", "club", "observing"):
+                continue
+            lat, lon = number(e.get("lat")), number(e.get("lon"))
+            if lat is None or lon is None:
+                lat, lon = around_us(e.get("city") or "", e.get("state") or "") or (None, None)
+            if lat is None:
+                continue
+            day = datetime(int(on[3]), int(on[1]), int(on[2]))
+            out.append(Event(plain(e.get("title")), plain(e.get("facility_name")) or plain(e.get("address1")) or plain(e.get("club")), day + timedelta(minutes=start), day + timedelta(minutes=end + 1440 * (end < start)) if end is not None else None,
+                             f"https://nightsky.jpl.nasa.gov/events/{e.get('event_id')}/", "", "astronomy", "", plain(e.get("city")), lat, lon, beside=plain(e.get("club"))))
+        seen += len(rows)
+        if not rows or not got.get("has_more"):
+            break
+    return out
+
+
 _ON = re.compile(rf"(?:{plainly._M}(?:\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\b)?|\b(?P<m2>1?\d)/(?P<d2>[0-3]?\d)\b)(?:,?\s*(?P<y>20\d\d))?", re.I)
 
 
@@ -1293,4 +1334,4 @@ def ticketed(lines, first, last):
                      number(pick(row, "venuelatitude")), number(pick(row, "venuelongitude")), big=pick(row, "hotevent").lower() == "true"), pick(row, "venuestatecode"), segment, genre)
 
 
-READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, mahj, openmikes, geeks, nyctrivia, nycparks, crowdwork, tnew)}
+READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, mahj, challenge, nightsky, openmikes, geeks, nyctrivia, nycparks, crowdwork, tnew)}
