@@ -2,12 +2,15 @@
 import argparse
 import json
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 import zlib
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -117,12 +120,21 @@ def again(city):
     return list(out.values())
 
 
-def searching(out, places, rounds, record, play, most, until, own):
+def waiting(lists, places, day):
+    """Of the places on our lists the ones that have no calendar in found/ yet: all of them, or the seventh whose turn it is on this day of the week."""
+    has = {p[0]: {host(x) for f in (HERE / "found").glob(f"{p[0]}-*.txt") for x in re.findall(r"https?://[^\s|]+", f.read_text())} for p in places}
+    return {which: {city: [s for s in by.get(city, []) if host(s[2]) not in seen and not find.left_alone(s[2], city) and day in ("all", str(zlib.crc32(host(s[2]).encode()) % 7))]
+                    for city, seen in has.items()} for which, by in lists.items()}
+
+
+def searching(out, places, rounds, record, play, most, until, own, day=""):
     """Looks at every official calendar, every place we know and every place on the open map, and writes found/<city>-<round>.txt.
     A city in own gets only the rounds that are named there."""
     usual, rounds = rounds, [r for r in ("found", "official", "known", "clubs", "states", "rest", "map", "tables") if r in rounds or any(r in some for some in own.values())]
     first, last = window()
     lists, report, asked = {"official": listed("official.txt"), "known": known(), "clubs": listed("clubs.txt"), "states": states()}, [], Counter()
+    if day:
+        lists = waiting(lists, places, day)
     if not play and {"map", "tables"} & set(rounds):
         began = time.time()
         there = overture.around(places, find.REACH)
@@ -163,6 +175,32 @@ def searching(out, places, rounds, record, play, most, until, own):
 
 def host(site):
     return site.split("/")[2].lower().removeprefix("www.")
+
+
+def one_more_look(out, places, before, minutes):
+    """Looks again at the places on our lists that have no calendar yet, all of them the first time and then each once a week, and reads what can be read
+    there now. It all goes to <out>/new, where somebody checks it before it joins found/ and the nights. Each half is a program of its own with a time
+    limit: no strange page may cost the nights."""
+    new, seen = out / "new", Path(tempfile.mkdtemp())
+    new.mkdir(exist_ok=True)
+    day = date.today().weekday() if before and (before / "new").exists() else "all"
+    try:
+        for job in (["find", "--waiting", day, "--rounds", "known,official,clubs,states", "--minutes", minutes, "--out", seen], ["nights", "--found", seen / "found", "--out", new]):
+            with open(seen / "said.txt", "w") as said:
+                subprocess.run([str(x) for x in (sys.executable, "-X", "utf8", "-m", "gather", *job, "--only", ",".join(p[0] for p in places))], cwd=HERE.parent, stdin=subprocess.DEVNULL, stdout=said,
+                               stderr=subprocess.STDOUT, timeout=60 * minutes * 2, check=True, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        went = "looked at"
+    except (OSError, subprocess.SubprocessError) as e:
+        went = f"{type(e).__name__} while looking at"
+    for f in new.glob("*.json"):
+        f.unlink()  # the app would not look for them, but somebody else might take them for the nights
+    count = []
+    for folder in ("how", "found"):
+        lines = [f"{f.stem} | " + re.sub(r"[A-Za-z]:\\[^|'\"]*", "...", line) for f in sorted((seen / folder).glob("*.txt")) for line in f.read_text().splitlines() if line]  # without the folders of this computer
+        (new / f"{folder}.txt").write_text("\n".join(lines) + "\n")
+        count.append(len(lines))
+    shutil.rmtree(seen, ignore_errors=True)
+    print(went, count[0], "places without a calendar,", count[1], "calendars there now")
 
 
 # Why a visit may well end better another time.
@@ -236,6 +274,9 @@ def main():
     p.add_argument("--out", default="/tmp/nights")
     p.add_argument("--before", default="", help="the folder of the last reading, for sites that are down today")
     p.add_argument("--rounds", default="official,known,clubs,states,map,tables", help="find: what to look at; found stands for the calendars that are known already, rest for the places that gave no answer")
+    p.add_argument("--waiting", default="", help="find: only the places that have no calendar yet, all of them or the seventh of one day, 0 for Monday to 6")
+    p.add_argument("--found", default="", help="nights: only the calendars in this folder, and nothing else")
+    p.add_argument("--more", type=float, default=10, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
     p.add_argument("--most", type=int, default=0, help="find: at most this many places in every round, a sample for a trial")
     p.add_argument("--minutes", type=float, default=80, help="find: stop looking after so many minutes and keep what was found")
     p.add_argument("--record", action="store_true", help="also keep what was read: nights in tape.json.gz, find in pages/")
@@ -249,9 +290,14 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     first, last = window()
     play = Path(a.play) if a.play else None
-    {"find": lambda: searching(out, places, a.rounds.split(","), a.record, play, a.most, began + a.minutes * 60, {k: v for k, v in only.items() if v}), "samples": lambda: samples(out),
+    {"find": lambda: searching(out, places, a.rounds.split(","), a.record, play, a.most, began + a.minutes * 60, {k: v for k, v in only.items() if v}, a.waiting), "samples": lambda: samples(out),
      "together": lambda: together([Path(f) for f in a.of.split(",")], places),
-     "nights": lambda: nights.gather(out, places, first, last, Path(a.before) if a.before else None, play, a.record, json.loads(Path(a.hand).read_text()))}[a.do]()
+     "nights": lambda: nights.gather(out, places, first, last, Path(a.before) if a.before else None, play, a.record, [] if a.found else json.loads(Path(a.hand).read_text()), Path(a.found) if a.found else None)}[a.do]()
+    if a.do == "nights" and a.more and not (play or a.found):
+        try:
+            one_more_look(out, places, Path(a.before) if a.before else None, a.more)
+        except Exception as e:  # the nights are there already
+            print("the look at places without a calendar broke off:", type(e).__name__, e)
     print("took", round(time.time() - began), "seconds")
 
 

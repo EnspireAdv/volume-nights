@@ -557,7 +557,13 @@ def written(web, address, first, last, zone):
     """Any page that simply writes its events down for people to read (plainly.py). More addresses may follow, separated by spaces."""
     out = {}
     for text, at in leaves(web, address, first, last):
-        for name, start, end, link, price, again, _, venue, beside in plainly.written(text, at, first, last):
+        said = plainly.written(text, at, first, last)
+        if STACK.search(text):  # what stands in a list with marks of its own is read by them, and only what comes back every week by the words
+            exact = stacked(text, at, first, last)
+            out |= {(e.title.lower(), e.start): e for e in exact}
+            runs = {e.title.lower() for e in exact if e.end and e.end - e.start > timedelta(hours=20)}  # "January 30 to February 7": the evenings in between stand in its words
+            said = [e for e in said if e[5] or e[0].lower() in runs] + [e for e in plainly.written(STACK.sub("", text), at, first, last) if not e[5]]
+        for name, start, end, link, price, again, _, venue, beside in said:
             out.setdefault((name.lower(), start), Event(name, venue, start, end, link, price, again=again, beside=beside))
     places = Counter(e.beside for e in out.values() if e.beside)
     if len(places) > 3 and places.total() > max(len(out) * 0.6, 2 * len(places)):  # the same few names stand beside many events: those are the places
@@ -613,7 +619,7 @@ def listing(web, address, first, last, zone):
                 left -= 1
                 try:
                     said = web.notes[link] = {"read": str(today), **opened(web, link, set(days), first, zone)}
-                except Broken:
+                except (Broken, Closed):  # one evening whose tickets are sold where programs may not look must not cost the others
                     pass
         if said and len(days) == 2 and (max(days) - min(days)).days == 1:
             this, that = (said["hours"].get(str(on)) for on in sorted(days))
@@ -643,7 +649,7 @@ def placed(web, address, first, last, zone):
                     left -= 1
                     try:
                         said = web.notes[e.url] = {"read": str(today), **opened(web, e.url, {e.start.date()}, first, zone)}
-                    except Broken:
+                    except (Broken, Closed):
                         pass
             if said and said["place"][0]:
                 where[e.title] = said
@@ -857,40 +863,49 @@ def clocks(both, shown=Counter()):
 
 # ---- site builders that small places use ----
 
+STACK = re.compile(r"<article[^>]*class=\"[^\"]*eventlist-event.*?</article>", re.S)
+
+
+def stacked(text, at, first, last):
+    """The list of events that Squarespace draws, exactly as its marks say."""
+    out = []
+    for block in STACK.findall(text):
+        name = re.search(r"class=\"[^\"]*eventlist-title-link[^\"]*\"[^>]*>(.*?)</a>|<h1[^>]*eventlist-title[^>]*>(.*?)</h1>", block, re.S)
+        link = re.search(r"href=\"([^\"]+)\"[^>]*class=\"[^\"]*eventlist-title-link|class=\"[^\"]*eventlist-title-link[^\"]*\"[^>]*href=\"([^\"]+)\"|<a[^>]*href=\"([^\"]+)\"", block)
+        days = re.findall(r"datetime=\"(\d{4}-\d\d-\d\d)\"", block)
+        hours = re.findall(r"<time[^>]*class=\"[^\"]*event-time-(?:12hr|localized)[^>]*>\s*(\d{1,2}):(\d\d)(?:\s*([AP])\.?M)?", block, re.I)
+        on = re.findall(r"<time[^>]*class=\"[^\"]*event-time-(?:12hr|localized)[^>]*datetime=\"(\d{4}-\d\d-\d\d)\"", block)
+        if not name or not days or not hours:
+            continue
+        day = date.fromisoformat((on or days)[0])
+        clock = [datetime.combine(day, datetime.min.time()) + timedelta(hours=int(h) % 12 + 12 * (ap.upper() == "P") if ap else int(h), minutes=int(m)) for h, m, ap in hours[:2]]
+        end = clock[1] if len(clock) > 1 else None
+        if end and len(on) > 1 and on[1] != on[0]:
+            end += date.fromisoformat(on[1]) - day
+        elif end and end <= clock[0]:
+            end += timedelta(1)
+        show = re.search(r"\bshow(?: ?times?|s)?(?: (?:starts?|begins?))?(?: at)?:? ?(\d{1,2})(?::(\d\d))? ?([ap])\.?m", plain(block), re.I)
+        if show and end:  # some give the hours of the house, and say below when the show is
+            begins = datetime.combine(day, datetime.min.time()) + timedelta(hours=int(show[1]) % 12 + 12 * (show[3].lower() == "p"), minutes=int(show[2] or 0))
+            clock[0] = begins if clock[0] < begins < min(end, clock[0] + timedelta(hours=4)) else clock[0]
+        called = plain(next(g for g in name.groups() if g is not None))
+        if not plainly.undated(called):  # "Saturday, December 26": who is on stands below it
+            below = re.search(r"class=\"eventlist-(?:excerpt|description)\"[^>]*>(.*?)</div>", block, re.S)
+            called = ", ".join([s for p in re.split(r"</?(?:p|br|h\d|li)\b[^>]*>", below[1]) if (s := plainly.fit(plain(p))) and not re.search(r"\btba\b|presents\W*$", s, re.I)][:3]) if below else ""
+        place = re.search(r"eventlist-meta-address[^>]*>(.*?)(<a |<span class=\"eventlist-meta-address-maplink|</li>)", block, re.S)
+        url = urllib.parse.urljoin(at, html.unescape(next((g for g in link.groups() if g), ""))) if link else at
+        if first <= day <= last and called:
+            out.append(Event(called, plain(place[1]) if place else "", clock[0], end, url))
+    return out
+
+
 def squarespace(web, address, first, last, zone):
     """The events page of a Squarespace site, as a visitor sees it."""
     out = []
     for text, at in leaves(web, address, first, last):
         if "eventlist" not in text:
             raise Broken("no list of events on the page")
-        for block in re.split(r"<article[^>]*class=\"[^\"]*eventlist-event", text)[1:]:
-            block = block.split("</article>")[0]
-            name = re.search(r"class=\"[^\"]*eventlist-title-link[^\"]*\"[^>]*>(.*?)</a>|<h1[^>]*eventlist-title[^>]*>(.*?)</h1>", block, re.S)
-            link = re.search(r"href=\"([^\"]+)\"[^>]*class=\"[^\"]*eventlist-title-link|class=\"[^\"]*eventlist-title-link[^\"]*\"[^>]*href=\"([^\"]+)\"|<a[^>]*href=\"([^\"]+)\"", block)
-            days = re.findall(r"datetime=\"(\d{4}-\d\d-\d\d)\"", block)
-            hours = re.findall(r"<time[^>]*class=\"[^\"]*event-time-(?:12hr|localized)[^>]*>\s*(\d{1,2}):(\d\d)(?:\s*([AP])\.?M)?", block, re.I)
-            on = re.findall(r"<time[^>]*class=\"[^\"]*event-time-(?:12hr|localized)[^>]*datetime=\"(\d{4}-\d\d-\d\d)\"", block)
-            if not name or not days or not hours:
-                continue
-            day = date.fromisoformat((on or days)[0])
-            clock = [datetime.combine(day, datetime.min.time()) + timedelta(hours=int(h) % 12 + 12 * (ap.upper() == "P") if ap else int(h), minutes=int(m)) for h, m, ap in hours[:2]]
-            end = clock[1] if len(clock) > 1 else None
-            if end and len(on) > 1 and on[1] != on[0]:
-                end += date.fromisoformat(on[1]) - day
-            elif end and end <= clock[0]:
-                end += timedelta(1)
-            show = re.search(r"\bshow(?: ?times?|s)?(?: (?:starts?|begins?))?(?: at)?:? ?(\d{1,2})(?::(\d\d))? ?([ap])\.?m", plain(block), re.I)
-            if show and end:  # some give the hours of the house, and say below when the show is
-                begins = datetime.combine(day, datetime.min.time()) + timedelta(hours=int(show[1]) % 12 + 12 * (show[3].lower() == "p"), minutes=int(show[2] or 0))
-                clock[0] = begins if clock[0] < begins < min(end, clock[0] + timedelta(hours=4)) else clock[0]
-            called = plain(next(g for g in name.groups() if g is not None))
-            if not plainly.undated(called):  # "Saturday, December 26": who is on stands below it
-                below = re.search(r"class=\"eventlist-(?:excerpt|description)\"[^>]*>(.*?)</div>", block, re.S)
-                called = ", ".join([s for p in re.split(r"</?(?:p|br|h\d|li)\b[^>]*>", below[1]) if (s := plainly.fit(plain(p))) and not re.search(r"\btba\b|presents\W*$", s, re.I)][:3]) if below else ""
-            place = re.search(r"eventlist-meta-address[^>]*>(.*?)(<a |<span class=\"eventlist-meta-address-maplink|</li>)", block, re.S)
-            url = urllib.parse.urljoin(at, html.unescape(next((g for g in link.groups() if g), ""))) if link else at
-            if first <= day <= last and called:
-                out.append(Event(called, plain(place[1]) if place else "", clock[0], end, url))
+        out += stacked(text, at, first, last)
     return out
 
 
@@ -1071,7 +1086,7 @@ def opencities(web, address, first, last, zone):
                 left -= 1
                 try:
                     said = web.notes[link] = {"read": str(today), **event_of_city(web, link, street, first, last)}
-                except Broken:
+                except (Broken, Closed):
                     pass
             if said:
                 name = name or said["list"]

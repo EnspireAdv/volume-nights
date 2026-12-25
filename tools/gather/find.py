@@ -302,6 +302,7 @@ def look(web, place, zone, first, last, told, city="", sure=False, zips=""):
     return best[:3], "read" if good else "unread: " + " ".join(a for _, a in pages) if ahead else "no events page"
 
 
+VISITS = 60  # at a time on each processor: four processors' worth is what a home connection carries with ease
 DATED = re.compile(rb"20(26|27)-?(12|01|02)-?\d\d|\b(december|january|february|dec|jan|feb)\b\.?,?\s+\d{1,2}\b|\b(12|0?[12])/\d{1,2}(/(20)?2[67])\b", re.I)
 
 
@@ -333,7 +334,7 @@ def batch(job):
                     shelf.put(url, *said)
         return place[0], which, spot, good, " ".join(how.replace("|", "/").split()), tells
 
-    with ThreadPoolExecutor(160) as pool:
+    with ThreadPoolExecutor(VISITS) as pool:
         got = list(pool.map(one, work))
     for shelf in shelves.values():
         shelf.close()
@@ -343,7 +344,7 @@ def batch(job):
 def visits(work, first, last, out, record=False, play=None, until=1e12):
     """Visits places, [(city, round, place)], the most promising first. Writes found/<city>-<round>.txt and how/<city>-<round>.txt, and gives back
     what there is to tell of each round, and the places that asked us to come back later."""
-    cores = 1 if len(work) < 200 else os.cpu_count() or 1
+    cores = 1 if len(work) < 200 else min(4, os.cpu_count() or 1)
     for folder in ("found", "how", "pages") if record else ("found", "how"):
         (out / folder).mkdir(exist_ok=True)
     jobs = [(n, work[n::cores], first, last, play, out / "pages" if record else None, until) for n in range(cores)]

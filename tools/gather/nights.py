@@ -42,10 +42,10 @@ TOWNS = {"atlanta": "Decatur-GA Marietta-GA", "austin": "Round+Rock-TX", "boston
          "san-diego": "La+Mesa-CA Oceanside-CA Encinitas-CA Escondido-CA Carlsbad-CA El+Cajon-CA", "san-francisco": "Oakland-CA Berkeley-CA", "san-jose": "Campbell-CA Santa+Clara-CA Mountain+View-CA Los+Gatos-CA", "seattle": "Bellevue-WA Kirkland-WA", "washington": "Arlington-VA Alexandria-VA Silver+Spring-MD"}
 
 
-def calendars(place):
-    """What to read for one city: [(reader, address, name, kind, lat, lon)]."""
+def calendars(place, found=None):
+    """What to read for one city: [(reader, address, name, kind, lat, lon)]. Only what stands in a folder of its own, if there is one."""
     out, seen = [], set()
-    for f in sorted((HERE / "found").glob("*.txt"), key=lambda f: (f.stem.rpartition("-")[2] in ("map", "tables", "rest"), f.name)):  # what somebody wrote down knows a name better than the map
+    for f in sorted((found or HERE / "found").glob("*.txt"), key=lambda f: (f.stem.rpartition("-")[2] in ("map", "tables", "rest"), f.name)):  # what somebody wrote down knows a name better than the map
         ours = f.name.startswith(f"{place[0]}-")
         if not ours and not f.name.endswith("-states.txt"):
             continue
@@ -67,6 +67,8 @@ def calendars(place):
                 out.append((reader, address, name, kind, *map(float, at.split(","))))
     fed = {x[1].split("/")[2].removeprefix("www.") for x in out if x[0] == "tribe"}
     out = [x for x in out if not (x[0] == "ical" and "ical=1" in x[1] and x[1].split("/")[2].removeprefix("www.") in fed)]  # the same calendar once more as a file, sometimes by another clock
+    if found:
+        return out
     if place[0] in REGIONS:
         out.append(("nineteen", REGIONS[place[0]], "19hz", "electronic", place[4], place[5]))
     out.append(("openmikes", f"{place[1].removesuffix(' County').replace(' ', '+')}-{place[3]} {TOWNS.get(place[0], '')}".strip(), "openmikes.org", "mics", place[4], place[5]))
@@ -137,7 +139,7 @@ def folded(rows, nights):
     return out
 
 
-def gather(out, places, first, last, before, play=None, record=False, cities=()):
+def gather(out, places, first, last, before, play=None, record=False, cities=(), found=None):
     tape = Tape(play)
     first, last = tape.window(first, last)
     nights = (last - first).days + 1
@@ -192,11 +194,11 @@ def gather(out, places, first, last, before, play=None, record=False, cities=())
                 finds.append(([n, *row[1:]], good, k))
         return place, name, kind, finds, f"   = {mark}  {said}; kept {len(finds)} from {day}"
 
-    jobs = [(p, c) for p in places for c in calendars(p)]
+    jobs = [(p, c) for p in places for c in calendars(p, found)]
     with ThreadPoolExecutor(160) as pool:
-        sold = {} if tape.playing else pool.submit(tickets, web, places, first, last, report)
+        sold = {} if tape.playing or found else pool.submit(tickets, web, places, first, last, report)
         answers = list(pool.map(one, jobs))
-        sold = {p[0]: tape.hear(f"{p[0]} tickets", lambda: sold.result().get(p[0], [])) for p in places}
+        sold = {p[0]: tape.hear(f"{p[0]} tickets", lambda: sold.result().get(p[0], [])) for p in places} if not found else {}
     if record:
         tape.save(out / "tape.json.gz")
     by, lines = defaultdict(list), defaultdict(list)

@@ -23,8 +23,8 @@ DAYS = [re.compile(p, re.I) for p in (
     r"\b(?P<y>20\d\d)-(?P<m>\d\d)-(?P<d>\d\d)(?:T(?P<at>\d\d:\d\d))?",
 )]
 LATE = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?:pm)?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<end>midnight|close|closing|late)\b", re.I)
-HOUR = re.compile(r"(?<![\d$:])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b\.?|\b(?P<noon>noon|midnight)\b(?!['\u2019]|\s+(?!to\b|until\b|till?\b|on\b|and\b)[a-z])", re.I)
-SPAN = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.](?P<n>[0-5]\d))?\s*m?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.](?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
+HOUR = re.compile(r"(?<![\d$:])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.]?(?P<n>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b\.?|\b(?P<noon>noon|midnight)\b(?!['\u2019]|\s+(?!to\b|until\b|till?\b|on\b|and\b)[a-z])", re.I)
+SPAN = re.compile(r"(?<![\d$:/])(?<!\d\.)(?P<h>1[0-2]|0?[1-9])(?:[:.]?(?P<n>[0-5]\d))?\s*m?\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?P<h2>1[0-2]|0?[1-9])(?:[:.]?(?P<n2>[0-5]\d))?\s*(?P<half>[ap])\.?\s?m\b", re.I)
 # An evening's hours, torn apart by the page: what the first piece ends with, and what the second begins with.
 _FROM = re.compile(r"(?:\d:[0-5]\d|\d\s*[ap]\.?m\.?|^\d{1,2})\s*(?:-|\u2013|\u2014|to|until|till?)$", re.I)
 _UNTIL = re.compile(r"\d{1,2}(?:[:.][0-5]\d)?\s*[ap]\.?\s?m\b", re.I)
@@ -233,7 +233,7 @@ def name_of(block, but=""):
 
 
 # Words that stand where the name of a place should, but are something else.
-NOPLACE = re.compile(r"\b(scripts?|(scripts?)?widget|partners?|sponsors?|select|change|search|maps?|directions?|views?|click|tickets?|buy|venues?|locations?|address|parking|tba|info|phone|share|filter|multiple|various)\b|^(arizona|california|texas|florida|nevada|new york|illinois|colorado|oregon|washington|georgia|tennessee|united states|usa?|ca|az|tx|fl)$", re.I)
+NOPLACE = re.compile(r"\b(under \d+|all ages|guardian|scripts?|(scripts?)?widget|partners?|sponsors?|select|change|search|maps?|directions?|views?|click|tickets?|buy|venues?|locations?|address|parking|tba|info|phone|share|filter|multiple|various)\b|^(arizona|california|texas|florida|nevada|new york|illinois|colorado|oregon|washington|georgia|tennessee|united states|usa?|ca|az|tx|fl)$", re.I)
 
 
 def venue_of(block, name=""):
@@ -284,7 +284,7 @@ def link_of(block, named, at):
     tries += sorted(links, key=lambda x: -bool(re.search(r"event|show|calendar|tickets?|info|detail", x.get("href") + squeeze(x.text_content()), re.I)))
     for x in tries:
         href = (x.get("href") or "").strip()
-        if not href or href.startswith(("#", "mailto:", "tel:", "javascript:")) or re.search(r"calendar\.google|google\.\w+/calendar|outlook|\.ics|facebook\.com/sharer|twitter\.com/(share|intent)|maps\.|goo\.gl/maps|\.(jpe?g|png|pdf)$", href, re.I):
+        if not href or href.startswith(("#", "mailto:", "tel:", "javascript:")) or re.search(r"calendar\.google|google\.\w+/calendar|outlook|\.ics|facebook\.com/sharer|twitter\.com/(share|intent)|maps\.|goo\.gl/maps|\.(jpe?g|png|pdf)$|[?&](format=ical|(outlook-)?ical=1)\b", href, re.I):
             continue
         try:
             link = urllib.parse.urljoin(at, href)
@@ -490,6 +490,9 @@ _ABOVE = re.compile(rf"\W*(?P<lead>events (?:for|in) )?{_M}\W*(?P<y>20\d\d)?\W*"
 _NTH = re.compile(r"\W*(?P<d>[0-3]?\d)(?:st|nd|rd|th)(?:\W*(?:-|&|and|to)?\W*[0-3]?\d(?:st|nd|rd|th))*\W*", re.I)
 
 
+_FULL = re.compile(rf"\b{_M}\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?,?\s+(?P<y>20[012]\d)\b", re.I)
+
+
 def marks(tree, first, boxes={}, weight=None):
     """The smallest elements that hold a day: {element: (day, what speaks for it)}. Boxes are the days of a month drawn as a table."""
     found = {x: (on, 1) for x, on in boxes.items()}
@@ -552,6 +555,21 @@ def marks(tree, first, boxes={}, weight=None):
                 if year or -40 < (on - first).days < 325:
                     found[x] = (on, 1)
                     break
+    # "Jan 9" on a page that also speaks of "Friday, January 9, 2026" is an evening of last year
+    named = {on for on, proof in found.values() if proof == 1}
+    for m in _FULL.finditer(tree.text_content()):
+        try:
+            named.add(date(int(m["y"]), MONTH[m["m"].lower()], int(m["d"])))
+        except ValueError:
+            pass
+    past = {(on.month, on.day) for on in named if on < first - timedelta(300)} - {(on.month, on.day) for on in named if on >= first - timedelta(40)}
+    for x in [x for x, (on, proof) in found.items() if not proof and (on.month, on.day) in past]:
+        del found[x]
+    for x in [x for x in found if x.tag == "time" and x.get("datetime")]:  # "<time datetime=...><span>Jan 7</span> 7:30 PM</time>" is one piece
+        inside = [y for y in x.iterdescendants() if y in found]
+        if all(found[y][0] == found[x][0] for y in inside):
+            for y in inside:
+                del found[y]
     # only the innermost of nested ones
     outer = {a for x in found for a in x.iterancestors()}
     return {x: v for x, v in found.items() if x not in outer}
@@ -576,6 +594,29 @@ def stamped(x, y=None):
     return start, end if start is None or end is None or end > start else end + 1440
 
 
+_SHOWS = re.compile(r"\W*((upcoming |all |performance |show )?(performances?|dates?|times?|show ?times?|schedule|shows)(\W+(and|&) (times?|tickets?))?|(select|choose|pick) .*|when|calendar)\W*", re.I)
+_HOUSE = re.compile(r"\b(hours?|open(ing)?|clos(ed|ing)|locations?|contact|visit(ing)?|information|about|holidays?)\b", re.I)
+HEADS = ".//h1|.//h2|.//h3|.//h4|.//h5|.//h6"
+
+
+def shared(x, block, under, much, sign):
+    """The show whose evenings stand one by one in a list, with nothing beside each but its hour: (its card, its name, the element with the name)."""
+    if any(fit(s) and not _SHOWS.fullmatch(s) for s in lines(block)):
+        return None
+    up = block.getparent()
+    while up is not None and up.tag not in ("body", "html", "main") and much[up] <= 1800 and all(sign(y) == sign(x) for y in under[up]):
+        for how in (HEADS, TITLED) if len(under[up]) > 1 else ():
+            named = [(name, h, said) for h in up.xpath(how) if not under.get(h) and (said := " ".join(lines(h))) and not _SHOWS.fullmatch(said) and ((name := fit(said)) or _HOUSE.search(said))]
+            if any(name for name, *_ in named):
+                order = {y: n for n, y in enumerate(up.iter())}
+                above = [k for k in named if order[k[1]] < order[x]]
+                if len({name or said for name, _, said in named}) > 1:  # several shows below each other: the name above belongs to the evenings that follow it
+                    named = above[-1:] if min(order[h] for _, h, _ in named) < min(order[y] for y in under[up]) else []
+                return (up, *named[0][:2]) if named and named[0][0] and not _HOUSE.search(named[0][2]) else None
+        up = up.getparent()
+    return None
+
+
 def dated(tree, at, first, last, loose=None):
     """Events that stand beside their day, one block each, or in a list below it. Those without an hour go into loose."""
     weight = weighed(tree)
@@ -591,6 +632,8 @@ def dated(tree, at, first, last, loose=None):
         if y is not None and y.tag == "span" and not re.search(r"\w", y.text_content()):  # Squarespace draws the dash
             y, between = y.getnext(), between + (y.tail or "")
         if x in days and y is not None and y in days and y.tag == "time" and re.fullmatch(r"\W*(to|until)?\W*", between) and days[y][0] >= days[x][0]:
+            if days[y][0] > days[x][0] and not between.strip() and (hours_of(squeeze(y.text_content()))[0] or 0) >= 420:
+                continue  # "Jan 7 7:30 PM", "Jan 8 7:30 PM": another evening of the same show, not the end of the first
             del days[y]
             ends[x] = y
     until = {}  # "Tue Jan 5" and "Sun Jan 10" beside each other: the first and the last day of a run
@@ -607,7 +650,7 @@ def dated(tree, at, first, last, loose=None):
             under[a].append(x)
     # "Every week", "Every month": whatever holds such a heading tells of more than one evening
     yearly = {a for x in weight[0] if isinstance(x.tag, str) and 8 < weight[0][x] < 30 and _YEARLY.fullmatch(squeeze(x.text_content())) for a in x.iterancestors()}
-    seen, order = set(), list(days)
+    seen, order, together = set(), list(days), []
     for n, x in enumerate(order):
         on, proof = days[x]
         if not first <= max(on, min(first, until.get(x, on))) <= last or proof < 0:
@@ -645,6 +688,11 @@ def dated(tree, at, first, last, loose=None):
                 seen.add(key)
                 a = datetime(on.year, on.month, on.day) + timedelta(minutes=start)
                 yield name, a, datetime(on.year, on.month, on.day) + timedelta(minutes=end) if end else None, link, price, False, text, venue, beside
+        if len(seen) == before and x not in until and x not in boxes:
+            start, end = clock if clock[0] is not None else hours_of(" | ".join(lines(block)))
+            card = shared(x, block, under, weight[0], sign) if start is not None and start % 1440 and not (end and start < 1020 and end - start >= 300) else None  # "10 AM to 6 PM" is when a house is open
+            if card:
+                together.append((card, block, on, start, end))
         if loose is not None and len(seen) == before:
             name, named = above or name_of(block)
             link = link_of(block, named, at)
@@ -657,6 +705,11 @@ def dated(tree, at, first, last, loose=None):
                 nights = range(nights[0], nights[-1] + 1) if len(nights) == 2 and "-" in told and nights[0] < nights[1] else nights
                 nights = [on + timedelta(d - on.day) for d in nights if on.day <= d < 29 or d == on.day] if x not in until else [max(on, first) + timedelta(n) for n in range((min(until[x], last) - max(on, first)).days + 1)]
                 loose += [(name, d, link, venue_of(block, name), cost_in(" | ".join(lines(block)))) for d in nights]
+    for (card, name, named), block, on, start, end in together:
+        if (name.lower(), on, start) not in seen:
+            seen.add((name.lower(), on, start))
+            midnight, told = datetime(on.year, on.month, on.day), " | ".join(lines(block))
+            yield name, midnight + timedelta(minutes=start), midnight + timedelta(minutes=end) if end else None, link_of(card, named, at), cost_in(told) or cost_in(" | ".join(lines(card))), False, told, venue_of(card, name), ""
 
 
 _COST = r"\$\s?\d{1,3}(?:,\d{3})?(?:\.\d\d)?(?:\s*(?:-|\u2013|to|/)\s*\$?\s?\d{1,3}(?:\.\d\d)?(?![\d%]))?"
@@ -733,6 +786,16 @@ def heading(up, block, crowded, much):
     return None
 
 
+_THERE = re.compile(r"(?:.*[\s(])?\d{1,2}(?::[0-5]\d)?\s*[aApP]\.?[mM]\.?\s*(?:/|@|\bat\b)\s*(?P<place>(?:[Tt]he )?[A-Z\d][^/@|]{2,69})")
+
+
+def after_hour(text, name):
+    """The place that a line names after the hour: "7pm / Spectrum Center"."""
+    m = _THERE.fullmatch(text)
+    place = squeeze(m["place"]) if m else ""
+    return place if place and len(place.split()) < 10 and place.lower() != name.lower() and undated(place) == place and not GENERIC.match(place) and not NOPLACE.search(place) and not re.match(r"\d+\W*$|\d+\+|\$", place) else ""
+
+
 def entries(parts, at, above=None, clock=(None, None)):
     """The events inside some neighboring elements that share one day. Above is the name of what they tell, when it stands outside of them, and clock the hours that stand beside the day."""
     whole = [x for x in parts if isinstance(x.tag, str)]
@@ -755,6 +818,7 @@ def entries(parts, at, above=None, clock=(None, None)):
             break
     if not name or start is None:
         return
+    venue = venue or next((v for v in (after_hour(s, name) for s in text) if v), "")
     price = cost_in(joined)
     link = next((k for k in (link_of(x, named if above or any(named is y for y in x.iter()) else None, at) for x in whole) if k != at), at)
     beside = next((s for s in map(fit, lines(named)) if s and s != name and s not in name), "") if named is not None and not venue else ""
