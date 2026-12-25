@@ -49,3 +49,17 @@ sandiegovipnightlife.com | Holiday Nightlife Events | - | -
 sandiegorestaurantreview | .*'s? picks | - | -
 comedy.vegas/schedule/la-comedy-club | LA Comedy Club | The Las Vegas Comedy Show | LA Comedy Club
 theempourium.com | This trivia night | Trivia night | =
+ratpackisback.com | The Copa Room at the Tuscany | The Rat Pack Is Back | The Copa Room at the Tuscany
+lumenfield.com/sport-events/seattle-seahawks-vs | (.+) | Seahawks vs. \1 | Lumen Field
+lumenfield.com | @ CenturyLink Field Event Center | = | Lumen Field Event Center
+two-scientists-walk-bar | (.*\b(Brewing|Brewery|Spirits|Distill\w+|Taproom|Tasting Room)\b.*) | Two Scientists Walk Into a Bar | \1
+fleetscience.org | @ Two Scientists Walk Into a Bar | = | Fleet Science Center
+fleetscience.org | Be Wise | - | -
+ljathenaeum.org/events/socal-modernism | (Los Angeles|Palm Springs|San Diego) | SoCal Modernism: \1 | =
+barcalapdx.com | Alberta Rose Theatre | - | -
+beelinerdiner.com | Nights Bingo | Bingo Night | =
+rooftopcinemaclub.com/us/miami | South Beach | - | -
+focussocialclub.com | (?!.*(NYE|Gala|Fridays|Hangover|Saturday Brunch|Girlmas)).* | - | -
+crescentphx.com/tm-event/city-of-the-sun | New Date | City of the Sun | =
+paintingwithatwist.com | (BOGO|Date Night|Monday Special) | Painting: \1 | =
+visithoustontexas.com/event/christmas-village | .* | Christmas Village at Bayou Bend | =

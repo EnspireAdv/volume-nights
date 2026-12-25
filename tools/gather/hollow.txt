@@ -294,3 +294,44 @@ no (stand-?up |weekly )?(open mic|show|trivia|karaoke|class)( (today|tonight|thi
 \S+\.(org|com|net|edu)(/\S*)?
 \d\d:\d\d:\d\d.*
 interested in learning english\b.*
+weekly|daily|category|club|default|repeats|seconds?|share( link)?|starts|opening at|entertainment|(feature|featured) event|opener|presenter|outlook|googlecal|mixcloud|spotify
+giveaways|volunteer|locations?|points|resting|reopen|seated|third|times|trailer|highlights|history|important|exhibitions?|dessert|dinner|luncheon|fees?|buy-?ins?|bogo|repertoire|lectures|social|room
+\d{1,2}(st|nd|rd|th)
+\d{1,2} ?MONTH
+(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,? ?(\d{1,2}(st|nd|rd|th)?,? ?MONTH|MONTH ?\d{1,2}(st|nd|rd|th)?)
+today\W+[ecmp][sd]?t
+tbd\W*(tbd)?
+see (the event on facebook|sponsorships)
+make (a )?reservations?
+inquire( now)?
+every (week ?day|DAY)(,? weekly)?
+every (mon|tue|wed|thu|fri|sat|sun),? weekly
+event space\b.*
+cater (your|the)\b.*
+.*, answered
+(the )?(zoo|raffle|museum|park|gallery|shop|store|kitchen|bar|office|pool|rink) closes
+(20\d\d )?((general|adult|all[- ]day) )?admissions?
+(cake|corkage|entry|booking|cover|room|service|registration) fees?
+come celebrate with us\b.*
+clock out\. .*
+spend the (evening|night|day)
+.*\bbar area only
+west chester
+\d{2,5} [nsew]\.? .*\b(rd|st|ave|blvd|expy|hwy|dr|ln|pkwy|way|suite|#\s?\d+)\b.*
+4115 lomo alto
+(new year'?s?( eve| day)?|nye|christmas( eve| day)?|holiday) hours
+set times|performance date|main (show|theat(er|re)|stage|room|floor)|special guests?|all our|our story|university life|big screen|new date|get nye
+MONTH (live )?(music|events|calendar|schedule|shows|happenings|specials?|session)
+after-?school\b.*
+.*\b(community|soup) kitchen
+.*\b(alcoholics|narcotics|overeaters|eating disorders|debtors|gamblers|co-?dependents|cocaine|crystal meth|marijuana|workaholics|emotions) anonymous\b.*
+#bookstorejoy
+[ecmp][sd]?t \(doors\).*
+dates (&|and) times
+entire grounds
+why the copa room
+daily events?
+cold cut sandos
+((elementary|beginning|beginners?|intermediate|advanced|adult|free|basic) )*(english|esl|esol|ell)( as a second language| language( learning| learners?)?)? (class(es)?|course|lessons?)([ /].*)?
+a monthly event
+dinner from\W+party

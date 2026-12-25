@@ -17,6 +17,8 @@ SMALL = {"and", "the", "of", "with", "for", "&", "a", "an", "in", "at", "to", "o
 KEEP = {"DJ", "DJS", "NYE", "NYC", "LGBTQ", "LGBTQ+", "R&B", "BYOB", "USA", "TV", "DC", "LA", "SF", "UFC", "NFL", "NBA", "NHL", "WWE", "MMA", "EDM", "II", "III", "IV", "BBQ", "MC", "OKC", "AI", "UK", "US", "ABBA", "AC/DC", "NOLA", "BPM", "ATL", "HQ", "IPA", "TBA", "VR", "3D", "2K", "BB", "BTS", "OZ"}
 
 
+# "An Evening with David Ramirez" may be cut short, but not to "An Evening".
+ALONE = re.compile(r"((an?|the|one|in|live|special|artist|author|very|holiday|intimate) )*(evening|night|afternoon|hour|conversation|person|launch event|concert|party|talk|event|dinner|tribute|session)", re.I)
 MONTH = r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b\.?"
 
 
@@ -56,10 +58,11 @@ def title(text, venue, city, top=46):
     t = re.sub(r"^\d{1,2}(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(?=\w{3})|(\s*[\u00b7\u2022|\[(]\s*)+(to)?$|(?<=[a-z])(?-i:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day$", "", t, flags=re.I)  # "26decsat Ideas", "Jump Ensemble ["
     t = re.sub(r"^\d{1,2}(:\d\d\s?([ap]\.?m?\.?\b)?|\s?[ap]\.?m?\.?\b)\s*/?\s*[|:\u2013-]\s+(?=\S{3})", "", t, flags=re.I)  # "11:59 - New Year's Eve"
     t = re.sub(r"(?<=the new year with us)\b.+$|(?<=\w{3})\s+[\u2022\u00b7|]\s+([\w'&]+ ){0,3}(floor|rooftop|stage|room|patio|lounge|upstairs|downstairs)$", "", t, flags=re.I)
+    t = re.sub(rf"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+{MONTH}\s+\d{{1,2}}(st|nd|rd|th)?\s+(?=(?-i:[A-Z])\w{{2}})|[\s\u2013-]*\(\d+\s?h(rs?|ours?)?(\s?\d+\s?m(ins?)?)?\)$", "", t, flags=re.I)  # "Monday December 28th Philip Frobos", "Doo-Wah Riders - (2h 30m)"
     t = re.sub(r"^copy of\s+(?=\w{3})|(?<=\w{3})\s+(\(copy\)|facebook (page|event))$|[\s(\u2013-]*\bl[o0]w tickets?( alert)?\b[)\s:!]*", "", t, flags=re.I)
     t = re.sub(r"^(0?[1-9]|1[0-2])/([12]\d|3[01]|0?[1-9])(?<!9/11)(/\d{2,4})?\s+(?=(\d{1,2}(:\d\d)?\s*[ap]m\s+)?(?-i:[A-Z][a-z]{2})(?!ce\b))", "", t, flags=re.I)  # "1/20 Wine Dinner"
     t = re.sub(r"^(\(\d{1,2}/\d{1,2}(/\d{2,4})?\)\s*)?@?\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s+(?=\w{3})|^00:00\s+", "", t, flags=re.I)  # "7:30PM Comedy Show"
-    t = re.sub(r"^(pre-?registration:?|(we are |we're )?open\s*[\u2013-]|(live )?(band|event)s?:|rotating|book(?= new year)|(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s?[\u2013-]\s?(mon|tue|wed|thu|fri|sat|sun)[a-z]*(?= \w+ \w))\s+(?=\w{2})"
+    t = re.sub(r"^(pre-?registration:?|(we are |we're )?open\s*[\u2013-]|(live )?(band|event)s?:|rotating(?= \w+ \w)|book(?= new year)|(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s?[\u2013-]\s?(mon|tue|wed|thu|fri|sat|sun)[a-z]*(?= \w+ \w))\s+(?=\w{2})"
                r"|(?<=[\w!])(\s*[.,!\u2013-]+\s*doors|[\s.,!\u2013-]+(brought to you by\b.*|\u00b7\s*\d+ for \$.*))$|(?<=ass|nce|rty|ial|son) @ (studio|room|suite|hall) \w{1,2}$", "", t, flags=re.I)
     for _ in range(2):  # what stands behind a name to say when it is
         t = re.sub(r"(?<=[\w)!?'\u2019])[\s,|:(\u2013\u2014-]+\d{1,2}(:\d\d)?\s*([ap]\.?m\.?)?\s*(-|\u2013|to)\s*\d{1,2}(:\d\d)?\s*[ap]\.?m\.?\s*\)?$", "", t, flags=re.I)
@@ -80,7 +83,7 @@ def title(text, venue, city, top=46):
     rest = re.sub(rf"[\s,@|-]*\b(at|@|in|live at|live from)?\s*{re.escape(squash(venue))}.*$", "", t, flags=re.I)
     if rest != t and rest.lower().endswith(" of"):  # "The Best of [The Secret Group] Comedy Showcase"
         rest = t
-    while rest != t and " " in rest and rest.split(" ")[-1].lower() in SMALL and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
+    while rest != t and " " in rest and rest.split(" ")[-1].lower() in SMALL | {"en"} and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
         rest = rest.rsplit(" ", 1)[0]
     if not re.fullmatch(r"(\W|\b(mon|tues|wednes|thurs|fri|satur|sun)days?\b|\b(night|live|the|at|in|on|show|every)\b)*", rest, re.I):
         t = rest if len(rest) > 5 and " " in rest or len(rest) > 7 else t
@@ -101,7 +104,7 @@ def title(text, venue, city, top=46):
     if len(t) > top:
         cut = t[: top + 1].rsplit(" ", 1)[0].split(" ")
         for i, w in enumerate(cut):
-            if i > 1 and w.lower() in ("featuring", "feat.", "ft.", "with", "w/", "presented", "hosted"):
+            if i > 1 and w.lower() in ("featuring", "feat.", "ft.", "with", "w/", "presented", "hosted") and not ALONE.fullmatch(" ".join(cut[:i])):
                 cut = cut[:i]
                 break
         after = t[len(" ".join(cut)):].split()
