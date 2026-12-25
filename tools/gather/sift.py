@@ -7,10 +7,11 @@ import json
 import re
 import zlib
 from dataclasses import replace
-from datetime import timedelta
+from datetime import date, timedelta
 from functools import lru_cache
 from html import unescape
 from pathlib import Path
+from urllib.parse import unquote
 
 from words import MONTH, NO, NOWHERE, clock, noise, price, room, title
 
@@ -52,7 +53,7 @@ STATES = {y: x[:2] for x in (
 IN_TOWN = re.compile(r"(?P<town>[A-Z][\w .'\u2019-]{2,28}), (?P<state>(?:[A-Z][a-z.]* ?){1,2}|[A-Z]{2})\s*(?:[,/]\s*(?P<house>.+))?")
 SPORT = re.compile(r"\b(basketball|hockey|football|tennis|gymnastics|volleyball|wrestling|swimming|soccer|baseball|softball|lacrosse|golf|track|rowing|squash|fencing)\b", re.I)
 # What stands where the place should: a telephone number, a map's coordinates, an hour, an address on the web, the piece of a sentence.
-VAIN = re.compile(r"\W*(\(?\d{3}\)?[-. ]+\d{3}[-. ]\d{4}|-?\d+\.\d{4,}\W+-?\d+\.\d{4,}|\d{1,2}(:\d\d)?\s*[ap]\.?m\.?|(https?:)?//.*|full venue|location in rsvp|see .*\b(link|description|details|website)\b.*|the .*\bare)\W*", re.I)
+VAIN = re.compile(r"\W*(\(?\d{3}\)?[-. ]+\d{3}[-. ]\d{4}|-?\d+\.\d{4,}\W+-?\d+\.\d{4,}|\d{1,2}(:\d\d)?\s*[ap]\.?m\.?|(https?:)?//.*|\([^()]*\)|in[- ]?(store|person)|full venue|location in rsvp|see .*\b(link|description|details|website)\b.*|the .*\bare)\W*", re.I)
 SHUT = re.compile(r"\b(library|city hall|recreation|community (center|room)|senior center|museum)\b", re.I)  # they stay dark on Christmas Day and on New Year's Day, whatever the calendar repeats
 HOUSE = re.compile(r".*\b(church|cathedral|synagogue|temple|chapel|hall|theat(er|re)|cent(er|re)|auditorium|library|school|h\.s\.|museum|park|club|bar|cafe|brewery|arena|stadium|pavilion|lounge|tavern|saloon|winery|vineyards?)[^,]*, (?P<town>[^,]+)(, [A-Z]{2})?", re.I)
 # What calendars write when nobody gave a name.
@@ -145,6 +146,29 @@ TRUCK = re.compile(r"""(?!.*(\b(class|classes|nights?|trivia|party|contest|festi
 .*\b(food trucks?|street food|kitchen|grill|burgers?|tacos?|taqueria|arepas?|bbq|cheesesteaks?|sandwich(es)?|empanadas?|pizz(a|eria)|chowder|hot dogs|smokehouse|catering|birria|lumpia|pupusas?|tamales|mariscos)\b.*""".replace("\n", ""), re.I)
 
 
+LATER = re.compile(rf"\s*\((?:starts|starting|begins|beginning|opens|returns|resumes)\b[^)]*?(?P<on>{MONTH}\s+\d{{1,2}})[^)]*\)?", re.I)
+# Links that only pass a page on: the page itself stands inside them.
+SHARES = re.compile(r"^https?://(www\.)?(linkedin\.com/share|facebook\.com/share|(twitter|x)\.com/(intent|share)|pinterest\.com/pin/create|t\.me/share|reddit\.com/submit|wa\.me|api\.whatsapp\.com|calendar\.google\.com/calendar/(render|event)|outlook\.\w+\.com)", re.I)
+
+
+def shared(link):
+    """The page that a link passes on, where the link is a button for telling others about it."""
+    if not SHARES.match(link):
+        return link
+    held = re.search(r"https?://[^\s&\"'<>]+", unquote(link.split("?", 1)[-1]))
+    return held[0] if held else link
+
+
+def month_day(text, near):
+    """"January 11", in the year that lies closest to a day."""
+    month, day = text.split()
+    number = next((i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1) if month.lower().startswith(m)), 0)
+    try:
+        return min((date(near.year + y, number, int(day)) for y in (-1, 0, 1)), key=lambda d: abs(d - near))
+    except ValueError:
+        return None
+
+
 def sift(e, place, source, first, nights, why):
     """One event as (row, how good a find, what kind), or None. source: name, kind, lat, lon, whether many places share it, and the towns around."""
     key, city = place[0], place[1]
@@ -164,8 +188,11 @@ def sift(e, place, source, first, nights, why):
 
     if not 0 <= day < nights:
         return no("another night")
-    if "&amp;" in e.url:
-        e = replace(e, url=unescape(e.url))
+    e = replace(e, url=shared(unescape(e.url) if "&amp;" in e.url else e.url))
+    if later := LATER.search(e.venue):  # "Keybar (Starts on January 11!)"
+        if (on := month_day(later["on"], e.start.date())) and e.start.date() < on:
+            return no("another night")
+        e = replace(e, venue=e.venue[:later.start()])
     for site, says, name, where in CALLED:
         if site in f"{key}/{e.url}" and (m := re.fullmatch(says, f"@ {e.venue}" if says[:2] == "@ " else f"/ {e.url}" if says[:2] == "/ " else e.title)):
             if name == "-":

@@ -345,3 +345,21 @@ non giants home games
 pricing t\.?b\.?a
 reading buddies\b.*
 Entry begins
+Bid history.*
+Interview now
+daily through
+Upcoming Events( & Exhibitions)?
+Coming (in|this) MONTH
+MONTH at a Glance
+Live Music & Happenings in .*
+Schedule: .*
+(Fall|Spring|Summer|Winter|Holiday) Favorites
+(Fall|Spring|Summer|Winter) (Session )?\d{4}
+Click here\b.*
+Let's ensure you\b.*
+[A-Z][a-z]+'s Favorite .*
+wine pairing
+Ticketed nights
+Guest Event
+WhatsApp|Facebook|LinkedIn|Pinterest|Twitter|Email|Tweet|Reddit|Telegram
+Experience Entertainment

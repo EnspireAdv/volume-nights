@@ -208,3 +208,139 @@ nightsky.jpl.nasa.gov/events/126674 | .* | Public Star Party | Garland Ranch Reg
 pearlhour.com | holiday Burlesque show by carmel delights | Holiday Burlesque Show by Carmel Delights | =
 mdpls.org | .*\bPublic Meeting\b.* | - | -
 events.scu.edu | .*\bInformation Night | - | -
+san-francisco/ | @ Sfmoma | = | SFMOMA
+san-francisco/ | @ Bampfa | = | BAMPFA
+san-francisco/ | @ Ica Sf | = | ICA SF
+san-francisco/ | @ Alliance Française de San | = | Alliance Française
+san-francisco/ | @ (First Unitarian Church|Jewish Community Center) of San | = | \1
+san-francisco/ | @ Audio Nightclub | = | Audio
+san-francisco/ | @ Gray Area / Grand Theater | = | Gray Area Grand Theater
+san-francisco/ | @ Great Northern | = | The Great Northern
+san-francisco/ | @ F8 1192 Folsom | = | F8
+san-francisco/ | @ Makeout Room | = | Make-Out Room
+san-francisco/ | @ The Grove - (?!Yerba Buena)(.+) | \1 | The Grove
+san-francisco/ | @ Odd Fellows Hall Davis | - | -
+cafedeollaoaxacankitchen.com | Art Space.* | - | -
+4-star-movies.com | Bandcamp | - | -
+4starsf.com | Bandcamp | - | -
+exploratorium.edu/visit/calendar/saturday-cinema-revel-light | sáb.* | Saturday Cinema: Revel in Light | =
+americanbach.org/Baroque-NYE-2026 | .* | A Baroque New Year's Eve | Herbst Theatre
+aquariumofthebay.org | @ Underwater Tunnel | = | Aquarium of the Bay
+themidwaysf.com/events/miles-davis-kind-of-blue | Miles Davis | Miles Davis, Kind of Blue : LISTEN | =
+missionlocal.org/event/moth-belly | (?:Moth Belly Gallery: )?(.*) | \1 | Moth Belly Gallery
+missionlocal.org/event/peacock-lounge | .* | - | -
+events.berkeley.edu/folklore/event/330628 | .* | - | -
+events.berkeley.edu/recsports | (Lap Swim|Open Rec) ?.* | - | -
+events.berkeley.edu/CAA/event/340806 | .* | - | -
+sfcomedycollege.com | San Francisco - Manilatown | Stand-up comedy | Manilatown Heritage Foundation
+robberbaronsf.com | @ robberbaron | = | Robberbaron
+missioncityswing.com | Series .*: Week [2-9] | - | -
+underdogstres.com | Dollar Margaritas | - | -
+underdogstres.com | @ Under Dog Sports Bar & Grill | = | Underdogs Tres
+underdogstres.com | Trivia Night @ Underdogs Tres | Trivia Night | =
+mellowsf.com | Always Live Music | Live Music | =
+yoshis.com/events/buy-tickets/the-pastor-rodney-experience | .* | The Pastor Rodney Experience | =
+wheelhouseclaysf.com | Wheel: Cont.* | - | -
+wheelhouseclaysf.com | Wheel: Intro.* | Wheel: Intro | =
+cafedunord.com | (.+) at Cafe du Nord | \1 | =
+los-angeles/ | @ (Academy|Animal|Matriarch) La | = | \1 LA
+los-angeles/ | @ Bar Cdmx | = | Bar CDMX
+los-angeles/ | @ Or Bar | = | OR Bar
+los-angeles/ | @ TheGranadaLA | = | The Granada LA
+los-angeles/ | @ Nokia Theatre La Live | = | Peacock Theater
+los-angeles/ | @ The Institute for Art | = | Institute for Art and Olfaction
+los-angeles/ | @ 781 S. Orange Ave | = | Garvey Ranch Park, Monterey Park
+banterbarla.com | Lakers|LA Rams | - | -
+subformjunglists.com | Soulwerks Studios | Subform Junglists | Soulwerks Studios
+recreation.cafe/event-details/kcrw-presents-trivia-night | .* | KCRW presents: Trivia Night | =
+recreation.cafe/event-details/friday-night-paint-social | .* | Paint Social Happy Hour | =
+grammymuseum.org/event/an-evening-with-edgar-barrera | .* | An Evening with Edgar Barrera | GRAMMY Museum
+grammymuseum.org | @ GRAMMY in the Schools | = | GRAMMY Museum
+lafoodbank.org/events/tour-de-bordeaux | .* | Tour de Bordeaux 2027 | Vibiana
+elementodanceacademy.com | Faster and more complex partnerwork|Musical improvisation | Salsa class | =
+cap.ucla.edu/event/pussy-king-pirates | .* | Pussy, King of the Pirates | The Nimoy
+cap.ucla.edu/event/cuervo | .* | Cuervo | The Nimoy
+cap.ucla.edu/event/jennifer-koh | .* | Jennifer Koh and Vijay Iyer | The Nimoy
+cap.ucla.edu/event/catarina | .* | Catarina | Freud Playhouse
+goarts.ucla.edu | 'Pussy, King of the Pirates' | Pussy, King of the Pirates | The Nimoy
+goarts.ucla.edu | Cuervo|Jennifer Koh and Vijay Iyer | = | The Nimoy
+goarts.ucla.edu | 'Catarina' | Catarina | Freud Playhouse
+goarts.ucla.edu | Kronos Quartet | = | Freud Playhouse
+goarts.ucla.edu | @ Film & Television Archive | = | Billy Wilder Theater
+goarts.ucla.edu | UCLA AUD Career Events | - | -
+dice.fm/event/6b189664175d0400012e1db4 | .* | Sugarush: The Body Night | =
+purchase.groundlings.com | Main Co Show 1 | Main Company Show | =
+app.punchpass.com/org/19466 | Smooth|Rhythm | - | -
+thegoldrich.ticketapp.org | Venue .* | - | -
+ajavineyards.com | Boxing Day Celebration.* | Boxing Day Celebration | =
+downtowndallas.com | Happy Hour | - | -
+cinema.ucla.edu | @ Grunwald Center for the Graphic | = | Billy Wilder Theater
+dancemanhattan.com/instructors | .* | - | -
+dancemanhattan.com/calendar/event/41 | Festival Cafe | - | -
+dancemanhattan.com/calendar/event/30 | .* | - | -
+dancemanhattan.com/calendar/event/284 | .* | - | -
+dancemanhattan.com/calendar/event/44 | .* | Monday Speakeasy Sessions | The Back Room
+dancemanhattan.com/calendar/event/75 | .* | Los Tres Amigos Milonga | Ripley-Grier Studios
+dancemanhattan.com/calendar/event/41 | Glenn Crytzer.* | Glenn Crytzer Quintet | Jaywalker, Brooklyn
+dancemanhattan.com/calendar/event/27 | .* | Tango at La Nacional | La Nacional
+dancemanhattan.com/calendar/event/211 | .* | New Year's Eve Eve at the Salon | Three West Club
+dancemanhattan.com/calendar/event/282 | .* | Bachata Fridays | Hotel Chantelle
+dancemanhattan.com/calendar/event/113 | .* | Swing dance at Huntington Moose Lodge | Huntington Moose Lodge
+dancemanhattan.com/calendar/event/14 | .* | Cajun & Zydeco Music & Dance | Connolly's Klub 45
+dancemanhattan.com/calendar/event/90 | .* | - | -
+dancemanhattan.com | @ (YSBD|You Should be Dancing) | = | You Should Be Dancing
+dancemanhattan.com | @ Ripley Greer | = | Ripley-Grier Studios
+dancemanhattan.com | (.*?),? (@ ?(YSBD|the Salon).*|NYC) | \1 | =
+dancemanhattan.com | @ (Dance Manhattan.*|\(.*) | - | -
+booksofwonder.com | / .*/search\?.* | - | -
+booksofwonder.com/blogs/upcoming-events/launch-event-house | .* | House of Forgotten Souls by Kat Cho | Books of Wonder
+booksofwonder.com/blogs/upcoming-events/launch-event-magnificent | .* | Magnificent Mary by Jyoti Rajan Gopal | Books of Wonder
+booksofwonder.com/blogs/upcoming-events/double-launch | .* | Double Launch Event with Ellie Owens and Morgan Shamy | Books of Wonder
+booksofwonder.com | @ 17th Street Store | = | Books of Wonder
+yuandmebooks.com | Workshop|AT ET | - | -
+yuandmebooks.com/products/book-launch-homelands | .* | Homelands by Esther Kim | =
+yuandmebooks.com/products/book-launch-lets-make | .* | Let's Make Sichuan by Linda Yi | =
+yuandmebooks.com/products/book-launch-ox-ghost | .* | Ox Ghost Snake Demon by Jade Song | =
+yuandmebooks.com/products/book-launch-eating | .* | Eating with the Sun by Megan Zhang | =
+yuandmebooks.com/products/book-launch-merciful | .* | Merciful Carnage by Sara Hashem | =
+morbidanatomy.org/events/2027/1/23/ | .* | A Penny Dreadful Magic Lantern Show | =
+morbidanatomy.org/events/2022/ | .* | - | -
+morbidanatomy.org | In[- ]Person( Event)? | - | -
+wordupbooks.com | @ In Store | = | Word Up Community Bookshop
+wordupbooks.com | (.+): Fall Schedule | \1 | =
+new-york/https://tickets.citywinery.com | @ Main Stage | = | City Winery
+iloveny.com/event/interpreting-moma | .* | = | MoMA
+iloveny.com | @ New York Arena Partners.* | = | UBS Arena
+donttellmamanyc.com | @ NY | = | Don't Tell Mama NYC
+nytransitmuseum.org/program/grandcentral | .* | = | Grand Central Terminal
+nytransitmuseum.org/program/transit-trivia2027 | .* | = | Pig Beach BBQ, Queens
+readingrhythms.co | A New Chapter in Wellness | - | -
+pangeanyc.com/show/cabaret-room-farewell | .* | Farewell Party: 10th Anniversary Edition | =
+pangeanyc.com/show/cabaret-room-dan-thaler | .* | Dan Thaler: Shine Your Lights | =
+pangeanyc.com/show/cabaret-room-sidney-myer | .* | Sidney Myer Rides Again Into the New Year | =
+pangeanyc.com/show/cabaret-room-pangea-jazz | .* | Pangea Jazz Night Series: Gabriele Tranchina | =
+pangeanyc.com/show/front-lounge-anyway | .* | Anyway Stories: Gabriel Hermida & Friends | =
+pangeanyc.com | (Cabaret Room|Front Lounge): (.+) | \2 | =
+publicrecords.nyc | (.+) Get | \1 | =
+lolalamarina.com | friday new years day | New Year's Day | =
+lacasapr.nyc | La Casa invites you.* | Fiesta de Reyes y Reinas | El Barrio's Artspace PS109
+acfny.org | @ 673 12 Constitution Lane | - | -
+herbertholler.com | The Best Wedding DJ.*|.*PHL | - | -
+actorsconnection.com | .* | - | -
+gaycenter.org | (SLAA|SCA|CMA|MA|AA|NA|OA|CODA|DA|ACA|UA) .*|.*\bSober\b.*|Spiritual Fridays | - | -
+nycgovparks.org | Jr\. Knicks.*|Game On | - | -
+events.nyu.edu | @ Wasserman Center.* | - | -
+symphonyspace.org | Garner Performing.* | - | -
+irteinfo.com | The New Orleans.* | - | -
+mercuryeastpresents.com/tm-event/58760 | .* | - | -
+thelittleowlnyc.com | dinner 'til|reopening day | - | -
+thebronzeowlnyc.com | Back|Four ways in|Restaurants .* | - | -
+elsierooftop.com | Ticketed nights | - | -
+rockaway.beer | Rockaway IPA | - | -
+nhm.org/calendar/nighttales | .* | NightTales at the Natural History Museum | =
+slipperroom.com/event-details/guest-event-skeleton | .* | Skeleton Symphony: Live Music Tribute Show | =
+slipperroom.com/event-details/guest-event-hotsy | .* | Hotsy Totsy Tribute Show | =
+slipperroom.com | Guest Event: (.+) | \1 | =
+fluxfactory.org | Banquet for America Events | Banquet for America | =
+namastegrill | 29th Pool Tournament | Pool Tournament | =
+seattleastro.org/events-1/eastside-chapter | .* | Eastside chapter meet-up | Willard Geer Planetarium

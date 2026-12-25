@@ -71,6 +71,16 @@ def named(finds):
     return [f for f in finds if not spoken(f[0][3]) or (f[0][0], f[0][8], f[0][4]) not in has]
 
 
+def turned(finds, own=""):
+    """What one page holds, with the evening and the house in their places where it once names them the other way round: "ETC Prime" at Doom Scroller. Not where the title is the name of those whose page it is: "Reading Rhythms" in Harlem."""
+    rooms, pairs = Counter(f[0][4] for f in finds), Counter((f[0][3], f[0][4]) for f in finds)
+    for row, *_ in finds:
+        what, where = row[3], row[4]
+        if what != own and rooms[what] > 1 and rooms[where] == pairs[what, where]:
+            row[3], row[4] = where, what
+    return finds
+
+
 def once(finds):
     """What one page holds, without the second hour of an evening: it is when the evening ends, or when the band begins after the doors."""
     starts = defaultdict(set)

@@ -92,3 +92,220 @@ san-diego | https://www.mastrosrestaurants.com/location/mastros-ocean-club-san-d
 san-diego | https://www.lestats.com/new-page-1 | Fri Sat | 20:00 | Comedy Heights
 san-diego | https://sdfolkheritage.org/events/ | out | 2027 San Diego FolkFest|ACLU Foundation
 san-diego | https://sdfolkheritage.org/events/2027-san-diego-folkfest/ | 2027-01-06 | 19:00-21:00 | 2027 San Diego FolkFest | Belly Up | $25
+
+san-francisco | https://www.sundancesaloon.org | out | .*
+san-francisco | https://www.sundancesaloon.org | Sun | 17:30 | Beginning Two-Step lesson, then dancing | = | $7
+san-francisco | https://www.sundancesaloon.org | Sun | 18:30 | Line dance lesson | = | $7
+san-francisco | https://www.sundancesaloon.org | Thu | 18:45 | Beginning Two-Step lesson, then dancing | = | $7
+san-francisco | https://www.sundancesaloon.org | Thu | 19:30 | Line dance lesson | = | $7
+san-francisco | https://www.greenheronsf.com/ | out | Trivia|Bingo
+san-francisco | https://www.greenheronsf.com/ | Tue | 19:30 | Trivia with SF Trivia
+san-francisco | https://www.greenheronsf.com/ | Thu | 19:30 | Bingo with SF Trivia
+
+los-angeles | https://arcadiaelks.org | out | .*
+los-angeles | https://arcadiaelks.org | Thu | 18:30 | Bingo
+los-angeles | https://byyoursidedancestudio.com/ | out | .*
+los-angeles | https://byyoursidedancestudio.com/ | Mon | 19:00 | Level 2 Salsa & Bachata
+los-angeles | https://byyoursidedancestudio.com/ | Mon | 20:30 | Level 3 Salsa
+los-angeles | https://byyoursidedancestudio.com/ | Tue | 19:00 | Level 1 Bachata
+los-angeles | https://byyoursidedancestudio.com/ | Tue | 20:15 | Level 1 Salsa
+los-angeles | https://byyoursidedancestudio.com/ | Wed | 19:30 | Level 3 West Coast Swing
+los-angeles | https://byyoursidedancestudio.com/ | Thu | 19:30 | Level 2 Salsa
+los-angeles | https://www.desertfivespot.com/ | out | .*
+los-angeles | https://www.desertfivespot.com/ | Wed | 21:00 | Cowboy Karaoke
+los-angeles | https://www.desertfivespot.com/ | Wed Fri | 19:00 | Bootloose Line Dancing
+los-angeles | https://www.desertfivespot.com/ | Sat | 20:00-21:30 | Line dancing with Ash
+new-york | https://www.desertfivespot.com/ny | Sun | 19:00 | Buck Wild Line Dancing
+los-angeles | http://www.HarveyLembeckComedyWorkshop.com/index-9.html | out | .*
+los-angeles | https://hitopsbar.com/los-feliz/ | out | Trivia Night|Trivia
+los-angeles | https://hitopsbar.com/los-feliz/ | Mon | 20:00 | Trivia Night | Hi Tops Los Feliz
+los-angeles | https://hitopsbar.com/los-feliz/ | 2nd Sat | 21:00 | Personal Best | Hi Tops Los Feliz
+los-angeles | https://www.obriensla.com/ | out | Trivia
+los-angeles | https://www.obriensla.com/ | Mon | 20:00 | 20 Questions Trivia
+los-angeles | https://www.obriensla.com/ | Tue | 20:00 | Brits in LA Trivia
+los-angeles | https://www.obriensla.com/ | Wed | 20:00 | Trivia
+los-angeles | https://www.oxygentango.com/specialevents | out | Beginner Tango Class
+los-angeles | https://stevenssteakhouse.com/classes/ | out | Salsa (Classes|Lessons)|Bachata.*
+los-angeles | https://stevenssteakhouse.com/classes/ | Tue Wed Thu | 19:00 | Salsa Beginner
+los-angeles | https://stevenssteakhouse.com/classes/ | Sun | 16:30 | Salsa Beginner
+los-angeles | https://stevenssteakhouse.com/classes/ | Wed Sun | 20:00 | Bachata Beginner | = | $15
+los-angeles | https://stevenssteakhouse.com/classes/ | Wed Sun | 22:00 | Bachata Open Social Dancing
+los-angeles | https://www.tripsantamonica.com/trip-santa-monica-events | out | Open Mic
+los-angeles | https://www.tripsantamonica.com/trip-santa-monica-events | Mon | 20:00 | Community Art & Open Mic
+los-angeles | https://www.tripsantamonica.com/trip-santa-monica-events | Fri | 19:00 | Friday Trivia Night
+los-angeles | https://taocomedystudio.com/ | out | .*Open Mic
+los-angeles | https://taocomedystudio.com/ | Mon | 20:00 | Women's Mic | = | $5 to $10
+los-angeles | https://taocomedystudio.com/ | Tue | 20:00 | LGBTQIA+ & Allies Mic | = | $5 to $10
+los-angeles | https://taocomedystudio.com/ | Wed | 20:00 | Midweek Open Mic | = | $5 to $10
+los-angeles | https://taocomedystudio.com/ | Fri | 20:00 | Friday Night Open Mic | = | $5 to $10
+los-angeles | https://taocomedystudio.com/ | Sun | 17:00 | Afternoon Mic | = | $5
+
+san-jose | https://splashsj.com/ | out | .*
+san-jose | https://splashsj.com/ | Mon | 20:00 | Double Trouble Bingo
+san-jose | https://splashsj.com/ | Tue | 20:00 | Dragula
+san-jose | https://splashsj.com/ | Wed | 22:00 | Bizcochito
+san-jose | https://splashsj.com/ | Thu | 22:00 | Y2GAY
+san-jose | https://splashsj.com/ | Fri | 22:00 | SERVE
+san-jose | https://splashsj.com/ | Sat | 22:00 | Saturgays
+san-jose | https://splashsj.com/ | Sun | 22:00 | WET N WILD
+
+new-york | https://47bruckner.com/ | out | Trivia
+new-york | https://www.idahobarnyc.com/ | out | Trivia.*
+new-york | https://www.idahobarnyc.com/ | Mon | 19:00 | Old-Thyme Jam
+new-york | https://www.idahobarnyc.com/ | Tue | 20:00 | Trivia Night
+new-york | https://www.idahobarnyc.com/ | Wed | 20:00 | Bingo
+new-york | https://www.maddogandbeans.com | out | Trivia.*|NYC Trivia League
+new-york | https://www.maddogandbeans.com | Mon | 19:00 | Trivia | Mad Dog & Beans, Midtown
+new-york | https://www.maddogandbeans.com | Tue | 19:00 | Trivia | Mad Dog & Beans, Financial District
+
+austin | http://www.schoolhousepub.com/ | out | Trivia
+austin | http://www.schoolhousepub.com/ | Mon | 19:30 | Trivia
+austin | https://www.walnutcreekpub.com/ | out | Trivia
+austin | https://www.walnutcreekpub.com/ | Wed | 19:00 | Reg Run Trivia
+austin | https://www.walnutcreekpub.com/ | Thu | 19:00 | Pub Bingo
+washington | https://divinodc.com/ | out | Trivia|Trivia Night|Live music
+washington | https://divinodc.com/ | Tue | 18:30 | Live music
+washington | https://divinodc.com/ | Thu | 18:30 | Trivia Night
+washington | https://www.highlinerxr.com/ | out | Trivia|Karaoke
+washington | https://www.highlinerxr.com/ | Mon | 19:00 | Sporcle Trivia
+washington | https://www.highlinerxr.com/ | Tue | 19:00 | J Street Trivia
+washington | https://www.highlinerxr.com/ | Wed | 19:30 | J Street Trivia Bingo Night
+washington | https://www.highlinerxr.com/ | Fri | 19:30 | Karaoke
+washington | https://www.nelliessportsbar.com/ | out | .*Trivia.*|Drag Bingo|Karaoke
+washington | https://www.nelliessportsbar.com/ | Tue | 19:00 | Drag Bingo
+washington | https://www.nelliessportsbar.com/ | Tue | 21:00 | Karaoke
+washington | https://www.nelliessportsbar.com/ | Wed | 19:30 | Out of Bounds Trivia Night
+washington | https://www.nelliessportsbar.com/ | Thu | 19:00 | Karaoke
+washington | https://www.nelliessportsbar.com/ | Fri | 22:30 | DJ
+washington | https://www.nelliessportsbar.com/ | Sat | 22:00 | DJ
+washington | https://www.meetatsante.com/specials | out | Christmas Day Dinner|New Year's Eve Dinner|Live Music
+washington | https://www.meetatsante.com/specials | 2026-12-25 | 17:00-22:00 | Christmas Day Dinner
+washington | https://www.meetatsante.com/specials | 2026-12-31 | 16:00-22:00 | New Year's Eve Dinner | = | $40
+phoenix | https://mckenziesmidtown.com/ | out | Trivia
+phoenix | https://mckenziesmidtown.com/ | Wed | 21:00 | Karaoke
+phoenix | https://bouldersonsouthern.com/ | out | .*
+phoenix | https://bouldersonsouthern.com/ | Tue Thu | 18:30 | Team trivia
+phoenix | https://bouldersonsouthern.com/ | Wed | 21:00 | Karaoke
+dallas | https://thetwilitelounge.com/ | out | .*
+dallas | https://thetwilitelounge.com/ | Tue | 19:00 | Trivia
+dallas | https://thetwilitelounge.com/ | Thu | 22:00 | Karaoke
+dallas | https://thetwilitelounge.com/ | Fri Sat | 22:00 | Live music
+fort-worth | https://www.thelastdropfw.com/ | out | .*
+fort-worth | https://www.thelastdropfw.com/ | Wed | 20:00 | Karaoke
+fort-worth | https://www.thelastdropfw.com/ | Thu | 20:30 | Trivia
+houston | https://www.gristworkz.com/ | out | Trivia Night
+houston | https://www.gristworkz.com/ | Thu | 19:00 | Trivia Night
+chicago | https://www.snakesandlattes.com/chicago | out | Board games|Chicago Social Game Night
+chicago | https://www.snakesandlattes.com/chicago | Thu | 18:00-22:00 | Social Game Night
+new-york | https://www.wildeastbrewing.com/ | out | .*(Trivia|Comedy).*
+new-york | https://www.wildeastbrewing.com/ | Wed | 19:00 | Taproom Trivia
+new-york | https://www.wildeastbrewing.com/ | Thu | 20:00 | Landline Comedy
+chicago | https://sidetrackchicago.com/ | out | .*
+chicago | https://sidetrackchicago.com/ | Mon | 20:00 | Musical Monday: Show Tunes
+chicago | https://sidetrackchicago.com/ | Tue | 20:00 | Trivia Tuesday with Stew
+chicago | https://sidetrackchicago.com/ | Fri | 16:00 | T.G.I.F. Show Tunes
+chicago | https://sidetrackchicago.com/ | Fri | 21:00 | Friday Night Dance Party
+chicago | https://sidetrackchicago.com/ | Sat | 21:00 | Saturday Night Dance Party
+chicago | https://sidetrackchicago.com/ | Sun | 21:00 | Sunday Funday After Dark
+philadelphia | https://mcgillins.com/ | out | .*
+philadelphia | https://mcgillins.com/ | Wed Sun | 21:00 | Live Karaoke
+philadelphia | https://mcgillins.com/ | Thu | 21:00 | Open Mic Night
+las-vegas | https://www.stoneysrockincountry.com/ | out | (Free )?Dance Lessons.*|Live entertainment|First Responders Free|World Famous Ladies Night
+las-vegas | https://www.stoneysrockincountry.com/ | Thu Fri Sat | 19:30 | Free Dance Lessons
+las-vegas | https://www.stoneysrockincountry.com/ | Thu | 20:30 | World Famous Ladies Night
+
+los-angeles | https://bulletbarla.com/ | out | .*
+los-angeles | https://bulletbarla.com/ | Mon | 21:00 | Karaoke
+los-angeles | https://bulletbarla.com/ | Thu | 16:00 | Retro Trivia Hour
+los-angeles | https://bulletbarla.com/ | Fri | 16:00 | Happy Hour Drag Karaoke
+los-angeles | https://bulletbarla.com/ | Sat | 14:00 | Bullet Bingo
+los-angeles | https://bulletbarla.com/ | Sun | 15:00 | Beer Bust
+los-angeles | https://www.zanzabuku.com/ | out | Karaoke|Bingo
+los-angeles | https://www.zanzabuku.com/ | Wed | 20:00 | Karaoke
+los-angeles | https://www.zanzabuku.com/ | Fri Sat | 21:00 | Karaoke
+los-angeles | https://www.zanzabuku.com/ | Tue Thu | 19:30 | Bingo
+seattle | https://theoctopusbar.com/ | out | .*
+seattle | https://theoctopusbar.com/ | Mon | 18:30 | Trivia
+seattle | https://theoctopusbar.com/ | Mon | 21:00 | Karaoke
+seattle | https://theoctopusbar.com/ | Tue | 18:30 | The Octagon Smash Bros. Tournament
+seattle | https://theoctopusbar.com/ | Wed | 19:00 | Bingo
+seattle | https://theoctopusbar.com/ | 2027-01-14 2027-01-21 2027-01-28 2027-02-04 | 19:00 | Craft Night
+seattle | https://theoctopusbar.com/ | Fri | 22:30 | Friday DJ Night
+seattle | https://theoctopusbar.com/ | Sat | 22:30 | DJ Dance Party
+seattle | https://theoctopusbar.com/ | Sun | 16:00-20:00 | Sip + Sketch Sundays
+seattle | https://theoctopusbar.com/ | Sun | 21:00 | Industry Night + Karaoke
+
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | out | .*
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | Tue | 19:30 | Open mic | The Starry Plough, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 2nd Sun | 14:00 | Bluegrass jam | The Starry Plough, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 4th Sun | 14:00 | Accordion and zydeco jam | The Starry Plough, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 1st 3rd 5th Tue | 19:00 | Odd Tuesday Old Time jam | The Plough and Stars
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 1st 3rd Tue | 19:30 | Open mic | The Monkey House, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 3rd Wed | 18:30 | Music jam | La Peña, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 3rd Fri | 19:00 | Open mic | BFUU, Berkeley
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 1st 3rd 5th Tue | 18:30 | Irish jam | Dublin Heritage Park
+san-francisco | https://www.sffmc.org/community-folk-calendar/ | 4th Sun | 13:30 | Old time fiddlers' jam | United Methodist Church, Castro Valley
+san-jose | https://www.sffmc.org/community-folk-calendar/ | out | .*
+san-jose | https://www.sffmc.org/community-folk-calendar/ | Mon | 19:00 | Old time jam | UUCPA, Palo Alto
+san-jose | https://www.sffmc.org/community-folk-calendar/ | Wed | 19:00 | Bluegrass jam | UUCPA, Palo Alto
+monterey | https://www.sffmc.org/community-folk-calendar/ | out | .*
+monterey | https://www.sffmc.org/community-folk-calendar/ | Mon | 17:00 | Open mic | The Ugly Mug, Soquel
+
+austin | https://www.brokenspokeaustintx.net/events-calendar | out | .*
+austin | https://www.brokenspokeaustintx.net/events-calendar | Wed Thu Fri Sat | 20:00 | Two-step and swing lessons
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2026-12-26 2027-01-09 | 21:00 | Dale Watson
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2026-12-29 2027-01-05 2027-01-19 2027-01-26 | 20:00 | Weldon Henson
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-02 | 21:00 | Weldon Henson
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2026-12-30 2027-01-06 2027-01-20 2027-01-27 | 21:00 | Michael Monroe Goodman
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2026-12-31 | 21:00 | New Year's Eve Dance with Alvin Crow
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-07 2027-01-14 2027-01-21 2027-01-28 | 21:00 | Chaparral with Jeff Hughes
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-08 | 21:00 | Darrell Goldman
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-13 | 21:00 | Matt Mouton
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-15 | 21:00 | The Texases
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-16 | 21:00 | Alvin Crow
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-22 | 21:00 | Billy Mata
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-29 | 21:00 | Wagoneers with Monte Warden
+austin | https://www.brokenspokeaustintx.net/events-calendar | 2027-01-30 | 21:00 | All Hat No Cadillac
+
+portland | https://adviceboothpdx.com/ | out | .*Trivia.*|Karaoke
+portland | https://adviceboothpdx.com/ | Mon | 19:00 | Karaoke
+portland | https://adviceboothpdx.com/ | Tue | 19:00 | Untapped Trivia
+denver | https://pubonpennbar.com/ | out | Trivia
+denver | https://pubonpennbar.com/ | Wed | 19:00 | Trivia
+washington | https://breadsoda.com/ | out | Trivia
+washington | https://breadsoda.com/ | Mon | 19:00 | Trivia
+
+new-york | https://manifestcomics.com/events/ | out | Board Games
+new-york | https://manifestcomics.com/events/ | Mon | 18:00 | D&D and Board Games
+chicago | https://irishbistro.com/live-music/ | out | .*
+chicago | https://irishbistro.com/live-music/ | Wed | 19:30 | Irish trad session
+chicago | https://irishbistro.com/live-music/ | Thu | 19:30 | Pub Trivia
+chicago | https://irishbistro.com/live-music/ | Fri | 19:00 | Frank Quinn with Chicago Irish musicians
+chicago | https://irishbistro.com/live-music/ | Sat | 19:00 | Live music
+chicago | https://irishbistro.com/live-music/ | Sun | 13:00 | Sunday Session
+
+san-francisco | https://tickets.cttcomedy.com/events/ | out | Stand-Up Comedy.*
+san-francisco | https://tickets.cttcomedy.com/events/ | Wed Sun | 19:45 | Stand-Up Comedy
+san-francisco | https://tickets.cttcomedy.com/events/ | Fri Sat | 19:45 | Stand-Up Comedy
+san-francisco | https://tickets.cttcomedy.com/events/ | Fri Sat | 21:45 | Stand-Up Comedy
+san-francisco | https://tickets.cttcomedy.com/events/ | 2026-12-31 | 20:00 | New Year's Eve Stand-Up Comedy
+san-francisco | https://tickets.cttcomedy.com/events/ | 2026-12-31 | 22:30 | New Year's Eve Stand-Up Comedy
+new-york | https://sobs.com/calendar/ | out | Dance Class|Smash Bros\. Ultimate Tournament|Caribbean Glow Rave
+
+chicago | https://comedybar.com/chicago/comedy-shows/ | out | .*
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2026-12-27 | 18:30 | Correy Bell
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2026-12-28 | 18:30 | Late Nite Live with Vik Pandya
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2026-12-28 | 20:30 | Arlieta Hall and Friends
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2026-12-31 | 20:00 | New Year's Eve with Calvin Evans
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-04 | 19:00 | Late Nite Live with Ohjay Lamont
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-11 2027-01-25 2027-02-01 | 19:00 | Late Nite Live with Vik Pandya
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-18 | 19:00 | Late Nite Live with Ruben Ramirez
+chicago | https://comedybar.com/chicago/comedy-shows/ | Tue | 19:00 | Tomato Throw Show
+chicago | https://comedybar.com/chicago/comedy-shows/ | Wed | 19:00 | Chicago's Best Comedy Show
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-07 2027-01-14 2027-01-21 2027-01-28 2027-02-04 | 19:00 | Chicago's Best Comedy Show
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-08 2027-01-09 | 19:00 | Dave Siegel
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-08 2027-01-09 | 21:00 | Dave Siegel
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-15 2027-01-16 | 19:00 | Calvin Evans
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-15 2027-01-16 | 21:00 | Calvin Evans
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-22 2027-01-23 | 19:00 | Eddie Ifft
+chicago | https://comedybar.com/chicago/comedy-shows/ | 2027-01-22 2027-01-23 | 21:00 | Eddie Ifft
