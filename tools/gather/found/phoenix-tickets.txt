@@ -1,0 +1,2 @@
+crowdwork neighborhoodcomedytheatre | The Neighborhood Comedy Theatre | comedy | 33.4153,-111.8297 | ticket window | read off its buttons | https://nctphoenix.com
+tnew https://tickets.azscience.org | Arizona Science Center | museum | 33.4487,-112.0666 | ticket window | read off its buttons | https://www.azscience.org

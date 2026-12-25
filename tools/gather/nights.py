@@ -42,7 +42,7 @@ TOWNS = {"atlanta": "Decatur-GA Marietta-GA", "austin": "Round+Rock-TX", "boston
 def calendars(place):
     """What to read for one city: [(reader, address, name, kind, lat, lon)]."""
     out, seen = [], set()
-    for f in sorted((HERE / "found").glob("*.txt")):
+    for f in sorted((HERE / "found").glob("*.txt"), key=lambda f: (f.stem.rpartition("-")[2] in ("map", "tables", "rest"), f.name)):  # what somebody wrote down knows a name better than the map
         ours = f.name.startswith(f"{place[0]}-")
         if not ours and not f.name.endswith("-states.txt"):
             continue

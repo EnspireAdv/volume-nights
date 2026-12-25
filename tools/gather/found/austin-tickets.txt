@@ -1,0 +1,3 @@
+tnew https://my.austinsymphony.org | Austin Symphony | music | 30.2594,-97.7513 | ticket window | read off its buttons | https://austinsymphony.org
+tnew https://my.thelongcenter.org | Long Center | theater | 30.2594,-97.7513 | ticket window | read off its buttons | https://thelongcenter.org
+tnew https://tickets.austintheatre.org | Paramount Theatre | theater | 30.2695,-97.7420 | ticket window | read off its buttons | https://www.austintheatre.org

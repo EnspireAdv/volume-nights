@@ -1,0 +1,2 @@
+tnew https://purchase.groundlings.com | The Groundlings | comedy | 34.0836,-118.3488 | ticket window | read off its buttons | https://www.groundlings.com
+tnew https://tickets.thewallis.org | The Wallis | theater | 34.0722,-118.4024 | ticket window | read off its buttons | https://thewallis.org

@@ -1,0 +1,4 @@
+crowdwork finestcityimprov | Finest City Improv | comedy | 32.7463,-117.1599 | ticket window | read off its buttons | https://www.finestcityimprov.com
+tnew https://securesite.lajollaplayhouse.org | La Jolla Playhouse | theater | 32.8712,-117.2413 | ticket window | read off its buttons | https://lajollaplayhouse.org
+tnew https://tickets.sdbg.org | San Diego Botanic Garden | garden | 33.0527,-117.2799 | ticket window | read off its buttons | https://sdbg.org
+tnew https://tickets.sdopera.org | San Diego Civic Theatre | theater | 32.7173,-117.1621 | ticket window | read off its buttons | https://www.sdopera.org

@@ -1,0 +1,3 @@
+crowdwork stationtheater | Station Theater | comedy | 29.7727,-95.3708 | ticket window | read off its buttons | https://www.stationtheater.com
+crowdwork thecoronationtheater | The Coronation Theater | comedy | 29.7604,-95.3698 | ticket window | read off its buttons | https://thecoronationtheater.com
+tnew https://secure.hbg.org | Houston Botanic Garden | garden | 29.6925,-95.2726 | ticket window | read off its buttons | https://hbg.org

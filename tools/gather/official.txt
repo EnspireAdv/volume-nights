@@ -365,6 +365,7 @@ Tempe | civic | https://www.tempetourism.com/events/
 Mesa Arts Center | theater | https://www.mesaartscenter.com/events
 Downtown Tempe | civic | https://www.downtowntempe.com/events
 @portland
+Queer Social Club | civic | https://queersocialclub.com/events-portland
 Travel Portland | civic | https://www.travelportland.com/events/
 Multnomah County Library | library | https://multcolib.bibliocommons.com/v2/events
 City of Portland | civic | https://www.portland.gov/events
@@ -490,6 +491,7 @@ Mountain View | civic | https://www.mountainview.gov/our-city/events
 SPLU | civic | https://splu.org/events
 Local Color | square | https://www.localcolorsj.org/events
 @seattle
+Queer Social Club | civic | https://queersocialclub.com/events-seattle
 West Seattle Blog | civic | https://westseattleblog.com/events/
 Visit Seattle | civic | https://visitseattle.org/events/
 City of Seattle | civic | https://www.seattle.gov/event-calendar

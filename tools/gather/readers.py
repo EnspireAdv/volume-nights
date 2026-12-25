@@ -984,17 +984,29 @@ def crowdwork(web, house, first, last, zone):
     return repeating(out)
 
 
+# What a garden or a museum sells at its gate all day, beside the evenings it holds.
+GATE = re.compile(r"\b(admissions?|(timed|advance) (entry|tickets?)|entry|member(s|ship)?( tickets?)?|donat\w+|parking|gift (cards?|certificates?)|passes|day pass|subscriptions?|packages?|field trips?|school (groups?|shows?|tours?|matinees?)|student matinees?|group (sales|visits?)|camps?)\b", re.I)
+
+
 def tnew(web, root, first, last, zone):
     """Tessitura: the ticket window of many symphonies, operas and theaters. Its list of events asks for the nights with a word it was given."""
     word = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', web.text(f"{root}/events")[0])
     said = web.json(f"{root}/api/products/productionseasons", send={"keywordIds": None, "startDate": f"{first}T00:00", "endDate": f"{last}T23:59"}, RequestVerificationToken=word[1] if word else "")
     out = []
     for x in said.get("productions") or []:
+        days, what = {}, plain(x.get("productionTitle"))
         for e in x.get("performances") or []:
             start, hour, _ = moment(e.get("iso8601DateString"), zone)
             if hour and first <= start.date() <= last and e.get("isPerformanceVisible") is not False and e.get("displayDate") not in (None, "null"):
+                days.setdefault(start.date(), []).append((start, e))
+        for times in days.values():
+            times.sort(key=lambda t: t[0])
+            some = times[:1] if len(times) > 3 else times  # let in every quarter of an hour: one evening, not twenty
+            for start, e in some:
+                title = what or plain(e.get("performanceTitle"))
                 link = urllib.parse.urljoin(root, e.get("actionUrl") or x.get("productionSeasonActionUrl") or "/events")
-                out.append(Event(plain(x.get("productionTitle") or e.get("performanceTitle")), "", start, None, link, "", plain(e.get("productTypeName"))))
+                if not GATE.search(title):
+                    out.append(Event(title, "", start, times[-1][0] + timedelta(hours=1) if len(times) > 3 else None, link, "", plain(e.get("productTypeName"))))
     return repeating(out)
 
 
