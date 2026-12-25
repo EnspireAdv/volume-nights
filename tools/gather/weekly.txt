@@ -1039,3 +1039,8 @@ san-diego | https://www.pourhouseoceanside.com/events | Wed | 19:00-23:00 | Open
 austin | https://www.watertroughrestaurant.com/ | out | Matt Creaton|AJ Vallejo
 austin | https://www.watertroughrestaurant.com/ | 2026-12-26 | 20:00-23:00 | Matt Creaton | The Water Trough |
 austin | https://www.watertroughrestaurant.com/ | 2026-12-31 | 19:00-21:00 | AJ Vallejo | The Water Trough |
+
+# San Diego, 2026-12-25: "11:00 AM 9:00 PM" had been read as a start at 9.
+san-diego | https://www.sallyssandiego.com/happenings/newyearseveonthebay | out | New Year's Eve on the bay|Christmas Dinner
+san-diego | https://www.sallyssandiego.com/happenings/christmas-dinner-2dy3d-tlrs5 | 2026-12-25 | 11:00-21:00 | Christmas Dinner | Sally's Fish House & Bar | $65
+san-diego | https://www.sallyssandiego.com/happenings/newyearseveonthebay | 2026-12-31 | 11:00-21:00 | New Year's Eve on the bay | Sally's Fish House & Bar | $85

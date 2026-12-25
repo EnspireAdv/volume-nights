@@ -31,15 +31,19 @@ APART = re.compile(r"//(?:www\.)?(challengeentertainment|geekswhodrink|nyctrivia
 ALIKE = {"paintingwithatwist.com", "punchpass.com"}
 
 
+def fold(text):
+    """A text in small letters without accents: "Est\u00e9ban" is "esteban"."""
+    return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c)).lower()
+
+
 def words(text, empty=EMPTY):
-    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))  # "Est\u00e9ban" is "Esteban"
-    text = re.sub(r"\b(band|dj|mic|class|lesson|dance|game|concert)(e?s)\b", r"\1", text.lower())  # "Live Bands" are the "Live Band"
+    text = re.sub(r"\b(band|dj|mic|class|lesson|dance|game|concert)(e?s)\b", r"\1", fold(text))  # "Live Bands" are the "Live Band"
     return {w for w in re.sub(r"[^a-z0-9 ]", "", text.replace("-", " ").replace("/", " ")).split() if len(w) > 1 and w not in empty}
 
 
 def whereabouts(venue, city=""):
     """What tells one venue from another; a venue named only in common words is its whole name."""
-    return words(venue, COMMON | words(city)) or {re.sub(r"[^a-z0-9]", "", venue.lower().removeprefix("the "))}
+    return words(venue, COMMON | words(city)) or {re.sub(r"[^a-z0-9]", "", fold(venue).removeprefix("the "))}
 
 
 def house(link):
@@ -50,7 +54,7 @@ def house(link):
 
 def head(venue, told):
     """The first word that tells a venue from others: "origins", of "Origins Sports Bar" and of "Origins Bar (Wash Park)"."""
-    return next((w for w in re.sub(r"[^a-z0-9 -]", "", venue.lower()).replace("-", " ").split() if w in told), "")
+    return next((w for w in re.sub(r"[^a-z0-9 -]", "", fold(venue)).replace("-", " ").split() if w in told), "")
 
 
 def same(a, b):
@@ -193,7 +197,8 @@ def join(finds, city=""):
         first = {}
         for k in sorted(kept, key=lambda k: k[0][8]):
             row = k[0]
-            name = row[3].lower(), re.sub(rf"\W+{re.escape(city.lower())}$", "", row[4].lower())  # "Mic Drop Comedy San Diego" is "Mic Drop Comedy"
+            place = re.sub(rf"\W+{re.escape(city.lower())}$", "", row[4].lower())  # "Mic Drop Comedy San Diego" is "Mic Drop Comedy"
+            name = tuple(re.sub(r"[\W_]+", "", fold(x)) or x for x in (row[3], place))  # "Ren\u00e9 Vaca" at 9:15 is the late show of "Rene Vaca"
             o = first.get(name)
             if o is None:
                 first[name] = k
