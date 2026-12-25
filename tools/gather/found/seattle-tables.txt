@@ -2,6 +2,8 @@ page https://www.nirmalseattle.com/events | Nirmal's | restaurant | 47.6014,-122
 spothopper https://bakesplacebellevue.com/bellevue-bellevue-bake-s-place-bar-and-bistro-live-music | Bake's Place Bar & Bistro | restaurant | 47.6117,-122.1969 | 11/11 | 12-31 19:00 A NEW YEAR'S EVE EARLY SHOW with THE DARELLE HOLDEN SEXTET @  | https://bakesplacebellevue.com
 spothopper https://www.harissaofseattle.com/events | Harissa Mediterranean Cuisine | restaurant | 47.6757,-122.3035 | 15/15 | 12-24 18:00 Bossa Nova & Jazz @  | http://www.harissaofseattle.com/
 squarespace https://www.brimmerandheeltap.com/events | Brimmer & Heeltap | restaurant | 47.6685,-122.3632 | 1/1 | 01-13 17:00 Lucky 13 Club: A Celebration of 13 years of Brimmer & Heelta @ Brimmer & Heeltap | http://www.brimmerandheeltap.com/
+squarespace https://www.cafehitchcock.com/holidays | Cafe Hitchcock | cafe | 47.6248,-122.5206 | 1/2 | 12-31 16:00 NYE ‘26 @ Hitchcock @  | http://www.cafehitchcock.com/
+squarespace https://www.cantinetta.com/happenings | Bar Cantinetta | restaurant | 47.624,-122.3129 | 2/4 | 12-31 17:00 New Years Eve @ 1270 Carillon Point Kirkland, WA, 98033  | http://www.cantinetta.com/
 squarespace https://www.sheridanmkt.com/events-calendar | Sheridan Market and Roadhouse | cafe | 47.7409,-122.2882 | 6/6 | 12-27 16:00 SJGS Jam @  | http://www.sheridanmkt.com/
 tribe https://candpcoffee.com | C & P Coffee Company | cafe | 47.5517,-122.3869 | 17/36 | 12-28 16:30 Reserved for Private Party @ C & P Coffee | http://www.candpcoffee.com/
 tribe https://www.themissingpiecegames.com | The Missing Piece | cafe | 47.561,-122.3874 | 48/73 | 12-24 17:30 Dungeons & Dragons @ The Missing Piece | http://www.themissingpiecegames.com/
@@ -22,7 +24,9 @@ written https://thekeg.com/en | The Keg Steakhouse & Bar - Lynnwood | cafe | 47.
 written https://upwellwinecoffee.com/ https://upwellwinecoffee.com/seattle-west-seattle-upwell-wine-and-coffee-events | Upwell Wine & Coffee | cafe | 47.5587,-122.3871 | 3/3 | 12-31 17:00 ✨ Come ring in the new year with us! ✨ @  | https://www.upwellwinecoffee.com/
 written https://www.bogotahotelsweb.com/en/qcafe.html | Q Café | restaurant | 47.6494,-122.377 | 7/7 | 12-26 20:00 OPEN MIC @  | https://qcafe.org
 written https://www.bushgardenseattle.com/ | Bush Garden | restaurant | 47.5984,-122.3228 | 45/45 | 12-28 21:30 Karaoke @  | http://bushgardenseattle.com/
+written https://www.cafehitchcock.com/ https://www.cafehitchcock.com/holidays | Cafe Hitchcock | cafe | 47.6248,-122.5206 | 1/2 | 01-01 16:00 New Year's Day Brunch @  | http://www.cafehitchcock.com/
 written https://www.cafelago.com/ https://www.cafelago.com/news-and-events https://www.cafelago.com/news-and-events/faqs | Cafe Lago | restaurant | 47.6397,-122.3023 | 1/1 | 12-24 17:00 Benvenuto! @  | http://www.cafelago.com/
+written https://www.cantinetta.com/ https://www.cantinetta.com/happenings | Bar Cantinetta | restaurant | 47.624,-122.3129 | 2/3 | 12-31 17:00 Bar Cantinetta Reservations @  | http://www.cantinetta.com/
 written https://www.charlotterestaurantseattle.com/ https://www.charlotterestaurantseattle.com/happenings | Charlotte Restaurant & Lounge | restaurant | 47.6055,-122.3313 | 14/14 | 12-25 17:30 LIVE MUSIC @  | https://www.charlotterestaurantseattle.com/
 written https://www.cindersalt.com/ | Patagōn | restaurant | 47.6109,-122.34 | 7/7 | 12-24 16:30 Live music @  | https://www.patagonseattle.com
 written https://www.hamdiseattle.com/ | Hamdi | restaurant | 47.6564,-122.3621 | 1/1 | 12-28 17:00 Hamdi @  | https://www.hamdiseattle.com/

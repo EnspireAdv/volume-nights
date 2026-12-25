@@ -2,7 +2,9 @@ listing https://dianerosenstein.com | Diane Rosenstein Gallery | gallery | 34.08
 listing https://www.baertgallery.com/ | Baert Gallery | gallery | 34.0224,-118.2303 | 1/1 | 01-16 18:00 Ji Won Cha @ Baert Gallery | http://www.baertgallery.com/
 squarespace https://www.arcadiapaf.org/20262027-season-events | Arcadia Performing Arts Center | theater | 34.1305,-118.0401 | 1/1 | 01-23 20:00 The Spinners @ Arcadia Performing Arts Center | http://arcadiapaf.org/
 squarespace https://www.sonataroom.com/upcoming-events | The Sonata Room | dance | 34.1427,-118.0283 | 1/1 | 12-26 19:45 HOLIDAY SALSA SOCIAL @ sonataroom@yahoo.com 210 N 1st Ave, Arca | http://www.sonataroom.com/
+squarespace https://www.thewineblendinglab.com/happenings | The Blending Lab Winery | winery | 34.0328,-118.3537 | 4/5 | 12-26 17:00 Live Music @ The Blending Lab | http://thewineblendinglab.com/
 tribe https://fellowshipatcrosscreek.com | Cross Creek Enterprises, Inc | restaurant | 33.9288,-118.2125 | 8/21 | 12-30 19:00 Home Churches @  | https://fellowshipatcrosscreek.com
+weekly https://www.thewineblendinglab.com/ https://www.thewineblendinglab.com/happenings | The Blending Lab Winery | winery | 34.0328,-118.3537 | 7/7 | 12-25 19:00 Trivia @  | http://thewineblendinglab.com/
 written https://blaqhaus.co/noho | BlaqHaus NoHo | restaurant | 34.187,-118.3868 | 7/7 | 12-25 20:00 Karaoke @  | http://www.blaqhausnoho.com/noho
 written https://foothillrestaurant.com/ | Foothill Restaurant | restaurant | 34.1501,-118.0919 | 6/6 | 12-27 17:00 Greek Night @  | http://www.foothill.co/
 written https://nazariancurcio.com/ | Nazarian / Curcio | gallery | 34.0822,-118.3437 | 1/1 | 01-09 18:00 Into Outer Depths: Heather Day, Gabriel Mills, and Brian Roc @  | https://shulamitgallery.com

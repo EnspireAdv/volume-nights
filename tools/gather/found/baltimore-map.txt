@@ -38,6 +38,7 @@ written https://highwireimprov.com/ https://highwireimprov.com/shows/ https://hi
 written https://jakestavern.godaddysites.com/ https://jakestavern.godaddysites.com/events https://jakestavern.godaddysites.com/entertainment | Jake's Tavern | bar | 39.2824,-76.4275 | 6/6 | 12-27 18:00 Bingo @  | http://jakestavern.godaddysites.com/
 written https://maxs.com/ https://maxs.com/events/ https://maxs.com/weekly-events/ | Max's Taphouse | bar | 39.2826,-76.5931 | 66/66 | 12-25 21:30 Karaoke @  | http://www.maxs.com
 written https://morsbergers.com/ https://morsbergers.com/live-category/music/ | Morsbergers Tavern | bar | 39.2718,-76.7319 | 11/12 | 12-27 18:30 Music fans & players - Join our open mic Almost every Sunday @  | http://www.morsbergers.com/
+written https://mycityballet.com/ https://mycityballet.com/calendar | City Ballet of Maryland | dance | 39.2885,-76.5639 | 1/1 | 01-20 18:30 Winter Showcase @  | http://www.mycityballet.com/
 written https://nevermorehall.com/ https://nevermorehall.com/events/ https://nevermorehall.com/event-calendar/ | Nevermore Hall | music | 39.2895,-76.6074 | 2/2 | 12-31 17:00 Nevermore Hall x Baltimore Soundstage 2027 Season Pass @  | https://nevermorehall.com/
 written https://nuestrasraicesinc.org/ https://nuestrasraicesinc.org/events/ https://nuestrasraicesinc.org/programs/ | Nuestras Raices | arts | 39.2883,-76.5685 | 2/3 | 01-01 17:00 First Friday @  | http://www.nuestrasraicesinc.org/
 written https://theatreproject.org https://theatreproject.org/upcoming-shows/ | Baltimore Theatre Project | theater | 39.3043,-76.6182 | 2/2 | 01-07 19:00 General Admission: $10 @  | https://theatreproject.org
@@ -45,6 +46,7 @@ written https://thejuliecommunitycenter.org/ https://thejuliecommunitycenter.org
 written https://www.bodywerkfitness.com/ | BodyWERK Fitness | hall | 39.3748,-76.5416 | 12/12 | 12-28 19:00 BodyWERK @  | http://bodywerkfitness.com
 written https://www.clubb33llc.com/ https://www.clubb33llc.com/nextup https://www.clubb33llc.com/pastevents | Clubb33 HQ | music | 39.2901,-76.6149 | 1/1 | 12-31 21:00 Creating Memorable Events @  | http://Clubb33LLC.com/HQ
 written https://www.coolahanspub.com/ https://www.coolahanspub.com/events | Coolahan's Pub | bar | 39.2367,-76.6847 | 7/7 | 12-24 20:00 Karaoke Night @  | http://coolahanspub.com/
+written https://www.fadensonnen.com/ https://www.fadensonnen.com/events | Fadensonnen | bar | 39.3152,-76.6176 | 6/6 | 12-27 20:00 LIVE MUSIC @  | http://www.fadensonnen.com/
 written https://www.fantasyfitnessmd.com | Fantasy Fitness | dance | 39.322,-76.7262 | 7/7 | 12-24 19:30 This class is @  | https://www.fantasyfitnessmd.com
 written https://www.firehousetav.com/ | Firehouse Tavern | bar | 39.3958,-76.5272 | 13/13 | 12-25 20:00 Acoustic Music @  | http://www.firehousetav.com/
 written https://www.franksbaytavern.com/ | Frank's Bay Tavern | bar | 39.2251,-76.5882 | 6/6 | 12-29 19:00 In House Pool League @  | http://www.franksbaytavern.com
