@@ -793,7 +793,7 @@ Newport Music Hall | music | https://promowestlive.com/columbus/newport-music-ha
 KEMBA Live | music | https://promowestlive.com/columbus/kemba-live
 Skully's | music | https://skullys.org
 Natalie's Grandview | music | https://nataliesgrandview.com
-Woodlands Tavern | music | https://woodlandstavern.com
+Woodlands Tavern | music | https://www.woodlandsproductions.com
 The Summit | music | https://thesummitcolumbus.com
 Dirty Dungarees | music | https://dirtydungarees.com
 Spacebar | music | https://spacebarcolumbus.com
@@ -827,6 +827,20 @@ Pins Mechanical | games | https://www.pinsbar.com
 Kingmakers | games | https://www.kingmakersusa.com
 Union Cafe | bar | https://www.columbusunion.com
 Nationwide Arena | sport | https://www.nationwidearena.com
+Ginger Rabbit Jazz Lounge | music | https://www.gingerrabbitjazz.com
+Valley Dale Ballroom | dance | https://valleydaleballroom.com/events
+Crystal Ballroom Dance Center | dance | https://www.crystalballroomcolumbus.com/events
+Rambling House | music | https://www.ramblinghousemusic.com/calendar
+Bristol Republic | music | https://www.bristolrepublic.com
+Gatsby's Bar and Grill | music | https://gatsbys1977.com/events
+Cafe Bourbon Street | music | http://cafebourbonstreet.com
+Eldorado's Food & Spirits | music | http://eldoradosbar.com
+Used Kids Records | music | http://www.usedkidsrecords.com
+Little Theatre Off Broadway | theater | https://ltob.org
+Honest Friend Brewing | brewery | https://www.honestfriendbrewing.com/events-calendar
+Parsons North Brewing | brewery | https://www.parsonsnorth.com/events
+District West | bar | https://districtwest614.com
+Slammers | bar | https://slammersbar.com
 @indianapolis
 HI-FI | music | https://hifiindy.com
 The Vogue | music | https://thevogue.com

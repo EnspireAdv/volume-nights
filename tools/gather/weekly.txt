@@ -745,7 +745,7 @@ detroit | https://www.hatchart.org/ | last Wed | 19:00-22:00 | Wednesday Night C
 detroit | https://www.hatchart.org/ | 2nd Tue | 18:30-21:30 | Figure Drawing | Hatch Headquarters
 detroit | https://www.hatchart.org/ | last Mon | 18:30-21:30 | Figure Drawing | Hatch Headquarters
 el-paso | https://neepcollective.com/trivia | out | .*
-el-paso | https://neepcollective.com/trivia | Wed | 19:00 | Trivia | NEEP Collective
+el-paso | https://neepcollective.com/trivia | 2027-01-06 2027-01-13 2027-01-20 2027-01-27 2027-02-03 | 19:00 | Trivia | NEEP Collective
 louisville | https://kbsblues.com/events | out | .*
 louisville | https://kbsblues.com/events | Sun | 18:00 | NOLA-style blues/jazz jam | Lou Lou on Market
 louisville | https://kbsblues.com/events | Mon | 18:00 | Jam Night | Mercurio's Music & RestoBar
