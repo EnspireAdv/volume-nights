@@ -1,0 +1,612 @@
+3671 things to do in 37 places, 463 calendars, 389 of them with something on, {'asked': 2524, 'bytes': 96124978, 'closed': 11, 'asked to wait': 6}, 476 seconds
+
+== Atlanta: 97 shown (0 more were found), 101 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 14 KB
+   nights: 7 4 2 5 3 10 0 3 1 2 1 0 1 1 2 2 3 3 1 2 1 2 2 2 1 0 6 3 2 2 4 0 2 2 3 1 2 1 0 0 2 3 1 1 1
+   tickets left out: {}
+  51 of  101  atlanta placed https://www.midtownatl.com/events https://www.midtownatl.com/directory/event-facilities https://www.midtownatl.com/events/submit-an-event  {'over before the evening': 48, 'not an hour': 1, 'not an evening out': 1}
+  25 of  135  atlanta written https://puppet.org/calendar/ https://puppet.org/calendar/cards https://puppet.org/calendar/adults https://puppet.org/calendar/families  {'over before the evening': 106, 'no name': 4}
+  12 of   19  atlanta written https://www.uptowncomedy.net/ https://www.uptowncomedy.net/tickets  {'a holiday long over': 5, 'a repeating night on a holiday': 2}
+   7 of    7  atlanta listing https://districtatlanta.com/ https://districtatlanta.com/events/ https://districtatlanta.com/events/index/ https://districtatlanta.com/event-center/  
+   6 of    6  atlanta page https://www.acappellabooks.com/events.php  
+   0 of  113  atlanta placed https://explore.gastateparks.org/events https://explore.gastateparks.org/Homeschool/Events https://explore.gastateparks.org/signin?gologon=%2fnet%2fcalendar%2faddevent.aspx https://explore.gastateparks.org/NightEvents  {'no town': 112, 'no name': 1}
+   0 of   10  atlanta listing https://explore.gastateparks.org/events https://explore.gastateparks.org/Homeschool/Events https://explore.gastateparks.org/signin?gologon=%2fnet%2fcalendar%2faddevent.aspx https://explore.gastateparks.org/NightEvents  {'no town': 10}
+   0 of    1  atlanta page https://roughdraft.dnnr.io  {'only says where': 1}
+   - atlanta written https://believeatl.com/  Broken: answered 403
+   - atlanta written https://aisle5atl.com/ https://aisle5atl.com/calendar/  Broken: answered 403
+
+== Austin: 21 shown (0 more were found), 21 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 3 KB
+   nights: 0 1 1 0 1 2 0 0 1 0 0 0 3 1 2 1 0 0 0 0 0 0 0 0 0 1 2 0 0 1 0 2 0 0 0 1 1 0 0 0 0 0 0 0 0
+   tickets left out: {}
+  17 of   30  austin placed https://www.stedwards.edu/events https://www.stedwards.edu/academics/registrar/academic-calendar https://identity.stedwards.edu/app/google/exk3dk8wf0HUFSwCR2p7/sso/saml?SAMLRequest=fVLLTuswEN1fiX%2BwvE/SBFEhqwkqIEQl4EY0sGBn7Gni4kfwOA3376%2BbgoAFbI/PnMd4FmdvRpMdeFTOljRPZ5SAFU4q25b0oblKTulZdfRngdzoni2H0Nl7eB0AA4mTFtn0UNLBW%2BY4KmSWG0AWBFsvb29Ykc5Y711wwmlKVpcl7fiLNabjgneqlT28qE5pKaNn/7x1atua3kiutpQ8fsQq9rFWiAOsLAZuQ4RmxTzJi6SYN/kxOzllxfyJkvrd6VzZQ4PfYj0fSMium6ZO6r/rZhLYKQn%2BLrJL2jrXakiFM3v7miOqXYQ3XCNQskQEH2LAC2dxMODX4HdKwMP9TWwZQo8sy8ZxTD9lMp5hADlyLzEFOWRcIK2m5bKpn/%2By1d/T8w93Wv2sv8i%2BSFfvn7jvtrqsnVbiH1lq7cYLDzzEYsEPsdeV84aHn93zNJ8QJZPNRGWDxR6E2iiQlGTVwfX7tcQb%2Bg8%3D&RelayState=https://www.google.com/a/stedwards.edu/ServiceLogin?service%3Dmail%26passive%3Dtrue%26continue%3Dhttps%253A%252F%252Fmail.google.com%252Fmail%252F%26ss%3D1%26ltmpl%3Ddefault%26ltmplcache%3D2%26emr%3D1%26osid%3D1  {'not an evening out': 6, 'over before the evening': 4, 'too far away': 2}
+   4 of   29  austin written https://www.austintexas.gov/parks/locations/zilker-botanical-garden https://www.austintexas.gov/events https://www.austintexas.gov/parks/special-events-policies-and-procedures https://www.austintexas.gov/parks/programs  {'over before the evening': 14, 'not an evening out': 10, 'no name or no place': 1}
+
+== Baltimore: 7 shown (0 more were found), 12 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 2 0 0 0 0
+   tickets left out: {}
+  11 of   12  baltimore written https://believeintherun.com https://believeintherun.com/events/ https://believeintherun.com/articles/the-running-event-trail-recap/  {'a repeating night on a holiday': 1}
+   1 of    1  baltimore written https://www.mdhistory.org https://www.mdhistory.org/events/  
+
+== Boston: 34 shown (0 more were found), 37 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 5 KB
+   nights: 1 1 1 0 2 1 3 2 1 1 0 0 2 2 2 1 1 0 0 1 1 1 1 0 1 0 1 1 0 1 0 0 0 1 0 1 1 0 0 1 0 0 1 0 0
+   tickets left out: {}
+  25 of   25  boston tribe https://lizardloungeclub.com  
+  10 of   10  boston written https://www.sallyobriensbar.com https://www.sallyobriensbar.com/music/  
+   2 of   37  boston placed https://www.boston.gov/events https://www.boston.gov/rss/events https://www.boston.gov/calendar/free-immigration-consultations https://www.boston.gov/calendar/age-strong-memory-cafe-jamaica-plain-0  {'over before the evening': 17, 'not an evening out': 17, 'only says where': 1}
+
+== Charlotte: 63 shown (0 more were found), 91 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 9 KB
+   nights: 3 1 0 2 1 8 0 1 1 0 1 0 2 1 3 0 0 0 1 1 2 2 1 0 0 0 1 3 2 2 1 0 0 3 2 3 2 0 1 1 4 3 2 2 0
+   tickets left out: {}
+  31 of   58  charlotte written https://uptowncharlotte.com/events https://uptowncharlotte.com/events/submit https://uptowncharlotte.com/events/signature-events https://uptowncharlotte.com/events?d=today  {'over before the evening': 12, 'no place': 10}
+  25 of   29  charlotte listing https://www.blumenthalarts.org/events https://www.blumenthalarts.org/events/all https://www.blumenthalarts.org/events-tickets/category/concerts https://www.blumenthalarts.org/education/educators/school-shows  {'over before the evening': 3, 'not an evening out': 1}
+  25 of   29  charlotte listing https://www.blumenthalarts.org https://www.blumenthalarts.org/events https://www.blumenthalarts.org/events/all https://www.blumenthalarts.org/events-tickets/category/concerts  {'over before the evening': 3, 'not an evening out': 1}
+  10 of   12  charlotte listing https://uptowncharlotte.com/events https://uptowncharlotte.com/events/submit https://uptowncharlotte.com/events/signature-events https://uptowncharlotte.com/events?d=today  {'over before the evening': 2}
+
+== Chicago: 79 shown (0 more were found), 102 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 11 KB
+   nights: 3 3 5 4 2 4 1 2 1 2 3 1 3 2 3 2 1 2 1 2 3 2 0 1 2 1 1 2 3 0 1 2 2 1 2 1 0 1 2 1 2 1 0 1 0
+   tickets left out: {}
+  52 of   75  chicago written https://www.laughfactory.com/clubs/chicago/shows https://www.laughfactory.com/clubs/covina/shows https://www.laughfactory.com/clubs/hollywood/shows https://www.laughfactory.com/san-diego-laugh-factory-closed-for-renovations  {'no name': 21, 'over before the evening': 2}
+  38 of   38  chicago written https://comedybar.com/ https://comedybar.com/chicago/comedy-shows/ https://comedybar.com/detroit/comedy-shows-detroit/ https://comedybar.com/pittsburgh/comedy-shows-in-pittsburgh/  
+  10 of   12  chicago written https://constellation-chicago.com https://constellation-chicago.com/calendar/  {'not an evening out': 2}
+   2 of    2  chicago written https://www.storyclubchicago.com  
+
+== Columbus: 74 shown (0 more were found), 76 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 10 KB
+   nights: 6 3 1 1 1 3 0 3 1 0 0 3 3 5 3 2 0 0 2 2 2 3 1 0 0 2 2 4 3 1 0 0 2 2 3 3 1 0 0 1 1 2 1 1 0
+   tickets left out: {}
+  24 of   25  columbus written https://slammersbar.com https://slammersbar.com/events  {'a repeating night on a holiday': 1}
+  18 of   18  columbus written https://www.crystalballroomcolumbus.com/events https://www.crystalballroomcolumbus.com/past-events https://www.crystalballroomcolumbus.com/group-classes https://www.crystalballroomcolumbus.com/schedule-general  
+  12 of   13  columbus written https://www.ramblinghousemusic.com/calendar https://www.ramblinghousemusic.com/book-your-event  {'a repeating night on a holiday': 1}
+  10 of   10  columbus written https://www.woodlandsproductions.com https://www.woodlandsproductions.com/tm-event/truslow-at-woodlands-tavern/  
+   6 of    6  columbus ical https://valleydaleballroom.com/events/?ical=1#https://valleydaleballroom.com/events/  
+   4 of    4  columbus written https://districtwest614.com https://districtwest614.com/calender/ https://districtwest614.com/tc-event-category/the-westies/  
+   2 of    3  columbus wix https://www.usedkidsrecords.com/  {'too far away': 1}
+   0 of    5  columbus listing https://districtwest614.com https://districtwest614.com/calender/ https://districtwest614.com/tc-event-category/the-westies/  {'no name or no place': 5}
+   0 of    2  columbus written https://wexarts.org/calendar https://wexarts.org/special-events  {'over before the evening': 2}
+
+== Dallas: 1 shown (0 more were found), 1 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 0 KB
+   nights: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+   1 of    4  dallas written https://www.dallascontemporary.org https://www.dallascontemporary.org/calendar https://www.dallascontemporary.org/visit  {'over before the evening': 2, 'not an evening out': 1}
+   - dallas written https://texasastro.org https://texasastro.org/events.php  Broken: answered 403
+
+== Denver: 0 shown (0 more were found), 0 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 0 KB
+   nights: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+
+== Detroit: 101 shown (0 more were found), 102 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 15 KB
+   nights: 3 4 1 1 1 1 0 2 3 2 1 1 3 4 3 3 2 1 1 3 5 3 1 2 1 1 3 5 4 3 2 1 2 3 4 4 2 2 1 1 2 3 2 2 2
+   tickets left out: {}
+  47 of   49  detroit crowdwork gocomedyimprovtheater  {'not an evening out': 1, 'no hour': 1}
+  29 of   30  detroit tribe https://argentinetangodetroit.com  {'over before the evening': 1}
+  25 of   25  detroit crowdwork planetanttheatre  
+   1 of    2  detroit listing https://detroitzoo.org https://detroitzoo.org/things-to-do/events/ https://detroitzoo.org/animal-engagements-events-calendar/ https://detroitzoo.org/things-to-do/featured-event-schedule/  {'over before the evening': 1}
+   0 of    3  detroit listing https://events.wayne.edu https://events.wayne.edu/main/2026-12-26/2027-01-26 https://events.wayne.edu/category/career-job/2026-12-26/2027-01-26  {'over before the evening': 3}
+
+== El Paso: 15 shown (0 more were found), 15 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 2 KB
+   nights: 1 0 0 1 0 0 0 0 0 0 1 0 1 1 0 1 0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 1 0 1 1 0 0 0
+   tickets left out: {}
+   8 of    8  el-paso written https://ballyhoosocial.com https://ballyhoosocial.com/events https://ballyhoosocial.com/groups https://ballyhoosocial.com/trivia  
+   5 of    6  el-paso written https://sunland-park.com https://sunland-park.com/event-tickets/ https://sunland-park.com/entertainment/  {'a repeating night on a holiday': 1}
+   2 of    2  el-paso tribe https://theyard915.com  
+
+== Fort Worth: 59 shown (0 more were found), 61 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 7 KB
+   nights: 1 1 5 5 3 10 0 0 0 0 1 0 0 1 1 0 0 1 0 0 1 1 1 0 1 0 0 2 1 2 0 1 1 1 2 3 3 0 1 1 1 2 3 2 0
+   tickets left out: {}
+  29 of  263  fort-worth placed https://americaspubquiz.com/events/texas https://americaspubquiz.com/events https://americaspubquiz.com/events/florida https://americaspubquiz.com/events/colorado  {'too far away': 147, 'only says where': 82, 'over before the evening': 5}
+  19 of   25  fort-worth tnew https://secure.casamanana.org  {'over before the evening': 6}
+  11 of   12  fort-worth tnew https://access.fwsymphony.org  {'over before the evening': 1}
+   1 of   32  fort-worth listing https://americaspubquiz.com/events/texas https://americaspubquiz.com/events https://americaspubquiz.com/events/florida https://americaspubquiz.com/events/colorado  {'too far away': 23, 'only says where': 8}
+   1 of    1  fort-worth listing https://www.basshall.com https://www.basshall.com/tickets-events/calendar https://www.basshall.com/tickets-events/calendar/ https://www.basshall.com/tickets-events/broadway-at-the-bass-presented-by-pnc-bank/2026-2027-season/  
+
+== Houston: 16 shown (0 more were found), 17 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 3 KB
+   nights: 1 1 1 1 1 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 2 2 1 0
+   tickets left out: {}
+  17 of   48  houston written https://www.mfah.org/events https://www.mfah.org/events?tag=members&period=year https://www.mfah.org/events?tag=performance&period=year https://www.mfah.org/events?p=2  {'not an evening out': 16, 'over before the evening': 15}
+
+== Indianapolis: 79 shown (0 more were found), 81 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 12 KB
+   nights: 2 2 2 1 2 3 1 1 2 1 1 3 0 0 2 2 1 1 1 1 5 6 1 2 1 2 1 1 2 2 1 2 1 0 1 5 3 1 2 1 0 5 1 2 2
+   tickets left out: {}
+  46 of  473  indianapolis simpleview https://visitindiana.in.gov  {'too far away': 389, 'not an evening out': 18, 'over before the evening': 16}
+  20 of   22  indianapolis written https://www.butlerartspresents.org/ https://www.butlerartspresents.org/performances/  {'over before the evening': 2}
+  13 of   13  indianapolis written https://www.tappersarcadebar.com/  
+   2 of    2  indianapolis wix https://www.storytellingarts.org/events  
+
+== Jacksonville: 11 shown (0 more were found), 12 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 0 0 0 0 1 1 1 0
+   tickets left out: {}
+  12 of   14  jacksonville tnew https://my.jaxsymphony.org  {'over before the evening': 2}
+
+== Las Vegas: 1 shown (0 more were found), 1 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 0 KB
+   nights: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+   1 of    5  las-vegas placed https://www.unlv.edu/calendar https://www.unlv.edu/calendar/policies https://www.unlv.edu/event/unlv-dance-au-gold-concert-streaming?delta=34 https://www.unlv.edu/event/unlv-dance-au-gold-concert-streaming?delta=35  {'over before the evening': 4}
+
+== Little Rock: 78 shown (0 more were found), 80 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 10 KB
+   nights: 2 0 0 2 1 7 0 3 0 1 4 0 2 2 7 0 2 2 1 2 2 3 1 0 1 1 4 2 6 0 1 2 0 5 2 4 0 1 0 0 1 1 3 0 0
+   tickets left out: {}
+  45 of  369  little-rock communico https://centralarkansaslibrarysystemcals.libnet.info  {'for children': 118, 'not an evening out': 102, 'over before the evening': 76}
+  25 of   25  little-rock written https://lroysterbarlive.com  
+   4 of    4  little-rock written https://cypresssocial.com https://cypresssocial.com/events https://cypresssocial.com/event-rentals https://cypresssocial.com/events/nye-dinner-2026  
+   3 of    3  little-rock written https://www.petitandkeet.com https://www.petitandkeet.com/eventcalendar  
+   2 of    3  little-rock listing https://lr.loonybincomedy.com https://lr.loonybincomedy.com/ComedyClub/46a4734a-d472-4d42-9712-3574fd06ed97/Calendar/Little_Rock https://lr.loonybincomedy.com/events  {'deep in the night': 1}
+   1 of    2  little-rock listing https://www.clintonfoundation.org/clinton-presidential-center/ https://www.clintonfoundation.org/events/ https://www.clintonfoundation.org/events/?events-paged=1 https://www.clintonfoundation.org/events/?events-paged=1&events-program_category=clinton-presidential-center  {'over before the evening': 1}
+   0 of    1  little-rock written https://lr.loonybincomedy.com https://lr.loonybincomedy.com/ComedyClub/46a4734a-d472-4d42-9712-3574fd06ed97/Calendar/Little_Rock https://lr.loonybincomedy.com/events  {'no name': 1}
+
+== Los Angeles: 50 shown (0 more were found), 67 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 7 KB
+   nights: 4 5 3 4 1 2 2 2 1 1 3 0 2 1 1 1 0 2 0 2 1 0 0 0 2 0 1 0 0 0 0 2 1 1 1 0 0 0 2 0 1 1 0 0 0
+   tickets left out: {}
+  52 of   75  los-angeles written https://www.laughfactory.com/clubs/hollywood/shows https://www.laughfactory.com/clubs/covina/shows https://www.laughfactory.com/clubs/chicago/shows https://www.laughfactory.com/san-diego-laugh-factory-closed-for-renovations  {'no name': 21, 'over before the evening': 2}
+   6 of    6  los-angeles written https://www.dapoetrylounge.com/ https://www.dapoetrylounge.com/events/tuesdays https://www.dapoetrylounge.com/events/slam-night https://www.dapoetrylounge.com/events/open-mic-night  
+   5 of    6  los-angeles written https://www.lindygroove.com https://www.lindygroove.la/  {'a repeating night on a holiday': 1}
+   4 of    7  los-angeles written https://www.americancinematheque.com https://www.americancinematheque.com/now-showing/  {'no name': 3}
+   - los-angeles written https://www.lapl.org/events https://www.lapl.org/events/search https://www.lapl.org/events/series https://www.lapl.org/events/exhibits  Broken: answered 403
+   - los-angeles written https://largo-la.com  Broken: answered 403
+   - los-angeles ical https://calendar.usc.edu/calendar/1.ics#https://calendar.usc.edu  Broken: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai
+
+== Louisville: 11 shown (0 more were found), 11 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 2 0 0 0 0 1 0 2 0 0 0 0 0 0 2 0 0 0 0 0 0 2 0 0 0 0
+   tickets left out: {}
+  11 of  473  louisville simpleview https://visitindiana.in.gov  {'too far away': 418, 'over before the evening': 20, 'not an evening out': 18}
+
+== Memphis: 178 shown (0 more were found), 223 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 17 KB
+   nights: 13 11 7 14 10 16 12 25 15 6 18 13 10 0 0 0 0 1 0 0 0 0 0 0 2 0 0 1 0 0 0 1 0 2 0 0 0 0 0 0 0 1 0 0 0
+   tickets left out: {}
+ 221 of  292  memphis written https://nashoba.live https://nashoba.live/event-calendar/ https://nashoba.live/whats-on-tv-at-nashoba/  {'over before the evening': 69, 'only says where': 1, 'no name': 1}
+   2 of    2  memphis written https://www.buckmanartscenter.com https://www.buckmanartscenter.com/events/season-28  
+   0 of  139  memphis written https://tnstateparks.com/happenings https://tnstateparks.com/happenings/fall https://tnstateparks.com/happenings/spring https://tnstateparks.com/happenings/summer  {'no town': 133, 'not an evening out': 5, 'no place': 1}
+
+== Miami: 1 shown (0 more were found), 1 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 0 KB
+   nights: 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+   1 of    1  miami listing https://www.seafairyachts.com https://www.seafairyachts.com/events https://www.seafairyachts.com/public-events https://www.seafairyachts.com/event-services  
+   - miami carried https://www.pamm.org/en/events/  Broken: answered 403
+
+== Milwaukee: 1204 shown (0 more were found), 1402 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 163 KB
+   nights: 56 18 31 35 34 78 15 33 9 16 28 23 34 52 35 7 21 29 25 34 43 27 10 13 28 25 26 35 35 9 16 26 23 28 37 32 9 16 26 20 23 32 26 11 15
+   tickets left out: {}
+ 245 of  452  milwaukee simpleview https://www.visitmilwaukee.org  {'over before the evening': 144, 'too far away': 33, 'not an evening out': 14}
+  38 of   61  milwaukee page https://lionstailbrewing.com/  {'too far away': 13, 'over before the evening': 10}
+  37 of   46  milwaukee written https://www.masonstreetgrill.com/ https://www.masonstreetgrill.com/home/happenings/ https://www.masonstreetgrill.com/home/happenings/live-music/ https://www.masonstreetgrill.com/home/happenings/specials-events/  {'no name': 7, 'a repeating night on a holiday': 2}
+  37 of   38  milwaukee written https://www.mainstreambarandgrill.com/ https://www.mainstreambarandgrill.com/live-music  {'a repeating night on a holiday': 1}
+  33 of   39  milwaukee written https://www.cactusclubmilwaukee.com https://www.cactusclubmilwaukee.com/events/ https://www.cactusclubmilwaukee.com/events/doss/ https://www.cactusclubmilwaukee.com/events/53710/  {'over before the evening': 4, 'not an evening out': 1}
+  30 of   85  milwaukee tribe http://mosirishpub.com  {'a game on the screens of a bar': 34, 'not an evening out': 11, 'over before the evening': 4}
+  30 of   37  milwaukee spothopper https://cszmke.com/milwaukee-comedysportz-milwaukee-events  {'no hour': 7}
+  28 of  270  milwaukee placed https://americaspubquiz.com/events/wisconsin/milwaukee-league https://americaspubquiz.com/events https://americaspubquiz.com/events/texas https://americaspubquiz.com/events/florida  {'too far away': 136, 'only says where': 105, 'over before the evening': 1}
+  27 of   28  milwaukee written https://www.attitudedancecompany.com/ https://www.attitudedancecompany.com/calendar?scope=studio https://www.attitudedancecompany.com/events/ https://www.attitudedancecompany.com/calendar/  {'over before the evening': 1}
+  24 of   24  milwaukee page https://www.milwaukeeadmirals.com/schedule/  
+  23 of   24  milwaukee weekly https://www.clubwaukesha.com https://www.clubwaukesha.com/events  {'a repeating night on a holiday': 1}
+  22 of   22  milwaukee written https://www.kochanskisconcertina.com/ https://www.kochanskisconcertina.com/shows https://www.kochanskisconcertina.com/calendar https://www.kochanskisconcertina.com/book  
+  19 of   46  milwaukee spothopper https://nattyoaks.com/events  {'no name': 13, 'over before the evening': 7, 'a game on the screens of a bar': 7}
+  18 of  124  milwaukee written https://eastbrook.org/ https://eastbrook.org/events-calendar/ https://eastbrook.org/featured-events/ https://eastbrook.org/events/christmas/  {'over before the evening': 56, 'not an evening out': 50}
+  18 of   28  milwaukee written https://www.thewickedhop.com/ https://www.thewickedhop.com/events/  {'no name': 8, 'over before the evening': 2}
+  18 of   20  milwaukee wix https://www.artloungewi.com/events  {'not an evening out': 1, 'over before the evening': 1}
+  18 of   19  milwaukee written https://www.therave.com/milwaukee_concerts.asp https://www.therave.com/search.asp https://www.therave.com/concert.asp?id=8459  {'no name or no place': 1}
+  18 of   19  milwaukee written https://www.foxholeshorewood.com/  {'a repeating night on a holiday': 1}
+  18 of   19  milwaukee spothopper https://nicos-pizza.com/events  {'a repeating night on a holiday': 1}
+  17 of   32  milwaukee spothopper https://henryflach.com/milwaukee-county-west-allis-henry-flach-s-events  {'over before the evening': 8, 'a game on the screens of a bar': 6, 'not an evening out': 1}
+  17 of   18  milwaukee tribe https://uwmilwaukeepantherarena.com  {'over before the evening': 1}
+  16 of   19  milwaukee carried https://www.packers.com  {'another night': 3}
+  16 of   18  milwaukee spothopper https://nomadworldpub.com/milwaukee-brady-street-nomad-world-pub-events  {'a repeating night on a holiday': 2}
+  16 of   16  milwaukee written https://www.kochanskisconcertina.com/shows https://www.kochanskisconcertina.com/calendar https://www.kochanskisconcertina.com/shows/santa-cycle-rampage-kochanskis-2027 https://www.kochanskisconcertina.com/shows/bf0f68aa-2291-4859-843f-3216cfc9068c  
+  15 of   21  milwaukee page https://www.oncloudwine.net/events/  {'over before the evening': 6}
+  14 of   15  milwaukee written https://www.upperbarmke.com https://www.upperbarmke.com/happenings/ https://www.upperbarmke.com/group-events/  {'a repeating night on a holiday': 1}
+  14 of   15  milwaukee page https://bodegamke.com/events  {'deep in the night': 1}
+  13 of   18  milwaukee written https://ontapmilwaukee.com/ https://ontapmilwaukee.com/event-calendar https://ontapmilwaukee.com/beer-garden-jams  {'a holiday long over': 5}
+  13 of   17  milwaukee written https://www.amorphicbeer.com/events/events https://www.amorphicbeer.com/events/3MT  {'over before the evening': 3, 'a repeating night on a holiday': 1}
+  13 of   14  milwaukee written https://thepfisterhotel.com/dining/blu/ https://thepfisterhotel.com/happenings?category=Live%20Music https://thepfisterhotel.com/happenings/ https://thepfisterhotel.com/gatherings/social-events/  {'a repeating night on a holiday': 1}
+  13 of   14  milwaukee wix https://www.thebelfaststation.com/upcoming-events  {'over before the evening': 1}
+  13 of   13  milwaukee written https://mezcalerorestaurant.com/ https://mezcalerorestaurant.com/events-calendar/  
+  12 of   15  milwaukee tribe https://barcentromilwaukee.com  {'not an evening out': 2, 'no name': 1}
+  12 of   14  milwaukee written https://saintbibiana.com/ https://saintbibiana.com/events https://saintbibiana.com/events?source=pop_up&spot_id=144903&destination=events&promotion=nye_party  {'a repeating night on a holiday': 1, 'no name': 1}
+  12 of   14  milwaukee written https://mke-ultra.com/  {'over before the evening': 1, 'no name': 1}
+  12 of   12  milwaukee written https://www.thepantherpub.com/ https://www.thepantherpub.com/events  
+  11 of   17  milwaukee listing https://www.milwaukeerep.com https://www.milwaukeerep.com/tickets/calendar https://www.milwaukeerep.com:443/tickets https://www.milwaukeerep.com/tickets  {'over before the evening': 5, 'not an evening out': 1}
+  11 of   13  milwaukee squarespace https://www.falconbowlmke.com/events  {'not an hour': 1, 'not an evening out': 1}
+  11 of   12  milwaukee written https://www.landmarklanes.com https://www.landmarklanes.com/events https://www.landmarklanes.com/rent  {'a repeating night on a holiday': 1}
+  11 of   12  milwaukee written http://www.lakesidepubgrill.com/ http://www.lakesidepubgrill.com/events  {'a repeating night on a holiday': 1}
+  11 of   11  milwaukee written https://letitbe.club https://letitbe.club/upcoming-shows-page/  
+  10 of   14  milwaukee written https://www.saintkatearts.com/events/ https://www.saintkatearts.com/events/?count=12 https://www.saintkatearts.com/events/?view=calendar https://www.saintkatearts.com/events/?type=live-music  {'over before the evening': 3, 'not an hour': 1}
+  10 of   12  milwaukee written https://thebrickyardoasis.a-zcompanies.com https://thebrickyardoasis.a-zcompanies.com/events.html https://thebrickyardoasis.a-zcompanies.com/live-music.html  {'a repeating night on a holiday': 2}
+  10 of   12  milwaukee weekly https://moct2.beaconhillbar.com/ https://moct2.beaconhillbar.com/valjevo-14000-johnny-s-burger-bar-events  {'a repeating night on a holiday': 2}
+  10 of   11  milwaukee written https://improv.com/milwaukee/calendar/ https://improv.com/milwaukee/calendar/?start=2027-05-21 https://improv.com/milwaukee/event/ben+bankas%3a+on+thin+ice/14255064/ https://improv.com/milwaukee/event/nurse+blake%3a+unstable+%26+unrestrained/14255204/  {'over before the evening': 1}
+   9 of   21  milwaukee squarespace https://www.toothandnailmke.com/events-calendar  {'not an evening out': 9, 'over before the evening': 3}
+   9 of    9  milwaukee written https://boswellbooks.com/upcoming-events https://boswellbooks.com/events/calendar https://boswellbooks.com/event-video-archive https://boswellbooks.com/events/tags/offsite-event  
+   8 of   22  milwaukee placed https://uwm.edu/events/ https://uwm.edu/events/?cat=11 https://uwm.edu/events/?cat=4 https://uwm.edu/events/?cat=6  {'over before the evening': 13, 'nowhere to go': 1}
+   8 of   12  milwaukee written https://www.letmemakeyoublush.com/ https://www.letmemakeyoublush.com/schedule  {'not an evening out': 2, 'no name': 1}
+   8 of   11  milwaukee squarespace https://www.lupiandiris.com/special-events  {'not an evening out': 2, 'over before the evening': 1}
+   8 of    8  milwaukee written https://www.bartolottas.com/downtown-kitchen https://www.bartolottas.com/events https://www.bartolottas.com/events/new-years-eve-bartolotta-restaurants  
+   8 of    8  milwaukee page https://www.potawatomi.com/events  
+   8 of    8  milwaukee page https://laughingtap.com/shows  
+   7 of    7  milwaukee written https://www.threecellars.com/ https://www.threecellars.com/events https://www.threecellars.com/visit  
+   7 of    7  milwaukee written https://www.reunionrestaurant.com/ https://www.reunionrestaurant.com/visit  
+   7 of    7  milwaukee written https://theknickrestaurant.com/  
+   7 of    7  milwaukee written https://ervsmug.com/ https://ervsmug.com/ervtoberfest/ https://ervsmug.com/trivia/  
+   7 of    7  milwaukee written https://burnsiesbar.com/ https://burnsiesbar.com/events/  
+   7 of    7  milwaukee weekly https://ferchscrafthouse.com/ https://ferchscrafthouse.com/wauwatosa-milwaukee-ferch-s-crafthouse-grille-events https://ferchscrafthouse.com/-events?source=header&spot_id=86713&destination=events&promotion=nye_party  
+   6 of   12  milwaukee spothopper https://lacage.club/events  {'over before the evening': 6}
+   6 of    7  milwaukee written https://www.comedycollegeinfo.com/  {'a repeating night on a holiday': 1}
+   6 of    7  milwaukee written https://lowlandsgroup.com https://lowlandsgroup.com/happenings https://lowlandsgroup.com/lowlands-holiday-happenings-2026  {'over before the evening': 1}
+   6 of    7  milwaukee page https://www.mycanni.com/pages/events  {'over before the evening': 1}
+   6 of    6  milwaukee written https://www.mulliganson27th.com/ https://www.mulliganson27th.com/events-press-and-reviews  
+   6 of    6  milwaukee written https://www.landmark1850.com/ https://www.landmark1850.com/the-line-up-featured-events https://www.landmark1850.com/whats-on-tap-on-the-shelf https://www.landmark1850.com/copy-of-the-line-up-featured-events  
+   6 of    6  milwaukee written https://www.blackbirdbayview.com/ https://www.blackbirdbayview.com/team-trivia  
+   6 of    6  milwaukee written https://theharpirishpub.com/  
+   6 of    6  milwaukee written https://marthamerrellbooks.com/waukesha-winter-farmers-market/ https://marthamerrellbooks.com/music-events/ https://marthamerrellbooks.com/  
+   6 of    6  milwaukee written https://countyclare-inn.com/ https://countyclare-inn.com/attractions/  
+   6 of    6  milwaukee written https://cafehollander.com/ https://cafehollander.com/events  
+   6 of    6  milwaukee written https://brewskisonline.com/ https://brewskisonline.com/events/  
+   5 of   12  milwaukee written https://www.allysbistro.com/ https://www.allysbistro.com/on-site-off-site-events https://www.allysbistro.com/livemusicfridays  {'over before the evening': 5, 'a repeating night on a holiday': 2}
+   5 of    6  milwaukee written https://www.waukeshadba.com/farmers-market https://www.waukeshadba.com/featured-events https://www.waukeshadba.com/sponsor-an-event  {'a repeating night on a holiday': 1}
+   5 of    6  milwaukee written https://www.waukeshadba.com/ https://www.waukeshadba.com/featured-events https://www.waukeshadba.com/sponsor-an-event  {'a repeating night on a holiday': 1}
+   5 of    6  milwaukee written https://www.mamadscoffee.com/  {'a repeating night on a holiday': 1}
+   5 of    6  milwaukee written https://www.easttownkitchenandbar.com/ https://www.easttownkitchenandbar.com/milwaukee-bar-events https://www.easttownkitchenandbar.com/loyalty-program  {'a repeating night on a holiday': 1}
+   5 of    6  milwaukee written https://www.croatianparkbeergarden.com/ https://www.croatianparkbeergarden.com/live-music https://www.croatianparkbeergarden.com/groups-specials  {'a repeating night on a holiday': 1}
+   5 of    6  milwaukee written http://www.paddyspub.net/  {'a repeating night on a holiday': 1}
+   5 of    5  milwaukee written https://shankhall.com/  
+   4 of    8  milwaukee listing https://sunsetplayhouse.com/ https://sunsetplayhouse.com/shows/ https://sunsetplayhouse.com/series/special-events/  {'not an evening out': 4}
+   4 of    6  milwaukee spothopper https://moct2.beaconhillbar.com/valjevo-14000-johnny-s-burger-bar-events  {'a repeating night on a holiday': 1, 'over before the evening': 1}
+   4 of    5  milwaukee written https://fatdaddyball.com/ https://fatdaddyball.com/events/  {'over before the evening': 1}
+   4 of    5  milwaukee spothopper https://redrockmilwaukee.com/milwaukee-downtown-red-rock-saloon-milwaukee-live-music  {'a title for another day': 1}
+   4 of    4  milwaukee wix https://www.vendettacoffeebar.com/events-1  
+   3 of   15  milwaukee written https://county.milwaukee.gov/EN/Parks/Explore/Beer-Gardens/South-Shore-Terrace https://county.milwaukee.gov/EN/News--Events/Events https://county.milwaukee.gov/EN/Parks/Experience/Events-Calendar https://county.milwaukee.gov/EN/News--Events/News  {'over before the evening': 8, 'not an evening out': 4}
+   3 of   15  milwaukee placed https://county.milwaukee.gov/EN/Parks/Experience/Summer https://county.milwaukee.gov/EN/News--Events/Events https://county.milwaukee.gov/EN/Parks/Experience/Events-Calendar https://county.milwaukee.gov/EN/News--Events/News  {'over before the evening': 8, 'not an evening out': 4}
+   3 of   12  milwaukee spothopper https://www.greatlakesdistillery.com/events/  {'over before the evening': 9}
+   3 of   11  milwaukee page https://www.zoosociety.org/  {'over before the evening': 8}
+   3 of    8  milwaukee written https://www.olydias.com/ https://olydias.com/-events?source=pop_up&spot_id=1984&destination=events&promotion=nye_party https://www.olydias.com/milwaukee-walker-s-point-o-lydia-s-bar-and-grill-events  {'not an evening out': 2, 'over before the evening': 2, 'no name': 1}
+   3 of    8  milwaukee tribe https://millerhighlifetheatre.com  {'over before the evening': 5}
+   3 of    7  milwaukee squarespace https://www.clubwaukesha.com/events  {'not an evening out': 3, 'over before the evening': 1}
+   3 of    4  milwaukee written https://lakefrontbrewery.com/events https://lakefrontbrewery.com/events/music-match https://lakefrontbrewery.com/events/spelling-bee-showdown https://lakefrontbrewery.com/events/swedish-new-year-3  {'only says where': 1}
+   3 of    4  milwaukee squarespace https://the-coffee-house.com/calendar  {'over before the evening': 1}
+   3 of    3  milwaukee wix https://www.stenystavern.com/event-list  
+   3 of    3  milwaukee wix https://www.stenysnorthshore.com/events  
+   3 of    3  milwaukee wix https://www.schmidtysbarandgrill.com/event-list  
+   3 of    3  milwaukee tribe https://fiveoclocksteakhouse.com  
+   2 of   12  milwaukee wix https://www.wonderlandbookshop.com/events  {'not an evening out': 9, 'over before the evening': 1}
+   2 of    8  milwaukee tribe https://occenter.com  {'not an evening out': 3, 'over before the evening': 3}
+   2 of    7  milwaukee written https://www.charlesallis.org/ https://www.charlesallis.org/events/ https://www.charlesallis.org/exhibitions/upcoming/ https://www.charlesallis.org/events/?eid=451  {'over before the evening': 4, 'no name': 1}
+   2 of    5  milwaukee written https://www.avli.us/?utm_source=milwaukee-facebook&utm_medium=social https://www.avli.us/happenings https://www.avli.us/events-group-dining  {'not an evening out': 1, 'no name': 1, 'over before the evening': 1}
+   2 of    5  milwaukee listing https://www.milwaukeedowntown.com/what-we-do/events-marketing/ https://www.milwaukeedowntown.com/signature-events/ https://www.milwaukeedowntown.com/community-events-calendar/  {'over before the evening': 1, 'only says where': 1, 'no name': 1}
+   2 of    4  milwaukee written https://www.msoe.edu/grohmann-museum/ https://www.msoe.edu/campus-experience/event-calendar/ https://www.msoe.edu/grohmann-museum/exhibitions-events/  {'over before the evening': 1, 'not an evening out': 1}
+   2 of    4  milwaukee written https://www.fiservforum.com/events https://www.fiservforum.com/events/category/concerts https://www.fiservforum.com/premium-experiences/premium-concerts-special-events https://www.fiservforum.com/calendar  {'over before the evening': 2}
+   2 of    4  milwaukee wix https://www.crushwineandsocial.com/  {'no name': 2}
+   2 of    4  milwaukee tribe https://www.mawturners.com  {'over before the evening': 2}
+   2 of    4  milwaukee page https://delaware-house.com/events-calendar/  {'over before the evening': 1, 'not an evening out': 1}
+   2 of    4  milwaukee carried https://www.shorewoodlibrary.org/connect/events/  {'over before the evening': 2}
+   2 of    3  milwaukee wix https://www.paintwinestudio.com/  {'over before the evening': 1}
+   2 of    3  milwaukee spothopper https://leffs.com/wauwatosa-leff-s-lucky-town-events  {'over before the evening': 1}
+   2 of    2  milwaukee written https://www.stylemachine.art/ https://www.stylemachine.art/events https://www.stylemachine.art/event-calendar https://www.stylemachine.art/past-events  
+   2 of    2  milwaukee written https://www.safe-house.com/events/  
+   2 of    2  milwaukee written https://www.milwaukeechophouse.com/ https://www.milwaukeechophouse.com/specials-events/  
+   2 of    2  milwaukee written https://www.lionstoothmke.com/ https://www.lionstoothmke.com/events.html  
+   2 of    2  milwaukee written https://www.bartolottas.com/joey-gerards https://www.bartolottas.com/joey-gerards/events https://www.bartolottas.com/joey-gerards/events/wines-day https://www.bartolottas.com/joey-gerards/events/bingo-night-montagues-Lounge  
+   2 of    2  milwaukee written https://wi.moriapp.com/connect/connect_groups/01a228ea-09d6-77a6-bee1-8f74a11b04d8 https://wi.moriapp.com/connect/connect_groups/01a228ea-09d6-77a6-bee1-8f74a11b04d8/calendars  
+   2 of    2  milwaukee written https://bridgewatermke.com/ https://bridgewatermke.com/live-music https://bridgewatermke.com/news-events  
+   2 of    2  milwaukee wix https://www.blackhuskybrewing.com/events  
+   2 of    2  milwaukee weekly https://barcentromilwaukee.com/  
+   2 of    2  milwaukee tribe https://www.visitbrookfield.com  
+   2 of    2  milwaukee tribe https://www.foxtownhospitalitygroup.com  
+   2 of    2  milwaukee spothopper https://www.hothousetavern.com/events  
+   2 of    2  milwaukee spothopper https://ferchscrafthouse.com/wauwatosa-milwaukee-ferch-s-crafthouse-grille-events  
+   1 of   13  milwaukee written https://www.artbarwonderland.com/  {'only says where': 11, 'over before the evening': 1}
+   1 of    8  milwaukee listing https://county.milwaukee.gov/EN/Parks/Experience/Summer https://county.milwaukee.gov/EN/News--Events/Events https://county.milwaukee.gov/EN/Parks/Experience/Events-Calendar https://county.milwaukee.gov/EN/News--Events/News  {'over before the evening': 4, 'not an evening out': 3}
+   1 of    5  milwaukee listing https://uwm.edu/events/ https://uwm.edu/events/?cat=11 https://uwm.edu/events/?cat=4 https://uwm.edu/events/?cat=6  {'over before the evening': 3, 'no place': 1}
+   1 of    3  milwaukee written https://www.mpm.edu/events https://www.mpm.edu/events-programs https://www.mpm.edu/educators/events https://www.mpm.edu/plan-an-event  {'over before the evening': 2}
+   1 of    3  milwaukee written https://mcgillycuddysmilwaukee.com/ https://mcgillycuddysmilwaukee.com/milwaukee-water-street-mcgillycuddy-s-events https://mcgillycuddysmilwaukee.com/-events?source=pop_up&spot_id=60096&destination=events&promotion=nye_party  {'no name': 1, 'over before the evening': 1}
+   1 of    3  milwaukee tribe https://www.exfabula.org  {'nowhere to go': 2}
+   1 of    3  milwaukee spothopper https://cellaronoakwood.com/oak-creek-the-cellar-pub-and-grill-events  {'over before the evening': 2}
+   1 of    3  milwaukee listing https://bayviewhistoricalsociety.org/ https://bayviewhistoricalsociety.org/events/ https://bayviewhistoricalsociety.org/event-and-rental-cancellation-policy/  {'not an evening out': 2}
+   1 of    2  milwaukee written https://wildrootsmke.com/ https://wildrootsmke.com/west-allis-wild-roots-events https://wildrootsmke.com/-events?source=pop_up&spot_id=67282&destination=events&promotion=nye_party  {'no name': 1}
+   1 of    2  milwaukee written https://upaf.org/ https://upaf.org/events/ https://upaf.org/events/performance-calendar/ https://upaf.org/event/big-musical/  {'over before the evening': 1}
+   1 of    2  milwaukee written https://milwaukeepressclub.org https://milwaukeepressclub.org/events/ https://milwaukeepressclub.org/event-photos/  {'over before the evening': 1}
+   1 of    2  milwaukee written https://cellaronoakwood.com/ https://cellaronoakwood.com/oak-creek-the-cellar-pub-and-grill-events  {'no name': 1}
+   1 of    2  milwaukee written https://aliotaspub.com/ https://aliotaspub.com/milwaukee-northshore-milwaukee-aliota-s-pub-and-grill-events https://aliotaspub.com/-events?source=pop_up&spot_id=8019&destination=events&promotion=nye_party  {'no name': 1}
+   1 of    2  milwaukee written https://adventurerock.com https://adventurerock.com/events/ https://adventurerock.com/event/anniversary-week/ https://adventurerock.com/event/closed-winter-holiday/?occurrence=2026-12-25  {'a title for another day': 1}
+   1 of    2  milwaukee wix https://www.therealnextbar.com/  {'no name': 1}
+   1 of    1  milwaukee written https://www.wizardworksbrewing.com/ https://www.wizardworksbrewing.com/events-1  
+   1 of    1  milwaukee written https://www.thepfisterhotel.com/happenings/ https://www.thepfisterhotel.com/happenings?category=Live%20Music https://www.thepfisterhotel.com/gatherings/social-events/ https://www.thepfisterhotel.com/gatherings/corporate-events/  
+   1 of    1  milwaukee written https://www.pabstmansion.com/ https://www.pabstmansion.com/events/twilight-tours/ https://www.pabstmansion.com/events/holiday-mimosa-tour/ https://www.pabstmansion.com/events/a-return-to-correspondence/  
+   1 of    1  milwaukee written https://www.manhattantheatreclub.com/ https://www.manhattantheatreclub.com/events/ https://www.manhattantheatreclub.com/upcoming/ https://www.manhattantheatreclub.com/events/readingseries/  
+   1 of    1  milwaukee written https://www.donsmke.com/  
+   1 of    1  milwaukee written https://toftestable.com/ https://toftestable.com/waukesha-downtown-waukesha-tofte-s-table-events  
+   1 of    1  milwaukee written https://smoke-shack.com/  
+   1 of    1  milwaukee written https://mcdugout.com/ https://mcdugout.com/events/  
+   1 of    1  milwaukee written http://Rosenblattgallery.com/ http://Rosenblattgallery.com/shows.shtml http://Rosenblattgallery.com/events/index.shtml  
+   1 of    1  milwaukee wix https://www.vargallery.com/events  
+   1 of    1  milwaukee wix https://www.thedeliciousbites.com/events  
+   1 of    1  milwaukee tribe https://www.waukeshacountyfair.com  
+   1 of    1  milwaukee tribe https://thesocialhaus.pub  
+   1 of    1  milwaukee tribe https://shakerscigarbar.com  
+   1 of    1  milwaukee tribe https://bcamke.org  
+   1 of    1  milwaukee squarespace https://www.iccmilwaukee.com/events-2  
+   1 of    1  milwaukee spothopper https://toftestable.com/waukesha-downtown-waukesha-tofte-s-table-events  
+   1 of    1  milwaukee spothopper https://aliotaspub.com/milwaukee-northshore-milwaukee-aliota-s-pub-and-grill-events  
+   1 of    1  milwaukee page https://www.roomsevennightclub.com/  
+   1 of    1  milwaukee listing https://www.bowlero.com https://www.bowlero.com/parties/social-events https://www.bowlero.com/parties https://www.bowlero.com/parties/corporate-parties  
+   1 of    1  milwaukee listing https://milwaukeeballet.org/ https://milwaukeeballet.org/Events https://milwaukeeballet.org/music https://milwaukeeballet.org/tickets  
+   1 of    1  milwaukee carried https://bayviewneighborhood.org/event-6955970  
+   0 of   75  milwaukee listing https://dnr.wisconsin.gov/events https://dnr.wisconsin.gov/calendar https://dnr.wisconsin.gov/events?page=0 https://dnr.wisconsin.gov/events?page=1  {'no town': 64, 'not an evening out': 11}
+   0 of   34  milwaukee written https://www.urbanecologycenter.org/ https://www.urbanecologycenter.org/calendar https://www.urbanecologycenter.org/support/sponsor-an-event  {'over before the evening': 32, 'not an evening out': 2}
+   0 of   33  milwaukee listing https://americaspubquiz.com/events/wisconsin/milwaukee-league https://americaspubquiz.com/events https://americaspubquiz.com/events/texas https://americaspubquiz.com/events/florida  {'too far away': 18, 'only says where': 15}
+   0 of    9  milwaukee spothopper https://www.craftycowwi.com/wauwatosa-crafty-cow-wauwatosa-events  {'over before the evening': 6, 'something to eat': 2, 'no name': 1}
+   0 of    5  milwaukee written https://www.shorewoodlibrary.org https://www.shorewoodlibrary.org/connect/events/ https://www.shorewoodlibrary.org/connect/events/?eid=5098 https://www.shorewoodlibrary.org/connect/events/?eid=4881  {'no place': 5}
+   0 of    5  milwaukee page https://www.fiservforum.com/events  {'over before the evening': 3, 'a title for another day': 1, 'not an hour': 1}
+   0 of    4  milwaukee placed https://dnr.wisconsin.gov/events https://dnr.wisconsin.gov/calendar https://dnr.wisconsin.gov/events?page=0 https://dnr.wisconsin.gov/events?page=1  {'no town': 4}
+   0 of    4  milwaukee placed https://city.milwaukee.gov/ https://city.milwaukee.gov/News-Events/calendar https://city.milwaukee.gov/News-Events  {'not an evening out': 3, 'no name': 1}
+   0 of    3  milwaukee written https://drdawg.net/ https://drdawg.net/thiensville-dr-dawg-events https://drdawg.net/-events?source=pop_up&spot_id=28085&destination=events&promotion=nye_party  {'no name': 3}
+   0 of    3  milwaukee written https://dalezsontour.com https://dalezsontour.com/milwaukee-bay-view-dale-z-s-on-tour-events https://dalezsontour.com/-events?source=pop_up&spot_id=8093&destination=events&promotion=nye_party  {'a game on the screens of a bar': 2, 'no name': 1}
+   0 of    3  milwaukee listing https://jazzgallerycenterforarts.org/ https://jazzgallerycenterforarts.org/calendar https://jazzgallerycenterforarts.org/events/1/16/2027/music https://jazzgallerycenterforarts.org/news/owl-december-2026-calendar  {'no name': 3}
+   0 of    2  milwaukee written https://www.oakcreekpaec.com/ https://www.oakcreekpaec.com/tickets  {'not an evening out': 2}
+   0 of    2  milwaukee written https://www.barsandrecreation.com/ https://www.barsandrecreation.com/events.html https://www.barsandrecreation.com/corporate-events.html  {'no name': 2}
+   0 of    2  milwaukee wix https://www.heirloommke.com/findus  {'over before the evening': 2}
+   0 of    2  milwaukee squarespace https://www.thelmacarolwine.com/eventcalendar  {'not an evening out': 1, 'over before the evening': 1}
+   0 of    2  milwaukee spothopper https://dalezsontour.com/milwaukee-bay-view-dale-z-s-on-tour-events  {'a game on the screens of a bar': 2}
+   0 of    1  milwaukee written https://www.roomsevennightclub.com/  {'no name': 1}
+   0 of    1  milwaukee written https://wmhs.org/  {'not an evening out': 1}
+   0 of    1  milwaukee written https://pastatreemilwaukee.com/ https://pastatreemilwaukee.com/events https://pastatreemilwaukee.com/events?source=pop_up&spot_id=5845&destination=events&promotion=nye_party  {'no name': 1}
+   0 of    1  milwaukee written https://onestomke.com/  {'not an evening out': 1}
+   0 of    1  milwaukee placed https://www.milwaukeedowntown.com/what-we-do/events-marketing/ https://www.milwaukeedowntown.com/signature-events/ https://www.milwaukeedowntown.com/community-events-calendar/  {'over before the evening': 1}
+   0 of    1  milwaukee listing https://www.mad-planet.net https://www.mad-planet.net/events  {'only says where': 1}
+   - milwaukee written https://thebrickpubandgrill.com/  Broken: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio
+   - milwaukee written https://graingersbar.com/  Broken: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio
+
+== Monterey County: 22 shown (0 more were found), 22 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 3 KB
+   nights: 1 1 0 0 0 1 0 0 0 0 0 1 1 1 0 0 1 0 1 0 1 0 0 1 0 1 0 1 0 0 1 0 1 0 1 0 0 1 0 1 1 3 0 0 1
+   tickets left out: {}
+  17 of   23  monterey opencities https://www.salinas.gov/Events  {'over before the evening': 3, 'not an evening out': 1, 'no place': 1}
+   2 of   13  monterey listing https://www.lighthousedistrict.net/events https://www.lighthousedistrict.net/events?date=2026-11 https://www.lighthousedistrict.net/events?date=2026-12 https://www.lighthousedistrict.net/events?date=2027-01  {'not an evening out': 7, 'over before the evening': 2, 'only says where': 2}
+   1 of    3  monterey listing https://www.pgmuseum.org https://www.pgmuseum.org/events https://www.pgmuseum.org/upcoming-events/chinese-fishing-villages-of-monterey-bay https://www.pgmuseum.org/upcoming-events/outreach-event-all-about-king-tides-t68ak  {'over before the evening': 2}
+   1 of    2  monterey written https://downtownbookandsound.com/ https://downtownbookandsound.com/a-homepage-section/ https://downtownbookandsound.com/2026/10/09/author-event-steinbecks-landscapes-at-east-of-eden-engines-car-show/  {'a repeating night on a holiday': 1}
+   1 of    1  monterey listing https://www.linksclubgolf.com https://www.linksclubgolf.com/events.html  
+
+== Naples: 847 shown (0 more were found), 999 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 108 KB
+   nights: 39 20 18 23 26 25 11 24 11 12 13 25 24 25 25 12 12 14 23 27 23 27 10 11 14 21 22 25 24 12 15 13 19 22 22 26 9 12 8 18 22 21 21 9 12
+   tickets left out: {}
+ 126 of  126  naples page https://www.snapperscomedyclub.com/calendar  
+ 108 of  108  naples page https://www.offthehookcomedy.com/  
+  56 of  156  naples tribe https://www.vinospicasso.com  {'over before the evening': 90, 'not an evening out': 9, 'no name': 1}
+  53 of   59  naples tribe https://seedtotablemarket.com  {'over before the evening': 5, 'a repeating night on a holiday': 1}
+  45 of   45  naples spothopper https://sneakypetesbonita.net/events  
+  43 of   45  naples written https://mudbugssanibel.com/  {'a repeating night on a holiday': 2}
+  35 of   38  naples written https://legendsbgsportsbar.com/  {'a repeating night on a holiday': 3}
+  30 of   32  naples written https://www.riverwalktincity.com/ https://www.riverwalktincity.com/events  {'a repeating night on a holiday': 2}
+  25 of   43  naples spothopper https://paddymurphys.com/marco-island-paddy-murphys-irish-pub-events  {'over before the evening': 10, 'a game on the screens of a bar': 8}
+  24 of   65  naples page https://eatdrinkparadise.com/whats-on  {'over before the evening': 21, 'only says where': 14, 'a game on the screens of a bar': 6}
+  23 of   25  naples written https://coastalbingohall.com/times-prices/ https://coastalbingohall.com/  {'a repeating night on a holiday': 2}
+  21 of   30  naples page https://www.govisitmarcoisland.com/events  {'over before the evening': 9}
+  21 of   21  naples tribe https://jvitos.com  
+  20 of   22  naples written https://jacksseafoodbarandgrill.com/ https://jacksseafoodbarandgrill.com/music-and-entertainment https://jacksseafoodbarandgrill.com/faq https://jacksseafoodbarandgrill.com/parties  {'a repeating night on a holiday': 2}
+  19 of   20  naples written https://www.samismarcoisland.com/ https://www.samismarcoisland.com/live-music-marco-island  {'a repeating night on a holiday': 1}
+  18 of   19  naples written https://www.kavanirvana.com/  {'a repeating night on a holiday': 1}
+  18 of   18  naples spothopper https://limoncellonaples.com/naples-north-naples-limoncello-live-music  
+  17 of   31  naples written https://www.gulfshoreplayhouse.org/shows-events/ https://www.gulfshoreplayhouse.org/shows-events/category/events https://www.gulfshoreplayhouse.org/shows-events/category/2026-2027-season https://www.gulfshoreplayhouse.org/event-rental-inquiries/  {'not an evening out': 10, 'over before the evening': 3, 'a repeating night on a holiday': 1}
+  17 of   21  naples tribe https://bigarts.org  {'over before the evening': 3, 'not an evening out': 1}
+  17 of   19  naples written https://cjsonthebay.com/  {'a repeating night on a holiday': 2}
+  15 of   16  naples written https://www.riptidebrewingcompany.com https://www.riptidebrewingcompany.com/events  {'a repeating night on a holiday': 1}
+  12 of   33  naples tribe https://bluemonkeybar.com  {'nobody has touched it in two years': 13, 'no name': 7, 'a repeating night on a holiday': 1}
+  12 of   13  naples written https://thecenterbar.com/ https://thecenterbar.com/events/  {'a repeating night on a holiday': 1}
+  12 of   12  naples tribe https://www.modernstepsdance.com  
+  10 of   13  naples written https://www.no3beerbar.com/ https://www.no3beerbar.com/trivia  {'a repeating night on a holiday': 2, 'over before the evening': 1}
+  10 of   12  naples written https://www.speakeasymarco.com/  {'a repeating night on a holiday': 2}
+   9 of    9  naples spothopper https://latavolarestaurantandbar.com/marco-island-la-tavola-restaurant-events  
+   8 of    8  naples written https://www.londonclubnaples.com/schedule https://www.londonclubnaples.com/schedule-lounge  
+   8 of    8  naples ical https://dancingwithmarcia.com?post_type=tribe_events&ical=1#https://dancingwithmarcia.com/  
+   7 of    7  naples written https://www.laoaxaquenanaples.com  
+   7 of    7  naples written https://www.bleu-rendezvous.com/ https://www.bleu-rendezvous.com/events https://www.bleu-rendezvous.com/visit  
+   7 of    7  naples written https://bonitabeachballoon.com/?utm_source=facebook&utm_medium=social&utm_campaign=profile_link  
+   7 of    7  naples written https://angelasdanceacademy.com/ https://angelasdanceacademy.com/classes https://angelasdanceacademy.com/schedule  
+   6 of   26  naples listing https://oldvines.net/supperclub  {'no name': 19, 'over before the evening': 1}
+   6 of   12  naples written https://Sweetrevengepc.com/ https://Sweetrevengepc.com/classes/12 https://Sweetrevengepc.com/classes  {'over before the evening': 5, 'not an evening out': 1}
+   6 of    6  naples written https://www.cruiserslounge.com/  
+   6 of    6  naples written https://tacosandtequilafl.com/ https://tacosandtequilafl.com/events/  
+   5 of   14  naples opencities https://www.colliermuseums.com/Events-directory  {'over before the evening': 8, 'not an evening out': 1}
+   5 of    8  naples written https://www.cocoartgallery.com/ https://www.cocoartgallery.com/estero-news-events https://www.cocoartgallery.com/naples-news-events https://www.cocoartgallery.com/event-and-bridal-services/bouquet-painting  {'over before the evening': 3}
+   5 of    7  naples page https://www.bbmannpah.com/events  {'over before the evening': 1, 'not an hour': 1}
+   5 of    6  naples written https://www.cheekytikinaples.com/  {'a repeating night on a holiday': 1}
+   5 of    6  naples written https://villagespotnaples.com/  {'a repeating night on a holiday': 1}
+   5 of    6  naples written https://garibaldigrill.com/ https://garibaldigrill.com/events  {'a repeating night on a holiday': 1}
+   5 of    5  naples weekly https://islandhousebarandgrill.com/ https://islandhousebarandgrill.com/bonita-springs-island-house-events  
+   5 of    5  naples listing https://www.theboardroomtavern.com/ https://www.theboardroomtavern.com/events  
+   4 of   11  naples written https://artinthecapegallery.com:443/ https://artinthecapegallery.com:443/classes  {'over before the evening': 7}
+   4 of    6  naples written https://naplesbigband.com/our-schedule https://naplesbigband.com/free-concerts  {'no name or no place': 2}
+   4 of    4  naples written https://www.purplepass.com/organizer/129453 https://www.purplepass.com/learn/ticketing-for-concerts/ https://help.purplepass.com/hc/en-us/categories/21570562726807-Event-Organizer https://www.purplepass.com/learn/event-ticketing-options/  
+   4 of    4  naples spothopper https://islandhousebarandgrill.com/bonita-springs-island-house-events  
+   3 of   68  naples spothopper https://brooksgrillandtavern.com/naples-north-naples-brooks-grill-and-tavern-events  {'over before the evening': 43, 'no name': 13, 'something to eat': 5}
+   3 of   15  naples tribe https://conservancy.org  {'over before the evening': 12}
+   3 of    7  naples listing https://themihs.info/ https://themihs.info/upcoming-exhibits/ https://themihs.info/programs/2026-seniors-concert/ https://themihs.info/visit/  {'over before the evening': 4}
+   3 of    6  naples written https://stevietomato.com/ https://stevietomato.com/events  {'no name': 3}
+   3 of    5  naples listing https://www.myriverdistrict.com https://www.myriverdistrict.com/events/  {'over before the evening': 2}
+   3 of    4  naples spothopper https://tonysaccosestero.com/estero-coconut-point-tony-sacco-s-coal-oven-pizza-estero-fl-events  {'over before the evening': 1}
+   2 of   32  naples tribe https://playparadisecoast.com  {'over before the evening': 21, 'nobody has touched it in two years': 7, 'a repeating night on a holiday': 2}
+   2 of   16  naples written https://www.templebethel.com/home.html https://www.templebethel.com/event/27MAHJ.HTML  {'over before the evening': 8, 'not an evening out': 5, 'no name': 1}
+   2 of   15  naples listing https://www.paradisecoast.com/Home https://www.paradisecoast.com/Things-to-Do/Events https://www.paradisecoast.com/Articles/Annual-Food-Events-in-Naples-Marco-Island-and-the-Everglades https://www.paradisecoast.com/Events-Directory  {'over before the evening': 12, 'no place': 1}
+   2 of    8  naples written https://legnoik.com/ https://legnoik.com/events  {'no name': 6}
+   2 of    8  naples listing https://www.colliermuseums.com/Home https://www.colliermuseums.com/Events-Programs https://www.colliermuseums.com/Events-directory https://www.colliermuseums.com/Events-directory/11327-4H-Livestock-Shows  {'over before the evening': 5, 'not an evening out': 1}
+   2 of    7  naples written https://www.celebrationparknaples.com/events https://www.celebrationparknaples.com/events?page=2 https://www.celebrationparknaples.com/events/aura-2027-01-01 https://www.celebrationparknaples.com/events/travis-g-2026-12-31  {'only says where': 2, 'over before the evening': 2, 'no name': 1}
+   2 of    5  naples page https://www.bahamas.com/events  {'over before the evening': 3}
+   2 of    5  naples ical https://www.floridarep.org/calendar/?ical=1#https://www.floridarep.org  {'not an hour': 3}
+   2 of    4  naples spothopper https://bonehookbrewing.com/naples-north-naples-bone-hook-brewing-company-events  {'over before the evening': 2}
+   2 of    4  naples carried https://www.purplepass.com/organizer/129453  {'over before the evening': 2}
+   2 of    2  naples written https://zeppestavern.com/Naples/ https://zeppestavern.com/events/live-music-zeppes-tavern-naples/ https://zeppestavern.com/events/live-music-zeppes-tavern-naples-2/  
+   2 of    2  naples written https://www.naplesperformingartscenter.com/ https://www.naplesperformingartscenter.com/events https://www.naplesperformingartscenter.com/events/parents-got-talent https://www.naplesperformingartscenter.com/programs  
+   2 of    2  naples written https://www.ankrolab.com https://www.ankrolab.com/events/ https://www.ankrolab.com/tap-list/  
+   1 of    7  naples wix https://www.bonitaspringshistory.org/event  {'over before the evening': 6}
+   1 of    5  naples tribe https://esterohistoricalsociety.com  {'over before the evening': 3, 'not an evening out': 1}
+   1 of    4  naples wix https://www.resurgencebrewing.com/fortmyersevents  {'over before the evening': 3}
+   1 of    3  naples written https://unidosrestaurant.com/ https://unidosrestaurant.com/happenings/  {'a title for another day': 1, 'no name': 1}
+   1 of    3  naples written https://operanaples.org https://operanaples.org/toast-to-opera-events/  {'over before the evening': 2}
+   1 of    2  naples written https://grandpianoseries.org/ https://grandpianoseries.org/events/categories/concerts/ https://grandpianoseries.org/past-events/ https://grandpianoseries.org/get-tickets/  {'over before the evening': 1}
+   1 of    2  naples written https://ftmyerstheatre.com/ https://ftmyerstheatre.com/auditions/  {'not an evening out': 1}
+   1 of    1  naples written https://www.lynndavison.com/ https://www.lynndavison.com/show-news  
+   1 of    1  naples written https://www.childrenforthearts.com/  
+   1 of    1  naples written https://shulasnaples.com/ https://shulasnaples.com/events/  
+   1 of    1  naples written https://osteriatulia.com/  
+   1 of    1  naples written https://ltpafun.org/ https://ltpafun.org/events https://ltpafun.org/page-18114 https://ltpafun.org/page-18129  
+   1 of    1  naples written https://laurelschmidart.com https://laurelschmidart.com/pages/events  
+   1 of    1  naples wix https://www.therealmacaw.com/  
+   1 of    1  naples listing https://ftmyerstheatre.com/ https://ftmyerstheatre.com/auditions/  
+   0 of   28  naples tribe https://playerscircletheater.com  {'too far away': 28}
+   0 of   10  naples written https://rookerybay.org/events/ https://rookerybay.org/events/lectures-classes/ https://rookerybay.org/events/kids-families/  {'over before the evening': 9, 'no name': 1}
+   0 of    7  naples written https://www.burnbyrockypatel.com/naples-cigar-events https://www.burnbyrockypatel.com/naples-cigar-events/ladies-night-at-burn  {'no name': 7}
+   0 of    6  naples written https://costeislandcuisine.com/?nck=8775481528  {'over before the evening': 6}
+   0 of    6  naples written https://cabanasbeachbar.com/  {'over before the evening': 6}
+   0 of    2  naples written https://www.acquabistecca.com/location/estero-bay/  {'not an evening out': 1, 'no name': 1}
+   0 of    2  naples written https://kcsparrot41naples.com/ https://kcsparrot41naples.com/naples-courthouse-commons-kc-s-parrot-41-events https://kcsparrot41naples.com/-events?source=pop_up&spot_id=124102&destination=events&promotion=nye_party  {'no name': 2}
+   0 of    2  naples written https://c-levelbar.com/ https://c-levelbar.com/events  {'no name': 1, 'over before the evening': 1}
+   0 of    1  naples written https://www.roccostacos.com/location/roccos-tacos-naples/ https://www.roccostacos.com/happenings-naples/ https://www.roccostacos.com/plan-special-events/ https://www.roccostacos.com/happenings/  {'a meal of the day at night': 1}
+   0 of    1  naples written https://www.mediterrano-naples.com/  {'no name or no place': 1}
+   0 of    1  naples written https://theatre.zone/ https://theatre.zone/shows/ https://theatre.zone/concerts/ https://theatre.zone/previous-shows/  {'over before the evening': 1}
+   0 of    1  naples written https://oldtownsaloon.net/ https://oldtownsaloon.net/events https://oldtownsaloon.net/-events?source=pop_up&spot_id=472891&destination=events&promotion=nye_party  {'no name': 1}
+   0 of    1  naples written https://library.collier.gov/Events-directory https://library.collier.gov/Events-directory?lang_update=639338723167274158 https://library.collier.gov/Events-directory?lang_update=639338723291908845  {'no place': 1}
+   0 of    1  naples tribe https://flamingowingassociation.org  {'not an evening out': 1}
+   0 of    1  naples spothopper https://kcsparrot41naples.com/naples-courthouse-commons-kc-s-parrot-41-events  {'no name': 1}
+   - naples written https://vichinos.com/ https://vichinos.com/events  Broken: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio
+   - naples written https://naplesflatbread.com/ https://naplesflatbread.com/happenings  Broken: robots.txt answered 429
+   - naples written https://maiajwmarco.com  Broken: URLError: <urlopen error [WinError 10060] A connection attempt failed because th
+   - naples written https://koralsatjwmarco.com  Broken: URLError: <urlopen error [WinError 10060] A connection attempt failed because th
+   - naples written https://bostonbeergardennaples.net/ https://bostonbeergardennaples.net/host-your-event https://bostonbeergardennaples.net/specials--happenings  Broken: robots.txt answered 429
+
+== Nashville: 10 shown (0 more were found), 11 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 2 KB
+   nights: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 1 2 2 2 0 0 0 0 0 0 0 0
+   tickets left out: {}
+  11 of   11  nashville written https://bluebirdcafe.com https://bluebirdcafe.com/shows/ https://bluebirdcafe.com/special-events/ https://bluebirdcafe.com/bluebird-at-the-symphony-2027/  
+   0 of  139  nashville written https://tnstateparks.com/happenings https://tnstateparks.com/happenings/fall https://tnstateparks.com/happenings/spring https://tnstateparks.com/happenings/summer  {'no town': 133, 'not an evening out': 5, 'no place': 1}
+
+== New York: 23 shown (0 more were found), 23 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 3 KB
+   nights: 0 0 0 1 0 2 0 1 1 0 0 0 1 0 0 0 1 1 1 0 0 1 0 0 1 1 0 0 2 0 1 1 1 1 0 1 0 1 1 1 0 0 1 0 0
+   tickets left out: {}
+  16 of  120  new-york written https://bryantpark.org/calendar https://bryantpark.org/contact-us/events-contact-info https://bryantpark.org/calendar/week https://bryantpark.org/calendar/month  {'over before the evening': 100, 'not an evening out': 4}
+   7 of    8  new-york written https://tveyenyc.com https://tveyenyc.com/calendar/  {'not an evening out': 1}
+   - new-york written https://publictheater.org/joes-pub  Broken: answered 403
+   - new-york page https://www.nycgovparks.org/events/online  Broken: answered 202
+
+== Oklahoma City: 40 shown (0 more were found), 40 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 4 KB
+   nights: 1 1 1 1 1 1 1 0 1 1 1 1 0 1 0 1 1 1 1 0 1 2 1 1 2 1 1 1 0 1 1 1 1 0 2 0 1 1 1 1 0 1 0 2 1
+   tickets left out: {}
+  12 of   12  oklahoma-city written https://www.51stspeakeasy.com https://www.51stspeakeasy.com/live-music  
+   7 of    7  oklahoma-city written https://www.highballokc.com/ https://www.highballokc.com/events  
+   7 of    7  oklahoma-city written https://milookc.com/ https://milookc.com/events/  
+   5 of    8  oklahoma-city written https://symmetrydining.com/ https://symmetrydining.com/oklahoma-city-the-village-casady-square-nichols-hills-symmetry-events https://symmetrydining.com/-events?source=pop_up&spot_id=300796&destination=events&promotion=nye_party  {'a repeating night on a holiday': 1, 'over before the evening': 1, 'no name': 1}
+   4 of    4  oklahoma-city listing https://towertheatreokc.com/ http://towertheatreokc.com https://towertheatreokc.com/events/tx2/ https://towertheatreokc.com/events/ninth-key/  
+   2 of    8  oklahoma-city written https://www.eatatplant.com/ https://www.eatatplant.com/events https://www.eatatplant.com/event-sign-up https://www.eatatplant.com/event-sign-up/2027-28-day-cleanse  {'not an evening out': 3, 'no name': 2, 'over before the evening': 1}
+   1 of    3  oklahoma-city spothopper https://labaguettebistro.com/events  {'over before the evening': 1, 'a repeating night on a holiday': 1}
+   1 of    1  oklahoma-city spothopper https://zorbasokc.com/oklahoma-city-north-may-zorba-s-mediterranean-restaurant-and-bar-events  
+   1 of    1  oklahoma-city page https://myplacesipsavor.com/events/nye  
+   0 of   10  oklahoma-city listing https://www.okc.gov/Events-directory https://www.okc.gov/Community-Recreation/Rentals-Reservations https://www.okc.gov/Services/Permits/Office-of-Special-Events https://www.okc.gov/Government/Public-Meetings-and-Agendas/Public-Meeting-Calendar  {'not an evening out': 7, 'over before the evening': 3}
+   0 of    6  oklahoma-city written https://www.curveballkitchen.co/ https://www.curveballkitchen.co/events/ https://www.curveballkitchen.co/events/cowboys-vs-giants/ https://www.curveballkitchen.co/events/thunder-vs-rockets/  {'a game on the screens of a bar': 6}
+   0 of    2  oklahoma-city written https://www.tulakes.org/ https://www.tulakes.org/events  {'over before the evening': 1, 'not an evening out': 1}
+
+== Philadelphia: 8 shown (0 more were found), 8 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 2 0 0 0
+   tickets left out: {}
+   5 of    6  philadelphia written https://www.jazzattackswings.com https://www.jazzattackswings.com/classes  {'a repeating night on a holiday': 1}
+   2 of    3  philadelphia tribe https://www.balletx.org  {'only says where': 1}
+   1 of    2  philadelphia written https://www.philamuseum.org https://www.philamuseum.org/events https://www.philamuseum.org/event-rentals https://www.philamuseum.org/events/friday-nights  
+   0 of   53  philadelphia written https://libwww.freelibrary.org/calendar/ https://libwww.freelibrary.org/calendar/type/community-events https://libwww.freelibrary.org/calendar/event/185520 https://libwww.freelibrary.org/calendar/type/family-programs  {'no place': 21, 'no name': 20, 'not an evening out': 12}
+
+== Phoenix: 26 shown (0 more were found), 26 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 4 KB
+   nights: 1 1 0 0 0 1 1 1 1 0 0 0 1 1 1 1 0 1 1 1 1 2 1 0 1 1 0 0 2 1 0 1 1 2 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+  23 of   23  phoenix written https://therebellounge.com https://therebellounge.com/blog-post/top-shows-of-2026-picked-by-the-rebel-lounge-staff/  
+   2 of   10  phoenix written https://heard.org https://heard.org/experience/events-and-classes/ https://heard.org/plan-an-event-at-the-heard/  {'over before the evening': 7, 'no name': 1}
+   1 of    4  phoenix written https://www.phoenixzoo.org https://www.phoenixzoo.org/events/ https://www.phoenixzoo.org/events/zoolights/ https://www.phoenixzoo.org/events/zoo-move-groove/  {'over before the evening': 2}
+
+== Portland: 66 shown (0 more were found), 66 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 11 KB
+   nights: 1 1 1 1 2 3 2 2 2 1 2 2 2 2 1 2 2 2 1 1 2 3 2 1 1 0 1 1 2 2 1 2 0 0 2 2 2 1 0 0 2 3 2 1 0
+   tickets left out: {}
+  38 of   39  portland tribe https://thegoodfoot.com  {'not an evening out': 1}
+  18 of   19  portland written https://www.orsymphony.org https://www.orsymphony.org/calendar https://www.orsymphony.org/gala-and-special-events https://www.orsymphony.org/productions/2627/star-wars-a-new-hope-in-concert  {'not an evening out': 1}
+   5 of   60  portland placed https://www.portland.gov/events https://www.portland.gov/events/past https://www.portland.gov/parks/arts-culture/events/2027/1/2/filner-friends-concert https://www.portland.gov/events?page=0  {'over before the evening': 29, 'not an evening out': 26}
+   3 of    3  portland listing https://www.sirentheater.com/ https://www.sirentheater.com/sirentheatershows.html  
+   2 of    3  portland written https://www.oregonzoo.org https://www.oregonzoo.org/events https://www.oregonzoo.org/events/keeper-talks-and-animal-activities https://www.oregonzoo.org/events/zoolights-21-only-nights  {'not an evening out': 1}
+   - portland tribe https://hollywoodtheatre.org  Broken: answered 403
+
+== San Antonio: 28 shown (0 more were found), 28 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 4 KB
+   nights: 1 1 0 0 2 0 1 1 0 1 0 1 0 1 0 1 1 1 0 0 1 1 2 0 0 1 0 1 0 1 0 2 1 1 1 0 1 0 0 0 1 1 1 0 0
+   tickets left out: {}
+  11 of   14  san-antonio listing https://www.tobincenter.org/events https://www.tobincenter.org/events?name=&genre=8&date%5Bmin%5D=&date%5Bmax%5D= https://www.tobincenter.org/events?name=&genre=7&date%5Bmin%5D=&date%5Bmax%5D= https://www.tobincenter.org/events?page=0  {'over before the evening': 3}
+  11 of   12  san-antonio listing https://www.frostbankcenter.com https://www.frostbankcenter.com/events https://www.frostbankcenter.com/events/all https://www.frostbankcenter.com/premium-seating/single-event  {'over before the evening': 1}
+   6 of    7  san-antonio written https://papertigersatx.com  {'not an evening out': 1}
+
+== San Diego: 264 shown (0 more were found), 281 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 36 KB
+   nights: 61 4 2 3 4 17 5 8 3 0 3 6 4 6 13 3 4 3 6 6 8 6 3 1 3 6 3 6 6 2 1 4 6 4 6 6 2 2 3 5 3 6 8 2 1
+   tickets left out: {}
+  52 of   84  san-diego page https://www.sandiegoreader.com/events/  {'over before the evening': 29, 'too far away': 3}
+  19 of   21  san-diego written https://biergardensandiego.com/oceanside https://biergardensandiego.com/oceanside-events  {'no name': 1, 'over before the evening': 1}
+  14 of   14  san-diego spothopper https://solterrawinery.com/encinitas-leucadia-solterra-winery-and-kitchen-live-music  
+  13 of   16  san-diego written https://www.arthatch.org/ https://www.arthatch.org/events.php https://www.arthatch.org/exhibitions.php  {'over before the evening': 2, 'a repeating night on a holiday': 1}
+  12 of   13  san-diego written https://parkhyattaviara.com/ https://parkhyattaviara.com/upcoming-events/ https://parkhyattaviara.com/meetings-and-events/  {'a repeating night on a holiday': 1}
+  11 of   31  san-diego written https://miamarie.com/ https://miamarie.com/events/  {'over before the evening': 17, 'something to eat': 3}
+  11 of   14  san-diego written https://www.sycuan.com https://www.sycuan.com/events/ https://www.sycuan.com/events/heritage-event-center/ https://www.sycuan.com/meet/  {'over before the evening': 2}
+  10 of   61  san-diego civicplus https://www.chulavistaca.gov  {'not an evening out': 49, 'over before the evening': 2}
+  10 of   12  san-diego written https://comstockbarandgrill.com/ https://comstockbarandgrill.com/services/  {'a repeating night on a holiday': 2}
+   9 of   11  san-diego written https://tavern.belchingbeaver.com/ https://tavern.belchingbeaver.com/vista-belching-beaver-brewery-tavern-and-grill-events  {'over before the evening': 2}
+   8 of    8  san-diego written https://www.doglegbrewingco.com/ https://www.doglegbrewingco.com/events https://www.doglegbrewingco.com/2026 https://www.doglegbrewingco.com/dogleg-happenings  
+   8 of    8  san-diego written https://tapthatkegnow.com/ https://tapthatkegnow.com/events/  
+   8 of    8  san-diego tribe https://domaineartefact.wine  
+   7 of   13  san-diego written https://www.jbrix.com/  {'over before the evening': 5, 'a repeating night on a holiday': 1}
+   7 of    9  san-diego page https://misadventure.co/events-reservations/  {'over before the evening': 2}
+   7 of    7  san-diego written https://www.vedanza.com/ https://www.vedanza.com/events https://www.vedanza.com/our-schedule  
+   7 of    7  san-diego written https://hilltopwinery.com/ https://hilltopwinery.com/events.html  
+   6 of    7  san-diego listing https://www.grandcomedyclub.com https://www.grandcomedyclub.com/grand-comedy-club-calendar/ https://www.grandcomedyclub.com/product/no-shows-on-halloween-bar-open-though/ https://www.grandcomedyclub.com/product/no-shows-and-we-are-closed-happy-new-year/  {'not an evening out': 1}
+   6 of    6  san-diego written https://www.barndoorpublic.com/ https://www.barndoorpublic.com/events https://www.barndoorpublic.com/ontap  
+   6 of    6  san-diego weekly https://misadventure.co/ https://misadventure.co/live-music/ https://misadventure.co/events-reservations/  
+   5 of    7  san-diego wix https://www.thebornemann.com/  {'over before the evening': 2}
+   5 of    6  san-diego written https://www.mainstreetoceanside.com/ https://www.mainstreetoceanside.com/event-calendar  {'a repeating night on a holiday': 1}
+   4 of   22  san-diego squarespace https://www.forgottenbarrel.com/calendar  {'over before the evening': 16, 'not an evening out': 2}
+   4 of    6  san-diego page https://carlsbadlandings.com/events/  {'over before the evening': 2}
+   4 of    5  san-diego written https://www.grandcomedyclub.com https://www.grandcomedyclub.com/grand-comedy-club-calendar/ https://www.grandcomedyclub.com/product/no-shows-on-halloween-bar-open-though/ https://www.grandcomedyclub.com/product/no-shows-and-we-are-closed-happy-new-year/  {'not an evening out': 1}
+   3 of   23  san-diego page https://consuelo325.org/  {'over before the evening': 12, 'not an evening out': 8}
+   3 of    4  san-diego written https://www.knowheregamesandcomics.com/ https://www.knowheregamesandcomics.com/events-at-knowhere  {'over before the evening': 1}
+   3 of    4  san-diego written https://www.deartmrw.com/ https://www.deartmrw.com/gatherings  {'over before the evening': 1}
+   3 of    3  san-diego written https://loulous.turntabletickets.com https://loulous.turntabletickets.com/calendar https://loulous.turntabletickets.com/shows/3802/2026-12-26 https://loulous.turntabletickets.com/shows/7463/2026-12-27  
+   2 of   14  san-diego tribe https://veteranstransitionsupport.org  {'not an evening out': 11, 'over before the evening': 1}
+   2 of    4  san-diego written https://shorttrackrr.org/  {'not an evening out': 2}
+   2 of    3  san-diego written https://distinctionart.com/ https://distinctionart.com/exhibitions.php  {'over before the evening': 1}
+   1 of    8  san-diego written https://www.encinitasca.gov/government/departments/parks-recreation-cultural-arts/recreation-programs https://www.encinitasca.gov/government/departments/parks-recreation-cultural-arts/cultural-arts/events https://www.encinitasca.gov/government/departments/parks-recreation-cultural-arts/recreation-programs/special-events https://www.encinitasca.gov/government/departments/parks-recreation-cultural-arts/cultural-arts-calendar  {'over before the evening': 7}
+   1 of    6  san-diego written https://oma-online.org/ https://oma-online.org/calendar/ https://oma-online.org/exhibitions-oma/ https://oma-online.org/rentals/  {'over before the evening': 4, 'no name': 1}
+   1 of    2  san-diego written https://notoriousgrill.com/  {'only says where': 1}
+   1 of    1  san-diego written https://www.thephotographerseyecollective.com/ https://www.thephotographerseyecollective.com/Upcoming_Exhibitions https://www.thephotographerseyecollective.com/workshops https://www.thephotographerseyecollective.com/location-workshops  
+   1 of    1  san-diego written https://sanluisrey.org https://sanluisrey.org/mission-events/  
+   1 of    1  san-diego written https://forbiddenfictionbookshop.com/  
+   1 of    1  san-diego tribe https://centerforworldmusic.org  
+   1 of    1  san-diego spothopper https://osullivansescondido.com/events  
+   1 of    1  san-diego page https://viejas.com/event/dogstar/  
+   1 of    1  san-diego page https://notoriousgrill.com/  
+   0 of   14  san-diego civicplus https://www.coronado.ca.us  {'not an evening out': 12, 'no place': 2}
+   0 of    6  san-diego written https://switchboardrestaurant.com/ https://switchboardrestaurant.com/events/  {'no name': 6}
+   0 of    6  san-diego squarespace https://www.dancepaw.com/new-events  {'over before the evening': 3, 'not an evening out': 2, 'not an hour': 1}
+
+== San Francisco: 55 shown (0 more were found), 63 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 5 KB
+   nights: 3 1 1 0 3 0 0 1 1 1 2 3 1 1 1 2 1 0 3 1 1 1 1 1 0 3 1 1 1 2 1 0 3 1 1 1 1 1 0 3 1 1 1 1 1
+   tickets left out: {}
+  30 of   32  san-francisco written https://www.bissapbaobab.com  {'a repeating night on a holiday': 2}
+  14 of   14  san-francisco written https://sfegl.com/ https://sfegl.com/gamecalendar/ https://sfegl.com/category/events/  
+  12 of   12  san-francisco written https://www.catscornersf.com https://www.catscornersf.com/music-fund/ https://www.catscornersf.com/classes/  
+   5 of   24  san-francisco listing https://www.sf.gov/events/upcoming https://www.sf.gov/es/events/upcoming https://www.sf.gov/fil/events/upcoming https://www.sf.gov/vi-vn/events/upcoming  {'not an evening out': 8, 'over before the evening': 7, 'no name or no place': 2}
+   2 of    2  san-francisco written https://sfbaycontra.org/ https://sfbaycontra.org/calendar-2 https://sfbaycontra.org/my-calendar https://sfbaycontra.org/special-event  
+   0 of    0  san-francisco written https://thefreight.org https://thefreight.org/shows/ https://secure.thefreight.org/events?span=month&k=Shows/Performances https://secure.thefreight.org/events?k=workshops&  
+   - san-francisco written https://rickshawstop.com https://rickshawstop.com/calendar/  Broken: answered 403
+
+== San Jose: 3 shown (0 more were found), 3 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+   3 of   23  san-jose written https://www.treehousehotels.com https://www.treehousehotels.com/happenings https://www.treehousehotels.com/meetings-corporate-events https://www.treehousehotels.com/manchester/events/late-nights-nest  {'too far away': 14, 'over before the evening': 4, 'not an evening out': 2}
+
+== Seattle: 6 shown (0 more were found), 6 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 1 KB
+   nights: 1 1 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+   5 of   10  seattle page https://zoo.org/events/  {'over before the evening': 5}
+   1 of    1  seattle written https://wablues.org https://wablues.org/events/washington-blues-societys-events/ https://wablues.org/music-listings/live-music-venues/  
+   0 of    0  seattle written https://www.seattleartmuseum.org/whats-on/events https://secure.seattleartmuseum.org/events https://www.seattleartmuseum.org/whats-on/events/free-first-thursday-seattle-art-museum-jan-7-27  
+
+== Tucson: 31 shown (0 more were found), 32 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 4 KB
+   nights: 6 2 0 1 1 5 0 3 2 0 1 2 1 4 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+  29 of   34  tucson placed https://kxci.org/events/ https://kxci.org/calendar/ https://kxci.org/calendar/add/ https://kxci.org/events/new-years-day-concert/  {'over before the evening': 5}
+   3 of    3  tucson written https://www.eatatfeast.com/ https://www.eatatfeast.com/events/ https://www.eatatfeast.com/events/categories/wine/ https://www.eatatfeast.com/events/categories/prix-fixe-lunch/  
+
+== Washington: 62 shown (0 more were found), 65 from calendars, 0 from Ticketmaster, 0 read by hand or searched, 10 KB
+   nights: 4 4 0 0 0 3 0 2 1 0 1 1 2 0 1 1 1 6 3 3 1 2 3 0 3 2 4 1 1 2 3 1 2 4 0 0 0 0 0 0 0 0 0 0 0
+   tickets left out: {}
+  63 of  639  washington trumba smithsonian-events  {'over before the evening': 432, 'not an evening out': 84, 'nowhere to go': 36}
+   2 of    4  washington listing https://silver.afi.com https://silver.afi.com/calendar/ https://silver.afi.com/series-events/ https://silver.afi.com/special-events-contact/  {'over before the evening': 1, 'not an evening out': 1}
+   0 of    2  washington listing https://www.atlasarts.org https://www.atlasarts.org/calendar/ https://www.atlasarts.org/events/  {'not an hour': 2}

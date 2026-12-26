@@ -1,0 +1,5 @@
+looked at 10492 places without a calendar, 463 calendars there now
+
+3671 things to do in 37 places, 463 calendars, 389 of them with something on, {'asked': 2524, 'bytes': 96124978, 'closed': 11, 'asked to wait': 6}, 476 seconds
+took 476 seconds
+
