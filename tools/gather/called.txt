@@ -1306,3 +1306,4 @@ lajollabythesea.com/event/nye-at-comedy-store | .* | - | -
 moonshine | (.*) at Moonshine (Flats|Beach) | \1 | Moonshine \2
 atlanta/https://www.ticketmaster.com/chickfila-peach-bowl | Final Score | Chick-fil-A Peach Bowl | Mercedes-Benz Stadium
 attstadium.com | .* | = | AT&T Stadium
+big-cypress.com | New Year's Eve | - | -
