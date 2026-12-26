@@ -98,7 +98,7 @@ def read(*only):
     except Failed as e:
         print("No new forecasts:", e)
     shutil.rmtree(OUT, ignore_errors=True)
-    return run(sys.executable, "-X", "utf8", "-m", "gather", "nights", "--out", OUT, "--before", PAGE, *only, at=TOOLS, minutes=150).splitlines()[0]
+    return run(sys.executable, "-X", "utf8", "-m", "gather", "nights", "--out", OUT, "--before", PAGE, "--more", 0, *only, at=TOOLS, minutes=150).splitlines()[0]
 
 
 def publish(line):

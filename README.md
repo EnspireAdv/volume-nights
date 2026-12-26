@@ -8,8 +8,8 @@ Every entry keeps the title its listing gave it and links to that listing. Nothi
 
 - `index.json`: when it was read, the first night, how much is on in every place on every night, and the evening weather
 - `<place>.json`: the things themselves, as `[night, how loud it may be, hours, title, venue, price, notes, link, starts, last hour worth going]`
-- `report.txt`: how each calendar did, and why things were left out; `mornings.txt`: how the last readings went
-- `doubts.txt`: evenings that contradict themselves or each other, and nights on pages nobody has touched for a year, for somebody to look at
+- `report.txt`: how each calendar did, what it cost, and why things were left out; `mornings.txt`: how the last readings went
+- `look.txt`: the one page to read once a week, with what is new since the last look and probably wrong; `doubts.txt`: every evening that contradicts itself or another one, and nights on pages nobody has touched for a year
 
 ## Where it comes from
 
@@ -23,8 +23,9 @@ The reader keeps to what a site's robots.txt and terms ask, says that it is a pr
 
 On a computer of our own, not on GitHub's, which are there for building and testing software.
 
-- **Every morning:** `python -X utf8 tools/daily.py` fetches the latest program and the last reading, reads all calendars (about half an hour) and puts the new nights on the branch. If much less comes back than the day before, the old reading stays. `mornings.txt` on the branch says how each morning went.
+- **Every morning:** `python -X utf8 tools/daily.py` fetches the latest program and the last reading, reads the calendars and puts the new nights on the branch. A calendar that had nothing new to say about the next two weeks rests for up to three mornings, unless something of its own is on tonight. After a change to the program or its lists everything is read once. If much less comes back than the day before, the old reading stays. `mornings.txt` on the branch says how each morning went.
 - **On Windows** `tools/daily.ps1` sets that up: `powershell -ExecutionPolicy Bypass -File tools\daily.ps1 daily` (or `once`, or `off`). It needs Python and a git that may push here, and tries everything out before it plans anything.
+- **Once a week** somebody reads `mornings.txt` and `look.txt`, looks up the dozen evenings picked by chance, puts right what is wrong, and writes the day into `tools/gather/looked.txt`, from which the next page counts.
 - **Read by hand:** evenings that no program can read are in `data/cities.json`. `python tools/hand.py` writes them there, one a line, every week of a season, or out of `data/season-2026-27.txt`, the ice rinks and light walks of this winter with their hours.
 - **Put right by hand:** names and places in `tools/gather/called.txt`, and in `weekly.txt` the weeks of houses whose page the program read wrongly, as the page tells them.
 - **New calendars**, now and then and by hand: `python -X utf8 -m gather find --only monterey --out ../work/found` in `tools/` visits places and writes down which of them have a calendar with something on it. The places are in `official.txt`, `venues.txt`, `clubs.txt`, `states.txt` and on the map.

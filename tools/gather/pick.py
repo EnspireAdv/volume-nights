@@ -29,6 +29,8 @@ COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall
 APART = re.compile(r"//(?:www\.)?(challengeentertainment|geekswhodrink|nyctrivialeague)\.com/")
 # What a house says about its evenings as a whole.
 GENERAL = re.compile(r"(?:(?:live|acoustic) )?(?:music|jazz|bands?|entertainment|blues|djs?)(?: nights?)?", re.I)
+# What bars call a quiz.
+QUIZ = re.compile(r"\b(trivia|quiz\w*|jeopardy|geeks who drink|bar league|pub poll)\b", re.I)
 # Houses where one evening is like the next, whatever is painted: two a night are enough.
 ALIKE = {"paintingwithatwist.com", "punchpass.com"}
 
@@ -72,6 +74,8 @@ def same(a, b):
     if v1 & v2 and abs(x[8] - y[8]) < 1.1 and rival(x[3]) & rival(y[3]) - USUALLY:
         return True  # one game, by the house's name for its team and by the league's
     both = t1 & t2
+    if QUIZ.search(x[3]) and QUIZ.search(y[3]) and (v1 <= v2 or v2 <= v1) and head(x[4], v1) == head(y[4], v2) and abs(x[8] - y[8]) < 0.3 and house(x[7]) != house(y[7]) and max(len(t1 - USUALLY), len(t2 - USUALLY)) < 2:
+        return True  # the bar calls it "Trivia Night", and those who bring it "Jeopardy! Bar League"
     if not both - USUALLY and (head(x[4], v1) != head(y[4], v2) or both and both <= WEAK and x[3].lower() != y[3].lower()):
         return False  # quizzes at two sports bars: what they have in common, every bar has
     t, v, near = len(both), len(v1 & v2), abs(x[8] - y[8])
@@ -146,6 +150,22 @@ def on_its_day(finds, first):
         for f in late:
             f[0][0] -= 1
     return [f for f in finds if f[0][0] >= 0]
+
+
+WEEK = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+NTH = {"first": 1, "1st": 1, "second": 2, "2nd": 2, "third": 3, "3rd": 3, "fourth": 4, "4th": 4}
+WHICH = re.compile(rf"\b({'|'.join(NTH)}) ({'|'.join(WEEK)})s?\b", re.I)
+
+
+def once_a_month(finds, first):
+    """What one calendar holds, without the "First Friday" of the second, third and fourth Friday, where it gives the thing every week."""
+    days = defaultdict(set)
+    for row, *_ in finds:
+        if WHICH.search(row[3]):
+            days[row[3], row[4]].add(row[0])
+    weekly = {k for k, on in days.items() if len(on) > 2 and min(b - a for a, b in zip(sorted(on), sorted(on)[1:])) == 7}
+    right = lambda day, title: any((NTH[n.lower()], w.lower()) == ((day.day + 6) // 7, WEEK[day.weekday()]) for n, w in WHICH.findall(title))
+    return [f for f in finds if (f[0][3], f[0][4]) not in weekly or right(first + timedelta(f[0][0]), f[0][3])]
 
 
 def told_twice(x, y):

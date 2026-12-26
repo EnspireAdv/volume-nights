@@ -8,13 +8,10 @@ from collections import Counter, defaultdict
 from datetime import date, timedelta
 
 from . import weekly
-from .pick import day_of
+from .pick import NTH, WEEK, WHICH, day_of
 
-WEEK = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 MONTH = {m: n for n, m in enumerate(("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"), 1)}
-NTH = {"first": 1, "1st": 1, "second": 2, "2nd": 2, "third": 3, "3rd": 3, "fourth": 4, "4th": 4}
 WEEKDAY = re.compile(rf"\b({'|'.join(WEEK)})'?s?\b")
-WHICH = re.compile(rf"\b({'|'.join(NTH)}) ({'|'.join(WEEK)})s?\b")
 ON = re.compile(rf"\b({'|'.join(m[:3] for m in MONTH)})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?\b(?!:)")
 FEASTS = ((re.compile(r"(?<!pre[- ])\b(new year'?s?'? eve|nye)\b(?! ?(eve|after|do|weekend))"), (12, 31)), (re.compile(r"\bnew year'?s day\b"), (1, 1)),
           (re.compile(r"\bchristmas eve\b"), (12, 24)), (re.compile(r"(?<!after )\bchristmas day\b"), (12, 25)))
@@ -26,9 +23,8 @@ MOST = 60
 def rows(state):
     """(calendar, day, row) of everything that the calendars said."""
     for calendar, kept in state.items():
-        if calendar != "notes":
-            for day, row, *_ in kept[1]:
-                yield calendar, date.fromisoformat(day), row
+        for day, row, *_ in kept[1]:
+            yield calendar, date.fromisoformat(day), row
 
 
 def shown(day, row):
@@ -72,10 +68,13 @@ def apart(state):
             told[calendar.split(" ")[0], title][row[7].split("/")[2].removeprefix("www.")].append((day, row))
     out = []
     for by in told.values():
-        single = [min(found, key=lambda f: f[0]) for found in by.values() if len({day for day, _ in found}) == 1]
-        for n, (day, row) in enumerate(single):
-            for other, twin in single[n + 1:]:
-                if telling(row[4]) & telling(twin[4]) and (0 < abs((day - other).days) < 3 or day == other and abs(row[8] - twin[8]) >= 2):
+        single = [found for found in by.values() if len({day for day, _ in found}) == 1]
+        for n, found in enumerate(single):
+            day, row = min(found, key=lambda f: f[0])
+            for others in single[n + 1:]:
+                other, twin = min(others, key=lambda f: f[0])
+                hours = min(abs(a[8] - b[8]) for _, a in found for _, b in others)  # one site has both shows of the evening, the other only the late one
+                if telling(row[4]) & telling(twin[4]) and (0 < abs((day - other).days) < 3 or day == other and hours >= 2):
                     out.append(f"{shown(day, row)} | {shown(other, twin)}")
     return out
 

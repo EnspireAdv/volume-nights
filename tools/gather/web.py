@@ -107,9 +107,13 @@ class Web:
     def __init__(self, gap=1.0, wait=20, shelf=None):
         self.gap, self.wait, self.shelf = gap, wait, shelf
         self.sites, self.lock, self.told = {}, threading.Lock(), Counter()
-        self.houses = {}
+        self.houses, self.own = {}, threading.local()
         self.notes, self.deep = {}, 100  # what single events' pages said, and how many of them one calendar may open in a day
         self.opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=trusted()), urllib.request.HTTPCookieProcessor(), Onward())
+
+    def asked(self):
+        """How many pages the one who asks this has asked for so far, each reader of a calendar for itself."""
+        return getattr(self.own, "asked", 0)
 
     def _site(self, url):
         p = urllib.parse.urlsplit(url)
@@ -137,6 +141,7 @@ class Web:
             more["Content-Type"] = "application/json"
         request = urllib.request.Request(url, None if send is None else json.dumps(send).encode(), {"User-Agent": AGENT, "Accept": accept, "Accept-Encoding": "gzip", "Accept-Language": "en-US,en;q=0.8", **more})
         self.told["asked"] += 1
+        self.own.asked = self.asked() + 1
         try:
             with self._house(url), self.opener.open(request, timeout=self.wait) as a:
                 body = a.read(cap + 1)

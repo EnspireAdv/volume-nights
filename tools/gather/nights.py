@@ -3,7 +3,8 @@
 index.json      when it was read, the first night, and for each city its file, how much is on each night, and the weather
 <city>.json     the rows the app shows, the best of each night
 state.json.gz   what each calendar said last, so a site that is down for a day does not empty a bar's week
-report.txt      how each calendar did, and why things were left out
+report.txt      how each calendar did, what it cost, and why things were left out
+look.txt        what is new and probably wrong, on one page (look.py)
 doubts.txt      evenings that contradict themselves or each other, and nights on pages nobody has touched for a year, for somebody to look at
 tape.json.gz    only when asked for: everything as it was said, to try the rules on (tape.py)
 """
@@ -14,12 +15,13 @@ import os
 import re
 import threading
 import time
+import zlib
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import doubts, pick, plainly, readers, weekly
+from . import doubts, look, pick, plainly, readers, weekly
 from .find import DISTRICT, left_alone
 from .sift import GAME, apart, kind_of, sift
 from .tape import Tape
@@ -27,7 +29,11 @@ from .web import Broken, Closed, Web
 
 HERE = Path(__file__).parent
 DATA = HERE.parent.parent / "data"
-KEEP = 4  # days that the last good answer of a calendar still counts
+KEEP = 4  # mornings that a calendar may give no answer before its evenings go
+REST = 4  # days after which a calendar is read again, however quiet it is
+NEAR = 14  # what is new on the nights up to here keeps a calendar from resting
+SPARE = REST - 1  # nights that calendars are asked about beyond the last one, so that one at rest knows the last one too
+AT_ONCE = 96  # calendars that are read side by side
 MANY = {"civic", "state", "university", "library", "electronic", "tickets", "mics"}  # calendars that name a place with every event
 READ = {"written", "page", "listing"}  # readers of pages made for people, where the others get lists made for programs
 TOLD = {"written", "weekly"}  # readers of plain text, for whom "every Tuesday" is a date
@@ -141,6 +147,19 @@ def folded(rows, nights):
     return out
 
 
+def rules():
+    """The program and what somebody wrote down for it, in one word. Whenever that changes, everything is read anew."""
+    parts = [*sorted(HERE.glob("*.py")), *(HERE / f"{x}.txt" for x in ("called", "weekly", "hollow", "not", "towns")), HERE.parent / "words.py", HERE.parent / "places.py"]
+    return f"{zlib.crc32(b''.join(f.read_bytes() for f in parts if f.exists())):08x}"
+
+
+def rests(mark, last, first, today):
+    """Whether a calendar is left alone this morning: at the last reading it had nothing new to say about the next two weeks, nothing of its own is on
+    tonight, and it is not its turn. Every one has its turn on each REST-th day."""
+    day, kept, same, missed = last
+    return bool(same and not missed and (today - date.fromisoformat(day)).days < REST and (zlib.crc32(mark.encode()) + today.toordinal()) % REST and all(d != str(first) for d, *_ in kept))
+
+
 def most_memory():
     """The most memory this program has held at one time, in MB, so that the log tells what a morning costs the computer. 0 when it cannot say."""
     try:
@@ -165,73 +184,89 @@ def most_memory():
 def gather(out, places, first, last, before, play=None, record=False, cities=(), found=None):
     tape = Tape(play)
     first, last = tape.window(first, last)
-    nights = (last - first).days + 1
+    nights, far = (last - first).days + 1, last + timedelta(SPARE)
     web, report, began = Web(gap=1.0, wait=25), [], time.time()
     old = {}
     if before and (before / "state.json.gz").exists():
         old = json.loads(gzip.decompress((before / "state.json.gz").read_bytes()))
         web.notes = {link: said for link, said in old.pop("notes", {}).items() if max(said["hours"]) >= str(first)}
-    today, state = str(datetime.now(timezone.utc).date()), {}
+    by_rules, memory = old.pop("rules", ""), old.pop("look", {})
+    old = {mark: [*last, 0, 0][:4] for mark, last in old.items()}
+    today, state = datetime.now(timezone.utc).date(), {}
+    may_rest = by_rules == rules() and not found
     towns = {p[0]: json.loads(f.read_text()) if (f := HERE / "places" / f"{p[0]}-towns.json").exists() else {} for p in places}
 
-    turns, heard = {}, {}
+    turns, heard, silent = {}, {}, {}  # silent: {calendar: why it gave no answer}
 
     def ask(reader, address, kind, zone):
         """What a calendar says. One that serves several cities is asked once, and all of them listen."""
         if kind != "state" and reader not in ("geeks", "mahj", "challenge", "nightsky"):
-            return readers.READERS[reader](web, address, first, last, zone)
+            return readers.READERS[reader](web, address, first, far, zone)
         with turns.setdefault((reader, address), threading.Lock()):
             if (reader, address) not in heard:
-                heard[reader, address] = readers.READERS[reader](web, address, first, last, zone)
+                heard[reader, address] = readers.READERS[reader](web, address, first, far, zone)
             return heard[reader, address]
 
+    def known(kept):
+        """What a calendar said at an earlier reading, as finds of this one."""
+        return [([n, *row[1:]], good, k) for d, row, good, k in kept if 0 <= (n := (date.fromisoformat(d) - first).days) < nights]
+
+    def soon(kept):
+        """What a calendar says about the next two weeks."""
+        return {(d, row[2], row[3], row[4]) for d, row, *_ in kept if str(first) <= d <= str(first + timedelta(NEAR))}
+
     def one(job):
+        """Reads one calendar: (city, name, kind, finds, line for the report, seconds it took)."""
         place, (reader, address, name, kind, lat, lon) = job
-        mark, why = f"{place[0]} {reader} {address}", Counter()
+        mark, why, start, asked = f"{place[0]} {reader} {address}", Counter(), time.monotonic(), web.asked()
+        answer = lambda finds, line: (place, name, kind, finds, line, time.monotonic() - start, web.asked() - asked)
+        if may_rest and mark in old and rests(mark, old[mark], first, today):
+            state[mark] = old[mark]
+            return answer(finds := known(old[mark][1]), f"   ~ {mark}  rests since {old[mark][0]} with {len(finds)}")
         source = dict(name=name, kind=kind, lat=lat, lon=lon, many=kind in MANY or bool(DISTRICT.search(name)), towns=towns[place[0]], dated=reader not in ("written", "weekly"))
         try:
-            got = weekly.put_right(tape.hear(mark, lambda: ask(reader, address, kind, place[6])), place[0], address, first, last)
+            got = weekly.put_right(tape.hear(mark, lambda: ask(reader, address, kind, place[6])), place[0], address, first, far)
             if kind in ("bar", "brewery", "winery", "restaurant", "cafe"):
                 source["games"] = len({e.title for e in got if re.search(r"\bvs?\b", e.title) or GAME.search(e.title)})
-            finds = [f for f in (sift(e, place, source, first, nights, why) for e in got) if f]
+            finds = [f for f in (sift(e, place, source, first, nights + SPARE, why) for e in got) if f]
             if reader in READ:
                 finds = pick.turned(pick.named(finds), name)
             if reader == "written":
                 finds = pick.on_its_day(finds, first)
+            finds = pick.once_a_month(finds, first)
             if reader == "written" and kind not in ("cinema", "comedy"):
                 finds = pick.once(finds)
-            state[mark] = [today, [[str(first + timedelta(f[0][0])), *f] for f in finds]]
-            return place, name, kind, finds, f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}"
+            said = [[str(first + timedelta(f[0][0])), *f] for f in finds]
+            state[mark] = [str(today), said, int(mark in old and soon(old[mark][1]) == soon(said)), 0]
+            return answer([f for f in finds if f[0][0] < nights], f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}")
         except (Broken, Closed) as e:
             said = f"{type(e).__name__}: {str(e)[:80]}"
         except Exception as e:  # one strange page must not cost everyone their night
             said = f"stumbled: {type(e).__name__}: {str(e)[:80]}"
-        day, kept = old.get(mark, ["2000-01-01", []])
-        if day < str(date.fromisoformat(today) - timedelta(KEEP)):
-            return place, name, kind, [], f"   - {mark}  {said}"
-        state[mark] = [day, kept]
-        finds = []
-        for d, row, good, k in kept:
-            n = (date.fromisoformat(d) - first).days
-            if 0 <= n < nights:
-                finds.append(([n, *row[1:]], good, k))
-        return place, name, kind, finds, f"   = {mark}  {said}; kept {len(finds)} from {day}"
+        silent[mark] = said
+        day, kept, _, missed = old.get(mark, ["2000-01-01", [], 0, 0])
+        if missed >= KEEP or (today - date.fromisoformat(day)).days > 2 * KEEP:
+            return answer([], f"   - {mark}  {said}")
+        state[mark] = [day, kept, 0, missed + 1]
+        return answer(finds := known(kept), f"   = {mark}  {said}; kept {len(finds)} from {day}")
 
     jobs = [(p, c) for p in places for c in calendars(p, found)]
-    with ThreadPoolExecutor(160) as pool:
+    with ThreadPoolExecutor(AT_ONCE) as pool:
         sold = {} if tape.playing or found else pool.submit(tickets, web, places, first, last, report)
         answers = list(pool.map(one, jobs))
         sold = {p[0]: tape.hear(f"{p[0]} tickets", lambda: sold.result().get(p[0], [])) for p in places} if not found else {}
     if record:
         tape.save(out / "tape.json.gz")
     by, lines = defaultdict(list), defaultdict(list)
-    for n, (place, name, kind, finds, line) in enumerate(answers):
+    for n, (place, name, kind, finds, line, seconds, asked) in enumerate(answers):
         by[place[0]] += [(*f, "civic" if kind in MANY else "place", (jobs[n][1][0] in READ, n, jobs[n][1][0] in TOLD)) for f in finds]
-        lines[place[0]].append(line)
+        lines[place[0]].append(f"{line}  [{asked} pages, {round(seconds)} s]" if asked else line)
+    dear = sorted(answers, key=lambda a: -a[5])[:25]
+    report += ["", "== what took longest"] + [f"{round(a[5]):5d} s {a[6]:4d} pages  {a[4].strip()[:150]}" for a in dear if a[6]]
 
     air = json.loads((DATA / "weather.json").read_text()) if (DATA / "weather.json").exists() else {}
     index = {"v": 1, "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "first": str(first), "n": nights, "cities": {}}
-    days = [str(first + timedelta(n)) for n in range(nights)]
+    days, shown = [str(first + timedelta(n)) for n in range(nights)], {}
     for place in places:
         key, why = place[0], Counter()
         source = dict(name="", kind="tickets", lat=place[4], lon=place[5], many=True, towns=towns[key])
@@ -242,6 +277,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         if before and (before / f"{key}.json").exists():
             seen = {(e[3], e[4]) for e in json.loads((before / f"{key}.json").read_text())}
         rows, dropped = pick.best(finds, lambda d: pick.room_on(first + timedelta(d)), seen)
+        shown[key] = rows
         text = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
         (out / f"{key}.json").write_text(text)
         sky = [(air.get(key) or {}).get("nights", {}).get(d, "") for d in days]
@@ -252,10 +288,12 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         report += ["", f"== {place[1]}: {len(rows)} shown ({dropped} more were found), {len(by[key])} from calendars, {len(seats)} from Ticketmaster, {len(hand)} read by hand or searched, {round(len(text) / 1024)} KB",
                    "   nights: " + " ".join(str(count[d]) for d in range(nights)), "   tickets left out: " + str(dict(why.most_common(8)))] + sorted(lines[key], reverse=True)
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
-    state["notes"] = web.notes
-    (out / "state.json.gz").write_bytes(gzip.compress(json.dumps(state, ensure_ascii=False, separators=(",", ":")).encode(), 6))
-    total = sum(1 for p in places for _ in json.loads((out / f"{p[0]}.json").read_text()))
-    head = f"{total} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {dict(web.told)}, {round(time.time() - began)} seconds, {most_memory()} MB of memory at most"
+    rested = sum(a[4].startswith("   ~") for a in answers)
+    head = (f"{sum(map(len, shown.values()))} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {rested} at rest, {dict(web.told)}, "
+            f"{round(time.time() - began)} seconds, {most_memory()} MB of memory at most")
     (out / "report.txt").write_text("\n".join([head, *report]) + "\n")
     (out / "doubts.txt").write_text(doubts.told(state, plainly.aged))
+    page, memory = ("", {}) if found else look.told(head, first, shown, state, before, old, memory, silent, {p[0]: p[1] for p in places})
+    (out / "look.txt").write_text(page)
+    (out / "state.json.gz").write_bytes(gzip.compress(json.dumps({**state, "notes": web.notes, "rules": rules(), "look": memory}, ensure_ascii=False, separators=(",", ":")).encode(), 6))
     print(head)
