@@ -13,3 +13,4 @@ written https://www.popandhiss.net https://www.popandhiss.net/copy-of-november |
 written https://www.wild-fish.com https://www.wild-fish.com/jazz-nights/ | Wild Fish | restaurant | 36.6206,-121.9176 | 2/2 | 12-26 18:30 The Lighthouse Jazz Quartet @  | https://www.wild-fish.com
 written https://www.missionranchcarmel.com/restaurant.htm | Mission Ranch | restaurant | 36.5386,-121.9253 | 1/1 | 12-26 17:30 Piano music @  | https://www.missionranchcarmel.com
 written https://www.wnlr.org https://www.wnlr.org/weeklyruns | Wednesday Night Laundry Runners | sport | 36.6201,-121.9161 | 2/2 | 12-30 17:30 Weekly run @ Hops and Fog Brewing Company | https://www.wnlr.org
+libcal https://montereypl.libcal.com | Monterey Public Library | library | 36.60,-121.89 | 0/0 |  | https://monterey.gov/library

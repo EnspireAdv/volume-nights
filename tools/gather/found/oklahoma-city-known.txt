@@ -1,3 +1,4 @@
+communico https://pioneer.libnet.info | Pioneer Library System | library | 35.22,-97.44 | 0/0 |  | https://pioneerlibrarysystem.org
 listing https://www.okcphil.org https://www.okcphil.org/events-tickets/26-27-season/ https://www.okcphil.org/events-tickets/specialevents/ https://www.okcphil.org/concerts/musical-wonders/ | Oklahoma City Philharmonic | music | 35.47,-97.52 | 3/3 | 01-09 19:30 Fairytales: Stories in Sound @  | https://www.okcphil.org
 page https://www.bricktowncomedy.com/ | Bricktown Comedy Club | comedy | 35.47,-97.52 | 53/53 | 12-25 18:00 Closed for Christmas @ Bricktown Comedy Club | https://bricktowncomedy.com
 weekly https://www.okcimprov.com https://www.okcimprov.com/shows | OKC Improv | comedy | 35.47,-97.52 | 9/9 | 12-29 20:00 Open Mic @  | https://www.okcimprov.com

@@ -1,3 +1,4 @@
+libcal https://berkleymich.libcal.com | Berkley Public Library | library | 42.50,-83.18 | 0/0 |  | https://www.berkleymichlibrary.org
 listing https://themarblebar.com/ https://themarblebar.com/events | Marble Bar | club | 42.33,-83.05 | 2/2 | 12-26 21:00 thrg pres. all local, all live @ Marble Bar | https://www.themarblebar.com
 listing https://www.dso.org https://www.dso.org/events-and-tickets/list https://www.dso.org/events-and-tickets/all https://www.dso.org/events-and-tickets/calendar | Detroit Symphony Orchestra | music | 42.33,-83.05 | 1/3 | 01-06 19:30 Distant Worlds: music from FINAL FANTASY @ Orchestra Hall | https://www.dso.org
 listing https://www.majesticdetroit.com/garden-bowl https://www.majesticdetroit.com/events | The Garden Bowl | games | 42.33,-83.05 | 3/3 | 12-31 20:45 Moulin Rouge De Detroit featuring The Shivas @ The Majestic Theatre | https://www.majesticdetroit.com/garden-bowl

@@ -495,12 +495,35 @@ def names_a_day(text, first, last):
     return any(on and first <= on <= last for p in plainly.DAYS for m in p.finditer(text if p is plainly.DAYS[3] else shown) for on in [plainly.day_of(m, first)[0]])
 
 
+def pressed(web, text, at, first, last, whole):
+    """What comes when the button under a list is pressed, as on the pages of many big halls, which show a dozen events at first: ([texts], whether
+    it was the list of everything). Its lists of one kind or one hall are left alone once everything was asked for."""
+    button = re.search(r"""<\w+\s[^>]*\bid=["']loadMoreEvents["'][^>]*>""", text)
+    said = dict(re.findall(r"""\bdata-(\w+)=["']\s*([\w-]*)\s*["']""", button[0])) if button else {}
+    kind = {k: said.get(k) or "0" for k in ("category", "venue", "team")}
+    every, out = set(kind.values()) == {"0"}, []
+    start, step = said.get("offset") or "", said.get("increment") or said.get("offset") or ""
+    if said.get("options") != "events" or whole or not start.isdigit() or not step.isdigit() or not int(step):
+        return out, whole
+    for n in range(min(16, 96 // int(step) + 1)):
+        ask = urllib.parse.urlencode({**kind, "exclude": "", "per_page": step, "came_from_page": said.get("camefrom") or "event-list-page"})
+        try:
+            more, _ = web.text(urllib.parse.urljoin(at, f"/events/events_ajax/{int(start) + n * int(step)}?{ask}"))
+            more = json.loads(more) if more.startswith('"') else more
+        except (Broken, Closed, ValueError):  # the first dozen is worth having without the others
+            break
+        if not isinstance(more, str) or more in out or not names_a_day(more, first, last):
+            break
+        out.append(more)
+    return out, every
+
+
 def leaves(web, address, first=None, last=None):
     """The pages of a calendar, as [(text, address it ended at)], with the ones it goes on to until the last day. One that cannot be read does not cost the others."""
     out, why, todo, more = [], None, list(dict.fromkeys(address.split())), 12
     known = {x.rstrip("/") for x in todo}
     links = lambda text: set(re.findall(r"""\bhref=["']([^"'#\s]+)""", text))
-    seen = set()
+    seen, whole = set(), False
     while todo:
         one = todo.pop(0)
         turned = isinstance(one, tuple)
@@ -517,6 +540,8 @@ def leaves(web, address, first=None, last=None):
                     break
                 out.append(web.text(f"{at.split('?')[0]}?calendar_timestamp={after[1]}"))
             if first:
+                shown, whole = pressed(web, text, at, first, last, whole)
+                out += [(x, at) for x in shown]
                 months, after = goes_on(text, at, first, last)
                 for link in ([after] if after and (not turned or names_a_day(text, first, last)) else []) + months:
                     if more and link.rstrip("/") not in known:

@@ -1,3 +1,5 @@
+communico https://scottsdale.libnet.info | Scottsdale Public Library | library | 33.49,-111.92 | 0/0 |  | https://www.scottsdalelibrary.org
+communico https://tempepubliclibrary.libnet.info | Tempe Public Library | library | 33.39,-111.93 | 0/0 |  | https://www.tempepubliclibrary.org
 granicus https://www.tempecenterforthearts.com/events/calendar | Tempe Center for the Arts | theater | 33.45,-112.07 | 25/35 | 01-06 17:00 Walk-in Wednesdays Open Mic Night @  | https://www.tempecenterforthearts.com
 listing https://herbergertheater.org/ https://herbergertheater.org/calendar/ https://herbergertheater.org/event-ideas/ | Herberger Theater | theater | 33.45,-112.07 | 3/3 | 01-01 18:00 First Friday Live: New Year New Celebration @  | https://www.herbergertheater.org
 listing https://www.azscience.org https://www.azscience.org/visit/events/ https://www.azscience.org/experience/dorrance-dome/daytime-shows/ https://www.azscience.org/experience/dorrance-dome/after-hour-shows/ | Arizona Science Center | museum | 33.45,-112.07 | 3/7 | 01-08 17:00 SKILL STUDIO WORKSHOPS Learn More → @ CREATE at Arizona Science Center® | https://www.azscience.org

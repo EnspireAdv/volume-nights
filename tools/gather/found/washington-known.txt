@@ -1,4 +1,5 @@
 carried https://www.woollymammoth.net/season-listing/ | Woolly Mammoth | theater | 38.91,-77.04 | 6/6 | 01-11 20:00 Spit Dat in Residence – 26/27 @  | https://www.woollymammoth.net
+communico https://dclibrary.libnet.info | DC Public Library | library | 38.91,-77.04 | 0/0 |  | https://www.dclibrary.org
 listing https://glenechopark.org https://glenechopark.org/Events https://glenechopark.org/events https://glenechopark.org/events-calendar | Glen Echo Park | dance | 38.91,-77.04 | 1/3 | 12-24 20:00 Lesson   - : Social Dance @ 7300 MacArthur Blvd. | https://glenechopark.org
 listing https://www.blackcatdc.com https://www.blackcatdc.com/concert-rooms.html https://www.blackcatdc.com/schedule.html https://www.blackcatdc.com/shows/thao.html | Black Cat | music | 38.91,-77.04 | 1/1 | 01-22 21:00 CLUB OSCURO @  | https://www.blackcatdc.com
 listing https://www.sigtheatre.org https://www.sigtheatre.org/shows-and-events https://www.sigtheatre.org/shows-and-events/events https://www.sigtheatre.org/shows-and-events/calendar | Signature Theatre | theater | 38.91,-77.04 | 2/3 | 01-09 17:00 The Secret Garden Backstage Tours @  | https://www.sigtheatre.org

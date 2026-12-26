@@ -1,4 +1,5 @@
 carried https://tickets.cszindianapolis.com/section/other-shows-and-events-tirs | ComedySportz Indianapolis | comedy | 39.77,-86.16 | 5/5 | 02-04 19:30 Improv Happy Hour - 7:30 PM @ The Wit Theater | https://www.cszindianapolis.com
+communico https://indianapolis.libnet.info | Indianapolis Public Library | library | 39.77,-86.16 | 0/0 |  | https://attend.indypl.org/events
 listing https://www.thevogue.com/ https://www.thevogue.com/calendar https://www.thevogue.com/events/nocap-01-17-2027-indianapolis https://www.thevogue.com/events/dizgo-01-30-2027-indianapolis | The Vogue | music | 39.77,-86.16 | 3/3 | 12-31 20:00 New Year's Eve with Rod Tuffcurls & The Bench Press @ The Vogue | https://thevogue.com
 page https://indianapolis.heliumcomedy.com/calendar | Helium Comedy Club | comedy | 39.77,-86.16 | 85/86 | 12-26 19:00 Special Event: Sheryl Underwood @ Helium Comedy Club | https://indianapolis.heliumcomedy.com/calendar
 page https://indyreads.org/events/ | Indy Reads | books | 39.77,-86.16 | 5/12 | 01-06 17:30 English Language Conversation Circles @ Indy Reads | https://indyreads.org

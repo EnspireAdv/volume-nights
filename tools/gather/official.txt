@@ -138,6 +138,8 @@ El Paso Live | theater | https://www.elpasolive.com/events
 UTEP | university | https://events.utep.edu
 Downtown El Paso | civic | https://downtownelpaso.com/events/
 El Paso Public Library | library | https://www.elpasolibrary.org/events
+El Paso Public Libraries | library | https://events.elpasotexas.gov/?count=50&departments%5B%5D=4
+City of El Paso | civic | https://events.elpasotexas.gov/?count=50
 El Paso Museum of Art | museum | https://epma.art/events
 @fort-worth
 Visit Fort Worth | civic | https://www.fortworth.com/events/
@@ -266,6 +268,7 @@ Pacific Grove Chamber | civic | https://business.pacificgrove.org/events
 CSU Monterey Bay | university | https://csumb.edu/calendar
 Carmel Chamber | civic | https://www.carmelchamber.org/events/
 Monterey Public Library | library | https://monterey.gov/library
+Salinas Public Library | library | https://library.salinas.gov/calendar
 Old Monterey | civic | https://www.oldmonterey.org/events
 Carmel Valley | civic | https://www.carmelvalleychamber.com/events
 Salinas Valley Chamber | civic | https://www.salinaschamber.com/events/

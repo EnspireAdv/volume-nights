@@ -1,12 +1,12 @@
-"""Home games of the season ahead: the NBA, the NHL and the colleges' basketball, out of the open schedules of SportsDataverse
+"""Home games of the season ahead: the NBA, the NHL, the PWHL and the colleges' basketball, out of the open schedules of SportsDataverse
 (https://sportsdataverse.org, CC BY 4.0), and the NFL, out of those of nflverse (https://github.com/nflverse, CC BY 4.0). Their owners ask to
 keep what was downloaded instead of fetching it over and over, so this runs now and then by hand, and the mornings read what it left in
 data/games.json, in the form of data/cities.json.
 
     python -m gather games --of <folder>
 
-The folder holds four files from https://github.com/sportsdataverse/sportsdataverse-data/releases: nba_schedule_2027.csv, nhl_schedule_2027.csv,
-mbb_schedule_2027.csv and wbb_schedule_2027.csv. The fifth is games.csv, from the release "schedules" of
+The folder holds five files from https://github.com/sportsdataverse/sportsdataverse-data/releases: nba_schedule_2027.csv, nhl_schedule_2027.csv,
+pwhl_schedule_2027.csv, mbb_schedule_2027.csv and wbb_schedule_2027.csv. The sixth is games.csv, from the release "schedules" of
 https://github.com/nflverse/nflverse-data/releases.
 """
 import csv
@@ -23,6 +23,7 @@ from .readers import BORDERS
 
 HERE = Path(__file__).parent
 ESPN = "https://www.espn.com/{}/game/_/gameId/{}"
+PUCK = "https://www.thepwhl.com/en/stats/game-center/{}"
 # file: (how its games are called, the sport's name in ESPN's links, how loud and how good, and the same where the big conferences play).
 # How good only matters where a night has more than it can hold: there the small gyms make room.
 LEAGUES = {"nba": ("NBA basketball", "nba", (64, 68), (64, 68)), "mbb": ("Men's college basketball", "mens-college-basketball", (56, 48), (62, 55)),
@@ -36,7 +37,11 @@ RINKS = {"Honda Center": ("Anaheim", "CA"), "TD Garden": ("Boston", "MA"), "Nati
          "Little Caesars Arena": ("Detroit", "MI"), "Amerant Bank Arena": ("Sunrise", "FL"), "Crypto.com Arena": ("Los Angeles", "CA"), "Prudential Center": ("Newark", "NJ"), "Bridgestone Arena": ("Nashville", "TN"),
          "UBS Arena": ("Elmont", "NY"), "Madison Square Garden": ("New York", "NY"), "Xfinity Mobile Arena": ("Philadelphia", "PA"), "Climate Pledge Arena": ("Seattle", "WA"), "SAP Center at San Jose": ("San Jose", "CA"),
          "T-Mobile Arena": ("Las Vegas", "NV"), "Capital One Arena": ("Washington", "DC")}
-# So does the NFL's, and it gives the hours of New York.
+# The women's league, by the towns its list names. It gives the hours of New York, days without their year, and halls with their town but not the state.
+PWHL = {"Boston": "Boston Fleet", "Detroit": "Detroit Clutch", "Hamilton": "Hamilton Havoc", "Minnesota": "Minnesota Frost", "Montréal": "Montréal Victoire", "New York": "New York Sirens",
+        "Ottawa": "Ottawa Charge", "San Jose": "San Jose Sea Lions", "Seattle": "Seattle Torrent", "Toronto": "Toronto Sceptres", "Vancouver": "Vancouver Goldeneyes", "Vegas": "Vegas Vanguards"}
+STATES = {**dict(RINKS.values()), "Henderson": "NV"}
+# The NFL's names teams by their towns too, and gives the hours of New York.
 NFL = dict(ARI="Cardinals", ATL="Falcons", BAL="Ravens", BUF="Bills", CAR="Panthers", CHI="Bears", CIN="Bengals", CLE="Browns", DAL="Cowboys", DEN="Broncos", DET="Lions", GB="Packers", HOU="Texans",
            IND="Colts", JAX="Jaguars", KC="Chiefs", LA="Rams", LAC="Chargers", LV="Raiders", MIA="Dolphins", MIN="Vikings", NE="Patriots", NO="Saints", NYG="Giants", NYJ="Jets", PHI="Eagles",
            PIT="Steelers", SEA="Seahawks", SF="49ers", TB="Buccaneers", TEN="Titans", WAS="Commanders")
@@ -85,6 +90,13 @@ def told(folder):
     for x in csv.DictReader(open(folder / "nhl_schedule_2027.csv", encoding="utf-8")):
         if x["game_state"] == "FUT" and x["venue"] in RINKS and x["home_team_abbr"] in NHL and x["away_team_abbr"] in NHL:
             yield x["game_time"], f"{NHL[x['home_team_abbr']]} vs {NHL[x['away_team_abbr']]}", x["venue"], *RINKS[x["venue"]], "NHL hockey", (64, 68), f"https://www.nhl.com/gamecenter/{x['game_id']}"
+    for x in csv.DictReader(open(folder / "pwhl_schedule_2027.csv", encoding="utf-8")):
+        hall, _, town = x["venue"].partition(" | ")
+        if town in STATES and x["home_team"] in PWHL and x["away_team"] in PWHL and re.fullmatch(r"\d+:\d\d [ap]m E[SD]T", x["game_status"]):
+            day = x["game_date"].split(", ")[1]
+            year = int(x["season"]) - (day[:3] in ("Sep", "Oct", "Nov", "Dec"))
+            at = datetime.strptime(f"{day} {year} {x['game_status'][:-4]}", "%b %d %Y %I:%M %p").replace(tzinfo=ZoneInfo("America/New_York"))
+            yield at.isoformat(), f"{PWHL[x['home_team']]} vs {PWHL[x['away_team']]}", hall, town, STATES[town], "Women's pro hockey", (62, 64), PUCK.format(x["game_id"])
     weeks = {}
     for x in csv.DictReader(open(folder / "games.csv", encoding="utf-8")):
         if not x["home_score"] and x["gametime"]:

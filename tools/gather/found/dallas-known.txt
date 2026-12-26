@@ -1,3 +1,4 @@
+communico https://plano.libnet.info | Plano Public Library | library | 33.02,-96.70 | 0/0 |  | https://www.plano.gov
 listing https://www.dallassymphony.org https://www.dallassymphony.org/concerts-and-events/ https://www.dallassymphony.org/concerts-and-events/calendar/ https://www.dallassymphony.org/support-volunteer/special-events/ | Dallas Symphony | music | 32.78,-96.8 | 3/3 | 12-31 19:30 New Year’s Eve with the DSO @ Morton H. Meyerson Symphony Center | https://www.dallassymphony.org
 page https://calendar.hyenascomedynightclub.com/ | Hyena's Dallas | comedy | 32.78,-96.8 | 91/91 | 12-26 19:00 Devin Clark @ Hyena's Comedy Nightclub | https://www.hyenascomedynightclub.com/dallas
 page https://communitybeer.com/events/ | Community Beer | brewery | 32.78,-96.8 | 16/23 | 12-30 19:00 Trivia Night! @  | https://communitybeer.com

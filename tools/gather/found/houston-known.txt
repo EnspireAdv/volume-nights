@@ -1,4 +1,5 @@
 carried https://houstonsymphony.org | Houston Symphony | music | 29.76,-95.37 | 11/16 | 01-09 19:30 Bruch’s Violin Concerto & Vaughan Williams @ Jones Hall | https://houstonsymphony.org
+libcal https://calendar.houstonlibrary.org | Houston Public Library | library | 29.76,-95.37 | 0/0 |  | https://houstonlibrary.org
 listing https://www.hmns.org https://www.hmns.org/calendar/ https://www.hmns.org/calendar/?calendarTab=memberEvents https://www.hmns.org/calendar/?calendarTab=memberEvents& | Houston Museum of Natural Science | museum | 29.76,-95.37 | 1/1 | 12-31 18:45 Mixers & Elixirs @  | https://www.hmns.org
 listing https://www.posthtx.com https://www.posthtx.com/event https://www.posthtx.com/music https://www.posthtx.com/venuerental | POST Houston | hall | 29.76,-95.37 | 4/6 | 12-24 16:00 Holiday Season at POST @ POST | https://www.posthtx.com
 page https://www.theriothtx.com/calendar | The Riot Comedy Club | comedy | 29.76,-95.37 | 12/14 | 12-25 20:00 The Riot Presents Christmas Night Escape Standup Comedy Show @ The Riot Houston | https://theriothtx.com

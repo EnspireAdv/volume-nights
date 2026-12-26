@@ -1208,7 +1208,7 @@ brandylion.bar | Greek Love.* | - | -
 downtowntucson.org | Knights of (Karaoke|Comedy): .* | Knights of \1 | Brandylion
 downtowntucson.org | DJ Psoas at Brandylion | DJ Psoas | Brandylion
 downtowntucson.org | Rhythm & Poetry Open Mic | Rhythm & Poetry | Brandylion
-downtowntucson.org | .*Bears, Beets, Bonus Questions.* | Bears, Beets, Bonus Questions | Plaza Stage, Hotel Congress
+downtowntucson.org | .*Bears, Beets, Bonus Questions.* | - | -
 downtowntucson.org | Manifest the Magic.* | Manifest the Magic | Club Congress
 downtowntucson.org | Santa Pachita.* | Santa Pachita | Plaza Stage, Hotel Congress
 hotelcongress.com | GWD Presents: Jeopardy Bar League | - | -
@@ -1309,3 +1309,7 @@ attstadium.com | .* | = | AT&T Stadium
 big-cypress.com | New Year's Eve | - | -
 charmcitycountdown.com | New Years Celebration | Charm City Countdown into 2027 Charity Gala | Hilton Baltimore BWI Airport
 minglewoodhallmemphis.com | Rewind: 2000s Rave | - | -
+boston/https://www.meetboston.com/event/boston-fleet-vs-toronto-sceptres-january-13 | .* | - | -
+hotelcongress.com | Bears, Beets, Bonus Questions.* | - | -
+tucson/https://downtowntucson.org/do/arizona-friends-of-chamber-music- | .* | - | -
+tucson/https://www.visittucson.org/event/arizona-friends-of-chamber-music%3a- | .* | - | -

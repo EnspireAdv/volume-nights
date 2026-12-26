@@ -52,3 +52,4 @@ chicago | ZooLights | Lincoln Park Zoo | $7 to $20 | https://www.choosechicago.c
 new-york | The Rink at Rockefeller Center | Rockefeller Center | From $22, skates extra | https://www.rockefellercenter.com/magazine/arts-culture/everything-to-know-about-ice-skating-at-the-rink-at-rockefeller-center | 52 | 12-26..02-06 open 24:00
 monterey | Winter Wonderfest | Monterey County Fairgrounds | $10 to $40 | https://www.seemonterey.com/event/winter-wonderfest-monterey | 52 | 12-26..12-27 17:00-21:00
 monterey | Farley's Christmas Wonderland | Seabright, Santa Cruz | Free | https://www.montereybayparent.com/holiday-lights-on-the-monterey-bay/ | 40 | 12-26..01-01 17:30-20:30
+naples | 51st Annual Holiday Nights Celebration | Edison and Ford Winter Estates, Fort Myers | $23 | https://www.edisonfordwinterestates.org/events/annual-historic-holiday-nights-celebration/ | 56 | 12-26..01-03 17:30-21:00
