@@ -6,6 +6,8 @@ from datetime import date, datetime, timedelta
 from functools import cache
 from pathlib import Path
 
+from words import title
+
 from .readers import Event
 
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -50,7 +52,8 @@ def put_right(events, city, address, first, last):
     if not mine or first > until:
         return events
     at = lambda on, hour: datetime.combine(on, datetime.strptime(hour, "%H:%M").time())
-    out = [e for e in events if not any(p.fullmatch(e.title) for wrong, _ in mine for p in wrong)]
+    read = lambda e: (e.title, title(e.title, e.venue, city.replace("-", " ")))  # the list has the titles as the page writes them or as people read them
+    out = [e for e in events if not any(p.fullmatch(t) for wrong, _ in mine for p in wrong for t in read(e))]
     for n in range((min(last, until) - first).days + 1):
         on = first + timedelta(n)
         for _, nights in mine:

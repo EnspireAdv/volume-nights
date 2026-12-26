@@ -1052,3 +1052,46 @@ san-diego | https://www.sallyssandiego.com/happenings/newyearseveonthebay | 2026
 little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | out | .*
 little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | Tue | 19:45 | Salsa and bachata night | Twenty Seven
 little-rock | https://www.littlerock.com/blog/weekday-fun-in-the-river-market | Fri | 21:15 | Salsa and bachata night | Twenty Seven
+
+# Ten cities, 2026-12-26: what stayed wrong after a trial of the whole morning, by the pages as they stood on December 25.
+atlanta | https://www.homebaratl.com/ | out | .*
+atlanta | https://www.homebaratl.com/ | Tue | 19:00 | Old Time Jams
+atlanta | https://www.homebaratl.com/ | Wed | 19:30 | Music Bingo
+atlanta | https://www.homebaratl.com/ | Thu | 20:00 | Trivia
+atlanta | https://www.homebaratl.com/ | Sat | 21:00 | Karaoke
+atlanta | https://lacuevaatl.com/live-music/ | out | Live [Mm]usic
+atlanta | https://lacuevaatl.com/live-music/ | Tue Wed | 18:00 | Jazz | = | No cover
+atlanta | https://www.ozpizza.net/ | out | .*Trivia.*
+boston | https://mideastclub.com/ | out | (?i:karaoke)
+boston | https://redbones.com/happenings/ | out | Phrenology Trivia
+boston | https://jo-medance.org/open-classes | out | (?i:kids hip hop|dance class)
+detroit | https://lockeroomlounge.com/ | out | Live band|Karaoke
+detroit | https://lockeroomlounge.com/ | Fri | 18:00-21:00 | Live band Gifted Hands
+jacksonville | https://terragaucha.com/promotions-and-events/ | out | Live Music
+las-vegas | https://mangotangonightclub.com/events-2/ | out | Karaoke.*
+las-vegas | https://www.thebarbershoplv.com/ | out | Live [Mm]usic
+las-vegas | https://virgilsbbq.com/locations/las-vegas/ | out | Live [Mm]usic
+las-vegas | https://virgilsbbq.com/locations/las-vegas/ | Thu Fri Sat Sun | 18:00-22:00 | Live Music
+oklahoma-city | https://thelmagaylordacademy.com/classes/ | out | .*
+portland | https://www.ahallartworks.com/ | 1st Fri | 17:00-20:00 | First Friday
+portland | https://barcalapdx.com/events-in-portland/ | out | (?i:live dj)
+portland | https://barcalapdx.com/events-in-portland/ | Sat | 22:00 | Bar Cala Nights with DJ Denver | = | $10
+portland | https://www.barrelroompdx.com/events | out | .*
+portland | https://www.barrelroompdx.com/events | Fri | 19:00 | Dueling Pianos
+portland | https://www.barrelroompdx.com/events | Sat | 17:00 | Dueling Pianos
+portland | https://www.barrelroompdx.com/events | Sun | 20:00 | Open Jam and Games | = | Free
+portland | https://www.barrelroompdx.com/events | Tue | 19:00 | Open Jam and Games | = | Free
+portland | https://www.barrelroompdx.com/events | Wed | 21:00 | Wednesday Wubs
+portland | https://www.chopstickskaraoke.com/ | out | Karaoke
+portland | https://www.chopstickskaraoke.com/ | Tue Wed Thu Sun | 20:00-01:00 | Karaoke
+portland | https://www.chopstickskaraoke.com/ | Fri Sat | 19:00-02:00 | Karaoke
+portland | https://kayapdx.com/ | out | Live DJs
+portland | https://kayapdx.com/ | Thu | 20:00-00:00 | Live DJs
+portland | https://kayapdx.com/ | Fri Sat | 22:00-01:00 | Live DJs
+portland | https://www.tocportland.org/free-concerts | out | Lunchtime Concerts
+portland | https://www.twentyfirstave.com/events | out | (?i:.*karaoke.*)
+portland | https://www.twentyfirstave.com/events | daily | 21:00-02:30 | Karaoke
+san-antonio | https://www.cszsa.com/shows/ | 1st Fri | 22:00 | What's In The Box?!
+san-antonio | https://www.thedakotasa.com/ | out | Live jazz
+san-antonio | https://www.thedakotasa.com/ | Tue | 19:00 | Belly Dancing
+portland | https://turnturnturnpdx.com/entertainment/ | 2nd 4th Thu | 16:30-19:00 | The T34 | = | Free

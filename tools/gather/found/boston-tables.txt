@@ -10,7 +10,7 @@ spothopper https://premiereonbroadway.com/somerville-premiere-on-broadway-events
 spothopper https://sirosatmarinabay.com/quincy-siros-events | Siros Restaurant | restaurant | 42.2992,-71.0285 | 2/2 | 12-24 16:00 Prix Fixe @  | https://www.sirosatmarinabay.com/
 spothopper https://tribusaugus.com/saugus-tribu-mexican-kitchen-and-bar-events | Tribu Mexican Kitchen and Bar | restaurant | 42.4993,-71.0147 | 3/3 | 12-24 19:00 Live Music at Tribu @  | https://tribusaugus.com/#
 tribe https://www.highstreetplace.com | High Street Place Food Hall | restaurant | 42.3542,-71.0556 | 17/20 | 12-29 18:00 No Trivia @  | http://highstreetplace.com/
-weekly https://www.rochambeauboston.com/ https://www.rochambeauboston.com/happenings | Rochambeau | restaurant | 42.3482,-71.0834 | 12/24 | 12-28 18:00 Live Music @  | https://rochambeauboston.com
+written https://www.rochambeauboston.com/ https://www.rochambeauboston.com/happenings | Rochambeau | restaurant | 42.3482,-71.0834 | 12/24 | 12-28 18:00 Live Music @  | https://rochambeauboston.com
 wix https://www.blackstrapbbq.com/ | Blackstrap BBQ | restaurant | 42.3747,-70.987 | 2/2 | 12-29 19:00 TRIVIA! @ Winthrop | http://www.blackstrapbbq.com/
 wix https://www.larzanderson.org/ | Larz Anderson Auto Museum | cafe | 42.3105,-71.1348 | 2/2 | 01-07 19:00 Wednesday is Prince Spaghetti Day @ Larz Anderson Auto Museum | http://larzanderson.org/carscoffee/
 written http://www.Mestizoboston.com/ http://www.Mestizoboston.com/our-events/ | Mestizo Modern Mexican | restaurant | 42.3627,-71.0823 | 14/14 | 12-24 18:30 Live Music @  | http://www.Mestizoboston.com/

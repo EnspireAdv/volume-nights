@@ -179,6 +179,31 @@ def month_day(text, near):
         return None
 
 
+def called(key, link, name, where, was=None):
+    """The name of an evening and its place as called.txt wants them, or None if it should not be there at all.
+    was: name and place as this gave them before. Then only what has changed since is looked at, without the lines about a link and those that
+    leave out all but a few: these few were allowed the first time, and their names may be shorter by now."""
+    here = f"{key}/{link}"
+    for site, says, better, house in CALLED:
+        if site not in here or was and better == "-" and "(?!" in says:
+            continue
+        if says[:2] == "@ ":
+            text = f"@ {where}" if not was or where != was[1] else None
+        elif says[:2] == "/ ":
+            text = f"/ {link}" if not was else None
+        else:
+            text = name if not was or name != was[0] else None
+        if text is not None and (m := re.fullmatch(says, text)):
+            if better == "-":
+                return None
+            new = name if better == "=" else m.expand(better)
+            before = better.split("\\")[0]
+            if before in ("", better) or not name.startswith(before.rstrip(" :")) or not re.fullmatch(says, new):  # or else it is so already: "Dance class: Salsa"
+                name = new
+            where = where if house == "=" else m.expand(house)
+    return name, where
+
+
 def sift(e, place, source, first, nights, why):
     """One event as (row, how good a find, what kind), or None. source: name, kind, lat, lon, whether many places share it, and the towns around."""
     key, city = place[0], place[1]
@@ -203,11 +228,9 @@ def sift(e, place, source, first, nights, why):
         if (on := month_day(later["on"], e.start.date())) and e.start.date() < on:
             return no("another night")
         e = replace(e, venue=e.venue[:later.start()])
-    for site, says, name, where in CALLED:
-        if site in f"{key}/{e.url}" and (m := re.fullmatch(says, f"@ {e.venue}" if says[:2] == "@ " else f"/ {e.url}" if says[:2] == "/ " else e.title)):
-            if name == "-":
-                return no("too far away")
-            e = replace(e, title=e.title if name == "=" else m.expand(name), venue=e.venue if where == "=" else m.expand(where))
+    if not (right := called(key, e.url, e.title, e.venue)):
+        return no("left out by hand")
+    e = replace(e, title=right[0], venue=right[1])
     if VAIN.fullmatch(e.venue):
         e = replace(e, venue="")
     only = IN_TOWN.fullmatch(e.venue)
@@ -368,6 +391,10 @@ def sift(e, place, source, first, nights, why):
         name = shorter
     if source["kind"] in ("games", "books") and MAGIC.fullmatch(name):
         name = f"Magic: {name}"  # a way to play Magic: The Gathering, which nobody else would guess
+    if not (last := called(key, e.url, name, venue, right)):  # its lines were often written for names that are tidied already
+        return no("left out by hand")
+    if last != (name, venue):
+        name, venue = title(*last, city), room(last[1], city)
     if len(name) < 3 or not venue or re.search(r"[^\x00-\u024f\u2010-\u2026]", name) or not e.sure and nameless(name):
         return no("no name or no place")
     if not e.sure and told_apart(name) - {"art", "arts", "events"} <= told_apart(venue) and not (SAYS.search(name) or source.get("dated") and DOES.search(name)):

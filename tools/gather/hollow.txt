@@ -324,6 +324,11 @@ set times|performance date|main (show|theat(er|re)|stage|room|floor)|special gue
 MONTH (live )?(music|events|calendar|schedule|shows|happenings|specials?|session)
 after-?school\b.*
 .*\b(community|soup) kitchen
+food shares?\b.*
+dining guidelines
+music \+ events
+.*\b(friends of bill|al-?anon|a\.?a\.? meeting)\b.*
+((sons of )?the )?(american legion|vfw)( (auxiliary|riders|family|post \d+))*
 .*\b(alcoholics|narcotics|overeaters|eating disorders|debtors|gamblers|co-?dependents|cocaine|crystal meth|marijuana|workaholics|emotions) anonymous\b.*
 #bookstorejoy
 [ecmp][sd]?t \(doors\).*
