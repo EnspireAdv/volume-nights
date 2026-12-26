@@ -1844,6 +1844,11 @@ J. Wakefield Brewing | brewery | https://jwakefieldbrewing.com
 The Underline | civic | https://www.theunderline.org
 Kaseya Center | sport | https://www.kaseyacenter.com/events
 @milwaukee
+Saint Kate, The Arts Hotel | music | https://www.saintkatearts.com/events/
+The Pfister Hotel | music | https://www.thepfisterhotel.com/happenings/
+Kochanski's Concertina Beer Hall | music | https://www.kochanskisconcertina.com/shows
+SafeHouse | bar | https://www.safe-house.com/events/
+The Explorium Brewpub | brewery | https://www.exploriumbrew.com/livemusicandevents
 Cactus Club | music | https://www.cactusclubmilwaukee.com
 X-Ray Arcade | music | https://xrayarcade.com/calendar
 Shank Hall | music | https://www.shankhall.com
@@ -1867,7 +1872,6 @@ Milwaukee Chamber Theatre | theater | https://www.milwaukeechambertheatre.org
 Sunset Playhouse | theater | https://www.sunsetplayhouse.com
 Wilson Center | theater | https://www.wilson-center.com/events
 South Milwaukee Performing Arts Center | theater | https://www.southmilwaukeepac.org
-Irish Cultural and Heritage Center | hall | https://ichc.net/events/
 ComedySportz Milwaukee | comedy | https://cszmke.com/milwaukee-comedysportz-milwaukee-events
 The Laughing Tap | comedy | https://laughingtap.com/shows
 Milwaukee Improv | comedy | https://improv.com/milwaukee/calendar/
