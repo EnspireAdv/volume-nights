@@ -570,6 +570,7 @@ Milwaukee Public Museum | museum | https://www.mpm.edu/events
 Milwaukee Art Museum | museum | https://mam.org/events/
 Discovery World | museum | https://www.discoveryworld.org/events/
 Harley-Davidson Museum | museum | https://www.harley-davidson.com/us/en/museum/events.html
+America's Pub Quiz | civic | https://americaspubquiz.com/events/wisconsin/milwaukee-league
 @naples
 Visit Naples Florida | civic | https://www.paradisecoast.com/events
 Marco Islander | civic | https://visitmarcoislander.com/events/
