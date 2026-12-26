@@ -1,4 +1,4 @@
-59556 things to do in 37 places, 6763 calendars, 5397 of them with something on, {}, 7 seconds
+59631 things to do in 37 places, 6763 calendars, 5400 of them with something on, {}, 7 seconds
 
 == Atlanta: 1748 shown (30 more were found), 2161 from calendars, 0 from Ticketmaster, 220 read by hand or searched, 252 KB
    nights: 68 44 35 41 46 82 21 51 28 30 37 39 42 49 65 25 32 34 44 37 52 51 32 25 33 42 38 51 47 27 31 34 45 36 47 47 27 22 29 36 23 43 35 26 19
@@ -3315,8 +3315,8 @@
    = memphis geeks all  Broken: not on the tape; kept 0 from 2026-12-26
    = memphis challenge all  Broken: not on the tape; kept 97 from 2026-12-26
 
-== Miami: 1856 shown (17 more were found), 2049 from calendars, 0 from Ticketmaster, 142 read by hand or searched, 233 KB
-   nights: 80 52 34 40 56 82 29 62 32 30 30 47 49 47 59 34 28 34 47 47 46 66 31 19 28 41 49 44 58 30 29 29 44 43 44 71 30 21 23 33 35 34 44 24 21
+== Miami: 1845 shown (17 more were found), 2035 from calendars, 0 from Ticketmaster, 142 read by hand or searched, 232 KB
+   nights: 80 52 32 40 56 82 29 62 32 28 30 47 49 47 59 34 26 34 47 47 46 66 31 18 28 41 49 44 58 30 28 29 44 43 44 71 30 20 23 33 35 34 44 24 19
    tickets left out: {}
    = miami written https://www.villaintheater.com https://www.villaintheater.com/shows https://www.villaintheater.com/all-shows/sg010227 https://www.villaintheater.com/all-shows/sg010927  Broken: not on the tape; kept 19 from 2026-12-26
    = miami written https://www.twistsobe.com https://www.twistsobe.com/events/  Broken: not on the tape; kept 2 from 2026-12-26
@@ -3370,7 +3370,7 @@
    = miami written https://pub52.com/ https://pub52.com/events/ https://pub52.com/live-music/ https://pub52.com/about/  Broken: not on the tape; kept 11 from 2026-12-26
    = miami written https://perryssteakhouse.com/locations/fl/miami/coral-gables/ https://perryssteakhouse.com/plan-an-event/  Broken: not on the tape; kept 2 from 2026-12-26
    = miami written https://oolitearts.org/ https://oolitearts.org/calendar/ https://oolitearts.org/event-archive/ https://oolitearts.org/event/monotype-printmaking-11/  Broken: not on the tape; kept 8 from 2026-12-26
-   = miami written https://onthebside.com/ https://onthebside.com/events  Broken: not on the tape; kept 20 from 2026-12-26
+   = miami written https://onthebside.com/ https://onthebside.com/events  Broken: not on the tape; kept 6 from 2026-12-26
    = miami written https://nustadium.com/ https://nustadium.com/events-tickets/ https://nustadium.com/host-your-event/  Broken: not on the tape; kept 3 from 2026-12-26
    = miami written https://novikovmiami.com/ https://novikovmiami.com/events?source=pop_up&spot_id=83278&destination=events&promotion=nye_party https://novikovmiami.com/events?source=header&spot_id=83278&destination=events&promotion=christmas https://novikovmiami.com/events  Broken: not on the tape; kept 0 from 2026-12-26
    = miami written https://niteowldrivein.com/  Broken: not on the tape; kept 14 from 2026-12-26
@@ -5878,8 +5878,8 @@
    = san-diego carried https://www.californiawildales.com/calendar/  Broken: not on the tape; kept 10 from 2026-12-26
    = san-diego biblio sdcl  Broken: not on the tape; kept 77 from 2026-12-26
 
-== San Francisco: 2155 shown (51 more were found), 2617 from calendars, 0 from Ticketmaster, 172 read by hand or searched, 286 KB
-   nights: 78 61 45 52 62 84 31 59 39 25 46 45 57 70 65 42 30 51 51 61 70 67 48 26 47 45 54 59 67 36 24 42 41 46 60 61 36 23 38 31 39 43 52 25 21
+== San Francisco: 2184 shown (52 more were found), 2647 from calendars, 0 from Ticketmaster, 172 read by hand or searched, 289 KB
+   nights: 79 62 45 52 63 84 31 60 40 25 46 46 58 71 66 43 30 51 52 61 71 68 49 26 47 46 55 60 68 37 24 42 42 47 61 62 37 23 38 32 40 44 53 26 21
    tickets left out: {}
    = san-francisco written https://yoshis.com/ https://yoshis.com/events/calendar https://yoshis.com/events/buy-tickets/antibalas-2/detail https://yoshis.com/events/buy-tickets/jon-b-25/detail  Broken: not on the tape; kept 15 from 2026-12-26
    = san-francisco written https://yerbabuena.org/ https://yerbabuena.org/events/calendar https://yerbabuena.org/events/submit-an-event  Broken: not on the tape; kept 61 from 2026-12-26
@@ -5905,7 +5905,7 @@
    = san-francisco written https://www.specsbarsf.com/ https://www.specsbarsf.com/events  Broken: not on the tape; kept 3 from 2026-12-26
    = san-francisco written https://www.slashart.org/ https://www.slashart.org/upcoming/ https://www.slashart.org/event-recordings/ https://www.slashart.org/programs-upcoming/  Broken: not on the tape; kept 2 from 2026-12-26
    = san-francisco written https://www.simplepleasures-sf.com/ https://www.simplepleasures-sf.com/events  Broken: not on the tape; kept 8 from 2026-12-26
-   = san-francisco written https://www.shebapianolounge.com/  Broken: not on the tape; kept 0 from 2026-12-26
+   = san-francisco written https://www.shebapianolounge.com/  Broken: not on the tape; kept 30 from 2026-12-26
    = san-francisco written https://www.sharqui.com/ https://www.sharqui.com/schedule/  Broken: not on the tape; kept 1 from 2026-12-26
    = san-francisco written https://www.sfzoo.org https://www.sfzoo.org/visit-the-zoo/calendar-of-events/ https://www.sfzoo.org/plan-your-event/ https://www.sfzoo.org/event/member-morning/  Broken: not on the tape; kept 1 from 2026-12-26
    = san-francisco written https://www.sfsmartshop.com/ https://www.sfsmartshop.com/events https://www.sfsmartshop.com/event/117/closed-on-xmas-day  Broken: not on the tape; kept 2 from 2026-12-26
@@ -6142,8 +6142,8 @@
    - san-francisco written https://www.sfh3.com/pages/1/runs/next  Broken: not on the tape
    - san-francisco written https://rickshawstop.com https://rickshawstop.com/calendar/  Broken: not on the tape
 
-== San Jose: 693 shown (0 more were found), 654 from calendars, 0 from Ticketmaster, 120 read by hand or searched, 97 KB
-   nights: 24 13 14 18 22 32 7 15 13 14 13 21 16 14 18 10 14 14 20 18 12 14 11 8 16 22 25 14 22 8 12 16 25 21 16 17 9 8 11 17 17 13 16 10 3
+== San Jose: 723 shown (0 more were found), 684 from calendars, 0 from Ticketmaster, 120 read by hand or searched, 99 KB
+   nights: 25 14 14 18 23 32 7 16 14 14 13 22 17 15 19 11 14 14 21 19 13 15 12 8 16 23 26 15 23 9 12 16 26 22 17 18 10 8 11 18 18 14 17 11 3
    tickets left out: {}
    = san-jose written https://www.volarestudios.net/ https://www.volarestudios.net/classes.html  Broken: not on the tape; kept 1 from 2026-12-26
    = san-jose written https://www.treehousehotels.com https://www.treehousehotels.com/happenings  Broken: not on the tape; kept 3 from 2026-12-26
@@ -6179,7 +6179,7 @@
    = san-jose written https://sjmusart.org/calendar https://sjmusart.org/upcoming-exhibitions https://sjmusart.org/plan-your-event https://sjmusart.org/event/museum-closed-1  Broken: not on the tape; kept 1 from 2026-12-26
    = san-jose written https://sjmusart.org/ https://sjmusart.org/calendar https://sjmusart.org/upcoming-exhibitions https://sjmusart.org/plan-your-event  Broken: not on the tape; kept 1 from 2026-12-26
    = san-jose written https://sbgs.org/ https://sbgs.org/events https://sbgs.org/Concert-Artists https://sbgs.org/Corporate-Events  Broken: not on the tape; kept 2 from 2026-12-26
-   = san-jose written https://poorhousebistro.com/ https://poorhousebistro.com/events/ https://poorhousebistro.com/special-events/  Broken: not on the tape; kept 0 from 2026-12-26
+   = san-jose written https://poorhousebistro.com/ https://poorhousebistro.com/events/ https://poorhousebistro.com/special-events/  Broken: not on the tape; kept 30 from 2026-12-26
    = san-jose written https://ncmac.net/ https://ncmac.net/calendar/  Broken: not on the tape; kept 0 from 2026-12-26
    = san-jose written https://getdowndancestudios.com/ https://getdowndancestudios.com/classes  Broken: not on the tape; kept 0 from 2026-12-26
    = san-jose written https://fomkinballetacademy.com/ https://fomkinballetacademy.com/schedule/  Broken: not on the tape; kept 0 from 2026-12-26
@@ -6598,8 +6598,8 @@
    = tucson carried https://hot983.iheart.com/  Broken: not on the tape; kept 0 from 2026-12-26
    = tucson biblio pima  Broken: not on the tape; kept 17 from 2026-12-26
 
-== Washington: 2603 shown (160 more were found), 2903 from calendars, 0 from Ticketmaster, 245 read by hand or searched, 340 KB
-   nights: 80 48 44 61 62 81 31 82 35 52 54 62 62 67 81 37 53 62 62 62 64 73 47 49 62 62 62 69 74 33 47 62 62 62 62 72 34 46 54 62 62 63 69 38 35
+== Washington: 2630 shown (175 more were found), 2945 from calendars, 0 from Ticketmaster, 245 read by hand or searched, 344 KB
+   nights: 80 49 45 62 62 81 31 83 36 53 55 62 62 68 82 38 54 62 62 62 65 74 48 50 62 62 62 70 75 34 48 62 62 62 63 73 35 47 55 62 62 64 70 39 35
    tickets left out: {}
    = washington written https://zebbiesgarden.com/ https://zebbiesgarden.com/events/  Broken: not on the tape; kept 3 from 2026-12-25
    = washington written https://www.zeppelindc.com/ https://www.zeppelindc.com/events  Broken: not on the tape; kept 0 from 2026-12-26
@@ -6644,7 +6644,7 @@
    = washington written https://www.nelliessportsbar.com/ https://www.nelliessportsbar.com/events/  Broken: not on the tape; kept 41 from 2026-12-26
    = washington written https://www.meetatsante.com/ https://www.meetatsante.com/specials  Broken: not on the tape; kept 1 from 2026-12-26
    = washington written https://www.mcnamaraspubandrestaurant.com/ https://www.mcnamaraspubandrestaurant.com/events/ https://www.mcnamaraspubandrestaurant.com/special-events/ https://www.mcnamaraspubandrestaurant.com/trivia/  Broken: not on the tape; kept 32 from 2026-12-26
-   = washington written https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ https://www.mastrosrestaurants.com/event/live-entertainment/ https://www.mastrosrestaurants.com/event/new-years/ https://www.mastrosrestaurants.com/event/stone-crab/  Broken: not on the tape; kept 0 from 2026-12-26
+   = washington written https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ https://www.mastrosrestaurants.com/event/live-entertainment/ https://www.mastrosrestaurants.com/event/new-years/ https://www.mastrosrestaurants.com/event/stone-crab/  Broken: not on the tape; kept 42 from 2026-12-26
    = washington written https://www.marylandmeadworks.com/ https://www.marylandmeadworks.com/upcoming-events https://www.marylandmeadworks.com/subscribe-to-the-google-calendar  Broken: not on the tape; kept 0 from 2026-12-26
    = washington written https://www.lyledc.com/lyle-s-restaurant-bar/ https://www.lyledc.com/happenings/ https://www.lyledc.com/meetings-events/ https://www.lyledc.com/happenings/lyle-s-golden-hour/  Broken: not on the tape; kept 7 from 2026-12-26
    = washington written https://www.lostandfounddc.com/ https://www.lostandfounddc.com/events  Broken: not on the tape; kept 7 from 2026-12-26
