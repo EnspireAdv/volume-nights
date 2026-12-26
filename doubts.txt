@@ -8,7 +8,7 @@
 1 of 2: new-york listing https://www.wolfhoundnyc.com/ https://www.wolfhoundnyc.com/calendar/1/wol | +3 Sun 01-03 9:00 Industry NYE @ The Wolfhound https://www.wolfhoundnyc.com/calendar/2026/12/31/industry-nye
 1 of 51: san-francisco tribe https://madroneartbar.com | -2 Wed 12-30 9:30 Nu Noize New Year's @ Madrone Art Bar https://madroneartbar.com/event/nu-noize-2027-01-01/
 
-== titles that name another day: 33
+== titles that name another day: 35
 baltimore Mon 12-28 7:00 Christmas Movie Night: Friday After Next @ Rally's Corner Bar https://powerplantlive.com/events-and-entertainment/events/christmas-movie-night-friday-after-next
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/first-friday-now-then-forever-february-2027
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/sowa-first-friday-now-then-forever-january-2027
@@ -16,6 +16,7 @@ boston Fri 01-08 5:00 to 8:00 First Friday @ MassArt x SoWa Gallery https://cale
 boston Fri 01-08 5:00 to 8:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/sowa-first-friday-now-then-forever-january-2027
 boston Thu 01-07 7:00 Wednesday is Prince Spaghetti Day @ Larz Anderson Auto Museum https://www.larzanderson.org/event-details/wednesday-is-prince-spaghetti-day
 boston Tue 12-29 6:00 A New Year's Eve to Remember… or Forget @ Hull Lifesaving Museum https://hulllifesavingmuseum.org/events-programs/
+columbus Fri 01-08 6:00 First Fridays @ Used Kids Records https://www.usedkidsrecords.com/events/first-ish-fridays-miranova-and-friends-with-elephants
 dallas Thu 01-07 7:00 Fairy Winter Morning @ Friday Eve Special @ Painting with a Twist https://www.paintingwithatwist.com/studio/dallas/event/4446356/
 dallas Thu 01-21 7:00 1 Olive or 2 @ Friday Eve Paint & Sip Sale @ Painting with a Twist https://www.paintingwithatwist.com/studio/dallas/event/4450759/
 denver Fri 01-08 5:00 First Friday Aurora Arts @ Aurora Cultural Arts District https://www.auroraculturalartsdistrict.org/events/first-friday-aurora-arts-5rj2x-m9gyc-xr9ma-mw2cj-cgb2y-zwcsw
@@ -35,6 +36,7 @@ phoenix Fri 01-08 6:00 to 2:00 January First Friday Melrose Market @ Thunderbird
 phoenix Wed 01-20 6:00 to 9:00 Night Market 1.20 @ Jasmine Jo https://www.jasminejo.com/upcoming-events/d8xklz9sjecv76wet7znsxq9z73led
 portland Sat 01-16 8:00 Tuesday String Band @ Tomorrow's Verse Taproom https://www.youenjoymybeer.com/event-details/tuesday-string-band
 portland Sat 01-23 8:00 Six Sundays @ The Snug https://snugpdx.com/event/six-sundays/
+portland Wed 12-30 7:30 New Year's Eve with Beethoven's Ninth @ Arlene Schnitzer Concert Hall https://www.orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth/
 san-diego Fri 01-08 7:00 Mother America w/ Black Sunday @ Fast Times https://fasttimessd.com/san-diego-fast-times-events#3807936
 san-francisco Thu 01-14 7:00 Queer Writing Circle 2nd and 4th Thursday @ Fabulosa Books https://www.fabulosabooks.com/events.html
 san-jose Fri 01-08 6:00 First Friday: Community Game Night @ San José Museum of Art https://sjmusart.org/event/first-friday-community-game-night
@@ -58,6 +60,7 @@ Fri 01-22 10:00 Rommii @ Avalon Hollywood https://avalonhollywood.com/event/romm
 Thu 01-21 8:00 Rommii @ Hollywood Palladium https://www.ticketmaster.com/event/0900656B03F86875 | Fri 01-22 10:00 Rommii @ Avalon Hollywood https://www.tixr.com/groups/avalonhollywood/events/rommii-213712
 Wed 12-30 7:00 A New Year's Celebration @ Blue Note Los Angeles https://www.bluenotejazz.com/la/tm-event/a-new-years-celebration-with-seth-macfarlane-his-orchestra/ | Thu 12-31 4:00 New Year's Eve Celebration @ SUSHISAMBA Los Angeles https://www.sushisamba.com/los-angeles/whats-on/new-years-eve
 Thu 12-31 7:30 New Year's Eve at Chelsea @ Chelsea Restaurant https://resy.com/cities/santa-monica-ca/venues/chelsea/events/new-year-s-eve-at-chelsea-2026-12-31-6?date=2026 | Thu 12-31 5:00 New Year's Eve at Chelsea @ Chelsea Restaurant https://chelseasm.com/events
+Sat 12-26 5:30 Champian Fulton Quartet @ Birdland Jazz Club https://www.birdlandjazz.com/tm-event/champian-fulton-quartet/ | Sat 12-26 8:30 Champian Fulton Quartet @ Birdland Jazz Club https://www.iloveny.com/event/champian-fulton-quartet/tm_rz7hnez1a4zkzk/
 Mon 01-04 8:00 Dizzy Gillespie All-Stars @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/dizzy-gillespie-all-stars-25/ | Mon 01-04 10:30 Dizzy Gillespie All-Stars @ Blue Note https://www.iloveny.com/event/dizzy-gillespie-all-stars/tm_rz7hnez1afokaf/
 Mon 01-11 8:00 Kota & Friends @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/kota-the-friend-friends/ | Mon 01-11 10:30 Kota & Friends @ Blue Note https://www.iloveny.com/event/kota-%26-friends/tm_rz7hnez1a47ovk/
 Tue 01-12 8:00 INK & Ebony Riley : A Double Feature @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/ink-ebony-riley-a-double-feature/ | Tue 01-12 10:30 INK & Ebony Riley : A Double Feature @ Blue Note https://www.iloveny.com/event/ink-%26-ebony-riley-%3a-a-double-feature/tm_rz7hnez1a4voan/
@@ -65,7 +68,6 @@ Wed 01-20 8:00 NF3: Nir Felder × Matt Penman × Keith Carlock @ Blue Note New Y
 Thu 01-21 8:00 Black Iris Quartet @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/black-iris-quartet-nir-felder-x-ben-wendel-x-matt-penman-x-keith-car | Thu 01-21 10:30 Black Iris Quartet @ Blue Note https://www.iloveny.com/event/black-iris-quartet%3a-nir-felder-%c3%97-ben-wendel-%c3%97-matt-penman-%c3%97-kei
 Mon 01-25 8:00 Yazmin Lacey @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/yazmin-lacey-3/ | Mon 01-25 10:30 Yazmin Lacey @ Blue Note https://www.iloveny.com/event/yazmin-lacey/tm_rz7hnez1af8y-v/
 Mon 02-08 8:00 Darryl Jenifer & The Dub Explorers @ Blue Note New York https://www.bluenotejazz.com/nyc/tm-event/darryl-jenifer-the-dub-explorers-featuring-john-medeski-ben-perowsky | Mon 02-08 10:30 Darryl Jenifer & The Dub Explorers @ Blue Note https://www.iloveny.com/event/darryl-jenifer-%26-the-dub-explorers-featuring-john-medeski-ben-perowsky-karma-c
-Sat 12-26 5:30 Champian Fulton Quartet @ Birdland Jazz Club https://www.birdlandjazz.com/tm-event/champian-fulton-quartet/ | Sat 12-26 8:30 Champian Fulton Quartet @ Birdland Jazz Club https://www.iloveny.com/event/champian-fulton-quartet/tm_rz7hnez1a4zkzk/
 Sat 01-23 8:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.iloveny.com/event/wicked%3a-part-one-in-concert/tm_g5dyz_3ntkx_l/ | Fri 01-22 7:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.msg.com/radio-city-music-hall?utm_source=facebook&utm_medium=organic&utm_content=profile
 Fri 01-08 10:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-james-why/ | Fri 01-08 8:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112573?pl=valleybar
 Sun 01-03 3:00 Polar Play Days @ The Tech Interactive https://www.thetech.org/explore/upcoming-events/polar-play-days/ | Sun 01-03 5:00 Polar Play Days @ The Tech Interactive https://tickets.thetech.org/events/f4a8a127-14ee-4150-ca58-24df1287e87c
