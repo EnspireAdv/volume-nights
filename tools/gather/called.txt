@@ -1061,7 +1061,6 @@ experiencecolumbus.com | @ Departs from the (.*) | = | \1
 columbus/ | @ 5819 Chantry Dr.* | = | Otherworld
 columbus/ | (Installation of Officers.*|.*Shrine Club Meeting) | - | -
 columbus/ | @ Lemons and Limes Boutique.* | Mahjong 101 | Lemons and Limes Boutique
-bigscioty.com | Roscommon Sessions; Caller: Gaye Fifer | Contra Dance with Roscommon Sessions | =
 bigscioty.com | Not Contra But Square Dancing.* | Square Dancing | =
 columbusfolkmusicsociety.org | Next Event: (.*) | \1 | =
 gahanna.gov | (Kindertots|Kinderdance|DramaKids.*|Sporties for Shorties) | - | -

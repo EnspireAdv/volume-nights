@@ -4,3 +4,4 @@ tribe https://mam.org | Milwaukee Art Museum | museum | 43.04,-87.90 | 0/0 |  | 
 tribe https://www.eagleparkbrewing.com | Eagle Park Brewing | brewery | 43.06,-87.90 | 0/0 |  | https://www.eagleparkbrewing.com/events/
 squarespace https://xrayarcade.com/calendar | X-Ray Arcade, Cudahy | music | 42.96,-87.86 | 0/0 |  | https://xrayarcade.com
 communico https://mpl.libnet.info | Milwaukee Public Library | library | 43.04,-87.91 | 0/0 |  | https://www.mpl.org
+squarespace https://www.cooperagemke.com/upcoming-events | The Cooperage | music | 43.02,-87.91 | 0/0 |  | https://www.cooperagemke.com

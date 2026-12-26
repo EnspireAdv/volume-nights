@@ -170,6 +170,7 @@ City of Houston | civic | https://houstontx.gov/events
 HouCalendar | civic | https://houcalendar.com/
 @indianapolis
 Downtown Indy | civic | https://downtownindy.org/events/calendar
+The Jazz Kitchen | music | https://calendar.thejazzkitchen.com
 Visit Indy | civic | https://www.visitindy.com/events/
 Indianapolis Public Library | library | https://attend.indypl.org/events
 Butler University | university | https://events.butler.edu
@@ -271,6 +272,7 @@ Carmel Chamber | civic | https://www.carmelchamber.org/events/
 Monterey Public Library | library | https://monterey.gov/library
 Salinas Public Library | library | https://library.salinas.gov/calendar
 Old Monterey | civic | https://www.oldmonterey.org/events
+Lighthouse District, Monterey | civic | https://www.lighthousedistrict.net/events
 Carmel Valley | civic | https://www.carmelvalleychamber.com/events
 Salinas Valley Chamber | civic | https://www.salinaschamber.com/events/
 Monterey Museum of Art | museum | https://montereyart.org/events/

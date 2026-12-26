@@ -32,7 +32,8 @@ monterey | https://www.tangomontereybay.com/ | out | .*
 monterey | https://www.tangomontereybay.com/ | Tue | 20:00 | Tango: Tuesday Practica | N Space Dance | $10
 monterey | https://www.tangomontereybay.com/ | 2nd Sat | 20:00 | Tango: 2nd Saturday Milonga | House of Four Winds | $20
 monterey | https://www.tangomontereybay.com/ | 4th Sun | 18:00 | Tango: Fourth Sunday Milonga | House of Four Winds | $10
-monterey | https://www.pearlhour.com/events | out | Live JAZZ|Drag Show|Lucky Star .*|Pearlesque .*|Sunday Jazz
+monterey | https://www.pearlhour.com/events | out | Live JAZZ|Drag Show|Lucky Star .*|Pearlesque .*|Sunday Jazz|(?i:holiday burlesque show.*)
+monterey | https://www.pearlhour.com/events | 2026-12-26 | 21:00 | Holiday Burlesque Show by Carmel Delights | = | $20 to $35, 21+
 monterey | https://www.pearlhour.com/events | 1st Thu | 20:30 | Cabaret: Carmel Delights with live jazz trio | = | $10
 monterey | https://www.pearlhour.com/events | 2027-01-09 | 22:00 | Drag Show | = | $20
 monterey | https://www.pearlhour.com/events | 2027-01-16 | 20:00 | Lucky Star Queer Dance Party | = | $5
@@ -414,6 +415,7 @@ boston | https://www.thedooliner.com/events | Wed | 19:00 | Trivia night | The D
 boston | https://www.thedooliner.com/events | Thu | 19:00-22:00 | Live music | The Dooliner
 boston | https://www.thedooliner.com/events | Sun | 13:00-15:00 | Live music | The Dooliner
 
+columbus | https://bigscioty.com/ | out | .*
 columbus | https://www.badabeanbadabooze.com/ | out | .*
 columbus | https://www.badabeanbadabooze.com/ | Tue | 19:00-21:00 | Trivia Tuesday | Bada Bean Bada Booze, Italian Village
 columbus | https://www.badabeanbadabooze.com/ | Tue | 19:00-21:00 | Trivia Tuesday | Bada Bean Bada Booze, Quarry Trails
@@ -722,6 +724,7 @@ el-paso | https://thekingsx.com/ | out | .*
 el-paso | https://thekingsx.com/ | Mon Sat | 21:00 | Karaoke | King's X Bar
 el-paso | https://thekingsx.com/ | Tue | 20:00 | Pool Tournament | King's X Bar
 el-paso | https://thekingsx.com/ | Fri | 21:00 | Live Music | King's X Bar
+tucson | https://tsdc.net/ | out | .*
 tucson | https://www.bumstedsaz.com/ | out | .*
 tucson | https://www.bumstedsaz.com/ | Fri Sat | 21:00-01:00 | Karaoke | Bumsted's
 tucson | https://www.bumstedsaz.com/ | Sun | 16:00-22:00 | Karaoke | Bumsted's

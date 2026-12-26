@@ -1860,7 +1860,7 @@ Linneman's Riverwest Inn | music | https://www.linnemans.com
 Anodyne Coffee | music | https://anodynecoffee.com/events
 Company Brewing | music | https://www.companybrewing.com/events
 Falcon Bowl | music | https://falconbowlmke.com
-The Cooperage | music | https://www.cooperagemke.com/events
+The Cooperage | music | https://www.cooperagemke.com/upcoming-events
 Jazz Estate | music | https://www.jazzestate.com
 Miramar Theatre | music | https://www.themiramartheatre.com
 Marcus Performing Arts Center | theater | https://www.marcuscenter.org
