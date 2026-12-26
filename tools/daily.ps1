@@ -32,7 +32,7 @@ if ($LASTEXITCODE) { throw "Python's packages could not be installed" }
 function Save-Task([string] $Arguments, [hashtable] $Start = @{}) {
     $action = New-ScheduledTaskAction -Execute "$scripts\pythonw.exe" -Argument "-X utf8 $Arguments" -WorkingDirectory $root
     $settings = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 4)
-    $about = "Reads what is on in 35 places and puts it on github.com/EnspireAdv/volume-nights. To stop it: tools\daily.ps1 off"
+    $about = "Reads what is on in every place of the app and puts it on github.com/EnspireAdv/volume-nights. To stop it: tools\daily.ps1 off"
     Register-ScheduledTask -TaskName $name -Description $about -Action $action -Settings $settings @Start -Force | Out-Null
 }
 
