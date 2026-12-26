@@ -1,6 +1,6 @@
 # The nights ahead
 
-What is on in 35 places in the United States over the next 45 nights. The Volüme app shows it.
+What is on in 37 places in the United States over the next 45 nights. The Volüme app shows it.
 
 Every entry keeps the title its listing gave it and links to that listing. Nothing is described, rated or made up here: if a calendar does not say when and where, the entry stays out.
 

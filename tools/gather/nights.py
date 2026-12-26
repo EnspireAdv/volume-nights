@@ -31,13 +31,14 @@ KEEP = 4  # days that the last good answer of a calendar still counts
 MANY = {"civic", "state", "university", "library", "electronic", "tickets", "mics"}  # calendars that name a place with every event
 READ = {"written", "page", "listing"}  # readers of pages made for people, where the others get lists made for programs
 TOLD = {"written", "weekly"}  # readers of plain text, for whom "every Tuesday" is a date
-REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
+REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "milwaukee": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "naples": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
            "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
            "fort-worth": "Texas", "el-paso": "Texas"}
 
 # Towns beside a city that have a page of their own in the list of open mics.
 TOWNS = {"atlanta": "Decatur-GA Marietta-GA", "austin": "Round+Rock-TX", "boston": "Cambridge-MA Somerville-MA", "charlotte": "Matthews-NC", "chicago": "Evanston-IL Oak+Park-IL", "dallas": "Richardson-TX Plano-TX Garland-TX", "denver": "Lakewood-CO Arvada-CO Aurora-CO Littleton-CO",
          "detroit": "Ferndale-MI Royal+Oak-MI", "fort-worth": "Arlington-TX", "las-vegas": "Henderson-NV", "little-rock": "North+Little+Rock-AR", "los-angeles": "North+Hollywood-CA Santa+Monica-CA Burbank-CA Pasadena-CA Culver+City-CA Long+Beach-CA", "miami": "Miami+Beach-FL Coral+Gables-FL",
+         "milwaukee": "Wauwatosa-WI West+Allis-WI Waukesha-WI", "naples": "Bonita+Springs-FL Fort+Myers-FL Estero-FL Marco+Island-FL",
          "monterey": "Salinas-CA Pacific+Grove-CA Carmel-CA Seaside-CA Marina-CA Moss+Landing-CA", "new-york": "Brooklyn-NY Queens-NY Astoria-NY", "phoenix": "Tempe-AZ Scottsdale-AZ Mesa-AZ Glendale-AZ Chandler-AZ Gilbert-AZ", "portland": "Beaverton-OR Vancouver-WA",
          "san-diego": "La+Mesa-CA Oceanside-CA Encinitas-CA Escondido-CA Carlsbad-CA El+Cajon-CA", "san-francisco": "Oakland-CA Berkeley-CA", "san-jose": "Campbell-CA Santa+Clara-CA Mountain+View-CA Los+Gatos-CA", "seattle": "Bellevue-WA Kirkland-WA", "washington": "Arlington-VA Alexandria-VA Silver+Spring-MD"}
 

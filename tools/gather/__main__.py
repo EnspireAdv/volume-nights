@@ -120,9 +120,9 @@ def again(city):
     return list(out.values())
 
 
-# Whose turn comes first in a search, in case the time runs out: San Diego, and the places with little to do so far. The daily look also takes in
+# Whose turn comes first in a search, in case the time runs out: the newest places, San Diego, and the ones with little to do so far. The daily look also takes in
 # what nobody has got an answer from yet there, the places of the open map in rest/.
-THOROUGH = ("san-diego", "monterey", "el-paso", "little-rock", "memphis", "louisville", "tucson", "jacksonville", "detroit", "san-jose", "oklahoma-city")
+THOROUGH = ("naples", "milwaukee", "san-diego", "monterey", "el-paso", "little-rock", "memphis", "louisville", "tucson", "jacksonville", "detroit", "san-jose", "oklahoma-city")
 
 
 def waiting(lists, places, day):
@@ -295,7 +295,7 @@ def main():
     p.add_argument("--rounds", default="official,known,clubs,states,map,tables", help="find: what to look at; found stands for the calendars that are known already, rest for the places that gave no answer")
     p.add_argument("--waiting", default="", help="find: only the places that have no calendar yet, all of them or the seventh of one day, 0 for Monday to 6")
     p.add_argument("--found", default="", help="nights: only the calendars in this folder, and nothing else")
-    p.add_argument("--more", type=float, default=15, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
+    p.add_argument("--more", type=float, default=25, help="nights: look so many minutes at the places that have no calendar yet; 0 leaves that out")
     p.add_argument("--most", type=int, default=0, help="find: at most this many places in every round, a sample for a trial")
     p.add_argument("--minutes", type=float, default=80, help="find: stop looking after so many minutes and keep what was found")
     p.add_argument("--record", action="store_true", help="also keep what was read: nights in tape.json.gz, find in pages/")

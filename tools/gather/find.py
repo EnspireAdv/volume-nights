@@ -21,12 +21,12 @@ from .tape import Shelf
 from .web import TERMS, Broken, Closed, Visit, Web
 
 # How far around the middle of a city to look, in kilometers.
-REACH = {"monterey": 42, "los-angeles": 24, "houston": 22, "dallas": 20, "phoenix": 24, "san-antonio": 20, "jacksonville": 24, "san-francisco": 10, "san-jose": 14, "new-york": 13, "fort-worth": 18, "miami": 18, "san-diego": 60}
+REACH = {"monterey": 42, "los-angeles": 24, "houston": 22, "dallas": 20, "phoenix": 24, "san-antonio": 20, "jacksonville": 24, "san-francisco": 10, "san-jose": 14, "new-york": 13, "fort-worth": 18, "miami": 18, "san-diego": 60, "milwaukee": 27, "naples": 50}
 # How the postal codes there begin, so that a namesake in another town is not taken for the place next door.
 ZIPS = {"atlanta": "303 300 302 301", "austin": "787 786", "baltimore": "212 210 211 207", "boston": "021 024 018 019 022 020 023", "charlotte": "282 281 280 297", "chicago": "606 601 604 607 602 603 600 608 605",
         "columbus": "432 430 431", "dallas": "752 750 751 760 753 761", "denver": "802 800 801 804 806", "detroit": "482 480 481", "el-paso": "799 798 880", "fort-worth": "761 760 762", "houston": "770 775 774 773",
         "indianapolis": "462 461 460", "jacksonville": "322 320", "las-vegas": "891 890", "little-rock": "722 721 720", "los-angeles": "900 902 917 906 907 914 911 908 905 912 910 916 904 913 915 903 918",
-        "louisville": "402 471 400 401", "memphis": "381 723 386 380", "miami": "331 330", "monterey": "950 939", "nashville": "372 370 371", "new-york": "100 112 113 070 104 111 114 073 101 071 076 103 102",
+        "louisville": "402 471 400 401", "memphis": "381 723 386 380", "miami": "331 330", "milwaukee": "532 530 531", "monterey": "950 939", "naples": "341 339", "nashville": "372 370 371", "new-york": "100 112 113 070 104 111 114 073 101 071 076 103 102",
         "oklahoma-city": "731 730", "philadelphia": "191 190 080 081 194", "phoenix": "852 850 853", "portland": "972 970 986 971", "san-antonio": "782 781 780", "san-diego": "921 920 919",
         "san-francisco": "941 940 946 949 945", "san-jose": "951 950 940 945", "seattle": "981 980", "tucson": "857", "washington": "200 207 208 223 221 222 220 209 205 202"}
 ADDRESS = re.compile(r"\b(?:A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]|California|Texas|Florida|New York|Arizona|Illinois|Georgia|Oregon|Washington|Tennessee|Colorado|Michigan|Ohio|Pennsylvania|Massachusetts|Maryland|Virginia|Nevada|Arkansas|Oklahoma|Kentucky|Indiana|North Carolina)\b[.,]?\s+(\d{5})(?:-\d{4})?\b|\"postalCode\"\s*:\s*\"(\d{5})")

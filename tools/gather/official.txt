@@ -548,3 +548,39 @@ Smithsonian Associates | civic | https://smithsonianassociates.org/ticketing/cal
 Arlington Arts | civic | https://www.arlingtonarts.org/events/
 Alexandria | civic | https://visitalexandria.com/events/
 About Town DC | civic | https://abttown.com/eventscalendar/browse/
+@milwaukee
+Visit Milwaukee | civic | https://www.visitmilwaukee.org/events/
+Milwaukee Downtown | civic | https://www.milwaukeedowntown.com/events
+Historic Third Ward | civic | https://historicthirdward.org/events/
+Milwaukee County Parks | civic | https://county.milwaukee.gov/EN/Parks/Experience/Events
+City of Milwaukee | civic | https://city.milwaukee.gov/cityevents
+Riverwest Currents | civic | https://riverwestcurrents.org/calendar
+Visit Brookfield | civic | https://www.visitbrookfield.com/events/
+Wauwatosa | civic | https://www.wauwatosa.net/calendar
+Waukesha | civic | https://waukesha-wi.gov/calendar.aspx
+Marquette University | university | https://events.marquette.edu
+University of Wisconsin-Milwaukee | university | https://uwm.edu/events/
+Milwaukee Public Library | library | https://www.mpl.org/events/
+Boswell Book Company | books | https://boswellbooks.com/upcoming-events
+Milwaukee Public Museum | museum | https://www.mpm.edu/events
+Milwaukee Art Museum | museum | https://mam.org/events/
+Discovery World | museum | https://www.discoveryworld.org/events/
+Harley-Davidson Museum | museum | https://www.harley-davidson.com/us/en/museum/events.html
+@naples
+Visit Naples Florida | civic | https://www.paradisecoast.com/events
+Marco Islander | civic | https://visitmarcoislander.com/events/
+Fifth Avenue South | civic | https://www.fifthavenuesouth.com/events/
+Third Street South | civic | https://www.thirdstreetsouth.com/events
+Mercato | civic | https://www.experiencemercato.com/events
+Coconut Point | civic | https://www.simon.com/mall/coconut-point
+City of Naples | civic | https://www.naplesgov.com/calendar
+City of Marco Island | civic | https://www.cityofmarcoisland.com/calendar
+City of Bonita Springs | civic | https://www.cityofbonitasprings.org/services___departments/communications_department/special_events
+Visit Fort Myers | civic | https://www.visitfortmyers.com/events
+Collier County Public Library | library | https://library.collier.gov/Events-directory
+Collier Museums | museum | https://colliermuseums.com/events
+Florida Gulf Coast University | university | https://www.fgcu.edu/events/
+Naples Art Institute | museum | https://www.naplesart.org/events
+Marco Island Center for the Arts | arts | https://www.marcoislandart.org/musical-interludes
+Rookery Bay | garden | https://rookerybay.org/events/
+Conservancy of Southwest Florida | garden | https://conservancy.org/events/

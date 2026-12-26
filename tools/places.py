@@ -1,4 +1,5 @@
-"""The places Volume knows: key, name, code on the map, state, latitude, longitude, time zone, people in the city (thousands)."""
+"""The places Volume knows: key, name, code on the map, state, latitude, longitude, time zone, people in the city (thousands), in Monterey and around
+Naples in the county."""
 E, C, M, P = "America/New_York", "America/Chicago", "America/Denver", "America/Los_Angeles"
 PLACES = [
     ("atlanta", "Atlanta", "ATL", "GA", 33.75, -84.39, E, 520),
@@ -22,7 +23,9 @@ PLACES = [
     ("louisville", "Louisville", "LOU", "KY", 38.25, -85.76, "America/Kentucky/Louisville", 640),
     ("memphis", "Memphis", "MEM", "TN", 35.15, -90.05, C, 610),
     ("miami", "Miami", "MIA", "FL", 25.77, -80.19, E, 487),
+    ("milwaukee", "Milwaukee", "MKE", "WI", 43.04, -87.91, C, 563),
     ("monterey", "Monterey County", "MRY", "CA", 36.60, -121.89, P, 436),
+    ("naples", "Naples", "NAP", "FL", 26.14, -81.79, E, 404),
     ("nashville", "Nashville", "NSH", "TN", 36.16, -86.78, C, 704),
     ("new-york", "New York", "NYC", "NY", 40.73, -73.98, E, 8478),
     ("oklahoma-city", "Oklahoma City", "OKC", "OK", 35.47, -97.52, C, 712),

@@ -1843,3 +1843,73 @@ Tank Brewing | brewery | https://www.thetankbrewing.com
 J. Wakefield Brewing | brewery | https://jwakefieldbrewing.com
 The Underline | civic | https://www.theunderline.org
 Kaseya Center | sport | https://www.kaseyacenter.com/events
+@milwaukee
+Cactus Club | music | https://www.cactusclubmilwaukee.com
+X-Ray Arcade | music | https://xrayarcade.com/calendar
+Shank Hall | music | https://www.shankhall.com
+The Rave | music | https://www.therave.com/milwaukee_concerts.asp
+Pabst Theater Group | music | https://www.pabsttheatergroup.com/events
+Bar Centro | music | https://barcentromilwaukee.com/events
+The Argo | music | https://www.theargolive.com
+Linneman's Riverwest Inn | music | https://www.linnemans.com
+Anodyne Coffee | music | https://anodynecoffee.com/events
+Company Brewing | music | https://www.companybrewing.com/events
+Falcon Bowl | music | https://falconbowlmke.com
+The Cooperage | music | https://www.cooperagemke.com/events
+Jazz Estate | music | https://www.jazzestate.com
+Miramar Theatre | music | https://www.themiramartheatre.com
+Marcus Performing Arts Center | theater | https://www.marcuscenter.org
+Milwaukee Symphony Orchestra | music | https://www.mso.org/concerts/
+Milwaukee Rep | theater | https://www.milwaukeerep.com
+Skylight Music Theatre | theater | https://www.skylightmusictheatre.org
+Next Act Theatre | theater | https://nextact.org
+Milwaukee Chamber Theatre | theater | https://www.milwaukeechambertheatre.org
+Sunset Playhouse | theater | https://www.sunsetplayhouse.com
+Wilson Center | theater | https://www.wilson-center.com/events
+South Milwaukee Performing Arts Center | theater | https://www.southmilwaukeepac.org
+Irish Cultural and Heritage Center | hall | https://ichc.net/events/
+ComedySportz Milwaukee | comedy | https://cszmke.com/milwaukee-comedysportz-milwaukee-events
+The Laughing Tap | comedy | https://laughingtap.com/shows
+Milwaukee Improv | comedy | https://improv.com/milwaukee/calendar/
+Fiserv Forum | sport | https://www.fiservforum.com/events
+Milwaukee Admirals | sport | https://milwaukeeadmirals.com/schedule/
+UW-Milwaukee Panther Arena | sport | https://www.uwmpantherarena.com/events
+Potawatomi Casino | music | https://www.potawatomi.com/events
+Oriental Theatre | cinema | https://mkefilm.org/events
+Avalon Theater | cinema | https://avalonmke.com
+Lakefront Brewery | brewery | https://lakefrontbrewery.com/events
+Eagle Park Brewing | brewery | https://www.eagleparkbrewing.com/events/
+Third Space Brewing | brewery | https://thirdspacebrewing.com/events/
+Amorphic Beer | brewery | https://www.amorphicbeer.com/events/events
+Black Husky Brewing | brewery | https://www.blackhuskybrewing.com/events
+Gathering Place Brewing | brewery | https://www.gatheringplacebrewing.com
+Good City Brewing | brewery | https://www.goodcitybrewing.com
+Mad Planet | club | https://www.mad-planet.net
+This Is It! | bar | https://www.thisisitbar.com
+Landmark Lanes | games | https://www.landmarklanes.com
+Up-Down MKE | games | https://www.updownarcadebar.com/milwaukee
+@naples
+Off the Hook Comedy Club | comedy | https://www-offthehookcomedy-com.seatengine.com/events
+Snappers Comedy Club | comedy | https://www.snapperscomedyclub.com/events
+Celebration Park | music | https://www.celebrationparknaples.com/events
+Sugarshack Downtown | music | https://www.sugarshackdowntown.com
+Rooftop at Riverside | music | https://www.rooftopatriverside.com
+The London Club | music | https://www.londonclubnaples.com/schedule
+The Cove at Paradise Coast | music | https://playparadisecoast.com/the-cove/live-at-the-cove/
+Artis-Naples | music | https://artisnaples.org/events
+Gulfshore Playhouse | theater | https://www.gulfshoreplayhouse.org/shows-events/
+The Naples Players | theater | https://naplesplayers.org
+TheatreZone | theater | https://www.theatre.zone
+Arts Bonita | theater | https://artsbonita.org/events
+Barbara B. Mann Performing Arts Hall | theater | https://www.bbmannpah.com/events
+Hertz Arena | sport | https://hertzarena.com/events-tickets/full-calendar/
+Seminole Casino Hotel | music | https://casino.hardrock.com/immokalee/event-calendar
+Dimension Event Center | club | https://www.dimensioneventcenter.com
+Seed to Table | music | https://www.seedtotablemarket.com
+Naples Big Band | music | https://naplesbigband.com/our-schedule
+Naples Botanical Garden | garden | https://www.naplesgarden.org/events
+Ceremony Brewing | brewery | https://www.ceremonybrewing.com/schedule
+Ankrolab Brewing | brewery | https://www.ankrolab.com
+Riptide Brewing | brewery | https://www.riptidebrewingcompany.com
+Bone Hook Brewing | brewery | https://www.bonehookbrewing.com
+BURN by Rocky Patel | club | https://www.burnbyrockypatel.com/naples-cigar-events

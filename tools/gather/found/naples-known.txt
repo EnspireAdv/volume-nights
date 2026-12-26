@@ -1,0 +1,4 @@
+page https://www-offthehookcomedy-com.seatengine.com/events | Off the Hook Comedy Club | comedy | 26.11,-81.75 | 0/0 |  | https://www-offthehookcomedy-com.seatengine.com/events
+tribe https://www.naplesgarden.org | Naples Botanical Garden | garden | 26.11,-81.77 | 0/0 |  | https://www.naplesgarden.org/events
+tribe https://visitmarcoislander.com | Marco Islander | civic | 25.94,-81.72 | 0/0 |  | https://visitmarcoislander.com/marco-island-events-calendar-whats-happening-this-month/
+tribe https://www.fifthavenuesouth.com | Fifth Avenue South | civic | 26.14,-81.79 | 0/0 |  | https://www.fifthavenuesouth.com/events/

@@ -56,7 +56,7 @@ Arizona Commission on the Arts | state | https://azarts.gov/events
 Arizona Historical Society | state | https://arizonahistoricalsociety.org/events
 Arizona Bluegrass Association | state | http://arizonabluegrass.com/
 
-@jacksonville miami
+@jacksonville miami naples
 Visit Florida | state | https://www.visitflorida.com/events
 Florida State Parks | state | https://www.floridastateparks.org/events
 Florida Humanities | state | https://floridahumanities.org/events
@@ -163,3 +163,7 @@ Arkansas Humanities Council | state | https://arkansashumanitiescouncil.org/even
 
 @memphis
 Visit Mississippi | state | https://visitmississippi.org/events
+@milwaukee
+Travel Wisconsin | state | https://www.travelwisconsin.com/events
+Wisconsin State Parks | state | https://dnr.wisconsin.gov/events
+Wisconsin Humanities | state | https://wisconsinhumanities.org/events/

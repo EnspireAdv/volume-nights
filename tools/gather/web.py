@@ -15,7 +15,7 @@ from collections import Counter
 AGENT = "Mozilla/5.0 (compatible; EveningCalendar/1.0)"
 CAP = 6_000_000
 # Sites whose terms keep programs out, whoever's page leads there. (Ticketmaster has a door of its own for programs, app.ticketmaster.com.)
-TERMS = re.compile(r"(^|\.)(meetup|creativeloafing|eventbrite|seatgeek|edmtrain|luma|jambase|do\d{3}|donyc|dothebay|dopdx|dosd|dolosangeles|allevents|funcheap|sporcle|themoth|salsavida|cdss|kpbs|kazu|outxout|karaokecrowd|groupmuse|pinotspalette|volosports|sierraclub|thebostoncalendar|sdvisualarts|sunsettrivia|bandsintown|geekwire|ticketweb|livenation|facebook|instagram)\.(com|org|net|in|co|ca|co\.uk)$|(^|\.)lu\.ma$|^(www\.)?ticketmaster\.", re.I)
+TERMS = re.compile(r"(^|\.)(meetup|creativeloafing|eventbrite|seatgeek|edmtrain|luma|jambase|do\d{3}|donyc|dothebay|dopdx|dosd|dolosangeles|allevents|funcheap|sporcle|themoth|salsavida|cdss|kpbs|kazu|outxout|karaokecrowd|groupmuse|pinotspalette|volosports|sierraclub|thebostoncalendar|sdvisualarts|sunsettrivia|bandsintown|geekwire|shepherdexpress|visitnaplesfl|ticketweb|livenation|facebook|instagram)\.(com|org|net|in|co|ca|co\.uk)$|(^|\.)lu\.ma$|^(www\.)?ticketmaster\.", re.I)
 
 
 _asked, _known, _few = socket.getaddrinfo, {}, threading.Semaphore(24)

@@ -609,3 +609,16 @@ Tigertail | arts | https://www.tigertail.org
 Critical Mass Miami | sport | https://themiamibikescene.com
 Painting with a Twist, Coral Gables | arts | https://www.paintingwithatwist.com/studio/miami-coral-gables/calendar/
 Painting with a Twist, Kendall | arts | https://www.paintingwithatwist.com/studio/miami-kendall/calendar/
+@milwaukee
+Nerd Nite Milwaukee | words | https://milwaukee.nerdnite.com
+Ex Fabula | words | https://exfabula.org/events/
+Woodland Pattern | books | https://woodlandpattern.org/events
+Milwaukee Makerspace | arts | https://milwaukeemakerspace.org
+Milwaukee Swing | dance | https://www.swingmilwaukee.com
+Badgerland Striders | sport | https://badgerlandstriders.org
+Milwaukee Astronomical Society | garden | https://milwaukeeastro.org
+@naples
+Gulf Coast Runners | sport | https://www.gcrunner.org
+Naples Jazz Society | music | https://www.naplesjazzsociety.com
+Southwest Florida Astronomical Society | garden | https://theeyepiece.org
+Naples Historical Society | museum | https://napleshistoricalsociety.org/events
