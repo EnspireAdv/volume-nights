@@ -7,3 +7,4 @@ page https://vizcaya.org/calendar/ | Vizcaya | museum | 25.77,-80.19 | 3/12 | 01
 tribe https://events.miamibeachfl.gov | Miami Beach | civic | 25.77,-80.19 | 27/132 | 12-26 19:00 Live On Lincoln Road: Rey Rodriguez Band @ Euclid Oval | https://events.miamibeachfl.gov/
 tribe https://wynwoodmiami.com | Wynwood | civic | 25.77,-80.19 | 22/102 | 12-26 17:00 Spray it Loud: Graffiti Class for Beginners @ Museum of Graffiti | https://wynwoodmiami.com/events/
 written https://www.mbgarden.org/ https://www.mbgarden.org/calendar https://www.mbgarden.org/whats-on https://www.mbgarden.org/visit | Miami Beach Botanical Garden | garden | 25.77,-80.19 | 8/74 | 01-07 18:00 New Moon Breath & Sound Bath Journey @  | https://mbgarden.org/events/
+carried https://www.pamm.org/en/events/ | Pérez Art Museum | museum | 25.77,-80.19 | 4/7 | 02-06 18:15 Art + Soul @  | https://www.pamm.org/en/events/

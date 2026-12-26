@@ -1,30 +1,21 @@
 1621 Bistro | bar | http://www.sixteentwentyone.com | 37.3961 | -121.8736
 5 Spot Chivas Grill | restaurant | https://the5spot.club?v=9a0d701a3b2a | 37.3232 | -121.881
-A Bellagio Italian Restaurant | restaurant | https://www.abellagio.com | 37.2866 | -121.944
-A Slice of India | restaurant | https://spicepulov.com/ | 37.3369 | -121.8887
 A Vie Bakery | cafe | http://www.aviebakery.com | 37.3095 | -121.9321
-AFKxp Tech + Games | bar | http://afkxp.com/ | 37.287 | -121.9428
 AMAKAI SUSHI | restaurant | http://www.amakaisushi.com/ | 37.3929 | -121.9774
-Aappakadai | restaurant | https://www.aappakadaiusa.com | 37.4237 | -121.9175
 Aeromicro | games | https://stores.aeromicro.com | 37.3805 | -121.9613
 Al-anon Resource Center & Bookstore | books | https://scv-afg.org | 37.2877 | -121.9521
 Alexander's Steakhouse | cafe | http://www.alexanderssteakhouse.com/ | 37.3233 | -122.0098
 Alfred Ra'oof | cafe | https://raoofsbeanpie.co/ | 37.3608 | -121.8992
 Ambia Restaurant Group | restaurant | https://specopsolutions.com | 37.3142 | -121.8708
 Andersen Bakery (Grain D'Or) | cafe | http://www.andersenbakery.com/ | 37.3262 | -122.015
-Anh Hong Restaurant | restaurant | http://anh-hong-restaurant.advertory.com/ | 37.3219 | -121.8233
-Arka Indian Restaurant | restaurant | http://www.arkarestaurant.com | 37.3627 | -122.025
 Asia Village Restaurant | restaurant | https://www.asiavillagesunnyvale.com/ | 37.3655 | -122.0151
 Asqew Grill | restaurant | http://asqewgrill.com/ | 37.3398 | -121.9074
 Azucar Latin Bistro & Mojito Bar | restaurant | https://www.azucarsj.com | 37.3354 | -121.8875
 Bacalhau Grill - Portuguese Restaurant & Market | restaurant | https://bacalhaumarket.com/ | 37.3509 | -121.8601
 Back A Yard | restaurant | https://backayard.net/sanjose/index.html | 37.3367 | -121.8927
-Bangalore Cafe | restaurant | https://bangalorecafe.net | 37.3526 | -121.9825
-Banmie & Hoagie Steak Out | cafe | https://hoagiesteakout.com/ | 37.3326 | -121.8848
 Bar Bon Mot | restaurant | https://www.barbonmot.com | 37.3246 | -122.0099
 Bay Area Cremation & Burial | restaurant | https://www.bayareacremation.com | 37.3163 | -121.943
 Beijing Duck House | restaurant | https://beijingduckhouse.com/ | 37.311 | -122.0242
-Bella Mia Restaurant | restaurant | http://www.bellamia.com/ | 37.3352 | -121.8897
 Benedict's Cafe & Bar | restaurant | http://benedictssj.com | 37.2412 | -121.9049
 Beque Korean Grill | restaurant | https://bequekoreangrill.com | 37.3522 | -121.9819
 Bhavika's | restaurant | https://www.bhavikassunnyvale.com/orderonline.aspx | 37.3529 | -122.0043
@@ -33,15 +24,10 @@ BoBo Drinks Downtown San Jose | cafe | http://www.bobodrinks.com/ | 37.3396 | -1
 Buca di Beppo | restaurant | https://dineatbuca.com/locations/campbell/?utm_campaign=local&utm_source=gbp&utm_medium=organic&utm_content=campbell | 37.2885 | -121.934
 Burrito Express | restaurant | http://burritoexpressmilpitas.com/ | 37.4473 | -121.9042
 Burrito Factory | restaurant | http://www.burritofactoryinc.com | 37.2613 | -121.8756
-Bánh Cuốn Bắc Ninh | restaurant | http://banh-cuon-bac-ninh.advertory.com | 37.3262 | -121.8188
-Cafe Artemis | restaurant | http://www.cafeartemis.com/ | 37.2884 | -121.9332
 Cafe San Jose | restaurant | http://www.cafesanjose.com/ | 37.295 | -121.9145
-Caffe Frascati | cafe | https://caffefrascati.com | 37.3311 | -121.8872
 Café Pomegranate | restaurant | http://www.cafepomegranate.com/ | 37.3367 | -121.8847
 California Noodle House | restaurant | http://www.noodlehouse.com | 37.3508 | -122.0
 California Ripped Fitness | community | http://carippedfitness.com/clubs/capital-expressway | 37.3009 | -121.8236
-California Youth Chinese Symphony | theater | https://uscycs.org | 37.4004 | -121.9857
-Campbell Farmer's Market | market | http://www.urbanvillageonline.com/markets/campbell.php | 37.2871 | -121.9461
 Cedar Room | bar | https://www.cedarroomlive.com/ | 37.2879 | -121.934
 Chaat Junction | restaurant | http://www.chaatjunction.com | 37.3519 | -122.0115
 Chef Yang's Bbq | restaurant | https://www.yangbbq.com | 37.3357 | -122.0153
@@ -55,42 +41,30 @@ CityLab Professional | restaurant | http://citylabprofessional.com/ | 37.338 | -
 Coffeepairer | bar | http://www.coffeepairer.com/ | 37.3467 | -121.8894
 Consuelo Mexican Bistro | restaurant | http://www.consuelomexicanbistro.com/ | 37.3206 | -121.9495
 Cooking Cooking | restaurant | http://www.mycookingpapa.com | 37.3379 | -121.9777
-Coolbuck, Inc. | restaurant | https://www.coolbuck.com | 37.3875 | -121.8578
 Country House | restaurant | http://burgerone.com | 37.3521 | -121.9699
-CreekSide Bar & Grill- San Jose | restaurant | http://creeksidesanjose.com/ | 37.3091 | -121.8861
 Culinary Corner Bistro | restaurant | http://www.CulinaryCornerBistro.com/ | 37.3311 | -121.8872
 Daeho Kalbi Jjim & Beef Soup | restaurant | https://www.daeho-kalbijjim.com | 37.4283 | -121.9114
 Dainty Cuisine | restaurant | http://www.daintycuisine.com/ | 37.3168 | -122.0338
-Dasaprakash | restaurant | http://www.dasaprakash.com/ | 37.3389 | -121.973
 De La Cruz Deli | cafe | http://delacruzdeli.com/ | 37.3883 | -121.9715
-De Los Altos Grill | restaurant | https://m.taptoeat.com/744c7c9e9fdc0178e568b10d326526ae2a4d414b3ba4b6b0706280d82b8edcd8 | 37.4554 | -121.9161
 Dia de Portugal Festival - San Jose, CA | music | http://www.diadeportugalca.org/festival | 37.3198 | -121.8585
-District | restaurant | http://www.districtsj.com/ | 37.3362 | -121.8939
 Dragonwell Pan Asian Bistro | restaurant | https://dragonwellbistro.com | 37.4066 | -121.9955
 Duan Chun Zhen Noodle House | restaurant | https://www.duanskitchen.com/ | 37.3246 | -122.0331
 Duc Huong Sandwiches | restaurant | https://duchuongsandwiches.com | 37.4072 | -121.8874
-Dulcinea Panaderia Oaxaquena | cafe | https://dulcineaoaxacanbakery.com | 37.3246 | -121.8809
 Dynasty Chinese Seafood Restaurant | restaurant | http://dynastyseafoodrestaurants.com | 37.3325 | -121.8562
 E&O Trading Company | restaurant | http://www.eotrading.com/restaurants/sjose/gallery.html | 37.3344 | -121.8892
 EMC Cafe | restaurant | http://emc.com | 37.3883 | -121.9793
-Elephant Bar | restaurant | http://www.elephantbar.com | 37.2948 | -121.9415
 Elma’s Taqueria | restaurant | https://www.elmascateringandevents.com | 37.3241 | -121.81
 Emiles | restaurant | http://www.emiles.com/ | 37.3282 | -121.8837
 Eritrean Community Center Of Santa Clara County | community | http://www.eritreancommunity.org/ | 37.3433 | -121.9589
-FT BBQ | restaurant | https://www.ftbbqca.com | 37.4195 | -121.9162
 Falafel's Drive-In | restaurant | http://www.falafelsdrivein.com/ | 37.3236 | -121.9351
 Fiorillo's Restaurant And Banquet Facilities | restaurant | http://www.fiorillos.com | 37.3547 | -121.9421
-Flames Eatery & Bar | bar | http://www.flameseateryandbar.com/ | 37.3365 | -121.8863
 Fly-N-Dine Pizzeria | restaurant | http://www.bounce-a-rama.com | 37.4148 | -121.8948
-Forthright Oyster Bar & Kitchen | restaurant | http://eatoystersatforthright.com | 37.2855 | -121.9797
 Four Seasons Pho | restaurant | http://www.letseat.at/fourseasonspho/ | 37.3491 | -121.9479
 Fujitsu Planetarium | museum | https://Planetarium.deanza.edu | 37.3232 | -122.0284
 Gentry Bar & Eatery | bar | http://thegentrybar.com | 37.3244 | -122.0098
-Good Spot | restaurant | http://www.goodspotsj.com | 37.3304 | -121.8859
 Grain Dor Bakery | cafe | http://usa.andersenbakery.com/index.html | 37.3254 | -121.9474
 Green Bites Cafe | cafe | http://greenbitescafe.com | 37.3018 | -121.9311
 Green Line Development Inc | restaurant | https://www.greenpatio.com | 37.2828 | -121.9312
-Groov3 | dance | https://www.dancesweatlive.com | 37.3033 | -121.931
 Gurus Of Dance | music | https://gurusofdance.com | 37.3087 | -122.0121
 Halal Gyro Express & Kebab | restaurant | https://halalgyroexpress.com | 37.3849 | -121.9277
 Halanda Studio | dance | http://www.halanda.com | 37.3104 | -121.9021
@@ -100,16 +74,13 @@ Hash House | restaurant | https://www.hashhousecampbell.com | 37.2945 | -121.964
 Hawaiian Poke Bowl | restaurant | http://hawaiian-pokebowl.com | 37.3302 | -121.8866
 Hedley Club | bar | https://www.destinationhotels.com/hotel-de-anza/dining/hedley-club | 37.3344 | -121.8949
 Hey Pot | restaurant | https://www.theheypot.com/ | 37.2746 | -121.8516
-Hoi An Bistro | restaurant | http://hoianbistro.com/Home.html | 37.3398 | -121.8824
 Hom Korean Kitchen | restaurant | https://homkoreankitchen.com | 37.3368 | -121.889
 Homi Japanese Ramen | restaurant | http://homijapaneseramen.com | 37.3972 | -121.9971
 Honey Express Bento & Tea | restaurant | http://order.snackpass.com/honeyexpress | 37.4473 | -121.9041
 Hong Fu Gourmet Chinese Restaurant | restaurant | http://www.hongfurestaurant.com/ | 37.322 | -122.034
-House Family Winery | winery | http://www.housefamilywinery.com | 37.3863 | -121.9911
 Hub's Coffee | cafe | https://www.hubscoffee.com/ | 37.2496 | -121.8452
 Hula Truck | restaurant | http://www.hulatruck408.com | 37.3826 | -121.944
 Ichina | restaurant | https://www.ichinarestaurant.com | 37.3253 | -121.9477
-Ima's Kusina | restaurant | http://imaskusina.com/ | 37.4166 | -121.8763
 India Gate | restaurant | http://www.indiagateca.com | 37.3831 | -121.9788
 Indian Street Food - Food Truck | restaurant | http://indianfoodtruck.online/ | 37.3676 | -122.0225
 Ioof | community | https://www.cupertinooddfellows.org | 37.3378 | -122.0344
@@ -123,7 +94,6 @@ Johnny Garlic's | restaurant | http://johnnygarlics.com | 37.3022 | -121.8644
 Juicy Burger | restaurant | https://juicyburgersj.com/ | 37.2503 | -121.8444
 Jun Bistro | restaurant | https://junbistro.us/order | 37.4237 | -121.9174
 Karaoke Kids Laser Toons | club | http://www.karaokekids.com/ | 37.3186 | -121.8818
-Kenji Sushi | restaurant | https://www.kenjisushisj.com | 37.3214 | -121.9505
 Ketiza | restaurant | http://www.ketiza.com | 37.3495 | -121.9122
 Kiku Restaurant 香苑 향원 | restaurant | http://www.kikusushionline.com/ | 37.2947 | -122.0331
 Killiney Kopitiam | restaurant | https://killineyusa.com | 37.3254 | -121.9475
@@ -134,30 +104,17 @@ La Pastaia | restaurant | http://www.lapastaia.com/ | 37.334 | -121.895
 La Pesca Blue | restaurant | http://www.lapescablue.com | 37.243 | -121.9323
 Lanna Thai Cuisine San Jose | restaurant | http://www.Lannathaisj.com/ | 37.2627 | -121.9333
 Laughing Monk Brewing and Gastropub | brewery | https://sunnyvale.laughingmonkbrewing.com/ | 37.3876 | -121.9925
-Lazy Duck Brewing | brewery | https://www.lazyduckbrewing.com | 37.3747 | -121.9094
 Le Petit Trianon Theatre | theater | http://www.trianontheatre.com | 37.3393 | -121.8868
 Lequy | restaurant | https://lequyrestaurant.com | 37.2874 | -121.9756
 Les Saisons Restaurant & Bar | restaurant | http://www.mccormickandschmick.com | 37.333 | -121.8894
-Lisa's Tea Treasures | cafe | http://lisastea.com | 37.2884 | -121.9343
 Little Hunan | restaurant | https://www.littlehunansanjose.com | 37.2754 | -121.9232
-Little Lamb Inc | restaurant | https://littlepalacerestaurant.com | 37.331 | -121.8572
-Long Phung | restaurant | http://www.chacalongphung.com | 37.3267 | -121.8201
-Lori Krein Studios | gallery | http://www.LoriKrein.com/ | 37.3319 | -121.911
-Luxe Salon | restaurant | http://www.luxe-hairsalon.com | 37.3344 | -121.9242
-Lvl Up | restaurant | https://thelvlup.com | 37.2868 | -121.943
 MACLA / Movimiento de Arte y Cultura Latino Americana | gallery | http://www.maclaarte.org | 37.3284 | -121.8846
 Madurai Biriyani House | restaurant | http://www.maduraibiryanihouse.com | 37.3513 | -122.0059
 Malabar Coast | restaurant | https://malabarcoast.us/ | 37.353 | -121.9769
-Mama Kin Libations & Revelry | music | https://www.mamakinsj.com | 37.3306 | -121.886
 Mandala Tea House | cafe | http://www.breathelosgatos.com | 37.2626 | -121.9626
-Mar y Sol Restaurant | restaurant | https://marysolca.com/ | 37.3474 | -121.8673
 Mayflower Seafood Restaurant | restaurant | http://www.mayflower-seafood.com | 37.4217 | -121.9162
 Meso Modern Mediterranean | bar | https://mesorestaurant.com/ | 37.319 | -121.9485
-Mexicali Grill | restaurant | https://mexicaligrill.com | 37.3895 | -121.9839
 Mike's Place | bar | https://mikesplacebar.com/ | 37.2318 | -121.9042
-Mimosas Cafe | restaurant | https://mimosascafe.com | 37.332 | -121.9089
-Ming's Garden | restaurant | https://www.mingsgardenwillowglen.com | 37.2754 | -121.8922
-Mudai Ethiopian Restaurant | restaurant | https://www.mudaiethiopiansanjose.com/ | 37.3258 | -121.8988
 Mumbai Express | restaurant | https://indianfoodtrucksunnyvale.com | 37.3528 | -122.0122
 Naglee Park Garage | bar | https://nagleeparkdining.com/ | 37.3369 | -121.8759
 Naschmarkt Restaurant | restaurant | http://www.naschmarkt-restaurant.com/ | 37.287 | -121.943
@@ -166,8 +123,6 @@ Nemea Greek Taverna | restaurant | https://www.nemeagreektaverna.com | 37.3348 |
 Noite | club | https://noitesj.com/ | 37.3301 | -121.8862
 Nom Burger | restaurant | http://nom-burger.com/ | 37.3764 | -122.0319
 Noodle Talk | restaurant | http://Noodletalk.us/ | 37.3681 | -122.0335
-Nutrition House | restaurant | https://nutritionhouseca.com | 37.421 | -121.916
-Off The Rails Brewing Co. | bar | https://offtherailsbrewing.com | 37.3774 | -122.03
 Okawa Sushi | restaurant | https://www.okawasushi.com/ | 37.4356 | -121.8866
 Okayama Express | restaurant | https://www.okayama2587.com | 37.3853 | -121.9282
 Okayama Sushi #1 | restaurant | http://okayamajapaneserestaurant.food62.com/ | 37.3486 | -121.8928
@@ -179,18 +134,11 @@ Paint Nite | bar | http://www.paintnite.com | 37.3645 | -121.9081
 Panaderia Mi Tierra Colombian Bakery | cafe | https://www.panaderiamitierra.com/ | 37.3651 | -121.8285
 Pantry Cafe | restaurant | https://www.pantrycafe.us | 37.3988 | -121.888
 Paper Moon Cafe | cafe | http://papermoon.cafe/dtsj | 37.3369 | -121.8898
-Peacock Indian Cuisine & Banquet Hall | restaurant | https://www.peacockrestaurants.com/ | 37.324 | -121.9217
-Peet's Coffee | cafe | https://peetsworker.net | 37.3639 | -121.9167
-Pho Lovers | restaurant | http://pholovers.weebly.com/menu.html | 37.3878 | -122.0241
 Pho Mai Number 1 Noodle House | restaurant | http://www.phomai1.com | 37.4153 | -121.8762
 Pita & Salt | restaurant | http://www.PitaSalt.com/ | 37.2715 | -121.9389
-Pizza Party | restaurant | http://pizzapartyonline.com | 37.3435 | -121.959
 Pluck | restaurant | http://www.pluckmenu.com | 37.4585 | -121.9211
 Pocha K | restaurant | https://pochakusa.com | 37.3521 | -121.9664
-Poke Poke Fish Bar | restaurant | http://www.pokepokefishbar.com/menu.html | 37.3521 | -121.9675
-Popular Portuguese Bakery of San Jose | cafe | http://www.popularbakery.com | 37.3513 | -121.8583
 Pre-Hispanic MX Cuisine | restaurant | https://prehispanicmxcuisine.com | 37.4068 | -121.9383
-Pro Karaoke USA | club | http://www.prokaraokeusa.com | 37.3315 | -121.8573
 Punjab Cafe | restaurant | http://www.punjabcafesanjose.com/ | 37.3393 | -121.8837
 Race Street Seafood Kitchen | restaurant | http://racestreetfoods.com/retail.htm | 37.3249 | -121.9117
 Ramen Champ | restaurant | https://www.ramen-champ.com/ | 37.2365 | -121.8031
@@ -198,28 +146,19 @@ Ravioli's | restaurant | http://www.raviolis.com | 37.434 | -121.9018
 Red Room Hookah Lounge | bar | http://www.redroomhookahlounge.com/ | 37.2792 | -121.8802
 Restaurante y Pupuseria El Aguila | restaurant | http://www.elaguilamagazine.com/ | 37.3232 | -121.9184
 Rise Woodfire | restaurant | https://www.risewoodfire.com | 37.3943 | -121.9453
-River Rock Taproom | restaurant | https://riverrocktaproom.com | 37.3768 | -122.0305
-Robee's Falafel | restaurant | http://robeesfalafel.com | 37.3365 | -121.8944
 Roberto's Cantina | restaurant | http://www.robertoscantina.com/ | 37.3765 | -122.0302
 Rocco's Ballpark | bar | http://www.answers.com/topic/ballpark | 37.3378 | -121.9509
 Rok Bistro | restaurant | https://www.rokbistro.com | 37.3771 | -122.0297
-Rosy's Fish City | restaurant | http://www.rosyfishcity.com/ | 37.3536 | -121.8223
-Royal Taj Campbell | restaurant | http://orderroyaltajindiascuisine.com/ | 37.2696 | -121.9449
-Ruby's Tamales Y Mas | restaurant | https://order.taptoeat.com/6bc92cffd51cfb1ea917e43198895f1bb95448e16937be779b76b84ba5fb0a44 | 37.2802 | -121.9998
 Rusi Indian Cuisine | restaurant | https://rusisj.com/ | 37.293 | -121.9917
 SASCC Certified Farmers' Market | market | http://abfma.com/ | 37.2676 | -122.0148
-SJSU Student Union Bowling Center | games | http://www.spartanrec.com/bowling | 37.3365 | -121.8802
 Sakebomb Sushi & Tofu House | restaurant | https://www.sakebombsushi.net | 37.3581 | -122.0194
 Salar Indian Restaurant and Bar | restaurant | https://www.salarrestaurantandbar.com/reservations | 37.377 | -122.0304
 Sam's BBQ Diner | restaurant | http://www.samsbbq.com | 37.3128 | -121.7916
 San Jose Symphonic Choir | theater | http://www.sanjosesymphonicchoir.org | 37.3393 | -121.8867
 Sankranti | restaurant | http://Sankrantimenu.com/ | 37.3659 | -122.0156
 Santa Clara Golf and Tennis Club | hall | http://www.santaclaragc.com/ | 37.4062 | -121.9718
-Saratoga Corner Cafe | restaurant | http://www.saratogacornercafe.com | 37.2934 | -122.0327
-Sato Sushi | restaurant | https://www.satosushi.com | 37.2545 | -121.7981
 Sauced Bbq & Spirits | restaurant | https://www.saucedbbqandspirits.com | 37.3209 | -121.9493
 Scrambl'z | restaurant | https://www.scramblzalmaden.com | 37.2573 | -121.8766
-Seven Seas Sushi | restaurant | https://sevenseassushi.com | 37.3371 | -121.8877
 ShaQ | restaurant | http://shawarmafalafelshaq.com/ | 37.3526 | -121.9918
 ShahRestaurant Sunnyvale | restaurant | http://ShahRestaurant.net/ | 37.3518 | -122.0106
 Shahi Darbar Indian Cusine | restaurant | http://shahidarbarcuisine.com | 37.353 | -121.9614
@@ -228,32 +167,25 @@ Shanghai | restaurant | http://shanghaidelight.c-r-n.com | 37.4279 | -121.9132
 Shooter's Bar & Grill | bar | http://www.shootersgrill.com/ | 37.395 | -122.0294
 Silicat Valley Cat Convention | arts | https://siliconvalley.study | 37.384 | -121.9146
 Silicon Valley Comic Con | books | https://svcomiccon.com | 37.3291 | -121.8888
-Six Star Outlet | cinema | http://www.primecyber.com/inquiry/pc_sub.php?domain=starwireless.com | 37.3544 | -121.8199
-Sizzling Plate - Bò Né Restaurant | restaurant | http://www.bonerestaurant.weebly.com | 37.3567 | -121.8636
 Smile Sushi | restaurant | http://sporq.com/sanjose/smilesushi/86s1stst?view=zoom | 37.3345 | -121.8895
 Souvlaki Greek Skewers | restaurant | http://www.souvlakiskewers.com/ | 37.3093 | -121.8872
 Spuds Potato Bar | restaurant | https://spudspotatobar.com | 37.3364 | -121.895
-Square Bar Cafe - San Jose | cafe | http://squarebarcafe.com/ | 37.3327 | -121.8531
 Star Udupi Cafe | restaurant | http://starudupicafe.com | 37.3514 | -121.9765
-Stone Stew Grill and Bar | restaurant | http://www.Stonestewrestaurant.com/ | 37.3171 | -121.9769
 Sun-Ly Chinese Restaurant | restaurant | http://Sunlychinese.com/ | 37.315 | -121.8379
 Sushi & Sake Lounge | restaurant | http://deliversushi.com | 37.4049 | -121.9767
 Sushi Go Round | restaurant | http://www.gombei.com | 37.338 | -121.9951
 Sweet Passions Bakery | cafe | http://www.sweetpassionsbakery.com | 37.3503 | -121.8601
 Tabu Shabu | restaurant | https://tabushabu.com | 37.2905 | -121.9932
-Tamra Mediterranean Grill | restaurant | https://tamramediterraneangrill.com | 37.2934 | -122.0327
 Taqueria El Grullense | restaurant | https://elgrullensepaloalto.com | 37.3447 | -121.8353
 Taqueria El Ranchito | restaurant | http://ordertaqueriaelranchitoca.com | 37.2641 | -121.9166
 Taqueria Patzcuaro | restaurant | http://www.patzcuaros.com | 37.3675 | -122.0226
 Tarragon Restaurant | restaurant | https://www.dinetarragon.com | 37.3769 | -122.0298
 Tasso’s Restaurant & Bar | restaurant | https://www.tassosrestaurantandbar.com | 37.31 | -121.9166
-Taste Good Beijing Cuisine | restaurant | https://www.tastegood.online | 37.3372 | -122.04
 Taste Restaurant & Nightclub | restaurant | http://www.tasteonline.biz | 37.3847 | -121.9791
 Tasty Pizza | restaurant | http://tastypizzaca.com/ | 37.3225 | -122.0411
 Tayyibaat | restaurant | http://tayyibaat.com/ | 37.4283 | -121.9134
 Thai Cafe Restaurant | restaurant | http://www.thaicaferestaurant.com | 37.4194 | -121.9158
 Thai Love You | restaurant | http://www.thailoveyousj.com/ | 37.2301 | -121.8851
-Thamel Cuisine | restaurant | http://www.thamelcuisine.com/ | 37.3579 | -121.8622
 The Blue Door Restaurant & Bar | restaurant | https://thebluedoorrestaurant.com | 37.2947 | -121.9881
 The Crab Bay | restaurant | https://www.backyardbayousj.com | 37.3155 | -121.7921
 The Funny Farm Restaurant | restaurant | http://funnyfarmrestaurant.com | 37.3238 | -121.9542
@@ -264,18 +196,13 @@ The Nest Asian Bistro | restaurant | http://thenestca.com | 37.3322 | -121.8844
 The Park Bar and Grill | bar | http://www.jdvhotels.com/dining/parkgrill | 37.3165 | -121.9772
 The Restaurant at Summitpointe | bar | http://www.summitpointegolf.com | 37.4555 | -121.8814
 Theta Chi - Gamma Xi Chapter | community | http://www.thetachisjsu.com | 37.3388 | -121.8787
-Third Street Community Center | community | http://www.3street.org/ | 37.3394 | -121.8899
 Tipsy Putt | bar | https://tipsyputt.com/ | 37.3748 | -122.0332
-Tobang | restaurant | https://www.tobangkoreanbbq.com | 37.3458 | -121.978
 Tokyo Sushi | restaurant | http://www.tokyosushisanjoseca.com/ | 37.3877 | -121.8876
 Tomatina | restaurant | https://www.tomatina.com/locations/southbay/san-jose | 37.2924 | -121.9937
-Tomi Sushi & Seafood Buffet | restaurant | http://www.tomiseafoodbuffet.com | 37.3256 | -121.8127
 Tomisushi Restaurant | restaurant | http://www.tomisushi.us/ | 37.3154 | -121.9782
 Tomo Sushi | restaurant | http://tomosushionline.com/ | 37.2537 | -121.8319
 Union Chinese Restaurant | restaurant | https://www.unionsanjose.com | 37.2743 | -121.9328
 Vine Dining Enterprises Inc | restaurant | https://www.vinehospitality.com | 37.3174 | -121.9476
-Vishnuji Ki Rasoi - Sunnyvale CA | restaurant | https://vkrsunnyvale.com/ | 37.3657 | -122.0286
-Vishnuji Ki Rasoi | restaurant | https://www.vkrusa.com | 37.3658 | -122.0287
 Viva Los Gatos | restaurant | http://www.vivalosgatos.com | 37.2364 | -121.9615
 Voltaire Coffee Roasters | cafe | http://www.voltairecoffeeroasters.com | 37.3348 | -121.8913
 Vyne Bistro | restaurant | http://vynebistrosj.com | 37.3337 | -121.8854
@@ -286,7 +213,6 @@ Woof's Bar | cafe | http://www.woofs.us | 37.3445 | -121.9332
 Wooga Korean BBQ | restaurant | http://www.bullkoreanbbq.com/ | 37.3158 | -122.0336
 Y-Linh Sandwiches | restaurant | https://ylinhsandwiches.com/ | 37.3191 | -121.8242
 Zero& Great Mall | cafe | https://www.zeroand.com | 37.4159 | -121.8973
-Zest Food Mega Grilled Shabu Bar | bar | http://www.zestfoodinc.com | 37.3106 | -122.0237
 Zoo of San Jose | garden | http://www.happyhollowparkandzoo.org | 37.3257 | -121.8617
 sweet tooth confections | cafe | http://www.sweettoothconfections.net | 37.3375 | -121.9384
 tac-Oh | restaurant | http://tac-oh.com | 37.3039 | -121.8973

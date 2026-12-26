@@ -1,12 +1,8 @@
 ABC Party World | restaurant | http://abcpartyworld.com/ | 31.8433 | -106.5804
-Bowie Bakery West | cafe | https://www.bowiebakery.com | 31.8424 | -106.5792
 Broken Rules Brewing | brewery | http://www.brokenrulesbrewing.com/ | 31.7657 | -106.4767
-Broker Co | restaurant | https://www.thebrokerrestaurant.com | 31.7584 | -106.4884
-Burritos Crisostomo | restaurant | http://burritocrisostomo.com | 31.8216 | -106.5186
 Camike Theaters | cinema | https://www.carmike.com/tx/carmike-16-el-paso-tx | 31.8945 | -106.4377
 Conico | Contemporary Mexican Cuisine | restaurant | http://www.conicococinamexicana.com/ | 31.7622 | -106.4901
 Craft Rhythm & Brews | brewery | http://www.craftrhythmandbrews.com | 31.7659 | -106.4767
-Delight | restaurant | http://www.delightep.com/ | 31.7608 | -106.4899
 Eloise | restaurant | http://eloiseelpaso.com | 31.8291 | -106.5258
 Gallegos Montana | restaurant | http://ordergallegosmontana.com/ | 31.7943 | -106.3649
 Grand China Buffet | restaurant | http://grandchinabuffet.food74.com/ | 31.7659 | -106.3621
@@ -19,7 +15,6 @@ La Taquería Tradicional | restaurant | http://lataqueriatradicional.com | 31.81
 Las Palmas Cafe | restaurant | http://laspalmashealth.com | 31.77 | -106.499
 Liu El Paso Llc | restaurant | https://www.lickitupeats.com | 31.7592 | -106.4881
 Los Toreados | restaurant | http://www.lostoreados.com | 31.7855 | -106.3236
-Marie's Pastries & Bake Shop | restaurant | http://www.mariespastries.com | 31.8063 | -106.4545
 Nick's Pizza | restaurant | http://Nickspizzaelpaso.com/ | 31.8478 | -106.6116
 Nomu Cafe | cafe | http://nomu.cafe | 31.7614 | -106.4913
 Offsides Bar & Grill | bar | http://offsidesportsbar.com/ | 31.7998 | -106.4612
@@ -32,7 +27,6 @@ Peter Piper Pizza | restaurant | https://cecentertainment.com | 31.7991 | -106.5
 Pizza Factory | restaurant | http://www.pizzafactoryinc.com/ | 31.8608 | -106.5581
 Rainbow Fountain | restaurant | http://www.rainbow-fountain.com | 31.7873 | -106.4099
 Ray's Philly Steaks | restaurant | https://raysphillysteaks.com/ | 31.7906 | -106.5073
-Rockhouse | bar | http://www.therockhouseeptx.com/ | 31.7949 | -106.353
 SKYLINE Street Bar | bar | http://skylinestreetbar.com/ | 31.8806 | -106.4057
 Senor Fish | restaurant | https://el-paso.enquira.com/.../griggs-restaurant-l3415.html | 31.7654 | -106.3648
 Singapore Cafe | restaurant | https://www.thesingaporecafe.com | 31.7819 | -106.5061
@@ -44,5 +38,4 @@ The Mayflower Restaurant | restaurant | https://www.themayflowerrestaurant.com/ 
 The Original Great American Land & Cattle | cafe | https://originalgreatamerican.com | 31.8477 | -106.453
 The Secret Garden | music | https://thesecretgarden.bigcartel.com/ | 31.7683 | -106.4239
 Triple A Group Inc | restaurant | https://www.tripleagroup.com | 31.7613 | -106.488
-Villa Del Mar | restaurant | http://www.villadelmarrestaurants.com/ | 31.7497 | -106.3424
 Zino's Greek & Mediterranean Cuisine | restaurant | http://www.zinosgreek.com | 31.8368 | -106.5527

@@ -5,3 +5,4 @@ placed https://downtowntucson.org/events/calendar https://downtowntucson.org/eve
 simpleview https://tucsonconventioncenter.com | Tucson Convention Center | theater | 32.22,-110.97 | 19/27 | 12-29 18:30 Tucson Roadrunners vs. Colorado Eagles @ --TBD-- | https://tucsonconventioncenter.com/events-tickets/
 simpleview https://www.visittucson.org | Visit Tucson | civic | 32.22,-110.97 | 17/56 | 12-24 17:00 Christmas Dining @ The Grill at Hacienda del Sol | https://www.visittucson.org/events/
 tribe https://tucsonbotanical.org | Tucson Botanical Gardens | garden | 32.22,-110.97 | 1/33 | 02-03 17:30 A Night with the Trolls: A Member Preview Event @  | https://tucsonbotanical.org/events/
+placed https://kxci.org/events/ https://kxci.org/calendar/ https://kxci.org/calendar/add/ https://kxci.org/events/new-years-day-concert/ | KXCI Community Radio | civic | 32.22,-110.97 | 3/4 | 12-26 18:00 Mr Skynyrd Band @ Gaslight Music Hall | https://kxci.org/events/

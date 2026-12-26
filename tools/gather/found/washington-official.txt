@@ -8,3 +8,4 @@ placed https://www.arlingtonva.us/Government/Programs/Arts https://www.arlington
 tribe https://www.hillcenterdc.org | Hill Center | square | 38.91,-77.04 | 78/177 | 12-30 16:45 Tippi Toes: Ballet Tap Jazz Combo @ Hill Center DC | https://www.hillcenterdc.org/events/
 written https://abttown.com/eventscalendar/ https://abttown.com/submit-an-event/ https://abttown.com/past-events/ | About Town DC | civic | 38.91,-77.04 | 10/20 | 12-31 19:30 Black Tie New Year’s Eve Gala at the Willard @ Willard InterContinental | https://abttown.com/eventscalendar/browse/
 written https://www.downtowndc.org/events/?view=list https://www.downtowndc.org/submit-event/ | Downtown DC | civic | 38.91,-77.04 | 2/2 | 12-25 16:30 Frosted at Franklin Park 2026 @ Franklin Park | https://www.downtowndc.org/events/
+trumba smithsonian-events | Smithsonian | museum | 38.91,-77.04 | 64/639 | 01-05 18:30 Early America Captured in 3 Chronicles @ smithsonianassociates.org… | https://www.si.edu/events

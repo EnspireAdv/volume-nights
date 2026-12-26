@@ -141,6 +141,27 @@ def folded(rows, nights):
     return out
 
 
+def most_memory():
+    """The most memory this program has held at one time, in MB, so that the log tells what a morning costs the computer. 0 when it cannot say."""
+    try:
+        if os.name != "nt":
+            import resource
+            return round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024)
+        import ctypes
+        from ctypes import wintypes
+
+        class Held(ctypes.Structure):  # what Windows calls PROCESS_MEMORY_COUNTERS
+            _fields_ = [("size", wintypes.DWORD), ("faults", wintypes.DWORD), ("most", ctypes.c_size_t), ("now", ctypes.c_size_t), ("others", ctypes.c_size_t * 6)]
+
+        kernel, held = ctypes.WinDLL("kernel32"), Held()
+        held.size = ctypes.sizeof(Held)
+        kernel.GetCurrentProcess.restype = wintypes.HANDLE
+        kernel.K32GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.POINTER(Held), wintypes.DWORD]
+        return round(held.most / 2**20) if kernel.K32GetProcessMemoryInfo(kernel.GetCurrentProcess(), ctypes.byref(held), held.size) else 0
+    except (ImportError, OSError, AttributeError, ValueError):
+        return 0
+
+
 def gather(out, places, first, last, before, play=None, record=False, cities=(), found=None):
     tape = Tape(play)
     first, last = tape.window(first, last)
@@ -234,7 +255,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
     state["notes"] = web.notes
     (out / "state.json.gz").write_bytes(gzip.compress(json.dumps(state, ensure_ascii=False, separators=(",", ":")).encode(), 6))
     total = sum(1 for p in places for _ in json.loads((out / f"{p[0]}.json").read_text()))
-    head = f"{total} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {dict(web.told)}, {round(time.time() - began)} seconds"
+    head = f"{total} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {dict(web.told)}, {round(time.time() - began)} seconds, {most_memory()} MB of memory at most"
     (out / "report.txt").write_text("\n".join([head, *report]) + "\n")
     (out / "doubts.txt").write_text(doubts.told(state, plainly.aged))
     print(head)

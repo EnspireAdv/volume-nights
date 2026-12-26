@@ -5,7 +5,6 @@ Aspen Creek | restaurant | http://www.aspencreekrestaurant.com | 38.227 | -85.64
 Barry’s Cheesesteaks Downtown Louisville | restaurant | https://barryscheesesteaks.com/ | 38.2349 | -85.7566
 Baxter Avenue Theatres | cinema | https://www.village8.com | 38.2348 | -85.7178
 Baxter Station | restaurant | https://baxterstation.com | 38.2475 | -85.7275
-Big Four Burgers + Beer | restaurant | http://www.bigfourburgers.com | 38.2834 | -85.8225
 Big Mike's Shaved Ice | restaurant | http://bigmikesice.com/ | 38.2361 | -85.7166
 Bistro301 | restaurant | http://www.bistro301.com/ | 38.2551 | -85.7553
 Blind Pig | bar | http://www.theblindpiglouisville.com/ | 38.2558 | -85.7307
@@ -23,13 +22,10 @@ China 1 | restaurant | https://china1louisvilletogo.com/ | 38.2627 | -85.6065
 China Food | restaurant | http://www.chinafoodsellersburg.com | 38.3793 | -85.7682
 China Star | restaurant | http://chinastarky.com | 38.2595 | -85.6379
 China Star | restaurant | http://www.thegrubclub.com/a/chinastar | 38.2208 | -85.5814
-China Taste | restaurant | http://chinatastecarmel.com | 38.2829 | -85.7419
 City Cafe | cafe | http://www.citycafelunch.com | 38.2348 | -85.7177
-Cliftons Pizza Co. | restaurant | http://www.cliftonspizza.com | 38.2533 | -85.7048
 Confection Connection, Llc | restaurant | https://www.confection-cafe.com | 38.2066 | -85.6664
 Couvillion | restaurant | http://eatcouvillion.com | 38.2285 | -85.7393
 Crave Cafe & Catering | cafe | http://www.cravecafeandcatering.com/ | 38.2533 | -85.7037
-Dad's Coffee | cafe | http://dadscoffee.co | 38.2241 | -85.6942
 Derby City Comic Con | arts | https://derbycitycomiccon.com | 38.2542 | -85.7566
 Diamond Pub & Billiards | music | http://www.diamondpubandbilliards.com | 38.2459 | -85.7333
 Disabled American Veterans | community | https://integritywellness.net | 38.197 | -85.7934
@@ -42,11 +38,9 @@ Druther's - Burger Queen | restaurant | https://www.burgerqueen.com | 38.2543 | 
 Egg Roll Machine | restaurant | http://cafemimosatogo.com | 38.2315 | -85.7069
 EggHolic | restaurant | https://www.theeggholic.com/index.html#our-story | 38.2163 | -85.5849
 El Camino | restaurant | http://elfreakingcamino.com/ | 38.2349 | -85.7147
-Everyday Kitchen | restaurant | https://www.everydaykitchen.com/louisville | 38.2532 | -85.7426
 Fillies And Stallions Derby Eve Party | hall | https://filliesstallions.com | 38.2627 | -85.7134
 Floyd County Historical Society | museum | http://www.countyhistory.com/fchs | 38.3087 | -85.8057
 Frankfort Avenue Beer Depot | restaurant | http://www.frankfortavenuebeerdepot.com/ | 38.2541 | -85.675
-Furlongs | restaurant | http://www.furlongs.com/ | 38.2533 | -85.7012
 Garden Girl Foods | arts | https://www.gardengirlfoods.com | 38.2354 | -85.7621
 Gold Bar | bar | http://goldbarlouisville.com | 38.259 | -85.7214
 Golden Blossom Buffet | restaurant | http://www.goldenblossombuffet.com | 38.3247 | -85.7102
@@ -54,19 +48,15 @@ Gore's Smokeout BBQ | restaurant | http://www.goressmokeout.com/ | 38.171 | -85.
 Granville Inn | bar | http://www.oldlouisville.com/Restaurants/Granville | 38.2245 | -85.7603
 Great Flood Highlands | brewery | https://greatfloodbrewing.com | 38.2247 | -85.6945
 Gustavo's Mexican Grill, Prospect | restaurant | http://www.gustavosmexgrill.com/ | 38.3371 | -85.622
-Happy China | restaurant | http://www.happychinaky.com | 38.2126 | -85.5899
 Happy Great Wall Chinese Restaurant Inc | restaurant | https://greatwalllouisville.3menucities.com | 38.2599 | -85.7085
 Haymarket Bistro | restaurant | http://www.haymarketbistro.com/ | 38.2541 | -85.7477
 Haymarket Whiskey Bar | bar | http://haymarketwhiskeybar.com | 38.2543 | -85.7467
 Hibachi Sushi Buffet | restaurant | https://hibachisushilouisville.com | 38.1671 | -85.7021
-Highlands Tap Room | club | http://www.highlandstaproom.com | 38.2387 | -85.7219
 Hill Street Lounge | bar | http://hillstreetlounge.com/ | 38.2277 | -85.7849
 Historic Homes Foundation | museum | http://www.historichomes.org/ | 38.2472 | -85.6761
 Hog Father Pizza | restaurant | https://www.hogfatherpizza.com | 38.2561 | -85.7279
-Hot Diggity Dogs | restaurant | http://www.hotdiggitydogstn.com | 38.2405 | -85.7249
 Indiana University Southeast Koetter Sports Complex | sport | https://softball.isport.com/softball-fields/us/indiana/new-albany/indiana... | 38.3377 | -85.8221
 Iroquois Pizza Inc | restaurant | https://iroquoispizza.com | 38.1652 | -85.7979
-Jerry Green & Friends | club | http://www.breckinridgeinn.com/Dot_page.asp?Dotid=60 | 38.2255 | -85.6364
 Jerry Green and Friends | music | http://www.jerrygreenandfriends.com/ | 38.2453 | -85.7542
 La Casa Del Pan Bakery | cafe | https://lacasadelpanbakery.com/ | 38.1705 | -85.7088
 La Que | restaurant | http://www.laquerestaurant.com | 38.24 | -85.7234
@@ -79,17 +69,12 @@ Louisville Vegan Foods | restaurant | https://www.louisvilleveganfoods.com | 38.
 Lucky Cat Cafe & Lounge | cafe | https://www.luckycatcafe.org | 38.2232 | -85.6935
 Lynn's Paradise Cafe | restaurant | https://www.lynnsparadisecafe.com | 38.2367 | -85.7291
 Manhattan Grill | restaurant | http://manhattangrillky.com | 38.2515 | -85.7587
-Matt Winn’s Steakhouse | restaurant | http://mattwinnsteakhouse.com | 38.2034 | -85.7732
-Mi Sueño Restaurant | restaurant | https://misuenocuban.com | 38.2043 | -85.6651
 Molly Malone's Highlands | bar | https://mollymalonesirishpub.com/louisville/ | 38.2417 | -85.7252
 Momo House & Bar | restaurant | https://momohouseandbar.com | 38.1933 | -85.6499
 Never Say Die | bar | https://www.neversaydie.io | 38.2526 | -85.6549
 New Vintage | bar | http://www.newvintagelouisville.com | 38.2166 | -85.7452
-New Wave Burritos | restaurant | https://newwaveburritos.com | 38.2006 | -85.7331
 Ostra | restaurant | http://ostralouisville.com/ | 38.2568 | -85.717
-Our Lady Theatre Department | theater | http://olphna.org/school | 38.3204 | -85.8085
 Paint It Sweet | arts | http://www.paint-it-sweet.com | 38.2627 | -85.7134
-Palatucci's Italian Ristorante | restaurant | http://palatuccis.com/ | 38.2523 | -85.7198
 Pasta Garage NuLu  | restaurant | http://pastagaragenulu.com/ | 38.2525 | -85.7554
 Prestige by Luxe | music | https://www.theluxecollectionky.com/ | 38.1737 | -85.8705
 Purrfect Day Cat Cafe | cafe | https://purrfectdaycafe.com/louisville/ | 38.2292 | -85.7016
@@ -104,11 +89,8 @@ Swiss Hall | music | http://www.kyfop25.org/swisshall.html | 38.2182 | -85.7449
 The Big Stomp | arts | https://thebigstomp.com | 38.2637 | -85.7329
 The Cheddar Box | cafe | https://thecheddarbox.com | 38.2541 | -85.6556
 The Hideaway Saloon | bar | http://hideawaysaloon.com/ | 38.2305 | -85.704
-The Old Medical School Building | music | http://www.glmsfoundation.org | 38.2486 | -85.753
 The Silly Axe Cafe | restaurant | https://thesillyaxecafe.com | 38.2357 | -85.7392
 Thrive School of Dance | dance | http://fryreardance.com/ | 38.2528 | -85.6228
-Tokyo Japanese Restaurant | restaurant | http://www.tokyosushilou.com/ | 38.2858 | -85.6281
-Toppt | restaurant | http://topptpizza.com | 38.3524 | -85.7927
 Torino’s | restaurant | http://torinossandwichbar.com | 38.2534 | -85.7371
 Tucker's American Favorites | restaurant | http://www.tuckersaf.com | 38.3098 | -85.8448
 Turmeric Indian Bistro | restaurant | http://www.mydakshin.com/ | 38.1778 | -85.6244

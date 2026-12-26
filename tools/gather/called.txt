@@ -749,9 +749,12 @@ phoenix/https://kidsquest.com | .* | - | -
 dallas/https://thewilddetectives.com/events/inner-moonlight-daniel-pena | .* | Inner Moonlight: Daniel Peña | =
 dallas/https://thewilddetectives.com/events/say-it-with-your-chest | .* | Say It With Your Chest: Get Schooled Trivia Night | =
 dallas/https://thewilddetectives.com/events/the-wd-book-club-terrestrial | .* | The WD Book Club: Terrestrial | =
-dallas/https://thewilddetectives.com | IDEAS Dj Session (.*) | \1 | =
-dallas/https://thewilddetectives.com | IDEAS Happy Hour (Industry Night|Mezze & Martinis|Press Night).* | \1 | =
-dallas/https://thewilddetectives.com | IDEAS Book Presentation Book Talk (.*) | Book Talk: \1 | =
+dallas/https://thewilddetectives.com | (?:\d\d [a-z]{6} )?IDEAS Dj Session (.*) | \1 | =
+dallas/https://thewilddetectives.com | (?:\d\d [a-z]{6} )?IDEAS Happy Hour (Industry Night|Mezze & Martinis|Press Night).* | \1 | =
+dallas/https://thewilddetectives.com/events/bart-weiss | .* | Book Talk: Bart Weiss, The Film Festival Strategy Guide | =
+dallas/https://thewilddetectives.com/events/p-paramita | .* | Book Talk: P. Paramita, Appetite | =
+dallas/https://thewilddetectives.com/events/blythe-roberson | .* | Book Talk: Blythe Roberson | =
+dallas/https://thewilddetectives.com | (?:\d\d [a-z]{6} )?IDEAS Book Presentation Book Talk (.+) | Book Talk: \1 | =
 dallas/https://thewilddetectives.com | @ The Wild Detectives.* | = | The Wild Detectives
 dallas/https://freemandallas.com | Live Music This Week.* | - | -
 dallas/https://dallasdesigndistrict.com/events/cabinet-iq | .* | - | -
@@ -1313,3 +1316,299 @@ hotelcongress.com | Bears, Beets, Bonus Questions.* | - | -
 tucson/https://downtowntucson.org/do/arizona-friends-of-chamber-music- | .* | - | -
 tucson/https://www.visittucson.org/event/arizona-friends-of-chamber-music%3a- | .* | - | -
 199winery.com | 199 Winery is hosting an? (.+) | \1 | =
+offthehookcomedy.com | Third[- ]Party Ticket.* | - | -
+offthehookcomedy.com | (Comedian .+?) Live( in Naples, Florida)? | \1 | =
+offthehookcomedy.com | Insanely Funny Tour | Insanely Funny Tour: Anthony Rodia | =
+offthehookcomedy.com | New Year's Eve Celebration | New Year's Eve Celebration with Anthony Rodia | =
+seemonterey.com | (PacRep presents The Beat Goes On|The Beat Goes) | - | -
+oldmonterey.org | Grand Opening of KRML Radio.* | Grand Opening of KRML Radio | Golden State Theatre
+popandhiss.net | DJS Hi-tone & Leo | New Years Eve with DJs Hi-Tone & Leo | =
+milwaukee/https://www.marcuscenter.org | Uncharted Conversations | - | -
+mpl.libnet.info | (Mom 2 Mom|King Makers) | - | -
+auroraco.libnet.info | (KPOP.*|Monthly Slime|Snow Slime|Perler Bead.*|Pokemon Creation.*|Shrinky Dink.*|The Amazing Digital Circus.*|Sticker Painting) | - | -
+burbank.libnet.info | English Naturally | - | -
+thestudiodoor.com | A contemporary art gallery.* | - | -
+mcpspub.com | Current Happenings | New Year's Eve at McP's | =
+moonshinebeachsd.com | Line DancingDoors | Line Dancing | =
+villaintheater.com | Starts: TBD | - | -
+brandylion.bar | Hi Tea Event \(Title TBD\) | - | -
+cerebralbrewing.com | (Aurora Arts|Brewery Tour) | - | -
+cafelargesse.com | Girl Dinner, Every Thursday | - | -
+eatdrinkdocs.com | CFP .* | - | -
+austinbeerworks.com | (?:\d+ )?(?:SV|OG): (.+) | \1 | =
+austin/ | (.+ on Strings) SV | \1 | =
+carousellounge.com | Cool Pocket Trio 9-10:30pm, Crooked Monkey | Cool Pocket Trio, Crooked Monkey | =
+danzversity.com | Claim Your Free Trial | - | -
+baltimorecomedy.com | (.+?) Free General Admission | \1 | =
+lindypromo.com | Countdown questions | - | -
+clubb33llc.com | Clubb33 Headquarters | - | -
+bacdst.org | The ABCs of College Planning | - | -
+aqua.org | .*\bMembers? .* | - | -
+homeruninnpizza.com | New Years Day | - | -
+chicagogallerynews.com | Our next exhibition | - | -
+oshows.com | Open for (Dinner (?:&|and) Live Entertainment) | \1 | =
+chicago.zanies.com | 20\d\d (.+) | \1 | =
+cellblockchi.com | (LOAD|Tuesday Night F.*) | - | -
+thewarblerchicago.com | Supper club | - | -
+vitosvault.com | Chicago's only roaring twenties dinner-theatre | Roaring twenties dinner theatre | =
+crazyconchaz.com | When & Where | Comedy Night | =
+visitdenver.com | Free House Margarita .* | - | -
+vfwpost1.org | First Friday Art Walk | - | -
+9pmpresents.com | This Friday.* | - | -
+events.rice.edu | (Phoenix|Toronto|Seattle|Chicago|New York|Boston|Denver|Austin|Dallas|San Antonio|Washington.*|Los Angeles|San Diego|San Francisco|Atlanta|London) | - | -
+kindredstorieshtx.com | How | - | -
+kindredstorieshtx.com | [A-Z]+ 20\d\d: (.+) | \1 | =
+paintingwithatwist.com | 2x Paint Points,? (.+) | \1 | =
+austintexas.org | In Spite of All the Roses | - | -
+visitdenver.com | Community Spotlight: Elevating OUR Voices | - | -
+experiencescottsdale.com | (SPRING|SUMMER|FALL|WINTER) 20\d\d Menu | - | -
+babysbadassburgers.com | .* | - | -
+improv.com | at the Improv | - | -
+angryhorsebrewing.com | .* @ .* | - | -
+danceruniversity.com | Every Sat Free Salsa & Bachata Classes.* | Free Salsa & Bachata Classes | =
+danceruniversity.com | Saturdays · .* | - | -
+highstakesrooftop.com | Rodman at Louisville Comedy Club | Rodman | =
+4thstlive.com | World's Greatest Dueling Piano Bar | - | -
+miami/https://www.eventbrite.com | (?:MLK Day )?Katz Lounge, North Miami (.+) | \1 | Katz Lounge
+madridtapasyvinos.com | A Taste Of Spain .* | - | -
+nashville.zanies.com | 20\d\d (.+) | \1 | =
+thestillery.com | .* Football | - | -
+nashvillesocial.org | @ Karaoke @.* | = | Cross Eyed Critters
+sagaftra.org | .* | - | -
+gaycenter.org | (Identity House .*|SLAA.*) | - | -
+salsamanianyc.com | NYC | - | -
+nycgovparks.org | Ring in the | Ring in the New Year | =
+petescandystore.com | An open mic | - | -
+deathofthefoxbrewing.com | (Open Mic|Trivia) Death of the Fox.* | \1 Night | =
+deathofthefoxbrewing.com | Music Death of the Fox.* | Live Music | =
+deathofthefoxbrewing.com | (.+) Music Death | \1 | =
+paintingwithatwist.com | 2x ?[Pp]aint [Pp]oints | - | -
+paintingwithatwist.com | (.+?)\W*MUST READ.* | \1 | =
+dolansbar.com | Tuseday | - | -
+now.temple.edu | .*\bAlumni\b.* | - | -
+thefairgrounds.org | Happening Now .* | - | -
+iheart.com | .* | - | -
+rainydawg.org | .* | - | -
+yellowbrickpizza.com | Specials.* | - | -
+hankstexasstylebbq.com | Specials.* | - | -
+experiencescottsdale.com | (.+): Now Open Tuesdays | \1 | =
+eldorado-bar-grill.com | Karaoke Wednesday Night.* | Karaoke | =
+experiencescottsdale.com | El Hefe on .* | - | -
+visitphoenix.com | Moonlight Hour at Lucero | - | -
+visitphoenix.com | (Top Golf Open Hour of Play.*|Chef's Demo Guacamole Tasting.*|Local Beer Sampling.*|Taco & Tequila Tuesday at Wigwam Bar|The Table Experience at Pa'La) | - | -
+visitphoenix.com | Mocktail Monday #atthemoxy | Mocktail Monday | =
+visitphoenix.com | (.+) at (?:Litchfield's|Royal Palms|Mix-Up Bar.*|Grand Hyatt Scottsdale|The Pemberton|The Desmond|Tiki Taka|Lobby Bar|AC Lounge) | \1 | =
+experiencescottsdale.com | (.+) at (?:Litchfield's|Royal Palms|Mix-Up Bar.*|Grand Hyatt Scottsdale|Tiki Taka|CIELO Restaurant) | \1 | =
+experiencescottsdale.com | Cake Scottsdale | - | -
+unitedskates.com | \?\? ?(.+?) ?\?\? | \1 | =
+secondbeatimprov.com | (.+) - (?:1st|2nd|3rd|4th) [A-Z][a-z]+s | \1 | =
+halfseaswine.com | Get there early .* | - | -
+westseattleblog.com | (Games|Meditation|South Park|Walking) | - | -
+westseattleblog.com | Live music at Locöl | Live music | Locöl
+sct.org | (CLASS|Donor Benefits.*) | - | -
+afseattle.org | (Alliance Française de|Bellevue Highland Community Center) | - | -
+level1arcade.bar | New Year's Eve 2026 Party Bash | - | -
+westseattleblog.com | DJ night at Revelry Room | DJ night | Revelry Room
+nationallanding.org | (.+) @ Crystal City Sports.* | \1 | Crystal City Sports Pub
+theurbanwinery.com | Events At A Glance.* | - | -
+washington/https://www.eventbrite.com | Free Event - Reserve a Spot.* | - | -
+blackbeartavern.net | 20\d\d ?- ?\d\d NHL .* | - | -
+genesgenesgenes.com | (.+?) SHOW \d+pm doors.* | \1 | =
+downtownatl.com | .* Game Day at SoundCloud Bar Moxy | - | -
+calendar.gsu.edu | (iCollege Quick Start|MTM Meet Up).* | - | -
+gabhall.com | Volo Cornhole.* | - | -
+dc9.club | (.+) : ep release show | \1: EP release show | =
+arlington.org | Karaoke Nights at Mac's Tavern.* | Karaoke Nights | =
+fortworth.com | AC Hotel Fort Worth (Live Music .*) | \1 | =
+fortworth.com | Voted Best Karaoke | Karaoke | =
+fortworth.com | The Nobleman Fort Worth (Live Music .*) | \1 | =
+casualheroescag.com | (.+) \(0\) | \1 | =
+visitokc.com | All-You-Can-Eat Catfish Thursdays | - | -
+visitokc.com | (.+) at (?:Henry Hudson's|Ponyboy|Tipsy Tomato OKC|The Vault) | \1 | =
+ci.oswego.or.us | @ Lake Oswego Farmers.* | - | -
+dlair.net | [A-Z][a-z]+ 20\d\d (.+) | \1 | =
+thesanantonioriverwalk.com | (.+) at El Colegio | \1 | =
+dtjax.com | (.+) at (?:Myth Nightclub|Circuit Barcade|SIP Rooftop & Cocktail Bar) | \1 | =
+vinylnightclub.com | @ 1082 Broadway | = | Club Vinyl
+secure.balletmet.org | The Nutcracker 20\d\d | The Nutcracker | Ohio Theatre
+downtowncolumbus.com | BalletMet: (.+) | \1 | =
+aladdin-theater.com | The Piano Guys | - | -
+lumenfield.com | Level Up | = | WAMU Theater
+washington/https://www.ticketmaster.com | Twilight in Concert | - | -
+washington.org | Washington Capitals | - | -
+ticketkite.com | Feeling Good Vegas: (.+) | \1 | Pegasus Showroom
+visittucson.org | A Murder at the Magic Show II | - | -
+tucsondinnertheater.com | (.+) Sunday Early Show | \1 | =
+wildheavenbeer.com | Weekday Winning: Toco Tuesdays | - | -
+my.bsomusic.org | / https://my\.bsomusic\.org/(20346/20395|20347/20398|20433/20441|20348/20401|20349/20403|20552/20579) | - | -
+my.bsomusic.org | @ Baltimore Symphony Orchestra | = | Joseph Meyerhoff Symphony Hall
+vivoperformingarts.org | Gil Shaham.* | - | -
+vivoperformingarts.org | (What Makes It Great|Isidore String Quartet).* | = | Jordan Hall
+vivoperformingarts.org | Edgar Meyer.* | = | Sanders Theatre
+vivoperformingarts.org | Mitsuko Uchida.* | = | Symphony Hall
+bso.org | @ Boston Symphony Orchestra | = | Symphony Hall
+bso.org | (2027 Community) Chamber Concert-Parish of All.* | \1 Chamber Concert | Parish of All Saints
+bso.org | (2027 Community) Cha?mb?er Concert-St\. John's.* | \1 Chamber Concert | St. John's Episcopal Church, Jamaica Plain
+neffa.org | @ New England Folk Festival.* | = | Concord Scout House
+bostontango.org | @ Tango Society of Boston | = | Dance Union Studio, Somerville
+bfms.org | Monday Night English Country Dances?.* | English Country Dance | Church of the Nativity, 6112 York Rd
+bfms.org | (2nd Saturday Dance|A New Year's Eve Gala .*) | = | Church of the Nativity, 6112 York Rd
+bfms.org | Song Swap | = | Four Hour Day Lutherie
+memphisbluessociety.com | MBS Blues Jam | = | RockHouse Live Memphis
+tucson/https://events.humanitix.com | @ Tucson Jazz Festival | = | The Lounge, Temple of Music and Art
+visitmesquitetx.com | (Dallas Jazz Orchestra|Rock Ridge Big Band) | = | 8 Second Club, Mesquite Arena
+themusicguild.org | Pre-concert talk.* | - | -
+themusicguild.org | @ The Music Guild | = | St. Alban's Episcopal Church
+operaphila.org | @ Opera Philadelphia | = | Academy of Music
+seattlesymphony.org | @ Seattle Symphony | = | Benaroya Hall
+sfballet.org | .*After Party | = | San Francisco City Hall
+sfballet.org | @ San Francisco Ballet | = | War Memorial Opera House
+coloradosymphony.org | @ Colorado Symphony | = | Boettcher Concert Hall
+indianapolissymphony.org | @ Indianapolis Symphony.* | = | Hilbert Circle Theatre
+my.austinsymphony.org | @ Austin Symphony | = | Long Center
+app.arts-people.com | @ Kentwood Players | = | Westchester Playhouse
+unexpectedproductions.org | @ Unexpected Productions.* | = | Unexpected Productions, Market Theater
+mam.org | @ Milwaukee Ballet | = | Milwaukee Art Museum
+seattleoffbook.com | .* | - | -
+sasds.org | Swing dance classes | = | Bright Coffee
+baltimorespeakers.org | @ Baltimore Symphony Orchestra | = | Joseph Meyerhoff Symphony Hall
+coloradosymphony.org | / https://coloradosymphony\.org/musician/.* | - | -
+chicagopresents.uchicago.edu | (Endea Owens|Ruslan Talas).* | = | Logan Center for the Arts
+chicagopresents.uchicago.edu | Jon Nakamatsu.* | = | Mandel Hall
+themiracletheatre.com | The Jury Experience.* | - | -
+washington/https://feverup.com | (Candlelight: A Tribute to Taylor Swift|The Jury Experience.*) | - | -
+apeconcerts.com | League One Volleyball | LOVB San Francisco, League One Volleyball | Bill Graham Civic Auditorium
+sandiegosymphony.org | @ San Diego Symphony | = | Jacobs Music Center
+bfms.org | Second Saturday Dance Series | 2nd Saturday Dance | Church of the Nativity, 6112 York Rd
+midtownatl.com | (The Lambirria Challenge|Christmas Day At Casa|All Creatures Great and Small.*|Declutter Your Home.*) | - | -
+puppet.org | (Puppet Shows|Workshops and Classes|4 Sessions.*|Edith and Me.*Family.*) | - | -
+believeintherun.com | (Believe in the Run Club Weekly Run|Run Club) | Weekly Run | Believe in the Run, 1805 Eastern Ave
+uptowncharlotte.com | (Charlotte Hornets Home Game|New Year's Eve Dinner & Room Package|Improv Comedy Classes) | - | -
+slammersbar.com | (Karaoke Sunday|Wednesday Music Trivia) | - | -
+crystalballroomcolumbus.com | Dance Vision Medal.* | - | -
+crystalballroomcolumbus.com | (December|January|February) Party PLUS\+ Pass Ballroom Dance | \1 Party PLUS+, ballroom dance | =
+valleydaleballroom.com | .*NO BAND.* | - | -
+detroit/https://www.crowdwork.com | (IMPROV|COMEDY|THEATRE) l (.+) | \2 | =
+argentinetangodetroit.com | Salsa Monday's | Salsa Mondays | =
+mfah.org | Saturday Members Tour | - | -
+cypresssocial.com | (Celebrate the New Year|Happiest Hour|Cheers to the New Year) | - | -
+petitandkeet.com | New Year's Eve Masquerade | - | -
+petitandkeet.com | Ring in the New Year | New Year's Eve Masquerade | =
+lionstailbrewing.com | (BINGO in Neenah|General Knowledge Trivia) | - | -
+lionstailbrewing.com | (.+) in TOSA | \1 | =
+lionstailbrewing.com | Tosa Food Truck: (.+) | Food truck: \1 | =
+masonstreetgrill.com | new year's eve | New Year's Eve | =
+ontapmilwaukee.com | Christmas Countdown Music Bingo | - | -
+ontapmilwaukee.com | TuneMaster's live MUSIC BINGO | TuneMaster Music Bingo | =
+thepantherpub.com | Today Trivia Night | Trivia Night | =
+moct2.beaconhillbar.com | Trivia | - | -
+mainstreambarandgrill.com | Premier Entertainment Trivia | - | -
+mosirishpub.com | (Peach Bowl|Rose Bowl|.+ (at|vs\.?) .+) | - | -
+therave.com | Heated RivalRave New Year's Eve This | Heated RivalRave New Year's Eve | =
+therave.com | Club Country Tour Graham Barham Fuller | Graham Barham, Fuller | =
+therave.com | Ayudantes del Rancho.* | Ayudantes del Rancho, Conjunto Relincho | =
+therave.com | THE IV TOUR BabyTron | BabyTron: The IV Tour | =
+therave.com | Ian Asher Lyrah | Ian Asher, Lyrah | =
+therave.com | DUMB Nathan Fielder Rave | DUMB: Nathan Fielder Rave | =
+therave.com | Gimme Gimme Disco The Ultimate ABBA.* | Gimme Gimme Disco | =
+therave.com | Album Release Tour As I Lay Dying.* | As I Lay Dying | =
+thewickedhop.com | A Bloody Good Cause | - | -
+belfaststation.com | .* | = | Belfast Station
+thebelfaststation.com | .* | = | Belfast Station
+thepfisterhotel.com | .* | = | BLU, The Pfister Hotel
+milwaukeerep.com | (Basic Acting.*|Acting Shakespeare.*|Living in the Moment|Jewelry Making) | - | -
+milwaukeerep.com | Mke Mvp | MKE MVP | =
+mycanni.com | (Open Study|New Year's Happy Hour) | - | -
+fatdaddyball.com | music bingo | Music Bingo | =
+vendettacoffeebar.com | .* | = | Vendetta Coffee Bar
+lakefrontbrewery.com | (Lakefront Brewery Beer Hall|To Make A Reservation) | - | -
+olydias.com | (Champagne toast|Ring in the Irish New Year) | - | -
+avli.us | Avli Taverna | - | -
+delaware-house.com | NYE Ceremony Event | - | -
+occenter.com | Public – (.+) | \1 | =
+safe-house.com | Recurring operations | - | -
+bayviewneighborhood.org | Puzzle Palooza | - | -
+milwaukeeballet.org | MKE Mix.* | MKE Mix | =
+artbarwonderland.com | It's the 2026 mini SHOW Tiny Art | mini SHOW: Tiny Art | =
+greatlakesdistillery.com | Mullet Bingo \(West Allis\) | - | -
+visitmilwaukee.org | (Karaoke Night @ Mo's|Thriving Together|Ring [Ii]n 2027.*Party.*|.+Bonspiel|La Gozadera Social MKE) | - | -
+visitmilwaukee.org | Clocked Out | = | The Wicked Hop
+visitmilwaukee.org | Ugly Sweater AfterParty | Ugly Sweater Afterparty | Upper Bar
+visitmilwaukee.org | Upper Bar New Year's Eve Party | New Year's Eve Party | Upper Bar
+visitmilwaukee.org | Heated Rivalrave New Year's Eve | Heated RivalRave New Year's Eve | =
+visitmilwaukee.org | (.+) at (Lakefront Brewery|Pilot Project|Indeed Brewing Company|Pomeroy) | \1 | =
+visitmilwaukee.org | @ Lakefront Brewery, Inc | = | Lakefront Brewery
+visitmilwaukee.org | @ MobCraft Beer, Inc | = | MobCraft Beer
+visitmilwaukee.org | @ Indeed Brewing Company Milwaukee | = | Indeed Brewing Company
+visitmilwaukee.org | @ (Great Lakes Distillery), LLC | = | \1
+visitmilwaukee.org | @ CSZ Milwaukee | = | ComedySportz Milwaukee
+visitmilwaukee.org | @ Saint Kate - The Arts Hotel | = | Saint Kate, The Arts Hotel
+visitmilwaukee.org | @ Blu | = | BLU, The Pfister Hotel
+snapperscomedyclub.com | .* | = | Snappers Comedy Club, Fort Myers
+vinospicasso.com | .*(Country Club|Private|HOA).* | - | -
+eatdrinkparadise.com | @ .*Rooftop at Riverside.* | = | Rooftop at Riverside, Bonita Springs
+jacksseafoodbarandgrill.com | Alive Duo plays at Jack's.* | - | -
+jacksseafoodbarandgrill.com | .* | = | Jack's Seafood Bar & Grill
+no3beerbar.com | Think you're smart\? | - | -
+colliermuseums.com | 4H Livestock Show | - | -
+conservancy.org | Member Evenings.* | - | -
+resurgencebrewing.com | .* | = | Resurgence Brewing, Fort Myers
+gulfshoreplayhouse.org | (Adult Acting.*|Story Explorers.*|Storytelling|Led by.*) | - | -
+thegoodfoot.com | No Show Downstairs.* | - | -
+thegoodfoot.com | (.+?) \(\d+pm Doors\) | \1 | =
+thegoodfoot.com | .* | = | The Goodfoot
+orsymphony.org | .* | = | Arlene Schnitzer Concert Hall
+jaxsymphony.org | .* | = | Jacoby Symphony Hall
+fwsymphony.org | .* | = | Bass Performance Hall
+eatatfeast.com | Elsewhere | - | -
+grandcomedyclub.com | Quick View | - | -
+arthatch.org | Live DJ | - | -
+biergardensandiego.com | (Holiday Events|Sunset Trivia) | - | -
+tavern.belchingbeaver.com | Trivia Night at Belching.* | - | -
+miamarie.com | Class | - | -
+treehousehotels.com | Details (.+) | \1 | =
+catscornersf.com | Live music dance | - | -
+sfegl.com | Board games | - | -
+sfbaycontra.org | No Dance | - | -
+sfbaycontra.org | (.+ & .+) | Contra dance: \1 | =
+si.edu | @ smithsonianassociates\.org.* | - | -
+seetickets.us | (NY Night Train.*) NEW | \1 | =
+seedtotablemarket.com | New Year'?s Eve(?: 2026)? | New Year's Eve 2026 | =
+govisitmarcoisland.com | @ Snook Inn | = | Snook Inn, Marco Island
+visitmarcoislander.com | @ Snook Inn | = | Snook Inn, Marco Island
+visitmarcoislander.com | / .*/event/shawn-theriault-at-la-tavola/ | - | -
+visitmarcoislander.com | @ La Tavola | = | La Tavola, Marco Island
+latavolarestaurantandbar.com | @ La Tavola Restaurant and Bar | = | La Tavola, Marco Island
+paradisecoast.com | New Year's Eve at The Perry Hotel | - | -
+sneakypetesbonita.net | 0ne Night Stand | One Night Stand | =
+bluemonkeybar.com | Open Mic Night | Open Mic Night with Marco Midnight | =
+playparadisecoast.com | @ The Cove | = | The Cove, Paradise Coast Sports Complex
+saintkatearts.com | Saint Kate Sounds | - | -
+visitmilwaukee.org | / .*/event/new-years-eve-in-blu-2026/.* | - | -
+visitmilwaukee.org | / .*/event/uncharted-conversations%3a-photographer.* | - | -
+visitmilwaukee.org | / .*/event/cypress-holiday-market/.* | - | -
+visitmilwaukee.org | @ The Explorium Brewpub Third Ward | - | -
+ervsmug.com | Trivia Nights | - | -
+cactusclubmilwaukee.com | Cactus Club Bay View | - | -
+milwaukee/https://www.eventbrite.com | Recurring operations | - | -
+mosirishpub.com | .*(?:Bowl|CFP).* | - | -
+therave.com | Take You Down | - | -
+milwaukee/https://mpl.libnet.info | @ Center Street Library | = | Center Street Branch
+milwaukee/https://www.exploretock.com | To Make A Reservation | - | -
+thegoodfoot.com | New Year's Eve | New Year's Eve with the Soul Stew DJs | =
+midtownatl.com | New Year's Eve at 5Church Midtown | - | -
+midtownatl.com | @ 5Church Atlanta | = | 5Church Midtown
+5church-atlanta.com | Ramen Mondays Are Back | Ramen Mondays at 5Church Midtown | =
+kxci.org | The Treasury 1929's NYE Event | - | -
+kxci.org | 2026 New Year's Eve Countdown & Champagne | - | -
+kxci.org | Off-the-Wall Box Truck Galleries Opens | - | -
+kxci.org | Rendezvous | - | -
+thesanantonioriverwalk.com | Courtside for a Cause | - | -
+mfah.org | / .*/events/happy-hour/.* | - | -
+pearlhour.com | Holiday Burlesque Show by Carmel Delights | - | -
+kxci.org | .*, KXCI Presents! La Rosa | - | -
+miami/https://www.eventbrite.com/o/on-the-b-side | The Encore | - | -
+miami/https://www.eventbrite.com/o/on-the-b-side | The B Side | - | -
+miami/https://www.eventbrite.com/o/on-the-b-side | Mellow Dramatic | Mellow Dramatic Mondays Open Mic Poetry Party | Katz Lounge, North Miami
+miami/https://www.eventbrite.com/o/on-the-b-side | .* | = | Katz Lounge, North Miami
+unexpectedproductions.org | .*Jules Maes.* | = | Jules Maes Saloon

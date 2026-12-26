@@ -11,7 +11,6 @@ Beer Bottoms Bistro | restaurant | http://www.beaudryrv.com | 32.1586 | -110.923
 Berger Performing Arts Center | theater | http://www.asdb.state.az.us/berger/home.html | 32.236 | -110.9914
 Blue Front | restaurant | https://www.bluefronttucson.com/ | 32.2218 | -110.9694
 Bobo's Restaurant | restaurant | http://www.bobostucson.com/ | 32.2503 | -110.9281
-Brian and Kelly's Pumpkins and Trees | market | http://www.pumpkinsandtrees.net/ | 32.2214 | -110.8852
 Brother John's Beer Bourbon & Bbq | restaurant | https://brotherjohnsbbq.com | 32.2441 | -110.9722
 Carrows Restaurants | restaurant | https://www.catalinarestaurantgroup.com | 32.2391 | -110.8575
 Casa Vicente | restaurant | https://www.casavicente.com | 32.2167 | -110.97
@@ -20,20 +19,13 @@ Centennial Hall | community | http://uapresents.org | 32.2309 | -110.9555
 Chef Wang | restaurant | https://chefwangaz.com/ | 32.2501 | -110.9661
 China Olive | restaurant | http://chinaolivesuperbuffet.food95.com | 32.1639 | -110.9937
 China Sunrise | restaurant | http://www.goldendragontucson.com/ | 32.3073 | -110.8459
-Coyote Cafe and Bistro | restaurant | http://www.thehotelarizona.com | 32.2212 | -110.9741
 Cup It Up American Grill | restaurant | http://www.cupitup.com/ | 32.237 | -110.8587
-Cup Quequitos | cafe | http://www.cupquequitos.com | 32.223 | -110.9693
-Cushing Street Bar and Grill | restaurant | http://www.cushingstreet.com/ | 32.2168 | -110.9731
 Davis Dominguez Gallery | gallery | https://davisdominguez.com | 32.2275 | -110.9696
 Del Cielo Tamales | restaurant | https://www.delcielotamales.com | 32.2628 | -110.9446
-El Chilito Fish-n-Chip | restaurant | https://www.elchilitotucson.com | 32.2365 | -110.9343
 El Molinito | restaurant | https://elmolinitorestaurants.com/ | 32.2494 | -110.8243
 Empanadas El Dominicano | restaurant | https://www.empanadaseldominicano.com | 32.2208 | -110.8847
 Epic Cafe | cafe | https://www.epiccafe.com | 32.2315 | -110.9658
-Everything Homebrew | brewery | https://everythinghomebrew.com/ | 32.2679 | -110.914
-Feast Catering | restaurant | http://www.eatatfeast.com/ | 32.2359 | -110.9046
 Flowers And Bullets Midtown Farm | community | https://www.flowersandbullets.com | 32.1974 | -110.9171
-Foodinroot | market | https://www.foodinroot.com | 32.2855 | -110.943
 Frida’s Cafe | restaurant | http://fridascafe.net | 32.2496 | -110.8739
 Fuku Sushi | restaurant | http://www.fukusushico.com/ | 32.2315 | -110.9574
 Fullylove's | restaurant | http://www.fullyloves.com | 32.2315 | -110.9569
@@ -46,24 +38,15 @@ India Oven | restaurant | http://tucsonindiaoven.com/ | 32.2566 | -110.9441
 Izumi Restaurant | restaurant | https://www.izumitucson.com/ | 32.2364 | -110.9149
 Jimmy's Pita & Poke | restaurant | http://jimmyspitaandpoke.com/ | 32.2318 | -110.9584
 Jimmys Pita & Poke | restaurant | http://www.jimmys2go.com | 32.3212 | -111.0451
-Julie's Guilt-Free Sweet Treats Sweet & Savory Kitchen | restaurant | http://sweettreats.life/menu | 32.2633 | -110.962
 Kababeque Indian Grill | restaurant | https://www.kababequeindiangrilltucson.com | 32.2318 | -110.9584
-Karuna's Thai Plate | restaurant | http://karunasthaiplate.com/ | 32.2504 | -110.9434
 Kingdom Textbooks | books | https://www.mykingdombooks.com/our-story-amile-samarakoon-chief-dreamer | 32.2359 | -110.946
 Le Delice | restaurant | http://www.le-delice.com | 32.2513 | -110.8378
 Le Rendez-vous | restaurant | http://rendezvoustucson.com/ | 32.2649 | -110.9105
-Los Bertos Mexican Food | restaurant | https://golflinks.losbertosmexican.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.1924 | -110.825
-Los Betos Mexican Food | restaurant | https://restaurantslosbetos.com | 32.2499 | -110.9602
 Mariscos Ensenada | restaurant | https://mariscosensenadainc.com | 32.2846 | -110.9785
-Mex-Sal Restaurant | restaurant | https://fastmenuhub.com/mexsal/?fbclid=IwAR1CHI_MzKQKP2EFYdJlAEbulfZDc-EdMR1j1Jrihb9jFReY_O1xmLcNs9w | 32.2194 | -110.994
 Mezaland | bar | http://www.mezarocks.com/ | 32.2346 | -110.8929
 Mi Nidito Restaurant | restaurant | http://www.miniditorestaurant.com/ | 32.2 | -110.9652
 MiAn Sushi and Modern Asian Cuisine | restaurant | http://www.miansushi.com | 32.2209 | -110.9691
-Music In Motion Dance Studio | dance | http://musicinmotiondancestudio.com | 32.3066 | -111.0093
-Old Father Inn | bar | http://oldfatherinn.com/ | 32.3379 | -111.0531
 Old Pueblo Dance Hall | dance | http://www.sardasa.com | 32.2633 | -110.962
-Old Pueblo Grille | restaurant | http://www.metrorestaurants.com | 32.223 | -110.9088
-Opa's Best Greek American Cuisine | restaurant | https://www.opasbest.com/ | 32.2212 | -110.8948
 Otaku Nation | cafe | https://www.otakunationaz.com | 32.2441 | -110.9088
 Pasta La Vista | restaurant | http://pastalavistatogo.com | 32.2509 | -110.9357
 Pie Bird Bakery And Cafe | cafe | http://www.piebirdbakeryandcafe.com | 32.2238 | -110.9728
@@ -71,44 +54,32 @@ Pima County Recreation Division | community | http://airinfonow.com | 32.3157 | 
 Pochteca Gallery | gallery | https://pochtecagallery.com/ | 32.1869 | -110.9143
 Poke Bar | restaurant | https://www.poke-bar.com | 32.2527 | -110.9443
 Portal Cocktails | bar | https://portalcocktails.com | 32.2243 | -110.9652
-Public Brewhouse | brewery | http://publicbrewhouse.com | 32.2242 | -110.9649
-Raes Burgers | restaurant | http://www.raesburgers.com/ | 32.287 | -110.9586
 Risky Business Restaurant & Bar | bar | http://riskybusinesstucson.com/ | 32.3079 | -110.8457
 Runway Bar & Grill | bar | http://www.runwaybarandgrill.com/ | 32.1973 | -110.909
 Saffron Indian Bistro | restaurant | http://www.tucsonindianrestaurant.com | 32.345 | -110.9776
-Scatter Works Inc | restaurant | https://thescatterworks.com | 32.2478 | -110.8568
 Sentinel Peak Brewing Company | brewery | http://www.sentinelpeakbrewing.com/ | 32.2493 | -110.8912
 Shlomo & Vitos Delicatessen | restaurant | http://shlomoandvitos.com/ | 32.3226 | -110.9306
 Sierra Bonita Vineyards Tasting Room | bar | http://www.sierrabonitavineyards.com | 32.25 | -110.8488
-St Demetrios Greek Orthodox Church | arts | http://www.tucsongreekfest.com | 32.2654 | -110.954
 Sushi Hana | restaurant | https://www.sushihananm.com | 32.169 | -110.9686
-Sushi On Oracle | restaurant | http://sushionoracle.net/ | 32.3244 | -110.9757
-Sushi-cho Restaurant | restaurant | https://www.sushichorestaurant.com | 32.2207 | -110.9449
 Sydney's Sweet Shoppe | cafe | http://www.sydneyssweetshoppe.com/ | 32.3354 | -110.9751
 THE 81 HONG KONG CAFE | restaurant | https://www.the81hongkongcafe.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search | 32.2882 | -110.9619
 Taco Giro | restaurant | http://www.tacogirorestaurant.com/ | 32.1343 | -111.0257
-Tacos y Mariscos Jaliscos | restaurant | http://www.tacosymariscosjalisco.com/ | 32.2348 | -110.8929
 Ten55 Brewing and Sausage House | brewery | http://www.1055brewing.com | 32.2218 | -110.9694
 The Cottage Bakery & Cafe | cafe | https://www.cottagebakery.com | 32.2314 | -110.8406
 The Delta | restaurant | http://thedeltatucson.com | 32.2206 | -110.9682
-The Dutch - DAM Good Food | restaurant | http://thedutchtucson.com | 32.2209 | -110.8788
 The Fix, Arizona's Mac n Chz Headquarters | restaurant | http://thefixaz.com/ | 32.2321 | -110.9575
 The Good Egg | restaurant | http://thegoodeggaz.com | 32.2211 | -110.8786
 The Heist Pizza Parlour | restaurant | http://www.heistpizza.com | 32.2212 | -110.84
 The Hog Pit Smokehouse | restaurant | http://www.thehogpit.com/ | 32.2499 | -110.8447
 The Little One | restaurant | https://thelittleoneaz.com | 32.224 | -110.9719
 The Living Room | community | http://www.thelivingroomyouth.org | 32.2343 | -110.8922
-The Lotus Garden | restaurant | http://www.lotusgarden.com/ | 32.2366 | -110.865
-The Shelter Cocktail Lounge | bar | https://thesheltercocktaillounge.com | 32.251 | -110.9041
 The Slot Machine Store | games | https://slotmachinestore.com | 32.2884 | -110.9637
 Tinajas Wine & Beer | bar | https://tinajaswine.com/wine-club/ | 32.3081 | -110.8438
 Tino's Pizza | restaurant | https://tinospizza.com | 32.2466 | -110.8513
-Tooley's Cafe | cafe | http://www.tooleyscafe.com/ | 32.2189 | -110.9562
 Tucson Meet Yourself | arts | https://tucsonmeetyourself.org | 32.2233 | -110.9718
 Turkish Kebab House | restaurant | https://turkishcuisinetucson.com/ | 32.2312 | -110.9588
 Union Jack | restaurant | http://theunionjackbar.com | 32.2314 | -110.9593
 Whitmer Enterprises, Inc. Dba Milli Es West Pancake Haus | restaurant | https://milliespancakehaus.com | 32.2453 | -110.8535
-Wholesale Satellite | restaurant | http://wholesalesat.com | 32.2357 | -110.8908
 Wild Johnny's | music | http://www.downtownkitchen.com/ | 32.2206 | -110.9682
 Zeke's Pizza and Coffee | restaurant | https://zekespizzascoffee.com/ | 32.2242 | -110.9689
 Zio Peppe | restaurant | http://ziopeppeaz.com/ | 32.2451 | -110.854

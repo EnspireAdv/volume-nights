@@ -1,24 +1,17 @@
-8 Mile Grill and Restaurant | restaurant | http://motownmobilebarbequeandgrilldetroit.besteat.website/ | 42.4456 | -83.1514
 Al Ajami Restaurant | restaurant | https://amiqt.com | 42.3433 | -83.1875
 Al Saha Fine Middle Eastern Cuisine | restaurant | http://www.alsaharestaurant.com | 42.3442 | -83.1828
 Aladdin Sweets & Cafe | restaurant | http://www.aladdinsweet.com/ | 42.4067 | -83.0556
 Allen Park Digital Cinemas | cinema | http://www.allenparkcinemas.com/ | 42.258 | -83.2086
 Alnawras Restaurant | restaurant | http://alnawrasrestaurant.com/ | 42.3107 | -83.1525
 Aratham Gourmet To Go - Detroit | restaurant | https://www.aratham.com | 42.3307 | -83.0484
-Art House | gallery | http://www.arthousetours.com | 42.3434 | -83.0539
 Atlas Global Bistro | restaurant | http://atlasglobalbistro.com/ | 42.3443 | -83.0561
 Auburn Cafe | restaurant | http://theauburncafe.com/ | 42.2608 | -83.1383
 Axle Brewing Co. | brewery | http://www.axlebrewing.com/ | 42.4506 | -83.1429
-B.Boomers Sports Bar & Grille | bar | http://www.bboomersbar.com | 42.2607 | -83.2104
-Ball & Cue & Brew | bar | http://www.metrodine.com/restaurant/ball-and-cue-lincoln-park-mi | 42.2353 | -83.1806
 Balqees Restaurant | restaurant | https://www.balqeesrestaurant.com | 42.3228 | -83.1731
 Bangkok Cuisine | restaurant | http://www.bangkokcuisine.net/ | 42.3521 | -83.0607
-Bangladeshi American Public Affairs Committee | community | http://www.bapac-usa.org | 42.4032 | -83.0534
 Bella Pizza | restaurant | http://www.bellapizzaap.com/ | 42.2568 | -83.2077
-Bert's Marketplace | restaurant | http://www.bertsentertainmentcomplex.com | 42.3474 | -83.0413
 Big Fish Seafood Bistro | restaurant | http://www.muer.com/big-fish/dearborn.asp | 42.3129 | -83.2245
 Big Salad | restaurant | https://www.thebigsalad.net | 42.411 | -82.9126
-Bisher Market | restaurant | https://bishermarket.com/ | 42.3125 | -83.1533
 Boostan | restaurant | https://boostanrestaurants.com/ | 42.3961 | -83.0489
 Breadsmith | cafe | http://breadsmith.com/ | 42.4237 | -82.9104
 Brix Wine | bar | https://shopbrixretail.com | 42.3339 | -83.0284
@@ -31,27 +24,21 @@ Cheli's Chili Bar | bar | http://www.chelischilibar.com | 42.3377 | -83.0496
 Chene Park | music | http://www.cheneparkdetroit.com | 42.334 | -83.0215
 Chili Mustard Onions | restaurant | http://detroitcmo.com | 42.3476 | -83.0527
 China One | restaurant | https://chinaonelivingston.com | 42.4217 | -82.986
-Chung's Carry Out Chinese Food | restaurant | http://chungs-carry-out-Chinese-food.com/ | 42.4224 | -82.962
 Cinema Detroit | cinema | https://cinemadetroit.com | 42.3486 | -83.0673
 Citizens Tax Service And Advisors L | restaurant | http://www.cititaxes.com | 42.4478 | -83.0812
 City Bakery | cafe | http://thecitybakery.com | 42.3692 | -83.0773
-Clique | restaurant | http://shorecrestmi.com | 42.3333 | -83.0335
 Clubhaus Detroit | hall | https://peacocknewnamwhite.com | 42.3725 | -83.0651
 Conant Cafe & Grill | restaurant | https://www.conantcafepizzagrill.com | 42.3963 | -83.0481
 Cornerstone Barrel House | bar | http://www.cornerstonedetroit.com | 42.3351 | -83.0489
 Country Chicken | restaurant | http://www.countrychickenrestaurant.com | 42.3253 | -83.1763
 Dairy Store & Ice Cream Parlor | restaurant | http://www.calderdairy.com/ice-cream | 42.2491 | -83.1717
 Dearborn Artspace | music | https://www.artspace.org/city-hall | 42.3213 | -83.1766
-Deshi Bhoj | restaurant | http://deshibhoj.net/ | 42.4121 | -83.0593
-Detroit BBQ Company | restaurant | http://detbbqco.blogspot.com | 42.3391 | -83.0458
 Detroit Contemporary Gallery | gallery | http://www.thecaid.org | 42.3487 | -83.0644
 Detroit Grill & Chill | cafe | http://www.detroitgrillandchill.com | 42.3522 | -82.9949
 Detroit Mexican Town | restaurant | https://mexicantown.com | 42.3163 | -83.1061
 Detroit Pizza Factory | restaurant | http://www.pizzafactoryinc.com | 42.3332 | -83.0492
 Detroit Seafood Market | restaurant | http://www.thedetroitseafoodmarket.com | 42.3359 | -83.0459
-Downey Brewing Company | brewery | http://www.downeybrewingcompany.com/ | 42.3166 | -83.1712
 Eastpointe Palace | hall | https://eastpointepalace.com | 42.457 | -82.9636
-El Jalapeño Mexican Market | restaurant | https://www.searchonamerica.com/cat/store/MI/melvindale | 42.2725 | -83.1784
 Elmer's Hamburgers | restaurant | http://elmershamburgers.4-food.com | 42.3661 | -83.1539
 Ernie Harwell Sports Collection | museum | http://www.detroit.lib.mi.us/content/harwell-collection | 42.3585 | -83.0669
 Evie's Tamales | restaurant | http://detroit.metromix.com/restaurants/mexican/evies-tamales-mexican-town/332988/content | 42.3231 | -83.0857
@@ -63,48 +50,33 @@ Friends Of Belle Isle | hall | https://dd-wave.com | 42.3525 | -82.9941
 Fst Foods Llc | restaurant | https://www.thejaggedfork.com | 42.4105 | -82.913
 Gather | restaurant | http://www.gatherdetroit.com | 42.3442 | -83.0379
 Golden Bowl Chop Suey | restaurant | http://www.goldenbowlchopsuey.com | 42.4165 | -83.1773
-Golden Dragon | restaurant | http://goldendragonrest.com/ | 42.4133 | -82.9116
-Good Girls Go To Paris Crepes | restaurant | https://www.goodgirlsgotopariscrepes.com | 42.3605 | -83.066
-Green Brain Comics | books | http://www.greenbrain.biz | 42.3234 | -83.1727
-Happy Bar | bar | http://happyhoursdetroit.com | 42.3065 | -83.1163
 Harbor House | restaurant | https://harborhousemi.com | 42.3359 | -83.0439
 HazelParkBowl | games | http://www.hazelpark-bowl.com | 42.4704 | -83.0922
 Heirloom Events | music | https://cashonlydetroit.com/ | 42.3323 | -83.0491
-Https://bertsentertainmentcomplex.squarespace.com/ | hall | https://eatatberts.com | 42.3473 | -83.0414
-Jade Garden | restaurant | http://www.jadegarden1.com | 42.4327 | -83.1412
 Joe Ann's Bar B-q | restaurant | https://www.joeannsbbq.com | 42.4208 | -83.0701
-John K. King Used & Rare Books | books | https://www.rarebooklink.com/ | 42.3276 | -83.0571
 John Peters | gallery | http://johnpetersart.com | 42.3595 | -83.0628
 Kerby's Koney Island | restaurant | http://www.kerbys.com/ | 42.3278 | -83.2034
 Khalaf Grill | restaurant | http://www.khalafgrill.com/ | 42.3439 | -83.1923
-Krakus Restaurant | restaurant | http://www.krakusrestaurant.com | 42.4098 | -83.0664
 L A Coney Restaurant | restaurant | http://restaurants.highlandparkmi.ypeek.com | 42.4177 | -83.0858
-La Salsa Mexican Cuisine | restaurant | http://taqueriamitierra.com | 42.2856 | -83.1627
 Lady Of The House | restaurant | https://www.ladyofthehousedetroit.com | 42.3488 | -83.0884
 Laika Dog | restaurant | http://laikadogdetroit.com/ | 42.3322 | -83.0669
-Lakeshore Optimist Club | community | http://lakeshoreoptimist.com/contactus.php | 42.3867 | -82.8974
 Las Palmas Neveria Y Cafeteria | restaurant | http://laspalmasdetroit.com/ | 42.3146 | -83.1191
-Legends Grill | restaurant | http://www.legendsgrilldetroit.com/ | 42.3664 | -82.9725
 Liberal Arts Gallery | gallery | http://www.liberalartsgallery.com/ | 42.3597 | -83.0275
 Lighthouse ArtSpace Detroit | gallery | https://lighthouseimmersive.com/detroit/ | 42.3363 | -83.0466
 Los Arcos Mexican Restaurant | restaurant | https://losarcosmexicanrestaurante.com | 42.2697 | -83.1968
 Mad Nice | restaurant | https://www.madnicedetroit.com/menus | 42.3492 | -83.0652
 Mango's Cafe | cafe | http://detroitpages.com | 42.3447 | -83.1621
-Marais | restaurant | http://maraisrestaurant.com | 42.3903 | -82.9163
 Marygrove College Bookstore | books | http://marygrove.bncollege.com | 42.4149 | -83.1553
 Mocha Me | cafe | https://mochamecoffee.com/ | 42.2827 | -83.1874
 Model T Auto Heritage Complex | museum | http://www.tplex.org | 42.3684 | -83.0657
 Motown Cafe & Grill | restaurant | https://motowncafegrill.com/ | 42.4483 | -83.0248
-Nandi's Knowledge Cafe | cafe | http://www.nandisknowledgecafe.com | 42.3981 | -83.0923
 Neighborhood Club | community | http://www.neighborhoodclub.org/ | 42.3921 | -82.9166
 Nepantla Cafe and Food Trailer | restaurant | https://nepantladetroit.com/ | 42.3183 | -83.101
 New Amsterdam 416 | bar | https://www.blessyouboys.com/.../5592058/comerica-parks-new-amsterdam-416-bar | 42.3393 | -83.0502
 Noni's Sherwood Grille | restaurant | http://www.nonissherwood.com | 42.4372 | -83.1415
 Ollie's Lebanese Cuisine | restaurant | http://www.olliescuisine.com/ | 42.328 | -83.2034
 Olympia Coney Island | restaurant | http://olympiaconey.com | 42.4127 | -82.9929
-One Eyed Jacks | bar | http://oneeyedjacks.net | 42.2444 | -83.1581
 One Mike Detroit | bar | http://www.onemikedetroit.com/ | 42.3349 | -83.0465
-Ooh Wee Coffee | hall | http://www.oohweecoffee.com | 42.431 | -83.1721
 POP + Offworld Arcade | games | http://www.poppizzabar.com | 42.3313 | -83.0441
 Panda Chinese Restaurant | restaurant | https://www.pandachinesewoodbridge.com | 42.3117 | -83.1271
 Parks & Rec Diner | restaurant | http://www.parksandrecdiner.com/ | 42.3349 | -83.0548
@@ -112,51 +84,38 @@ Patriot Theater | cinema | https://thepatriottheater.org/ | 42.3869 | -82.8979
 Peso Bar | restaurant | http://www.pesobardetroit.com | 42.3254 | -83.0777
 Petty Cash | restaurant | https://www.pettycashdetroit.com | 42.4411 | -83.1415
 Public Pool Art Space | gallery | https://apublicpool.com | 42.4013 | -83.0561
-Puzzle Piece Theatre | theater | https://www.puzzlestage.org | 42.45 | -83.1223
 Qahwah House | cafe | https://www.qahwahhouse.com | 42.3401 | -83.1768
 Raven Lounge & Restaurant | music | http://www.theravenloungeandrestaurant.com/ | 42.3669 | -83.0418
 Red Crown Quality Eats | restaurant | http://www.redcrowngp.com/ | 42.3824 | -82.9388
 Redsmoke Detroit Llc | restaurant | https://redsmoke.net | 42.3356 | -83.0415
 Roast | cafe | http://www.roastdetroit.com | 42.3323 | -83.0505
 Rose's Fine Foods | restaurant | http://rosesfinefood.com | 42.364 | -82.9773
-Roti Max Bakery | cafe | https://rotimaxbakery.com | 42.3203 | -83.1832
-Royal Barbecue Pizza | restaurant | http://www.royalbar-b-q.com | 42.3776 | -83.0319
 Royal Fish & Chicken Inc | restaurant | https://royalfishandchicken.com | 42.4346 | -83.0061
-Santorini Estiatorio Detroit | restaurant | http://www.santorinidetroit.com | 42.335 | -83.0424
 Sauce | restaurant | https://saucedetroit.com | 42.3492 | -83.0651
 Sheeba Restaurant Hamtramck | restaurant | http://www.sheebahamtramck.com | 42.3903 | -83.0534
 Shield's Detroit | restaurant | https://www.pizzarestaurantdetroit.com | 42.3575 | -83.0651
 Sin Limite Taqueria | restaurant | http://ordersinlimitetaqueria.com/location.php | 42.2493 | -83.1778
 Sky Lounge East Dearborn | cafe | http://www.skyloungecafe.com/gallery/index/menu | 42.3439 | -83.1736
 Slap Box Food Truck | restaurant | http://slapboxfoodtruck.com/ | 42.3981 | -83.0494
-Sloppy Crab | restaurant | http://sloppycrabdetroit.com/ | 42.3312 | -83.0397
 Smith Conant Gardens Center | music | http://www.conantgardenscenter.com/ | 42.4278 | -83.0702
 Socra Tea Detroit | cafe | http://www.socrateadetroit.com | 42.3544 | -83.0612
 Son Ilir Inc | restaurant | https://www.nathansdelidetroit.com | 42.3317 | -83.0387
 St. CeCe's Pub | bar | http://stceces.com/ | 42.3298 | -83.0652
 Star Diner | restaurant | http://www.thestardiner.com | 42.2585 | -83.2031
 State Bar | bar | http://www.thefillmoredetroit.com | 42.3376 | -83.0516
-Studio Detroit Dance Center | dance | http://Studiodetroitdance.com/ | 42.4615 | -83.1084
 Studio Detroit | dance | http://www.studio-detroit.com | 42.3264 | -83.0595
-Summer Palace | restaurant | http://www.summer-palace-chinese.com | 42.3822 | -82.939
 Sunrise Coastal Grill and Chicken | restaurant | https://www.sunrisefreshfishnchicken.com/order | 42.352 | -83.0606
-Supino Pizzeria Eastern Market | restaurant | http://www.supinopizza.com/ | 42.3454 | -83.0401
 TAQO Detroit | restaurant | http://taqodetroit.com | 42.3367 | -83.0514
-The Breakfast Loft | restaurant | https://www.thebreakfastloft.com/visit | 42.3328 | -83.0307
-The Buhl Bar | bar | http://buhlbardetroit.com | 42.3296 | -83.0467
 The Burger Truck | restaurant | http://www.theburgertruck.us | 42.328 | -83.1571
 The Emory | restaurant | http://theemory.com/ | 42.4599 | -83.1337
 The Gathering Coffee Co. | cafe | http://gatheringcoffee.com | 42.3733 | -83.064
 The Hill Seafood & Chop House | cafe | http://thehillgrossepointe.com | 42.3958 | -82.9025
-The M dison Building | music | http://www.eventsatmadison.com/ | 42.3362 | -83.0495
-The Motown Bistro | restaurant | https://motownbistro.com/ | 42.3473 | -83.0419
 The Stroah Brewery Co. | brewery | http://lookingla.com | 42.3365 | -83.0173
 Timmor's Tempting Treatz | cafe | http://timmorstreatz.com | 42.4116 | -83.141
 Toma Detroit | bar | http://www.tomadetroit.com | 42.3316 | -83.071
 Tony Roney's Comic Vibe | comedy | http://tonyroneyscomicvibe.com | 42.3725 | -83.2212
 Truth Bookstore | books | http://truthbookstore.com/ | 42.361 | -83.0648
 Vicki's Bar-B-Q | restaurant | http://vickisbarbq.com/ | 42.3446 | -83.105
-Victor Red Hot's Coney Island | restaurant | http://www.redhotsconeyisland.com | 42.4062 | -83.0969
 Warren Kabob | restaurant | https://www.warrenkabobwarren.com | 42.4592 | -83.0261
 Wasabi Korean & Japanese Restaurant | restaurant | https://wasabikoreanjapanese.com/ | 42.3604 | -83.0663
 Whitdel Arts | gallery | http://www.whitdelarts.com | 42.3495 | -83.0096

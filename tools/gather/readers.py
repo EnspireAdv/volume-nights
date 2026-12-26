@@ -718,7 +718,7 @@ def opened(web, link, days, first, zone):
         place[0], price = place[0] or venue, price or cost
     said, until = plain(text) if "Recurring " in text else "", ""
     if m := RECURS.search(said):
-        run = re.search(r"\b([A-Z][a-z]{2})[a-z]*\.? \d{1,2},? 20\d\d,? (?:to|through|until|-|\u2013|\u2014) ([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}),? (20\d\d)", said[max(0, m.start() - 300):m.end() + 300])
+        run = re.search(r"\b([A-Z][a-z]{2})[a-z]*\.? \d{1,2}(?:st|nd|rd|th)?,? 20\d\d,? (?:to|through|until|-|\u2013|\u2014) ([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})(?:st|nd|rd|th)?,? (20\d\d)", said[max(0, m.start() - 300):m.end() + 300])
         until = f"{run[4]}-{MONTHS[run[2]]:02}-{int(run[3]):02}" if run and run[2] in MONTHS else ""
     return {"recurs": m[0].strip() if m else "", "until": until, "hours": {str(d): [h and h.isoformat("T", "minutes") for h in hours[d]] if d in hours else None for d in days}, "place": place, "price": price}
 
@@ -977,6 +977,22 @@ def wix(web, address, first, last, zone):
     return out
 
 
+def comes_back(words, on, last):
+    """The days after this one of what comes back by itself, in the words of SpotHopper: "Every Tuesday", "Every Weekday (Mon - Fri)",
+    "Fridays and Saturdays every week", "Thursdays every 2 weeks", "Monthly on every third Friday"."""
+    m = re.match(r"(?:Monthly on )?every (first|second|third|fourth|last|weekday)?|.*\bevery (?:(\d+) )?weeks?$", words, re.I)
+    days = {d[:3] for d in re.findall(r"\b(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)(?=day)", words)}
+    nth, weeks = (m[1] or "").lower() if m else "", int(m[2] or 1) if m else 1
+    if nth == "weekday":
+        nth, days = "", {"Mon", "Tue", "Wed", "Thu", "Fri"}
+    if not m or on.strftime("%a") not in days:
+        return []
+    after, week = [on + timedelta(n) for n in range(1, (last - on).days + 1)], on - timedelta(on.weekday())
+    if nth:
+        return [d for d in after if d.strftime("%a") in days and ((d + timedelta(7)).month != d.month if nth == "last" else (d.day + 6) // 7 == ("first", "second", "third", "fourth").index(nth) + 1)]
+    return [d for d in after if d.strftime("%a") in days and (d - week).days // 7 % weeks == 0]
+
+
 def spothopper(web, address, first, last, zone):
     """SpotHopper: the site builder of thousands of bars and restaurants. Its page of events is a list, a list of cards, or a month with a box for every day."""
     out = {}
@@ -986,7 +1002,7 @@ def spothopper(web, address, first, last, zone):
         return []
     words = lambda x, way: plainly.squeeze(" ".join(x.xpath(f"(.//*[{way}])[1]//text()")))
     is_ = lambda name: f"contains(concat(' ',normalize-space(@class),' '),' {name} ')"
-    ready_made, said = set(), {}
+    ready_made, said, boxes = set(), {}, tree.xpath(f"//*[{is_('day-card')} and @data-date]")
     for x in tree.xpath(f"//*[{is_('event-text-holder')}]"):
         about = (x.xpath(".//*[@data-event-id]") or [None])[0]
         key = about.get("data-event-id") if about is not None else ""
@@ -1002,8 +1018,11 @@ def spothopper(web, address, first, last, zone):
         said[key] = plainly.cost_in(text)
         if name and on and proof > 0 and start and not re.search("daily|weekly|starting on", words(x, is_("event-day")), re.I):
             here = key or next(iter(x.xpath("(ancestor::section/@id)[last()]")), "")
-            out[name.lower(), on, start] = (name, on, start, end, f"{at}#{here}" if here else at, said[key], about is not None and about.get("data-is-recurring") == "true")
-    for box in tree.xpath(f"//*[{is_('day-card')} and @data-date]"):
+            again = about is not None and about.get("data-is-recurring") == "true"
+            rule = plainly.squeeze(about.getnext().text_content()) if again and about.getnext() is not None else ""
+            for later in (on, *(() if boxes else comes_back(rule, on, last))):  # a month with boxes shows every one of them
+                out[name.lower(), later, start] = (name, later, start, end, f"{at}#{here}" if here else at, said[key], again)
+    for box in boxes:
         on = date.fromisoformat(box.get("data-date"))
         for x in box.xpath(f".//*[{is_('calendar-day-event')}]"):
             key, title = x.get("data-event-id"), words(x, is_("ev-title"))

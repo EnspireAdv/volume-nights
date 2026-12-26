@@ -14,12 +14,10 @@ Dave's Place | restaurant | https://www.davesplacerestaurant.com | 34.7469 | -92
 El Porton | restaurant | http://www.elportonmexicanrestaurants.com/ | 34.7983 | -92.2187
 Fantastic China | restaurant | http://fantasticchinarestaurant.com | 34.7694 | -92.3396
 Forty Two | restaurant | http://dineatfortytwo.com | 34.7467 | -92.2584
-Grills On Wheels | restaurant | http://www.grillsonwheels.co | 34.7464 | -92.2851
 Hawgs Blues Cafe | restaurant | http://hawgzbluescafe.com | 34.8059 | -92.2512
 Iriana's Pizza | restaurant | https://irianaspizza.com | 34.7477 | -92.269
 Jazz At The Joint | bar | http://www.jazzatthejoint.org/ | 34.7566 | -92.2679
 Juicy Seafood | restaurant | http://www.juicyseafoodtogo.com/ | 34.7951 | -92.403
-Kris & Sam's | cafe | http://krisandsams.com | 34.7433 | -92.4077
 La Terraza Rum & Lounge | restaurant | https://laterrazahillcrest.com/ | 34.7663 | -92.3396
 Lakewood Fish and Seafood House | restaurant | http://lwfsh.com/ | 34.7996 | -92.239
 Las Palmas Tacos Y Mas | restaurant | http://laspalmas-arkansas.com/ | 34.7949 | -92.216
@@ -27,9 +25,7 @@ Littlefield's Cafe | restaurant | http://littlefields.food74.com | 34.8206 | -92
 Los Cabos Mexican Restaurant | restaurant | https://loscabosmexkitchen.com/ | 34.7977 | -92.4168
 Mcclard’s Bar-b-q | restaurant | https://mcclards.com | 34.6681 | -92.4194
 Mr. Chen's Authentic Chinese Restaurant | restaurant | http://www.mrchenschinese.com | 34.7156 | -92.3406
-North Little Rock History Commission | museum | http://www.nlrhistory.com | 34.7584 | -92.2675
 Outdoor Soul Food Cafe LLC | restaurant | https://outdoorsoulfoodcafellc.foodamigos-storefront.com/ | 34.7183 | -92.3503
-Pickled Solutions LLC | community | https://motorclubofamerica.com/vwjackson | 34.7533 | -92.3347
 Premium Refreshment Services | cafe | http://www.premiumrefreshment.com | 34.7752 | -92.2099
 Prospect Sports Bar | bar | https://prospectsportsbar.net/ | 34.77 | -92.3353
 Red Door Gallery & Framing Studio | gallery | https://aymag.com/finalists-ays-best-of-2026/#/gallery/?group=537358 | 34.7897 | -92.2605
@@ -40,9 +36,7 @@ Saddle Creek Woodfired Grill | cafe | https://saddlecreekwoodfiredgrill.com | 34
 Sharks Fish and Chicken | restaurant | https://www.sharksjohnbarrow.com/ | 34.7105 | -92.3727
 Steak-Out | cafe | http://www.steakout.com/ | 34.7545 | -92.3896
 Sushi Cafe | restaurant | http://sushicaferocks.com | 34.7701 | -92.3393
-Sweet Cheeks Soul Cafe and Dessert Bar | restaurant | http://www.sweetcheekssoul.com/ | 34.7689 | -92.3399
 The New 610 Center | restaurant | http://610Center.com/ | 34.7431 | -92.2737
-The Tavern Sports Grill | restaurant | http://www.thetavernsportsgrill.com | 34.768 | -92.4593
 Tower Building of the Little Rock Arsenal | museum | http://www.arkmilitaryheritage.com | 34.7383 | -92.2653
 Verizon Arena | sport | http://www.verizonarena.com/ | 34.7551 | -92.2644
 Westover Hills' Farmers Market | market | http://www.westoverhills.org/ | 34.7708 | -92.3459

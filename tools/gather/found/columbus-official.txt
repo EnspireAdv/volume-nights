@@ -2,3 +2,4 @@ listing https://columbusrecparks.com/events-calendar/ | Columbus Recreation and 
 simpleview https://www.experiencecolumbus.com | Experience Columbus | civic | 39.96,-83.0 | 227/375 | 12-25 18:00 Columbus Clippers Holiday Lights @ Huntington Park - Home of the Columbus C | https://www.experiencecolumbus.com/events/
 tribe https://downtowncolumbus.com | Downtown Columbus | civic | 39.96,-83.0 | 69/87 | 12-24 17:00 FREE Wanderlights @  | https://downtowncolumbus.com/events/
 written https://www.columbusmuseum.org/events/ https://www.columbusmuseum.org/exhibitions https://www.columbusmuseum.org/the-pizzuti https://www.columbusmuseum.org/events | Columbus Museum of Art | museum | 39.96,-83.0 | 4/10 | 01-22 19:00 Between Us @  | https://www.columbusmuseum.org/events/
+written https://wexarts.org/calendar https://wexarts.org/special-events | Wexner Center | square | 39.96,-83.0 | 1/2 | 02-04 16:00 First Thursdays Spring 2027 @  | https://wexarts.org/calendar

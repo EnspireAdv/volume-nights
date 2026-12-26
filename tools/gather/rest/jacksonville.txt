@@ -1,7 +1,5 @@
 5th Element India Kitchen Llc | restaurant | http://5thelementdaytona.com | 30.2219 | -81.5627
 6 Ft. Away Gallery | gallery | http://www.6ftawaygallery.com/ | 30.3529 | -81.6857
-A & R's Out of Bounds Cafe | cafe | http://a-and-rs-out-of-bounds-cafe.bussiness.site | 30.2606 | -81.6204
-Akel's Deli | restaurant | http://www.akelsdeli.com/cgi-sys/suspendedpage.cgi | 30.3175 | -81.6581
 Aroi Thai Llc | restaurant | https://zmtrx.com | 30.3135 | -81.6809
 Aron's Pizza | restaurant | http://aronspizza.com/ | 30.182 | -81.702
 Bamboo Wok | restaurant | http://www.bamboowokjacksonville.com | 30.1403 | -81.5486
@@ -9,9 +7,7 @@ Bar Molino | restaurant | https://barmolino.com | 30.3096 | -81.655
 Barnhill's Buffet | restaurant | https://www.dynamicusa.com | 30.2488 | -81.7555
 Bawarchi Biryanis | restaurant | https://www.bawarchijacksonville.com | 30.222 | -81.5596
 Bellwether | bar | http://bellwetherjax.com | 30.3276 | -81.6595
-Bistro 41 | restaurant | http://www.bistro41.com | 30.2906 | -81.6339
 BlackFinn American Grille | restaurant | http://www.blackfinnamericangrille.com | 30.2538 | -81.53
-Blues Rock Cafe | cafe | http://www.bluesrockcafe.net | 30.3378 | -81.6529
 CHINA BUFFET | restaurant | http://chinabuffetatlantic.com/ | 30.3165 | -81.5532
 Cafe Valentino | bar | http://www.caffevalentino.com | 30.2525 | -81.6254
 Cajun Boil Express | restaurant | https://cajunboilexpress.com | 30.2888 | -81.4397
@@ -21,7 +17,6 @@ Chicago Pizza and Sports Grille | bar | http://www.chicagopizzajax.com/ | 30.324
 Chicken And Fish House | restaurant | http://www.chickenandfishhouse.com | 30.2695 | -81.7366
 China Buffet | restaurant | http://chinabuffet.cfd | 30.1881 | -81.7386
 China House | restaurant | https://www.hartfordchinahouse.com | 30.1665 | -81.6335
-China Super Buffet | restaurant | http://www.chinasuperbuffet.org | 30.3174 | -81.4869
 Clark's Fish Camp Seafood Restaurant | restaurant | https://www.clarksfishcamp.net | 30.1353 | -81.5959
 CooperMorgan Dance Theatre | dance | http://www.coopermorgandance.com/ | 30.3013 | -81.6259
 Corner Bistro and Wine Bar | bar | http://www.cornerbistrowinebar.com/ | 30.2577 | -81.553
@@ -29,11 +24,9 @@ Corner Taco | restaurant | https://www.cornertaco.com | 30.315 | -81.6801
 DCC LEE Enterprises Inc. | restaurant | http://www.mcdjax.com/ | 30.1464 | -81.6332
 Damascus Kitchen | restaurant | https://damascus-kitchen.com | 30.2559 | -81.6249
 Dapper D's Cigars & Restaurant | restaurant | http://dapperdscigars.com/ | 30.3263 | -81.6565
-Daruma Japanese Steak House | cafe | http://darumajax.com/location_info.html | 30.2884 | -81.4536
 Dexter Jackson Classic | music | https://centerpodium.com/events/dexter-jackson-classic/ | 30.2681 | -81.5089
 Dockside Seafood Restaurant | restaurant | https://www.docksideseafoodrestaurant.com/ | 30.2901 | -81.4196
 DuBees BBQ & Catering | restaurant | http://9thbridge.org | 30.2472 | -81.7243
-El Jefe | restaurant | https://www.eljefejax.com | 30.3127 | -81.7181
 Element Bistro & Craft Cocktail Lounge and Myth Nightclub | bar | http://www.elementjax.com/ | 30.3255 | -81.6538
 Famous Amos Restaurant | restaurant | https://famousamosjax.com | 30.2911 | -81.7867
 Famous Jamaican Jerk & Seafood | restaurant | http://www.famousjamaicanjerk.com | 30.2486 | -81.7803
@@ -43,33 +36,23 @@ Fionn MacCool's Irish Pub & Restaurant | bar | http://www.fionnmacs.com/ | 30.32
 Fire Birds | restaurant | https://jacksonville.firebirdsrestaurants.com | 30.2552 | -81.5316
 First Coast Tea Party | cafe | https://www.fctpcommunity.org | 30.2816 | -81.5237
 Flamers Charbroiled Burgers | restaurant | http://www.flamersgrill.com | 30.1861 | -81.554
-Front Page Grille & Bar | bar | https://www.frontpagearlington.com | 30.2198 | -81.5687
 Fugi Sushi | restaurant | http://fujisushiregency.com/ | 30.2167 | -81.5206
 Fuji Yama | restaurant | http://www.fujiyamajapanesehibachisushi.com/ | 30.3537 | -81.5613
 Fusion Food Truck | restaurant | http://www.fusioneats.com/contact | 30.2614 | -81.6109
 GLHF Game Bar | games | http://www.glhfgamebar.com | 30.3248 | -81.6598
 Gilbert's Social | restaurant | http://gilbertssocial.co | 30.2748 | -81.5584
 Heavenly Cuisine | restaurant | http://www.yourheavenlycuisine.com/ | 30.3487 | -81.6691
-Helen Hoffman Gallery, LLC | gallery | http://www.helenhoffmangallery.com/ | 30.2411 | -81.5453
 Hollywood Theaters | cinema | http://www.gohollywood.com | 30.4731 | -81.6433
 Hope4veterans | community | https://www.hope4veterans.org | 30.1656 | -81.6977
-Hops Restaurant Bar and Brewery | restaurant | http://www.hopsrestaurants.com/ | 30.1867 | -81.7301
 Hot Diggity Dawgs And More II | restaurant | http://www.diggitydawgs.com | 30.289 | -81.5784
 Hot Wok | restaurant | http://www.sanpablohotwok.com/ | 30.2884 | -81.4387
 Hot Wok | restaurant | https://www.hotwokjax.com | 30.2471 | -81.7747
-Hunan Wok | restaurant | http://hunanwokjax.com | 30.3464 | -81.5253
 I Love NY Pizza | restaurant | http://www.ilovenypizzeria.com | 30.2323 | -81.6021
-Iguana On Park | restaurant | https://iguanaonpark.com | 30.3001 | -81.7103
-Jacksonville Millhouse Steakhouse | cafe | https://www.millhousesteakhouse.com | 30.4837 | -81.6519
-Jacksonville University River House | bar | https://jacksonvilleu.campusdish.com/Locations/RiverhousePub.aspx | 30.3516 | -81.6031
 Jax Fish Shrimp And Chicken | restaurant | https://jaxfishshrimpchicken.com | 30.4304 | -81.6592
-Jayees Trail of Terror | hall | http://www.jaxterror.com/ | 30.4511 | -81.6215
 Jimmy Fu's | restaurant | http://www.jimmysfamousseafood.net | 30.3512 | -81.5479
 Julio-madison, Llc | restaurant | https://www.meandjuliomadison.com | 30.1655 | -81.7244
-Just Eat It Cake Art | cafe | http://justeatit.biz | 30.2196 | -81.5398
 Kim's Korean Bbq Restaurant | restaurant | https://kimskoreanbbqjax.com | 30.199 | -81.6187
 Kk Dance Studio | dance | http://Kkdancestudio.com/ | 30.2219 | -81.5601
-Koushinryou | restaurant | http://www.koushinryou.com | 30.2859 | -81.44
 La Dulce Bakery | cafe | https://ladulcebakery.com | 30.1725 | -81.7468
 La Nopalera Mexican Restaurant | restaurant | http://lanopmexicangrill.com/ | 30.1642 | -81.7397
 La Nopalera Mexican Restaurant | restaurant | https://www.eatatlanopalera.com | 30.139 | -81.5484
@@ -77,26 +60,22 @@ La Villa Sportsman Club | club | http://attorneyslisting.com | 30.3976 | -81.738
 Latitude Global, Inc. | restaurant | https://goosystemsglobal.com | 30.2599 | -81.6451
 Laugh Lounge | comedy | http://www.laughloungejax.com/ | 30.3266 | -81.6557
 Lemongrass | restaurant | http://www.lemongrassjax.com | 30.2205 | -81.5542
-Lemonstreet Brewing Co. | brewery | https://www.lemonstreetbrewing.com | 30.3297 | -81.684
 Leona's Cucina | restaurant | https://www.leonascucinajacksonville.com | 30.184 | -81.6078
 Lights on Grand Parke | music | https://www.lightsongrandparke.com/ | 30.1274 | -81.6156
 Mack's Tenders | restaurant | http://www.mackschickentenders.com/ | 30.2179 | -81.5101
 Magic Max | bar | http://www.magic-max.ch/ | 30.12 | -81.6242
 Main & Six Brewing Company | brewery | https://www.mainandsixbrewing.com | 30.3439 | -81.6546
-Margaritas Restaurant Inc | restaurant | https://www.margaritasflemingisland.com | 30.1361 | -81.7013
 Marianas Grinds | restaurant | http://www.marianasgrinds.com/ | 30.2854 | -81.5264
 Mary Pauline Dance Conservatory | dance | http://www.juliansdancewear.com | 30.1991 | -81.6215
 Mediterrania Restaurant | restaurant | https://mediterraniarestaurant.com | 30.2182 | -81.6156
 Midori Sushi & Grill | restaurant | http://www.midorisushiandgrill.com/ | 30.1641 | -81.7499
 Mikado Japanese Steak House | restaurant | http://www.mikadojax.com | 30.179 | -81.5531
 Millers Soulfood Kitchen | restaurant | http://foldingfloorchair.com | 30.3853 | -81.6566
-Moxie Kitchen Cocktails | bar | http://www.moxiefl.com | 30.2911 | -81.6446
 Mr Snappers | restaurant | https://www.mrsnappersfishchickenshrimpfl.com | 30.4295 | -81.6693
 Nacho Taco | restaurant | http://www.nachotaco.net | 30.3173 | -81.6899
 New China Spring | restaurant | https://newchinaspring.com | 30.3545 | -81.5503
 No. 1 China | restaurant | http://www.noonechina.com/ | 30.1707 | -81.7466
 Noom Thai Bistro | restaurant | http://noomthaibistro.com/ | 30.22 | -81.5786
-O'Brothers Irish Pub | bar | http://www.obrothersirishpub.com/ | 30.3133 | -81.6811
 Odessa Slava | restaurant | http://odessaslava.com | 30.3138 | -81.6804
 Old Hickory House | restaurant | http://www.hickoryhouseribs.com | 30.3228 | -81.7877
 Olio Restaurant | cafe | http://www.oliomarket.com | 30.3254 | -81.6543
@@ -104,7 +83,6 @@ Pasta Market Llc | restaurant | https://pastamarketitalianrestaurant.com | 30.16
 Persis Indian Grill | restaurant | http://jaxmint.com | 30.2203 | -81.5821
 Philip sushi | restaurant | http://www.philipsushifl.com/ | 30.1855 | -81.7357
 Pho A Noodle Bar | restaurant | http://www.phoanoodlebar.com | 30.3284 | -81.6593
-Pinglehead Brewing Company | brewery | https://www.pinglehead.com | 30.1889 | -81.7404
 Poke Burri / Lifting Noodles Ramen | restaurant | https://pokeburri.com | 30.3095 | -81.6892
 Prachee Arts & Studios Llc | arts | http://old.pracheearts.com | 30.2268 | -81.5904
 Pure Night Club | club | http://purejax.com | 30.2196 | -81.5867
@@ -113,15 +91,11 @@ Ramirez Restaurant | restaurant | http://ramirezrestaurant.com/ | 30.1741 | -81.
 Rice Bowl Asian Cuisine | restaurant | https://www.ricebowljax.com | 30.2889 | -81.4517
 RiverTown Amenities | community | http://www.rivertownamenities.com/ | 30.1186 | -81.6237
 Roasted RINO | cafe | http://www.roastedrino.com/ | 30.3141 | -81.5741
-Royal Pizza Plus | restaurant | http://www.royalpizzaplus.site50.net | 30.3611 | -81.6059
 Ruby Thai Kitchen | restaurant | http://www.rubythaikitchenfl.com/ | 30.1844 | -81.7342
 Sake Sushi | restaurant | https://sakesushitogo.com | 30.2196 | -81.5867
-Sala Thai Restaurant | restaurant | http://salathaijax.blogspot.com/ | 30.2874 | -81.5384
 Sandollar Restaurant | restaurant | http://sandollarrestaurantjax.com | 30.3974 | -81.4352
 Sashimi Fusion | restaurant | http://Sashimifusion.com/ | 30.3631 | -81.5016
-Saucy Taco | restaurant | http://www.saucytaco.com | 30.1187 | -81.6265
 Silkie’s Chicken & Champagne Bar | restaurant | http://meetatsilkies.com | 30.3429 | -81.6483
-Sky Labor Contractor Llc | restaurant | https://skylaborcontractors.com | 30.3237 | -81.4207
 Slice Oakleaf | restaurant | http://Sliceoakleaf.com/ | 30.198 | -81.8297
 Social Grounds Coffee Company | cafe | https://www.socialgroundscc.com | 30.3447 | -81.6543
 Sol De Cuba Cafe | restaurant | https://cubanfoodorangepark.com | 30.1769 | -81.7425
@@ -133,15 +107,9 @@ Tequila's Mexican Restaurant | restaurant | https://tequilasjacksonville.com/ | 
 Thai Garden Restaurant | restaurant | https://bowlthaisushi.com/menu-thai.html | 30.1888 | -81.7404
 The Blind Rabbit - A Burger & Whiskey Bar | restaurant | http://theblindrabbitwhiskeybar.com | 30.3141 | -81.6959
 The Bread & Board | restaurant | http://thebreadandboard.com | 30.3144 | -81.6801
-The Citrus Cel Animation Film Festival | cinema | http://www.citruscel.com | 30.3149 | -81.6813
 The Counter at Carters | restaurant | http://carterspharmacies.com/contact/contact.htm | 30.2722 | -81.7036
 The Dunn's Events and Entertainment Rentals | hall | http://www.thedunnsene.com/ | 30.4382 | -81.6843
-The Garden Produce | market | http://www.thegardenproduce.com | 30.3665 | -81.7135
-The Grind Cafe | cafe | https://yourgrindcafe707.com | 30.2073 | -81.5935
-The Mossfire Grill | restaurant | https://www.mossfire.com | 30.313 | -81.6809
-The Peak Meeting Center | hall | http://www.the-peak.net | 30.2588 | -81.6446
 The San Marco Theatre | cinema | https://www.sanmarcotheatre.com | 30.3038 | -81.6544
-Toninos Trattoria | bar | http://www.toninos.com/ | 30.3532 | -81.5796
 Toon Town Pizzeria | restaurant | https://toontownpizzeria.com | 30.3249 | -81.6326
 Tulua Bistro Springfield | restaurant | https://www.tuluabistro.com | 30.3446 | -81.6538
 Unf Bookstore | books | https://thebookstorepinecity.com | 30.2693 | -81.5087
@@ -153,5 +121,4 @@ Wok N Roll | restaurant | https://flwoknroll.com | 30.4322 | -81.6764
 Wokhey - Wok Fired Mini Bowls | restaurant | https://eatwokhey.com/ | 30.2199 | -81.5508
 Yi Liu Hot Pot Sushi BBQ | restaurant | http://yiliuhotpotjacksonville.com/ | 30.3205 | -81.4713
 Yummy Pho | restaurant | http://yummypho.food-places.com | 30.3076 | -81.749
-ali baba grille and hookah lounge | restaurant | http://www.triohookahlounge.com | 30.2226 | -81.5912
 wasabi sushi | restaurant | https://www.wasabijapanesefl.com/menu?utm_source=gmb&utm_medium=menu | 30.4798 | -81.6385

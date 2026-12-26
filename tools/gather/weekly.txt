@@ -17,6 +17,8 @@ monterey | https://www.hopsandfog.beer/event-list | 2027-01-13 | 19:00 | Trivia 
 monterey | https://www.hopsandfog.beer/event-details/new-york-new-years-70s-dance-party-2 | 2026-12-31 | 19:00 | New York New Years! 70's Dance Party | = | From $20
 monterey | https://www.pgmeetinghouse.com/calendar | out | Patti Zlaket performs .*
 monterey | https://www.pgmeetinghouse.com/calendar | Tue | 18:30 | Tribe in the Sky
+monterey | https://www.pgmeetinghouse.com/calendar | Mon | 18:00-21:00 | Open Mic
+monterey | https://www.pgmeetinghouse.com/calendar | Wed | 18:00-21:00 | Trivia Night
 monterey | https://aptosstbbq.com/events/ | out | .*
 monterey | https://aptosstbbq.com/events/ | Sun Wed Sat | 18:00-20:00 | Live music: Mojo Mix
 monterey | https://aptosstbbq.com/events/ | Mon | 18:00-20:00 | Live music
@@ -110,6 +112,8 @@ san-diego | https://dancewithliza.com/classes | out | Line dancing
 san-diego | https://dancewithliza.com/classes | Tue | 18:00 | Line dancing | Orfila Winery
 san-diego | https://tavernatthebeach.com/upcoming-events/ | out | Trivia
 san-diego | https://tavernatthebeach.com/upcoming-events/ | Wed | 19:00 | Trivia
+san-diego | https://tavernatthebeach.com/upcoming-events/ | Thu | 18:30-22:00 | Chess & Social
+san-diego | https://jpspubsd.com/entertainment | Tue Wed Thu Fri | 21:00 | Karaoke
 san-diego | https://tavernatthebeach.com/upcoming-events/ | 1st Fri | 21:00 | Tavern House Party
 san-diego | https://pibbeer.com/events/ | out | Bingo
 san-diego | https://pibbeer.com/events/ | Tue | 18:00 | Bingo Night
@@ -409,6 +413,11 @@ portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-15 |
 portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-17 | 14:00 | Queer Spirit Artist Talk | Blackfish Gallery
 portland | https://www.blackfish.com/copy-of-n-e-novembertemplate | 2027-01-26 | 19:00-20:30 | Poetry at the Blackfish | Blackfish Gallery
 
+boston | https://www.bostontango.org/ | out | (?i:tango class(es)?)
+boston | https://www.bostontango.org/ | Sun | 18:00-21:00 | Practilonga Caminito, tango class and dancing | Dance Union Studio, Somerville | $20
+boston | https://www.bostontango.org/ | 2027-01-06 2027-01-13 2027-01-20 2027-01-27 2027-02-03 | 19:00-00:00 | Wednesday Tango Break, class and dancing | Dance Union Studio, Somerville
+boston | https://www.rosaymarigold.com | out | (?i:live music)
+boston | https://www.rosaymarigold.com | Mon | 18:30-20:30 | Live Music
 boston | https://www.thedooliner.com/events | out | .*
 boston | https://www.thedooliner.com/events | Tue | 19:00-22:00 | Traditional Irish music session | The Dooliner
 boston | https://www.thedooliner.com/events | Wed | 19:00 | Trivia night | The Dooliner
@@ -686,6 +695,9 @@ los-angeles | https://www.thecantiki.com/weekly-events | Sun | 20:00 | Trivia | 
 los-angeles | https://www.thecantiki.com/weekly-events | Mon | 20:30 | Comedy Open Mic | The Cantiki
 los-angeles | https://www.thecantiki.com/weekly-events | 3rd Thu | 20:00 | Trivia with a Twist | The Cantiki
 los-angeles | https://www.thebarkleyrestaurant.com/events/ | out | .*
+baltimore | https://www.bfms.org/squarecontra.php | out | (Wednesday Night Contra|Monday Night English|English Country Dance).*
+baltimore | https://www.bfms.org/squarecontra.php | 2027-01-06 2027-01-13 2027-01-20 2027-01-27 2027-02-03 | 19:30-22:30 | Contra Dance | Lovely Lane United Methodist Church | $15
+baltimore | https://www.bfms.org/mondayDance.php | 2026-12-28 2027-01-04 2027-01-11 2027-01-18 2027-01-25 2027-02-01 | 20:00-22:30 | English Country Dance | Church of the Nativity, 6112 York Rd | $15
 baltimore | https://maxs.com/weekly-events/ | out | (Karaoke|Karaoke Night|Stand Up Comedy|Open Mic|Trivia|Trivia Night)
 baltimore | https://maxs.com/weekly-events/ | Wed | 21:00-23:00 | Stand Up Comedy Open Mic | Max's Taphouse
 baltimore | https://maxs.com/weekly-events/ | Thu | 20:00-22:00 | Trivia | Max's Taphouse
@@ -1105,3 +1117,18 @@ boston | https://www.madreosteria.com/happenings | out | Live music
 fort-worth | https://lockwooddistilling.com/pages/events | out | .*
 atlanta | https://rockntaco.com/calendar-of-events | out | .*
 portland | https://www.primetaphouse.com/events-1 | out | .*
+
+# Read on December 26, 2026
+san-francisco | https://www.shebapianolounge.com/ | out | .*
+san-francisco | https://www.shebapianolounge.com/ | Wed Thu | 19:00-22:00 | Live Music | = | No cover
+san-francisco | https://www.shebapianolounge.com/ | Fri Sat Sun | 19:30-22:30 | Live Music | = | No cover
+san-jose | https://poorhousebistro.com/ | out | .*
+san-jose | https://poorhousebistro.com/ | Wed Thu | 17:00-20:00 | Live Music
+san-jose | https://poorhousebistro.com/ | Fri Sat | 18:00-21:00 | Live Music
+san-jose | https://poorhousebistro.com/ | Sun | 16:00-19:00 | Live Music
+washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ | out | Live Entertainment
+washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ | Mon Tue Wed Thu | 18:00-22:00 | Live Entertainment
+washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ | Fri Sat | 18:30-22:30 | Live Entertainment
+washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ | Sun | 16:00-21:00 | Live Entertainment
+miami | https://onthebside.com/events | out | Poetry Slam|Acoustic music
+miami | https://onthebside.com/events | 2027-01-25 2027-02-01 | 20:00 | Mellow Dramatic Mondays Open Mic Poetry Party | Katz Lounge, North Miami
