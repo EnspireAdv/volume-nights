@@ -764,6 +764,9 @@ memphis | https://www.memphisbluessociety.com/events | Thu | 19:30-23:00 | MBS B
 memphis | https://www.memphisbluessociety.com/events | 2nd 4th Tue | 18:00-21:00 | Open Mic Night | The Haystack, Millington
 memphis | https://www.memphisbluessociety.com/events | Tue | 19:00-23:00 | Open Mic Night | RockHouse Live Memphis
 memphis | https://www.memphisbluessociety.com/events | Wed | 18:00-22:00 | Open Mic / Jam | Hernando's Hideaway
+memphis | https://overtonsquare.com/upcoming-events | out | .*
+memphis | https://overtonsquare.com/upcoming-events | Wed | 20:30 | Stand up Comedy Night | Madison Tavern, Overton Square
+memphis | https://overtonsquare.com/upcoming-events | Thu | 18:00 | Tour de Midtown Run | Breakaway Running, Overton Square
 memphis | https://www.thesliderinn.com | out | .*
 memphis | https://www.thesliderinn.com | Wed | 19:00 | General Team Trivia | Slider Inn Midtown
 memphis | https://www.thesliderinn.com | Thu | 19:00 | General Team Trivia | Slider Inn Downtown

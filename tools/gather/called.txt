@@ -1308,3 +1308,4 @@ atlanta/https://www.ticketmaster.com/chickfila-peach-bowl | Final Score | Chick-
 attstadium.com | .* | = | AT&T Stadium
 big-cypress.com | New Year's Eve | - | -
 charmcitycountdown.com | New Years Celebration | Charm City Countdown into 2027 Charity Gala | Hilton Baltimore BWI Airport
+minglewoodhallmemphis.com | Rewind: 2000s Rave | - | -
