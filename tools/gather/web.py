@@ -115,6 +115,12 @@ class Web:
         """How many pages the one who asks this has asked for so far, each reader of a calendar for itself."""
         return getattr(self.own, "asked", 0)
 
+    def half(self):
+        """(pages that gave no answer, pages that did) of the calendar that is being read. Each reader of a calendar has its own two."""
+        if not hasattr(self.own, "half"):
+            self.own.half = set(), set()
+        return self.own.half
+
     def _site(self, url):
         p = urllib.parse.urlsplit(url)
         key = f"{p.scheme}://{p.netloc}"

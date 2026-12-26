@@ -1132,3 +1132,78 @@ washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-wash
 washington | https://www.mastrosrestaurants.com/location/mastros-steakhouse-washington-dc/ | Sun | 16:00-21:00 | Live Entertainment
 miami | https://onthebside.com/events | out | Poetry Slam|Acoustic music
 miami | https://onthebside.com/events | 2027-01-25 2027-02-01 | 20:00 | Mellow Dramatic Mondays Open Mic Poetry Party | Katz Lounge, North Miami
+
+# Read by hand on December 26, 2026: houses whose weeks the program no longer reads since it asks for clear hours
+new-york | https://www.tomijazz.com/ | out | .*
+new-york | https://www.tomijazz.com/ | Mon Tue Wed Thu | 18:00-23:30 | Live Jazz | = | $10
+new-york | https://www.tomijazz.com/ | Fri Sat | 17:30-01:00 | Live Jazz | = | $15
+new-york | https://www.tomijazz.com/ | Sun | 18:00-23:30 | Live Jazz | = | $15
+new-york | https://www.madbar-nyc.com | out | (?i:.*(jazz).*)
+new-york | https://www.madbar-nyc.com | Mon | 19:00-21:00 | Live Jazz: Denis Liburd | = | Free
+new-york | https://www.madbar-nyc.com | Tue | 20:00-23:00 | Live Jazz: Peter and the Masterkeys | = | Free
+new-york | https://www.madbar-nyc.com | Wed | 20:00-23:00 | Live Jazz: The Colin Heshmat Trio | = | Free
+new-york | https://www.madbar-nyc.com | Thu | 20:00-23:00 | Live Jazz: Hector Martignon | = | Free
+chicago | https://www.mastrosrestaurants.com/location/mastros-steakhouse-chicago/ | out | Live Entertainment
+chicago | https://www.mastrosrestaurants.com/location/mastros-steakhouse-chicago/ | Sun Mon Tue Wed Thu | 18:00-22:00 | Live Entertainment
+chicago | https://www.mastrosrestaurants.com/location/mastros-steakhouse-chicago/ | Fri Sat | 18:30-22:30 | Live Entertainment
+chicago | https://www.murphysonbroadway.com/live-music | out | (?i:.*(live music).*)
+chicago | https://www.murphysonbroadway.com/live-music | Wed | 22:00 | Live Music
+chicago | https://www.murphysonbroadway.com/live-music | Sun | 21:00 | Live Music
+houston | https://www.mastrosrestaurants.com/location/mastros-steakhouse-houston/ | out | Live Entertainment
+houston | https://www.mastrosrestaurants.com/location/mastros-steakhouse-houston/ | Sun Mon Tue Wed Thu | 18:30-22:30 | Live Entertainment
+houston | https://www.mastrosrestaurants.com/location/mastros-steakhouse-houston/ | Fri Sat | 19:00-23:30 | Live Entertainment
+houston | https://lochbar.com/houston/live-music/ | out | (?i:.*(live music).*)
+houston | https://lochbar.com/houston/live-music/ | daily | 21:00-23:30 | Live Music
+houston | https://rudilechners.com/events/category/live-music/ | out | Live Music
+houston | https://rudilechners.com/events/category/live-music/ | Wed Fri Sat | 18:00-21:00 | Live Music
+phoenix | https://www.barbambino.com/programming/ | out | (?i:.*(jazz|disco|r&b|karaoke).*)
+phoenix | https://www.barbambino.com/programming/ | Thu | 19:00-21:00 | Live Jazz Duo
+phoenix | https://www.barbambino.com/programming/ | Fri Sat | 22:00 | Disco After Dark
+phoenix | https://www.barbambino.com/programming/ | 1st 3rd Sun | 20:00-00:00 | R&B Night
+phoenix | https://www.barbambino.com/programming/ | 2nd 4th Sun | 20:00-00:00 | Karaoke Night
+austin | https://www.laspalomasrestaurant.com/ | out | (?i:.*(live music|the brew|s7ven).*)
+austin | https://www.laspalomasrestaurant.com/ | Wed | 18:00-21:00 | Live music: The Brew
+austin | https://www.laspalomasrestaurant.com/ | Thu Sat | 18:00-21:00 | Live music: S7VEN Jazz
+philadelphia | https://thejughandleinn.com/events/ | out | (?i:.*(trivia|shelter in place).*)
+philadelphia | https://thejughandleinn.com/events/ | Mon | 19:30 | Trivia
+philadelphia | https://thejughandleinn.com/events/ | 2027-02-05 | 21:00-01:00 | Shelter In Place Duo
+baltimore | https://watershedbaltimore.com/music/ | out | (?i:.*(\bdj).*)
+baltimore | https://watershedbaltimore.com/music/ | Thu Fri Sat | 21:30-01:30 | DJ Nights
+dallas | https://www.littledaisydallas.com/happenings | out | (?i:.*(live jazz).*)
+dallas | https://www.littledaisydallas.com/happenings | Thu | 18:30-20:30 | Live Jazz
+dallas | https://www.littledaisydallas.com/happenings | Fri Sat | 19:30-21:30 | Live Jazz
+washington | https://thegrahamgeorgetown.com/ | out | (?i:live jazz.*)
+washington | https://thegrahamgeorgetown.com/ | Thu Fri Sat | 19:00-22:00 | Live Jazz
+washington | https://www.pinktigerdc.com/ | out | (?i:live music.*)
+washington | https://www.pinktigerdc.com/ | Thu Fri Sat | 19:00 | Live Music
+washington | https://makedarestaurant-va.com/events/ | out | (?i:.*(groove night|jazz night|ethiopian music|negussie).*)
+washington | https://makedarestaurant-va.com/events/ | Tue | 20:00-23:00 | Vintage Groove Night
+washington | https://makedarestaurant-va.com/events/ | Thu | 20:00-23:00 | Jazz Night with Selam Sound
+washington | https://makedarestaurant-va.com/events/ | Fri | 20:00 | Live Traditional Ethiopian Music
+washington | https://makedarestaurant-va.com/events/ | Sat | 22:00 | Negussie Bogale and Nani
+washington | https://www.cielsocialclub.com/ciel-downtown-events/ | out | (?i:tuesday jazz.*)
+washington | https://www.cielsocialclub.com/ciel-downtown-events/ | 2026-12-29 | 18:30 | Tuesday Jazz Nights | = | $10
+los-angeles | https://www.marinadelreyhotel.com/local-events/live-music/ | out | (?i:live music.*)
+los-angeles | https://www.marinadelreyhotel.com/local-events/live-music/ | Wed Thu Fri | 18:00-21:00 | Live Music
+los-angeles | https://themixxclub.com/events/ | out | Salsa Mixx.*
+los-angeles | https://themixxclub.com/events/ | 2026-12-29 | 20:00-00:00 | Salsa Mixx
+san-antonio | https://www.thelonesomerose.com/live-music-calendar | out | (?i:.*(live music).*)
+san-antonio | https://www.thelonesomerose.com/live-music-calendar | Fri Sat | 21:30 | Live Music | = | Cover, cash
+san-francisco | https://boardroomsf.com/events/ | out | (?i:.*(trivia).*)
+san-francisco | https://boardroomsf.com/events/ | Tue | 19:30 | Tequila Trivia Tuesdays
+san-francisco | https://www.fairmont-san-francisco.com/dine/tonga-room-hurricane-bar/ | out | (?i:(the )?island groove.*)
+san-francisco | https://www.fairmont-san-francisco.com/dine/tonga-room-hurricane-bar/ | Wed Thu Fri Sat | 19:00 | The Island Groove
+seattle | https://www.sarajevonightclub.com/events | out | (?i:(latin friday|sexy saturday).*)
+seattle | https://www.sarajevonightclub.com/events | Fri | 22:00 | Latin Fridays
+seattle | https://www.sarajevonightclub.com/events | Sat | 22:00 | Sexy Saturdays
+seattle | https://www.charlotterestaurantseattle.com/happenings | out | (?i:.*(second dimension).*)
+seattle | https://www.charlotterestaurantseattle.com/happenings | Fri Sat | 17:30-20:30 | Second Dimension Jazz
+detroit | https://minniesdetroit.com/ | out | (?i:.*(motown|happiest hour|pass the mic).*)
+detroit | https://minniesdetroit.com/ | Thu | 20:00-00:00 | Motown @ Minnies
+detroit | https://minniesdetroit.com/ | Fri | 18:30 | Happiest Hour with DJ
+detroit | https://minniesdetroit.com/ | Sun | 19:00-00:00 | Pass The Mic Karaoke
+detroit | https://mixbricktown.com/ | out | (?i:.*(friday night mix|sunday wind down).*)
+detroit | https://mixbricktown.com/ | Fri | 18:00 | Friday Night Mix
+detroit | https://mixbricktown.com/ | Sun | 17:00 | Sunday Wind Down
+fort-worth | http://www.bingo.post516.org | out | (?i:.*(bingo).*)
+fort-worth | http://www.bingo.post516.org | daily | 19:00 | Charity Bingo

@@ -2,7 +2,7 @@
 
 index.json      when it was read, the first night, and for each city its file, how much is on each night, and the weather
 <city>.json     the rows the app shows, the best of each night
-state.json.gz   what each calendar said last, so a site that is down for a day does not empty a bar's week
+state.json.gz   what each calendar said last, so a site or a page that is down for a day does not empty a bar's week
 report.txt      how each calendar did, what it cost, and why things were left out
 look.txt        what is new and probably wrong, on one page (look.py)
 doubts.txt      evenings that contradict themselves or each other, and nights on pages nobody has touched for a year, for somebody to look at
@@ -156,7 +156,7 @@ def rules():
 def rests(mark, last, first, today):
     """Whether a calendar is left alone this morning: at the last reading it had nothing new to say about the next two weeks, nothing of its own is on
     tonight, and it is not its turn. Every one has its turn on each REST-th day."""
-    day, kept, same, missed = last
+    day, kept, same, missed, _ = last
     return bool(same and not missed and (today - date.fromisoformat(day)).days < REST and (zlib.crc32(mark.encode()) + today.toordinal()) % REST and all(d != str(first) for d, *_ in kept))
 
 
@@ -191,7 +191,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         old = json.loads(gzip.decompress((before / "state.json.gz").read_bytes()))
         web.notes = {link: said for link, said in old.pop("notes", {}).items() if max(said["hours"]) >= str(first)}
     by_rules, memory = old.pop("rules", ""), old.pop("look", {})
-    old = {mark: [*last, 0, 0][:4] for mark, last in old.items()}
+    old = {mark: [*last, *[0, 0, []][len(last) - 2:]] for mark, last in old.items()}  # day, evenings, whether they were the same as before, readings missed, pages that gave no answer
     today, state = datetime.now(timezone.utc).date(), {}
     may_rest = by_rules == rules() and not found
     towns = {p[0]: json.loads(f.read_text()) if (f := HERE / "places" / f"{p[0]}-towns.json").exists() else {} for p in places}
@@ -219,6 +219,9 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         """Reads one calendar: (city, name, kind, finds, line for the report, seconds it took)."""
         place, (reader, address, name, kind, lat, lon) = job
         mark, why, start, asked = f"{place[0]} {reader} {address}", Counter(), time.monotonic(), web.asked()
+        day, kept, _, missed, without = old.get(mark, ["2000-01-01", [], 0, 0, []])
+        lost, read = web.half()
+        lost.clear(), read.clear()
         answer = lambda finds, line: (place, name, kind, finds, line, time.monotonic() - start, web.asked() - asked)
         if may_rest and mark in old and rests(mark, old[mark], first, today):
             state[mark] = old[mark]
@@ -237,17 +240,23 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
             if reader == "written" and kind not in ("cinema", "comedy"):
                 finds = pick.once(finds)
             said = [[str(first + timedelta(f[0][0])), *f] for f in finds]
-            state[mark] = [str(today), said, int(mark in old and soon(old[mark][1]) == soon(said)), 0]
-            return answer([f for f in finds if f[0][0] < nights], f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}")
+            finds, line, there = [f for f in finds if f[0][0] < nights], f"{len(finds):4d} of {len(got):4d}  {mark}  {dict(why.most_common(3)) if why else ''}", []
+            if lost - set(without) and missed < KEEP:  # a page that answered last time did not: what stood there is not over
+                again = {(d, *row[2:5]) for d, row, *_ in said}
+                there = [x for x in kept if x[0] >= str(first) and x[1][7] not in read and (x[0], *x[1][2:5]) not in again]
+            if there:
+                state[mark] = [str(today), said + there, 0, missed + 1, without]
+                return answer(finds + known(there), f"{line}  + {len(there)} from before, as a page of it gave no answer")
+            state[mark] = [str(today), said, int(mark in old and soon(kept) == soon(said)), 0, sorted(lost)]
+            return answer(finds, line)
         except (Broken, Closed) as e:
             said = f"{type(e).__name__}: {str(e)[:80]}"
         except Exception as e:  # one strange page must not cost everyone their night
             said = f"stumbled: {type(e).__name__}: {str(e)[:80]}"
         silent[mark] = said
-        day, kept, _, missed = old.get(mark, ["2000-01-01", [], 0, 0])
         if missed >= KEEP or (today - date.fromisoformat(day)).days > 2 * KEEP:
             return answer([], f"   - {mark}  {said}")
-        state[mark] = [day, kept, 0, missed + 1]
+        state[mark] = [day, kept, 0, missed + 1, without]
         return answer(finds := known(kept), f"   = {mark}  {said}; kept {len(finds)} from {day}")
 
     jobs = [(p, c) for p in places for c in calendars(p, found)]

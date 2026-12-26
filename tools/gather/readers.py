@@ -519,7 +519,8 @@ def pressed(web, text, at, first, last, whole):
 
 
 def leaves(web, address, first=None, last=None):
-    """The pages of a calendar, as [(text, address it ended at)], with the ones it goes on to until the last day. One that cannot be read does not cost the others."""
+    """The pages of a calendar, as [(text, address it ended at)], with the ones it goes on to until the last day. One that cannot be read does not cost the others, but is remembered (web.half)."""
+    lost, read = web.half()
     out, why, todo, more = [], None, list(dict.fromkeys(address.split())), 12
     known = {x.rstrip("/") for x in todo}
     links = lambda text: set(re.findall(r"""\bhref=["']([^"'#\s]+)""", text))
@@ -550,8 +551,10 @@ def leaves(web, address, first=None, last=None):
                         more -= 1
         except (Broken, Closed) as e:
             why = e
+            lost.add("+" if turned else one)
     if why and not out:
         raise why
+    read |= {at for _, at in out}
     return out
 
 
