@@ -153,6 +153,7 @@ Modern Art Museum | museum | https://www.themodern.org/events
 Near Southside | civic | https://www.nearsouthsidefw.org/events
 Arlington | civic | https://www.arlington.org/events/
 Art&Seek | civic | https://artandseek.org/calendar/
+America's Pub Quiz | civic | https://americaspubquiz.com/events/texas
 @houston
 Visit Houston | civic | https://www.visithoustontexas.com/events/
 Discovery Green | square | https://www.discoverygreen.com/upcoming-events/
