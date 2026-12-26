@@ -327,6 +327,7 @@ _EVERY = re.compile(rf"\bevery {_W}|\b(mon|tues|wednes|thurs|fri|satur|sun)day(s
 
 
 _read = {}
+aged = {}  # pages that tell of nights every week and name no month of the last year, with the latest one they name: somebody should see whether that still holds
 
 
 def understood(text, at, first, last):
@@ -349,7 +350,10 @@ def understood(text, at, first, last):
         fresh = lambda link, on: not (years := [int(y) for y in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", link)]) or max(years) >= on.year - 1
         out, loose = [e for e in out if fresh(e[3], e[1])], [e for e in loose if fresh(e[2], e[1])]
         if not bygone(text, first):
-            out += weekly(tree, at, first, last)
+            weeks = list(weekly(tree, at, first, last))
+            out += weeks
+            if weeks and "" < (latest := newest(tree)) < f"{first - timedelta(365):%Y-%m}":
+                aged[at] = latest
         out += played(tree, at, first, last, weighed(tree)[0])
     if len(_read) > 1000:
         _read.clear()
@@ -366,6 +370,15 @@ def bygone(text, first):
     What it says of every Tuesday was true then."""
     changed, days = [int(y) for y in _CHANGED.findall(text)], [int(y) for y in _DATED.findall(text)]
     return bool(changed) and max(changed) < first.year - 2 or len(days) > 2 and max(days) < first.year - 1
+
+
+_MONTHS = re.compile(rf"\b{_M}(?:\s*[0-3]?\d(?:st|nd|rd|th)?\b)?,?\s*(?P<y>20[012]\d)\b|(?<![\d/])(?P<n>[01]?\d)/[0-3]?\d/(?:20)?(?P<y2>[012]\d)(?![\d/])", re.I)
+
+
+def newest(tree):
+    """The latest month that a page names together with its year, as "2024-06", or "" where it names none."""
+    named = ((f"20{m['y'][-2:]}", MONTH[m["m"].lower().rstrip(".")]) if m["m"] else (f"20{m['y2']}", int(m["n"])) for line in lines(tree) for m in _MONTHS.finditer(line))
+    return max((f"{year}-{month:02d}" for year, month in named if 0 < month < 13), default="")
 
 
 def written(text, at, first, last):
@@ -853,7 +866,7 @@ def weekdays(text):
 
 
 # Words that stand before a weekly night without being part of its name.
-BESIDE = re.compile(r"(TVs?|upcoming|next|new|miss|nightly|tonight|see|more|great|grill|bar|pub|food|specials?|menu|home|events?|come|join|open|free|happy|hour|[ap]m|music|every|each|and|with|for|the|our|a|at|on|of|we|have|hosts?|hosted|featuring|enjoy|play|weekly|kitchen|patio|night|"
+BESIDE = re.compile(r"(TVs?|upcoming|next|new|miss|catch|nightly|tonight|see|more|great|grill|bar|pub|food|specials?|menu|home|events?|come|join|open|free|happy|hour|[ap]m|music|every|each|and|with|for|the|our|a|at|on|of|we|have|hosts?|hosted|featuring|enjoy|play|weekly|kitchen|patio|night|"
                     + "|".join(WEEK) + r")", re.I)
 
 
@@ -942,7 +955,8 @@ def pieces(line):
     starts[0] = 0
     out = [line[a:b] for a, b in zip(starts, [*starts[1:], len(line)])]
     if len(days) == 1 and cuts is whats and (days[0][1] <= whats[0][0] or days[0][0] >= whats[-1][1]):  # "Thursday: trivia 7pm, karaoke 9pm"
-        own = line[days[0][0]:days[0][1]]
+        nth = [m.start() for m in ORDINAL.finditer(line[:days[0][1]])]  # "the third Wednesday of the month for trivia and bingo"
+        own = line[min(nth, default=days[0][0]):days[0][1]]
         out = [x if own in x else f"{own}: {x}" for x in out]
     return out
 

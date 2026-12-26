@@ -4,7 +4,7 @@ index.json      when it was read, the first night, and for each city its file, h
 <city>.json     the rows the app shows, the best of each night
 state.json.gz   what each calendar said last, so a site that is down for a day does not empty a bar's week
 report.txt      how each calendar did, and why things were left out
-doubts.txt      evenings that contradict themselves or each other, for somebody to look at
+doubts.txt      evenings that contradict themselves or each other, and nights on pages nobody has touched for a year, for somebody to look at
 tape.json.gz    only when asked for: everything as it was said, to try the rules on (tape.py)
 """
 import gzip
@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import doubts, pick, readers, weekly
+from . import doubts, pick, plainly, readers, weekly
 from .find import DISTRICT, left_alone
 from .sift import GAME, apart, kind_of, sift
 from .tape import Tape
@@ -236,5 +236,5 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
     total = sum(1 for p in places for _ in json.loads((out / f"{p[0]}.json").read_text()))
     head = f"{total} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {dict(web.told)}, {round(time.time() - began)} seconds"
     (out / "report.txt").write_text("\n".join([head, *report]) + "\n")
-    (out / "doubts.txt").write_text(doubts.told(state))
+    (out / "doubts.txt").write_text(doubts.told(state, plainly.aged))
     print(head)

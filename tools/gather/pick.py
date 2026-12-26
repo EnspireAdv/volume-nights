@@ -27,6 +27,8 @@ COMMON = EMPTY | {"bar", "club", "theatre", "theater", "center", "centre", "hall
 
 # Lists that give every bar a page of its own: two pages are two bars, however much their names are alike.
 APART = re.compile(r"//(?:www\.)?(challengeentertainment|geekswhodrink|nyctrivialeague)\.com/")
+# What a house says about its evenings as a whole.
+GENERAL = re.compile(r"(?:(?:live|acoustic) )?(?:music|jazz|bands?|entertainment|blues|djs?)(?: nights?)?", re.I)
 # Houses where one evening is like the next, whatever is painted: two a night are enough.
 ALIKE = {"paintingwithatwist.com", "punchpass.com"}
 
@@ -202,6 +204,9 @@ def join(finds, city=""):
             kept.append([list(row), good, kind, where, t, v, which])
             for w in t | v:
                 by[w].append(n)
+        # "Live music, Fridays at 7": who plays there on this one says more
+        tonight = [(k[0][4].lower(), k[0][8]) for k in kept if "W" not in k[0][6]]
+        kept = [k for k in kept if not ("W" in k[0][6] and GENERAL.fullmatch(k[0][3]) and any(p == k[0][4].lower() and abs(h - k[0][8]) <= 1 for p, h in tonight))]
         # an early and a late show of the same thing are one event with two times
         first = {}
         for k in sorted(kept, key=lambda k: k[0][8]):

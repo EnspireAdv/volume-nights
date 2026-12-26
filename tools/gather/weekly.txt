@@ -1095,3 +1095,10 @@ san-antonio | https://www.cszsa.com/shows/ | 1st Fri | 22:00 | What's In The Box
 san-antonio | https://www.thedakotasa.com/ | out | Live jazz
 san-antonio | https://www.thedakotasa.com/ | Tue | 19:00 | Belly Dancing
 portland | https://turnturnturnpdx.com/entertainment/ | 2nd 4th Thu | 16:30-19:00 | The T34 | = | Free
+atlanta | https://www.threedollarcafe.com/blog/neighborhood-events/ | out | .*
+boston | https://www.bachataroomboston.com/ | out | Dance Class
+boston | https://www.caraboston.com/ | out | Karaoke
+boston | https://www.madreosteria.com/happenings | out | Live music
+fort-worth | https://lockwooddistilling.com/pages/events | out | .*
+atlanta | https://rockntaco.com/calendar-of-events | out | .*
+portland | https://www.primetaphouse.com/events-1 | out | .*

@@ -326,6 +326,10 @@ after-?school\b.*
 .*\b(community|soup) kitchen
 food shares?\b.*
 dining guidelines
+rent (a|an|our|the|your) .*
+jr\.? players\b.*
+mommy (and|&) me\b.*
+(taco|steak|burger|wings?|pasta|pizza|oyster|crab|sushi) (nights?|mondays?|tuesdays?|wednesdays?|thursdays?|fridays?|sundays?)
 music \+ events
 .*\b(friends of bill|al-?anon|a\.?a\.? meeting)\b.*
 ((sons of )?the )?(american legion|vfw)( (auxiliary|riders|family|post \d+))*

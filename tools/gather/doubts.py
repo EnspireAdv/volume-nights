@@ -7,6 +7,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 
+from . import weekly
 from .pick import day_of
 
 WEEK = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
@@ -93,9 +94,20 @@ def beside(state):
     return out
 
 
-def told(state):
-    """The text of doubts.txt."""
+def aged(state, pages):
+    """Nights of every week on pages that name no month of the last year. What weekly.txt says of a house somebody has read already."""
+    by = defaultdict(set)
+    for calendar, day, row in rows(state):
+        city = calendar.split(" ")[0]
+        if "W" in row[6] and row[7] in pages and row[7].split("/")[2].removeprefix("www.") not in weekly.told()[1].get(city, {}):
+            by[city, row[7]].add(f"{day:%a} {row[2]} {row[3][:40]}")
+    return [f"{city} {pages[link]} {link[:110]} | {', '.join(sorted(said)[:6])}" for (city, link), said in sorted(by.items())]
+
+
+def told(state, pages=()):
+    """The text of doubts.txt. `pages` are those that nobody seems to have looked after for a year (plainly.aged)."""
     parts = {"links that name another day": sorted(moved(state), key=lambda x: -int(x.split(" ")[0])),
              "titles that name another day": sorted({f"{c.split(' ')[0]} {shown(day, row)}" for c, day, row in rows(state) if contradicts(day, row[3])}),
-             "one evening, two days or hours": apart(state), "titles beside two evenings": beside(state)}
+             "one evening, two days or hours": apart(state), "titles beside two evenings": beside(state),
+             "nights of every week on a page nobody has touched for a year": aged(state, pages)}
     return "\n".join(line for name, found in parts.items() for line in ("", f"== {name}: {len(found)}", *found[:MOST])).strip() + "\n"
