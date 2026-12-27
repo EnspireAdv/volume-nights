@@ -72,7 +72,7 @@ def stay_awake():
 
 
 def things(folder):
-    return sum(len(json.loads(f.read_text(encoding="utf-8"))) for f in folder.glob("*.json") if f.name != "index.json")
+    return sum(len(json.loads(f.read_text(encoding="utf-8"))) for f in folder.glob("*.json") if f.name != "index.json" and not f.name.startswith("more-"))
 
 
 def note(line, file):
@@ -129,6 +129,8 @@ def morning():
         if things(OUT) * 2 < before:
             line = f"far less than last time, so the last reading stays: {line}"
         else:
+            for old in PAGE.glob("more-*.json"):  # a city that has no big night any more
+                old.unlink()
             shutil.copytree(OUT, PAGE, dirs_exist_ok=True)
     except Failed as e:
         line = f"no reading: {e}"

@@ -257,26 +257,33 @@ def room_on(day):
 
 def best(finds, room, before=()):
     """At most a screenful a night. Every further event of one kind, or at one place, has to be a little better than the last.
-    What was read by hand always stays. If it was on in the three days before as well, the app folds it away, so it takes no other event's place."""
-    nights, stood, out, dropped = defaultdict(list), defaultdict(set), [], 0
+    What was read by hand always stays. If it was on in the three days before as well, the app folds it away, so it takes no other event's place.
+    Returns what stays, how much doesn't, and {night: everything on it, best first}."""
+    nights, stood, out, dropped, whole = defaultdict(list), defaultdict(set), [], 0, {}
     for f in finds:
         nights[f[0][0]].append(f)
         if f[3] == "hand":
             stood[f[0][3], f[0][4]].add(f[0][0])
     for day, night in nights.items():
         most = room(day) + sum(f[3] == "hand" and bool(stood[f[0][3], f[0][4]] & {day - 1, day - 2, day - 3}) for f in night)
+        whole[day] = ranked = in_order(night, before)
         if len(night) > most:
-            night = [(f, f[1] + 4 * ((f[0][3], f[0][4]) in before) + 100 * (f[3] == "hand")) for f in night]
-            night.sort(key=lambda x: -x[1])
-            kinds, rooms, hours, ranked = Counter(), Counter(), Counter(), []
-            for f, good in night:
-                k, r, h = f[2], f[0][4].lower(), int(f[0][8] * 2)
-                ranked.append((good - (2.2 if k in ("karaoke", "trivia") else 1.1) * kinds[k] - 9 * rooms[r] - 0.35 * hours[h], f))
-                kinds[k] += 1
-                rooms[r] += 1
-                hours[h] += 1
-            ranked.sort(key=lambda x: -x[0])
-            dropped += len(ranked) - most
-            night = [f for _, f in ranked[:most]]
+            dropped += len(night) - most
+            night = ranked[:most]
         out += [f[0] for f in night]
-    return sorted(out, key=lambda e: (e[0], e[1], e[3])), dropped
+    return sorted(out, key=lambda e: (e[0], e[1], e[3])), dropped, whole
+
+
+def in_order(night, before):
+    """A night from its best to its least."""
+    night = [(f, f[1] + 4 * ((f[0][3], f[0][4]) in before) + 100 * (f[3] == "hand")) for f in night]
+    night.sort(key=lambda x: -x[1])
+    kinds, rooms, hours, ranked = Counter(), Counter(), Counter(), []
+    for f, good in night:
+        k, r, h = f[2], f[0][4].lower(), int(f[0][8] * 2)
+        ranked.append((good - (2.2 if k in ("karaoke", "trivia") else 1.1) * kinds[k] - 9 * rooms[r] - 0.35 * hours[h], f))
+        kinds[k] += 1
+        rooms[r] += 1
+        hours[h] += 1
+    ranked.sort(key=lambda x: -x[0])
+    return [f for _, f in ranked]

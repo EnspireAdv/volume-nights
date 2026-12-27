@@ -21,7 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import doubts, look, pick, plainly, readers, weekly
+from . import areas, doubts, look, pick, plainly, readers, weekly
 from .find import DISTRICT, left_alone
 from .sift import GAME, apart, kind_of, sift
 from .tape import Tape
@@ -36,6 +36,7 @@ SPARE = REST - 1  # nights that calendars are asked about beyond the last one, s
 AT_ONCE = 96  # calendars that are read side by side
 MANY = {"civic", "state", "university", "library", "electronic", "tickets", "mics"}  # calendars that name a place with every event
 READ = {"written", "page", "listing"}  # readers of pages made for people, where the others get lists made for programs
+SORTS = {"areas.py", "kinds.py"}  # they put what was read in order, and change nothing about the reading
 TOLD = {"written", "weekly"}  # readers of plain text, for whom "every Tuesday" is a date
 REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "milwaukee": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "naples": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
            "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
@@ -147,9 +148,25 @@ def folded(rows, nights):
     return out
 
 
+def whereabouts(big):
+    """One line on the nights that hold more than a screen, for whoever looks after areas.txt, spots.txt and kinds.py."""
+    parts, kinds = ([x for night in big["nights"].values() for x in night[n]] for n in (3, 2))
+    return f"   more than a screen on {len(big['nights'])} nights, {len(parts)} things: {parts.count(-1)} of them in no part of the city, {kinds.count(-1)} of no kind"
+
+
+def homes(finds, jobs):
+    """Where places stand, by their own calendars: {place: ((lat, lon), what kind of house it is)}."""
+    out = {}
+    for row, *_, (_, n, _) in finds:
+        place, (_, _, name, kind, lat, lon) = jobs[n]
+        if kind not in MANY and not DISTRICT.search(name) and (lat, lon) != (place[4], place[5]):
+            out.setdefault(row[4], ((lat, lon), kind))
+    return out
+
+
 def rules():
-    """The program and what somebody wrote down for it, in one word. Whenever that changes, everything is read anew."""
-    parts = [*sorted(HERE.glob("*.py")), *(HERE / f"{x}.txt" for x in ("called", "weekly", "hollow", "not", "towns")), HERE.parent / "words.py", HERE.parent / "places.py"]
+    """The program and what somebody wrote down for it, in one word. Whenever that changes, everything is read anew. What only sorts the result is not part of it."""
+    parts = [*(f for f in sorted(HERE.glob("*.py")) if f.name not in SORTS), *(HERE / f"{x}.txt" for x in ("called", "weekly", "hollow", "not", "towns")), HERE.parent / "words.py", HERE.parent / "places.py"]
     return f"{zlib.crc32(b''.join(f.read_bytes() for f in parts if f.exists())):08x}"
 
 
@@ -285,7 +302,7 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         seen = set()
         if before and (before / f"{key}.json").exists():
             seen = {(e[3], e[4]) for e in json.loads((before / f"{key}.json").read_text())}
-        rows, dropped = pick.best(finds, lambda d: pick.room_on(first + timedelta(d)), seen)
+        rows, dropped, whole = pick.best(finds, lambda d: pick.room_on(first + timedelta(d)), seen)
         shown[key] = rows
         text = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
         (out / f"{key}.json").write_text(text)
@@ -293,9 +310,14 @@ def gather(out, places, first, last, before, play=None, record=False, cities=(),
         while sky and not sky[-1]:
             sky.pop()
         index["cities"][key] = {"f": hashlib.sha256(text.encode()).hexdigest()[:10], "w": sky, "c": folded(rows, nights)}
+        big = areas.beyond(key, rows, whole, homes(by[key], jobs))
+        if big:  # the nights that hold more than a screen: everything on them, in a file of its own (f: the list it goes with). older versions of the app only know the lists
+            text = json.dumps({"f": index["cities"][key]["f"], **big}, ensure_ascii=False, separators=(",", ":"))
+            (out / f"more-{key}.json").write_text(text)
+            index["cities"][key].update(m=hashlib.sha256(text.encode()).hexdigest()[:10], all=folded(rows + [e for rest, *_ in big["nights"].values() for e in rest], nights))
         count = Counter(e[0] for e in rows)
         report += ["", f"== {place[1]}: {len(rows)} shown ({dropped} more were found), {len(by[key])} from calendars, {len(seats)} from Ticketmaster, {len(hand)} read by hand or searched, {round(len(text) / 1024)} KB",
-                   "   nights: " + " ".join(str(count[d]) for d in range(nights)), "   tickets left out: " + str(dict(why.most_common(8)))] + sorted(lines[key], reverse=True)
+                   "   nights: " + " ".join(str(count[d]) for d in range(nights)), *([whereabouts(big)] if big else []), "   tickets left out: " + str(dict(why.most_common(8)))] + sorted(lines[key], reverse=True)
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     rested = sum(a[4].startswith("   ~") for a in answers)
     head = (f"{sum(map(len, shown.values()))} things to do in {len(places)} places, {len(jobs)} calendars, {sum(1 for a in answers if a[3])} of them with something on, {rested} at rest, {dict(web.told)}, "
