@@ -40,3 +40,4 @@
 2026-12-29 12:08 UTC  put right by hand: 1183 listings off and 4981 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 12:21 UTC  put right by hand: 1187 listings off and 5210 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 14:00 UTC  60822 things to do in 37 places, 6761 calendars, 5370 of them with something on, 0 at rest, {'asked': 23496, 'bytes': 843653901, 'asked to wait': 8, 'closed': 41}, 3500 seconds, 1150 MB of memory at most, 6196 listings put right by 3594 corrections, 1080 of them off
+2026-12-29 14:44 UTC  put right by hand: 1179 listings off and 5183 with another hour, place or price, each because its page says so for that night (corrections.txt)
