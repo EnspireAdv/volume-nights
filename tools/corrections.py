@@ -10,6 +10,7 @@ for that very night, and because somebody opened that page and read it. What has
     city    as in the name of its list
     nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Fri Sat"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
+    key     instead of title: the app's own number for that name at that place (beside.key), where the name had better not be repeated: a visitor's, for example
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
             hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names,
             and "outdoors": false takes the weather away from what only sounds as if it were outside, "weekly": false the "every Thursday"
@@ -273,7 +274,7 @@ def mend(city, c, first, mended, done):
         day = city.day(row)
         if id(row) in mended:
             continue
-        if plain(row[4]) == plain(c["place"]) and plain(row[3]) == plain(c["title"]) and (about(day) and c.get("hour", row[2]) == row[2] or again(c, day, row)):
+        if plain(row[4]) == plain(c["place"]) and (beside.key(row[3], row[4]) == c["key"] if "key" in c else plain(row[3]) == plain(c["title"])) and (about(day) and c.get("hour", row[2]) == row[2] or again(c, day, row)):
             new = None if c["now"] == "off" else right(row, c["now"], first)
             if new == row:
                 continue
@@ -313,7 +314,7 @@ def put_right(folder, corrections, look=False):
         index["at"] = f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}"
         (folder / "index.json").write_text(packed(index), encoding="utf-8")
         head = "What was put right by hand in this reading, because the page itself says so for that very night: night | city | as it was read | now | the page's words | the page"
-        lines = [f"{day} | {key} | {told(old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
+        lines = [f"{day} | {key} | {told(old and 'key' in c and [*old[:3], '...', *old[4:]] or old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
         (folder / "corrections.txt").write_text("\n".join([head, *lines]) + "\n", encoding="utf-8")
         try:
             beside.write(folder, [City(folder, key, first, index["n"]) for key in index["cities"]], index, done, plain)
@@ -335,7 +336,7 @@ def main():
     for c, key, day, old, new in done:
         print(f"{c['nr']:4} {day} {key}: {told(old)}  ->  {became(new, old, first)}")
     for c in idle:
-        print(f"{c['nr']:4} found nothing: {c['city']}, {c.get('title') or c.get('host') or c['add']['title']} @ {c.get('place')}, {c.get('nights')}")
+        print(f"{c['nr']:4} found nothing: {c['city']}, {c.get('title') or c.get('key') or c.get('host') or c['add']['title']} @ {c.get('place')}, {c.get('nights')}")
     if a.record:
         a.record.write_text(json.dumps([{"nr": c["nr"], "city": key, "night": str(day), "old": old, "new": new, "says": c["says"], "link": c["link"], "read": c["read"]} for c, key, day, old, new in done],
                                        ensure_ascii=False, indent=1), encoding="utf-8")
