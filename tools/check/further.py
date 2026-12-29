@@ -64,24 +64,26 @@ def calendars(page, most=4):
 
 
 def also(e, verdict, opened, homes=()):
-    """The addresses that may settle an evening, the likeliest first. opened: {address: Page} of what was read already. homes: websites of the same place."""
+    """The addresses that may settle an evening, the likeliest first: {address: whether only somebody else's list leads there}. opened: {address: Page} of
+    what was read already. homes: websites of the same place."""
     out = {}
     for p in verdict.proofs:
         page = opened.get(p.at)
         if p.says == "shut":
             if not p.said.startswith(("Closed", "answer 40")):
-                out.setdefault(p.at)  # it may have been busy
+                out.setdefault(p.at, False)  # it may have been busy
             continue
         if not page:
             continue
         looks = pages.looks(page, e.title, e.night, e.start)
         if p.whose in source.OTHERS and looks:
-            out |= _links(page, looks[0])
+            for at in _links(page, looks[0]):
+                out.setdefault(at, True)
         if p.whose in source.OWN and p.says in ("silent", "named", "other"):
-            out |= frames(page)
+            out |= dict.fromkeys(frames(page), False)
             if not _ELSEWHERE.search(source.host(page.at)):
-                out.setdefault("{0.scheme}://{0.netloc}/".format(urlsplit(page.at)))
-            out |= dict.fromkeys(calendars(page))
+                out.setdefault("{0.scheme}://{0.netloc}/".format(urlsplit(page.at)), False)
+            out |= dict.fromkeys(calendars(page), False)
     for home in homes:
-        out.setdefault(home)
-    return [at for at in out if at not in opened]
+        out[home] = False
+    return {at: linked for at, linked in out.items() if at not in opened}

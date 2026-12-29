@@ -92,14 +92,15 @@ class Desk:
         out = rules.judge(e, proofs)
         if out.result == rules.WRONG or out.result == rules.RIGHT and any(p.how in ("data", "dated") for p in out.proofs if p.says == "on" and p.whose in source.OWN):
             return out
-        named, homes = (), [*(h for h, _ in self.homes[e.city, e.place.lower()].most_common(2)), *houses.homes(e.city, e.place)]
+        named, links, homes = (), {}, [*(h for h, _ in self.homes[e.city, e.place.lower()].most_common(2)), *houses.homes(e.city, e.place)]
         opened = {p.at: self.ask(p.at)[0] for p in proofs if p.says != "shut"}
         if out.result == rules.RIGHT:  # by its weekday alone: does the house's front page close it tonight, or its calendar leave it out?
             own = [p for p in proofs if p.whose in ("house", "maker")]
             more = [front(p.at) for p in own][:1] + homes[:2] + [at for p in own if opened.get(p.at) for at in further.calendars(opened[p.at], 2)][:3]
         else:
+            links = further.also(e, out, opened, homes)
             named = naming(e)
-            more = [*named, *further.also(e, out, opened, homes)]
+            more = [*named, *links]
         for address in [a for a in dict.fromkeys(more) if a not in seen][: self.more]:
             seen.add(address)
             whose = self.whose(address)
@@ -107,6 +108,8 @@ class Desk:
             found = self.proof(e, address, silent=False, strict=stranger)
             if not found or found.says == "shut" or found.says in ("named", "other", "gone", "hour", "past") and (stranger or out.result == rules.RIGHT):
                 continue
+            if found.says != "on" and links.get(address) and not self.of_the_house(address, e):
+                continue  # in a guide to a town's quiz nights the link beside one bar may lead to its neighbor
             proofs.append(found)
             better = rules.judge(e, proofs)
             if better.result == rules.WRONG or better.result == rules.RIGHT and out.result != rules.RIGHT:

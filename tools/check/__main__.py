@@ -222,6 +222,7 @@ def check(lists, cities, day, web=None, shelf=None):
         for city in group:
             with ThreadPoolExecutor(8) as pool:
                 verdicts = list(pool.map(lambda e: table.verdict(e, naming), evenings[city]))
+            rules.without_listed(evenings[city], verdicts)
             for i, (_, why) in rules.twice(evenings[city], verdicts).items():
                 verdicts[i].result, verdicts[i].why = rules.WRONG, f"twice: {why}"
             out[city] = list(zip(evenings[city], verdicts))

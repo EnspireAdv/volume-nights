@@ -21,17 +21,20 @@ _NO_HOUR = _HOURLY + r"(?:-|\s+to\s+)\d{1,2}(?::\d\d)?\s*[ap]\.?m\b)"  # "Dec 5-
 _NOT_AN_HOUR = _HOURLY + r"\s*(?:-|\u2013|to\b)\s*\d{1,2}(?::\d\d)?\s*[ap]\.?m\b)"  # "January 1, 5 - 8:30pm"
 _AND = r"(?:\s*,\s*(?:and|&|or)?|\s*(?:and|&|\+|or|/)|\s)\s*"
 _TO = r"\s*,?\s*(?:-|\u2013|\u2014|\bto\b|\bthru\b|\bthrough\b|\buntil\b|\btill?\b)\s*(?:and including\s+)?(?:the\s+)?"
-_FEAST = re.compile(r"\b(?:(?P<eve>(?:christmas|x-?mas) eve)|(?P<day>(?:christmas|x-?mas)(?: day)?)|(?P<nye>new year'?s'? eve|nye(?!'?s? day))|(?P<new>new year'?s'?(?: day)?|the new year|nye'?s? day))(?!\s*(?:eve|party|parties|break|gala|bash|celebration|show|special|music|market|lights|closure|vacation|week|holidays?|recess|tree|menu|dinner|brunch|hours|schedule))\b", re.I)
+_FEAST = re.compile(r"\b(?:(?P<eve>(?:christmas|x-?mas) eve)|(?P<day>(?:christmas|x-?mas)(?: day)?)|(?P<nye>new year'?s'? eve|nye(?!'?s? day))|(?P<new>new year'?s'?(?: day)?|the new year(?!')|nye'?s? day))(?!\s*(?:eve|party|parties|break|gala|bash|celebration|show|special|music|market|lights|closure|vacation|week|holidays?|recess|tree|menu|dinner|brunch|hours|schedule))\b", re.I)
 _GREETED = re.compile(r"\b(?:ring\w*(?: in)?|welcom\w+(?: in)?|toast\w*(?: to)?|celebrat\w+|count\w* ?down to|usher\w*(?: in)?|bring\w*(?: in)?|into|cheers to|start\w*|kick\w*(?: off)?)\s+(?:the\s+)?$", re.I)  # it speaks of the feast, not of a day
 _WRITTEN = re.compile(rf"(?:\b(?P<w>{_W})[\s,(]*(?:the\s+)?)?\b(?P<m>{_M})\s*(?P<d>[0-3]?\d){_TH}{_NO_HOUR}(?:\s*,?\s*(?P<y>20\d\d)\b)?(?:\s*\(?\s*(?P<w2>{_W})\)?(?!\s+(?:night|class|dance)))?", re.I)
-_TURNED = re.compile(rf"(?:\b(?P<w>{_W})[\s,(]*(?:the\s+)?)?\b(?P<d>[0-3]?\d){_TH}\s+(?:of\s+)?(?P<m>{_M})(?!\s*\d)(?:\s*,?\s*(?P<y>20\d\d)\b)?(?P<w2>)", re.I)
+_TURNED = re.compile(rf"(?:\b(?P<w>{_W})[\s,(]*(?:the\s+)?)?\b(?P<d>[0-3]?\d){_TH}\s+(?:of\s+)?(?P<m>{_M})(?!\s*\d{{1,2}}(?!\d|:\d\d|\s*[ap]\.?m\b))(?:\s*,?\s*(?P<y>20\d\d)\b)?(?P<w2>)", re.I)
 _SHORT = re.compile(rf"(?:\b(?P<w>{_W})[\s,(]*)?(?<![\d/$.])(?P<m>1[0-2]|0?[1-9])/(?P<d>[0-3]?\d)(?:/(?P<y>(?:20)?\d\d))?(?![\d/%]|\s*(?:[ap]\.?m|off|price|lb|oz|inch|cup)\b)(?P<w2>)", re.I)
-_NEXT = re.compile(rf"(?P<how>{_TO}|{_AND})(?:{_W}[\s,]*)?(?P<d>[0-3]?\d){_TH}{_NOT_AN_HOUR}(?!\s*{_M})(?:\s*,?\s*20\d\d\b)?", re.I)
+_NEXT = re.compile(rf"(?P<how>{_TO}|{_AND})(?:{_W}[\s,]*)?(?P<d>[0-3]?\d){_TH}{_NOT_AN_HOUR}(?!\s*{_M})(?:\s*,?\s*(?P<y>20\d\d)\b)?", re.I)
+_ENDS = re.compile(rf"{_TO}(?:{_W}[\s,]*)?(?:(?P<m>{_M})\s*[0-3]?\d{_TH}|[0-3]?\d{_TH}\s+(?P<m2>{_M}))\s*,?\s*(?P<y>20\d\d)\b", re.I)  # "January 19 thru March 16, 2013"
 _LISTED = re.compile(rf"\b{_W}(?:\s*(?:,|&|and|or|/|-|\u2013|\u2014|to|through|thru)\s*{_W})+[\s,(]*(?={_M}\s*\d|\d{{1,2}}/\d)", re.I)  # "Mon & Tue, Dec 28 & 29"
 _NTH = re.compile(rf"\b(?P<n>1st|2nd|3rd|4th|first|second|third|fourth|last)\s+(?P<w>{_W})\s+(?:night\s+)?(?:of|in)\s+(?P<m>{_M})(?!\s*\d{{1,2}}(?!\d))", re.I)  # "the 1st Saturday in January"
 _MIDDLE = re.compile(rf"\b(?:the middle of|mid)[- ]*(?P<m>{_M})(?!\s*\d{{1,2}}(?!\d))", re.I)
 _THE = re.compile(r"\bthe (?P<d>[0-3]?\d)(?:st|nd|rd|th)\b(?!\s*(?:annual|yearly|of|floor|street|st\b|ave|edition|anniversary|season|year|week|time|grade|century|birthday|district|ward|day|show|event|and final))", re.I)  # "closed on the 31st", behind a day with its month
 _WHOLE = re.compile(rf"\b(?:(?:for|in|during|all(?: of)?|through(?:out)?|until|till?|the)\s+)*(?:the\s+)?(?:(?:whole|entire|rest)\s+(?:of\s+)?)?(?:(?:the\s+)?month\s+of\s+)?(?P<m>{_M})(?!\s*\d{{1,2}}(?!\d))(?:\s*,?\s*(?:of\s+)?(?P<y>(?:19|20)\d\d)\b)?", re.I)
+
+_SOMEBODY = re.compile(r"\s+(?!(?i:events?|calendars?|schedules?|shows?|class(?:es)?|specials?|concerts?|music|programs?|hours|dates?|menus?|newsletters?|trivia|sessions?|performances?|nights?|lineup|and|to|thru|through|until|at|is|bank|day|fools?|showers|flowers|series|series'?|mon|tue|wed|thu|fri|sat|sun)[a-z]*\b)[A-Z][a-z]{2,}(?=\s+[A-Z]|\W*$)")
 
 DAY, MONTH = "\ue000", "\ue800"  # a day, or several, and a whole month, as one letter in the text
 _D, _DM = "[\ue000-\ue7ff]", "[\ue000-\uefff]"
@@ -54,7 +57,7 @@ START = re.compile(r"\b(?:start(?:s|ing)?(?! to (?:finish|end)\b| (?:off )?(?:th
 SIGNUP = re.compile(r"\b(?:registrations?|rsvps?|sign-?ups?|bookings?|reservations?|comments?|applications?|submissions?|nominations?|waitlist|sales?|orders?|delivery|chat|account|browser|video|page|site|link|item|product)\b", re.I)
 ENDLESS = re.compile(r"\b(?:(?:till?|until) further notice|for the time being|indefinitely|permanently|for good)\b", re.I)
 # The same without a day: "ON HIATUS! Check back soon", "this venue's quiz night is on pause".
-PAUSED = re.compile(r"\bon (?:a )?(?:(?:short|brief|temporary|indefinite|winter|holiday) )?(?:hiatus|pause)\b|\b(?:is|are|currently|temporarily|presently) (?:currently |now |temporarily )?(?:on hold|closed|paused|suspended|unavailable|not (?:available|running|offered|meeting))\b(?! (?:on|at|every|each|(?:mon|tues|wednes|thurs|fri|satur|sun)days?)\b)|\bnot currently (?:available|running|offered|meeting|scheduled)\b", re.I)
+PAUSED = re.compile(r"\bon (?:a )?(?:(?:short|brief|temporary|indefinite|winter|holiday) )?(?:hiatus|pause)\b|\b(?:is|are|currently|temporarily|presently) (?:currently |now |temporarily )?(?:on hold|closed|paused|suspended|unavailable|not (?:available|running|offered|meeting))\b(?! for\b(?<=able for))(?! (?:on|at|every|each|(?:mon|tues|wednes|thurs|fri|satur|sun)days?)\b)|\bnot currently (?:available|running|offered|meeting|scheduled)\b", re.I)
 LASTLY = re.compile(r"\blast (?:\w+ ){0,3}?(?:of|for|in) (?:the |this )?(?:year|20\d\d)\b", re.I)
 PERHAPS = re.compile(r"\b(?:during (?:the|our|this) (?:\w+ )?(?:closure|shutdown)|re-?opened|if|unless|may be|might|in case|weather permitting|could be|subject to|depending|refund|policy|registration|enrol+ment|deadline|deliver(?:y|ies)|orders?|pick-?up|ship(?:s|ping)?|instead|new (?:time|hours|day|location)|moves?|moving|moved|locations?)\b", re.I)
 ASIDE = re.compile(r"\b(?:kitchen|offices?|box office|parking|garage|patio|rooftop|roof|deck|shop|store|lobby|front desk|dining(?: room)?|gym|road|street|entrance|elevator|(?:bath|rest)rooms?|post office|bank|city hall|lunch|brunch|breakfast|happy hour|day ?care|visitors? center|hours|menu|walk-?ins?|tickets?|sales?|pools?|(?:ice )?rinks?|trails?|playgrounds?|courts?|sauna|clinic)\b", re.I)
@@ -124,18 +127,31 @@ def _on(month, day, year, first):
     return None
 
 
+def _month(said):
+    return int(said) if said.isdigit() else MONTHS.index(said[:3].lower()) + 1
+
+
+def _year(text, at, month):
+    """The year of a date that stands only where a span ends: "January 19 thru March 16, 2013", "January 7 - 30, 2016"."""
+    while n := _NEXT.match(text, at):
+        if n["y"]:
+            return n["y"]
+        at = n.end()
+    return str(int(n["y"]) - (month > _month(n["m"] or n["m2"]))) if (n := _ENDS.match(text, at)) else None
+
+
 def _spots(text, first):
     """Where a text names days: [(from, to, the days, or None where the weekday is another year's, whether they are a whole month)]."""
     spots = []
     free = lambda m: not any(a < m.end() and m.start() < b for a, b, *_ in spots)
-    month = lambda m: int(m["m"]) if m["m"].isdigit() else MONTHS.index(m["m"][:3].lower()) + 1
+    month = lambda m: _month(m["m"])
     for m in _NTH.finditer(text):
         if begin := _on(month(m), 1, None, first):
             some = [d for n in range(monthrange(begin.year, begin.month)[1]) if (d := begin + timedelta(n)).weekday() == WEEK.index(m["w"][:3].lower())]
             spots.append((m.start(), m.end(), {some[{"1": 0, "f": 0, "2": 1, "s": 1, "3": 2, "t": 2, "4": 3, "l": -1}["4" if m["n"].lower() == "fourth" else m["n"][0].lower()]]}, False))
     for p in (_WRITTEN, _TURNED, _SHORT):
         for m in filter(free, p.finditer(text)):
-            if not (on := _on(month(m), int(m["d"]), m["y"], first)):
+            if not (on := _on(month(m), int(m["d"]), m["y"] or _year(text, m.end(), month(m)), first)):
                 continue
             told = next((WEEK.index(w[:3].lower()) for w in (m["w"], m["w2"]) if w), None)
             week = re.search(r"\bweek of (?:\w+day,? )?$", text[:m.start()], re.I)
@@ -154,6 +170,8 @@ def _spots(text, first):
         if begin := _on(month(m), 15, None, first):
             spots.append((m.start(), m.end(), {begin}, False))
     for m in filter(free, _WHOLE.finditer(text)):
+        if m["m"].lower() in ("jan", "april", "may", "june", "august") and not m["y"] and m.start() == m.start("m") and _SOMEBODY.match(text, m.end()):
+            continue  # "Jan Zach Memorial Award", "April Smith"
         if (m["m"].lower() not in ("may", "march", "mar") or m["m"][0].isupper()) and (begin := _on(month(m), 1, m["y"], first)):
             spots.append((m.start("m"), m.end(), {begin + timedelta(n) for n in range(monthrange(begin.year, begin.month)[1])}, True))
     for m in filter(free, _THE.finditer(text)):
@@ -182,7 +200,7 @@ def marked(text, first):
             days[last[0]] |= {begin + timedelta(n) for n in range(1, (max(on) - begin).days + (not until))}
         elif begin and re.search(r"\bbetween\s*$", last[1], re.I) and re.fullmatch(r"\s*(?:and|&)\s*(?:the\s+)?", between, re.I) and 0 < (min(on) - begin).days < 100:
             days[last[0]] |= {begin + timedelta(n) for n in range(1, (max(on) - begin).days + 1)}
-        elif begin and between.strip() and re.fullmatch(rf"{_AND}(?:on\s+|then\s+|again\s+)?", between, re.I):
+        elif begin and between.strip() and re.fullmatch(rf"{_AND}(?:on\s+|then\s+|again\s+)?", between, re.I) and not ("/" in between and _TIMED.match(text, b)):
             days[last[0]] |= on
         else:
             letter = chr(ord(MONTH if whole else DAY) + len(days))
@@ -192,9 +210,19 @@ def marked(text, first):
     return out + text[at:], days
 
 
+_TIMED = re.compile(r"\s*\(\s*(?:open\s+)?\d{1,2}(?::\d\d)?\s*[ap]\.?m?\b", re.I)
+
+
+def _entries(text, days):
+    """A line that holds several days with what is on them, cut where the next day begins: "Fri, Dec 25 \u00b7 Closed New Year's Eve \u00b7 Thu, Dec 31 \u00b7 Dinner
+    only", "Closed Christmas Day / New Year's Eve (11am-10pm)"."""
+    text = re.sub(rf"(?<=\w)\s+(?=({_D})\W{{1,4}}({_D}))", lambda m: " | " if days[m[1]] and days[m[1]] == days[m[2]] else m[0], text)
+    return re.sub(rf"\s+/\s+(?={_D})|(?<={_D})\s+/\s+(?=[A-Z])", " | ", text)
+
+
 def _clauses(text):
     """A line cut where one thing ends and the next begins: "closed until the 4th, coming back on the 5th" says two things."""
-    parts = [x for x in re.split(r"(?<=[.!?;])\s+|\s*[|\u2022\u00b7;*\u2600-\u27bf\U0001f300-\U0001faff]+\ufe0f?\s*|\s+(?=but\b)|\s+(?=\()", text) if x and x.strip()]
+    parts = [x for x in re.split(r"(?<=[.!?;])\s+|\s*[|\u2022\u00b7;*\u2600-\u27bf\U0001f300-\U0001faff]+\ufe0f?\s*|\s+(?=but\b)|\s+(?=\()|(?<=\)),\s+", text) if x and x.strip()]
     bare = lambda x: not re.sub(rf"{_DM}|\b(?:on|the|and|at)\b|[\W\d]|\b[ap]\.?m\b", "", x, flags=re.I) and re.search(_DM, x)
     says = lambda x: any(p.search(x) for p in (NONE, CLOSED, BREAK, CANCELLED, BACK, START))
     k = 0
@@ -241,12 +269,13 @@ _NAMED = re.compile(r"(?<![,;:!?.(/|&\u2013\u2014-])\s(?!(?:is|are|be|was|has|ha
 def _out(part, marks, days, ahead):
     """The evenings that "closed", "no class" or "cancelled" with these days takes out, and whether it says until when."""
     named = set().union(*(days[m] for m in marks))
+    on = {WEEK.index(w[:3].lower()) for w in re.findall(rf"\b{_W}", re.sub(_DM, " ", part), re.I)}
     a = re.search(rf"\b(until|till?|through|thru)\s+(?:on\s+|the\s+)?({_DM})", part, re.I)
-    if a and len(marks) == 1:  # "closed until January 5", "no classes through the 3rd"
-        return ({d for d in ahead if d <= max(days[a[2]])} if a[1].lower().startswith("th") else {d for d in ahead if d < min(days[a[2]])}), True
+    if a and len(marks) == 1:  # "closed until January 5", "no classes through the 3rd", "closed Mondays & Tuesdays through December 15"
+        last = max(days[a[2]]) if a[1].lower().startswith("th") else min(days[a[2]]) - timedelta(1)
+        return {d for d in ahead if d <= last and (not on or d.weekday() in on)}, True
     if len(named) == 1 and (a := re.search(rf"\b(starting|beginning|from|as of|after|since)\s+(?:on\s+)?{_D}", part, re.I)):
         return {d for d in ahead if d > min(named) or d in named and a[1].lower() != "after"}, False
-    on = {WEEK.index(w[:3].lower()) for w in re.findall(rf"\b{_W}", re.sub(_DM, " ", part), re.I)}
     return {d for d in named if d.weekday() in on} if on and any(m >= MONTH for m in marks) else named, True  # "closed Mondays in January"
 
 
@@ -255,9 +284,15 @@ def read(said, k, first, last, house=""):
     if len(said) > 700 or EMPTY.search(said) or re.fullmatch(r"\s*[^\s_-]+[_-]\S+[_-]\S+\s*", said):  # "closed-for-maintenance-01-dec" is the name of a picture
         return
     text, days = marked(said.replace("\u2019", "'"), first)
+    text = _entries(text, days)
+    ahead = {first + timedelta(n) for n in range((last - first).days + 1)}
+    if not days and (m := _WEEKLY.fullmatch(text)):
+        on = {WEEK.index(w[:3].lower()) for w in re.findall(rf"\b{_W}", m[1], re.I)}
+        yield Absence(k, frozenset(d for d in ahead if d.weekday() in on), "near", frozenset(), False, True, "off", said)  # "Tuesday, December 29", and below it "Closed Tuesdays"
+        return
     if not days and not ENDLESS.search(text) and not PAUSED.search(text):
         return
-    ahead, before, subject = {first + timedelta(n) for n in range((last - first).days + 1)}, None, ""  # before: whose the last sentence was; subject: what it was about
+    before, subject, since, last = None, "", None, None  # before: whose the last sentence was; subject: what it was about; since: the first day of that absence, last: the last one, where it says from when to when
     parts = list(_clauses(text))
     for n, part in enumerate(parts):
         marks, earlier, subject = re.findall(_DM, part), subject, part
@@ -278,10 +313,19 @@ def read(said, k, first, last, house=""):
         if (none or closed or off or cancelled) and not later:
             if not marks and not ENDLESS.search(part) or not none and ASIDE.search(part):
                 continue
+            if off and not (none or closed or cancelled) and _STAYS.search(part):
+                continue  # "For Winter Break, the Museum is open Monday & Tuesday, December 28 & 29"
+            if cancelled and not (none or closed or off or CANCELLED.search(part)) and _GRATIS.search(f"{earlier} {part}"):
+                continue  # "Admission is free on Mondays (excluding December 28)"
+            at = min(p.start() for p in (none, closed, off, cancelled) if p)
+            if rest := [m for m in marks if part.index(m) > at or len(days[m]) < 11]:
+                marks = rest  # "November 27 \u2013 December 31, closed Mondays through December 15": the first two are the season
             out, ends = (ahead, True) if not marks else _out(part, marks, days, ahead)
             if none:
                 x = re.match(rf"(?:(?!{_DM})[^,;:(!?])*", part[none.end():])[0]
                 about = _meant(x)
+                if re.match(r"\s*(?:more|further|other|additional)\b", x) and re.search(r"\bthis (?:week|month|year)\b|\bto(?:day|night)\b", x, re.I):
+                    continue  # "No more events this month", below the last one
                 if WITHOUT.match(x) or ASIDE.search(x) or not about & (GENERAL | ANYTHING) and _NAMED.search(re.sub(_DM, ",", part[:none.start()])):
                     continue
             if off and not (none or closed or cancelled) and not off[0].lower().endswith("off") and re.match(_FEASTS, off[0], re.I) and not re.search(r"\b(?:on|for|a|our|the)\s+$", part[:off.start()], re.I):
@@ -294,20 +338,27 @@ def read(said, k, first, last, house=""):
             else:
                 whose = "house" if closed and not cancelled and not none else "words" if about else "house" if WE.search(part) or off and re.match(_FEASTS, off[0], re.I) else "near"
                 sure = sure and not (whose == "house" and closed and _stranger(part[:closed.start()], house))
+            if closed and not none and (m := _ONLY.match(part, closed.end())):  # "closed for classes", and the party is on
+                whose, about = "words", words(m[1])
+            sure = sure and not (closed and _PARTLY.match(part, closed.end()))
             before = whose, about = whose, about if whose == "words" else frozenset()
+            since = min(out) if marks and out else None
+            last = max(out) if since and (re.search(rf"{_DM}{_TO}{_DM}", part) or any(len(days[m]) > 2 for m in marks)) else None
             sure = sure and (ends or bool(ENDLESS.search(part))) and not (closed and (_HOURS.search(part[closed.end():]) or OPEN.search(part)))
         elif marks and LASTLY.search(part):
             day = min(set().union(*(days[m] for m in marks)))
             out, whose = {d for d in ahead if day < d <= date(day.year, 12, 31)}, "words" if about else "near"
         elif marks and (back or start):
             m = back or start
+            if back and m[0].lower().endswith("back") and not re.search(_DM, part[m.end():]) and not re.match(rf"\W*(?:on|from|starting|beginning|as of)?\s*{_DM}(?!')", part, re.I):
+                continue  # "the New Year's Early Bird Social Hour is back!"
             after = re.search(_DM, part[m.end():]) or re.search(_DM, part)
             between = re.sub(r"\b(?:starting |beginning )?at \d{1,2}(?::\d\d)?\s*[ap]\.?m\b\.?", "", part[m.end():m.end() + after.start()], flags=re.I)
             at_once = after.start() > 0 and re.fullmatch(r"(?:(?!\bat\b)[^\d$]){0,40}", between)  # "resumes at 9 on December 30" is about an hour
             if not days[after[0]] or ASIDE.search(f"{earlier} {part}" if not about else part) or not back and (not at_once or re.search(r"\b(?:shows?|events?|performances?)\W+(?:start|begin)", part, re.I)):
                 continue
             day = min(days[after[0]])
-            out, sure = {d for d in ahead if d < day}, sure and bool(at_once or not re.search(_DM, part[m.end():]))
+            out, sure = {d for d in ahead if d < day and (not back or since is None or d >= since)}, sure and bool(at_once or not re.search(_DM, part[m.end():]))
             if back and not about and not before and not part[:back.start()].strip() and earlier[-1:] == " " and not any(p.search(earlier) for p in (WE, CLOSED, BREAK, CANCELLED, _EVERY)):
                 about = _meant(earlier)  # "Coming in January: Figure Study ", and cut off from it "returns January 6"
             about = frozenset() if about <= ANYTHING else about  # "back open for regular service"
@@ -327,6 +378,10 @@ def read(said, k, first, last, house=""):
                     whose, about, many = "words", frozenset({"class"}), True
             if (day - first).days > (75 if back else 45):
                 continue
+            if back and last and last < day - timedelta(4):  # "CLOSED from 12/25-1/1 and will REOPEN on 1/12": what of the days between?
+                if between_ := frozenset(d for d in out & ahead if d > last):
+                    yield Absence(k, between_, whose, about, many, False, how, said)
+                out = {d for d in out if d <= last}
             if not back and (whole := [m for m in re.findall(_DM, part[:m.start()]) if m >= MONTH]):
                 out &= set().union(*(days[m] for m in whole))
         else:
@@ -335,9 +390,14 @@ def read(said, k, first, last, house=""):
             yield Absence(k, frozenset(out & ahead), whose, about, many, sure, how, said)
 
 
+_ONLY = re.compile(r"\s+(?:to|for) (?:all |our |regular |group |weekly |dance |any )*(class(?:es)?|lessons?|trivia|bingo|karaoke|comedy|open mic|live music)\b", re.I)
+_PARTLY = re.compile(r"\s+(?:to|for) (?:the |our |all )*(?:dine|dining|walk-?ins?|lunch|brunch|breakfast|(?:regular|normal|usual|general|ordinary) (?!class|lesson)\w+)", re.I)  # and may be open for a party
 _HOURS = re.compile(rf"{_DM}\W{{0,3}}(?:(?:from|open)\s+)?(?:noon|\d{{1,2}}(?::\d\d)?\s*(?:[ap]\.?m\b)?)\s*(?:-|\u2013|\u2014|\bto\b)\s*(?:midnight|close|late|\d{{1,2}}(?::\d\d)?\s*[ap]\.?m\b)", re.I)  # a day with hours of its own
 _STATE = re.compile(rf"{_DM}\W{{0,4}}(?:(?:we are|we're|we will be|is|are|will be)\s+)?(?:closed|open|normal|regular|noon|\d{{1,2}}(?::\d\d)?\s*(?:[ap]\.?m\b\.?)?\s*(?:-|\u2013|\u2014|\bto\b))", re.I)  # a day, and right behind it what it is like
 _STATED = re.compile(rf"{_DM}\W{{0,4}}(?:(?:we are|we're|we will be|is|are|will be)\s+)?$", re.I)
+_STAYS = re.compile(r"\b(?:is|are|be|stays?|staying|remains?|remaining|we're) open\b", re.I)
+_GRATIS = re.compile(r"\b(?:admission|entry|parking|tickets?) (?:is|are) (?:free|half|discounted)|\bfree (?:admission|entry|parking)\b|\bdiscount", re.I)
+_WEEKLY = re.compile(rf"\W*(?:we(?:'re| are) )?closed (?:on |every )?({_W}(?:\s*(?:,|&|and)\s*{_W})*)\W*", re.I)
 _OURS = re.compile(rf"\W*(?:(?:and|then|but|the|our)\s+)*(?:{WE.pattern})\W*(?:(?:will|shall|are|is|be|plan to|'ll)\W*)*", re.I)
 _HINT = re.compile(r"\b(?:no|not|won't|isn't|aren't|don't|doesn't|closed|closure|dark|break|recess|hiatus|vacation|pause[d]?|hold|off|cancel\w*|postponed|suspended|skip\w*|except\w*|exclud\w*|return\w*|resum\w*|re-?(?:open|start|conven|commenc)\w*|back|again|start\w*|begin\w*|kick\w*|commenc\w*|first|next|last|further notice|time being|indefinitely)\b", re.I)
 
@@ -355,6 +415,11 @@ def told(said, first, last, house=""):
         x = x.replace("\u2019", "'")
         if not _HINT.search(x) or _STATUS.fullmatch(x) and len(_states(said[max(k - 1, 0):k + 2])) > 1:
             continue
+        if re.match(r"[a-z]", x) and BACK.search(x):  # "Regular", "hours", "will resume on Monday, January 4", in three lines
+            for y in reversed(said[max(0, k - 3):k]):
+                if len(y) > 40 or re.search(r"[.!?:]\W*$", y):
+                    break
+                x = f"{y} {x}"
         if len(x) < 60 and not marked(x, first)[1]:  # "December 24", and below it "Closed"
             off = any(p.search(x) for p in (NONE, CLOSED, BREAK, CANCELLED))
             if off and x.rstrip().endswith(":"):
@@ -414,7 +479,10 @@ def takes(away, name, day, looked_up=False):
 _STATUS = re.compile(r"\W*(?:event |show )?(sold|cancel|postpone|reschedule|members)(?:[ -]?out|[l ]?ed|d| only)?\W*", re.I)
 _EVERY = re.compile(rf"\b(?:every|each)\s+(?:week|{_W})|\bweekly\b|\b(?:mon|tues|wednes|thurs|fri|satur|sun)days\b", re.I)
 _TICKETED = re.compile(r"\b(?:closed (?:to|for) (?:the |our )?(?:public|regular|normal|usual)\b.*\b(?:ticket\w*|guests?)|open (?:only|exclusively) (?:to|for))\b", re.I)  # "closed for regular service and open for ticketed guests"
-_LABEL = re.compile(r"\W*(?:(?:this |tonight's )?(?:event|show|class|concert|session|performance)?\s*(?:has been |have been |is |was )?)(?:cancel+ed|postponed)\b[^.]{0,50}\W*|[^.]{0,60}[:(\u2013\u2014-]\s*(?:cancel+ed|postponed)\W*", re.I)
+THIS_OFF = re.compile(r"\W*(?:this|tonight['\u2019]s) (?:date|night|event|show|evening|game|edition|class|concert|session|performance|meetup|occurrence) (?:has been|is|was) (?:cancel+ed|postponed|called off)\b", re.I)
+_SOLE = r"\W*(?:(?:this |tonight's )?(?:event|show|class|concert|session|performance)?\s*(?:has been |have been |is |was )?)(?:cancel+ed|postponed)\b[^.]{0,50}\W*"
+LABEL = re.compile(_SOLE, re.I)  # "Cancelled" in a line of its own
+_LABEL = re.compile(rf"{_SOLE}|[^.]{{0,60}}[:(\u2013\u2014-]\s*(?:cancel+ed|postponed)\W*", re.I)
 
 
 def names(absence, name):
