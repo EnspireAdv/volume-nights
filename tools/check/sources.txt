@@ -1,0 +1,52 @@
+# Whose pages a website's are. What isn't named here is a house's or an organizer's own site when all its evenings are at one or two places, and
+# somebody else's list when they are at more (source.py). A name also stands for everything below it: libnet.info is every library there.
+#
+# house      several rooms or branches of one house
+# maker      runs the evenings itself, in other people's rooms: a quiz company, a league
+# seller     sells the tickets, for that very evening
+# official   a city, a library, a university, a park: they hold their evenings themselves
+# visitors   a tourist board or a district, which enters what houses and ticket feeds send it; like a list, not proof on its own (rule 6)
+# list       somebody who collects evenings from everywhere; not proof on its own (rule 6)
+# one        websites of one publisher, which copy from each other and count as one source
+
+house    | mastrosrestaurants.com unitedskates.com tickets.citywinery.com citywinery.com improv.com improvtx.com emporiumarcadebar.com eatdrink33.com snakesandlattes.com
+house    | newyorkcomedyclub.com comedycellar.com thecomedystore.com grislypearstandup.com thepit-nyc.com publicrecords.nyc birdlandjazz.com bluenotejazz.com smallslive.com
+house    | lezinque.com stonebrewing.com brasstapbeerbar.com sunkingbrewing.com pinballz.com kavaandcompany.com mcmenamins.com casino.hardrock.com artisnaples.org
+house    | hotelcongress.com unionstagepresents.com pabsttheatergroup.com cervantesmasterpiece.com larimerlounge.com nashville.zanies.com fitzgeraldsnightclub.com
+house    | elevenwinery.com borealisonaurora.com coldtownetheater.com portland5.com theniletheater.com masqueradeatlanta.com properhotel.com blumenthalarts.org
+house    | laphil.com carnegiehall.org bam.org lacma.org frick.org msg.com dallasarboretum.org fairparkdallas.com trulucks.com dallassymphony.org zingari.com
+house    | themab.org sonyhall.com thecastro.com cafedunord.com 3dollarbillbk.com bigarts.org operanaples.org floridarep.org gggp.org sfcm.edu speakeasygo.com
+
+maker    | geekswhodrink.com challengeentertainment.com nyctrivialeague.com americaspubquiz.com cringe.com paintingwithatwist.com crowdwork.com allstarentertainmentky.com
+maker    | espn.com nhl.com nba.com thepwhl.com readingrhythms.co reading-rhythms.com unpluggedcommons.com spunknyc.com littlerockroadrunners.com fleetfeet.com
+maker    | atlantatrackclub.org shop.philadelphiarunner.com run-detroit.com sandiegorunningco.com columbusrunning.com marathonsports.com runpacers.com bacds.org bfms.org
+maker    | portlandcountrydance.org nashvillesocial.org memphisbluessociety.com kbsblues.com louisvillelaughs.com salsawithsenoraandjig.com popscenepresents.com
+maker    | trumba.com mfpinball.org montereycontradance.org trapkaraoke.com sickening.events writersgarret.org mercuryeastpresents.com apeconcerts.com showboxpresents.com 313presents.com
+maker    | paperheartsbooks.com naplesbigband.com brooklyncontra.org montereycontradance.org philharmonia.org nights.themellowsf.com sfballet.org litquake.org
+
+seller   | eventbrite.com ticketmaster.com ticketmaster.evyy.net ticketweb.com axs.com etix.com tixr.com dice.fm link.dice.fm ra.co posh.vip shotgun.live seetickets.us
+seller   | eventim.us leapevents.com spkeasy.com prekindle.com humanitix.com ticketleap.com simpletix.com tickettailor.com universe.com buytickets.at purplepass.com
+seller   | acmeticketing.com exploretock.com resy.com partiful.com luma.com lu.ma feverup.com theticketing.co loop1tickets.com arts-people.com punchpass.com hi.events
+seller   | seatengine.com showclix.com vivenushop.com bookwhen.com
+
+official | gov nycgovparks.org libnet.info bibliocommons.com libcal.com edu mdpls.org houstonlibrary.org thelibrarydistrict.org prattlibrary.org spl.org nypl.org bklynlibrary.org
+visitors | visitphoenix.com fortworth.com experiencecolumbus.com visitdenver.com austintexas.org meetboston.com visitokc.com iloveny.com visitmilwaukee.org visithoustontexas.com
+visitors | visitmarcoislander.com govisitmarcoisland.com visitnaplesfl.com visitflorida.com playparadisecoast.com downtownatl.com experiencescottsdale.com arlington.org
+visitors | visitballard.com thesanantonioriverwalk.com yerbabuena.org dtphx.org downtownboston.org memphistravel.com visitoceanside.org downtownindy.org
+visitors | downtowntucson.org visitelpaso.com choose901.com seemonterey.com oldmonterey.org midtownatl.com visitpa.com visitindiana.in.gov
+visitors | universitycity.org nationallanding.org downtowndallas.com downtownhouston.org balboapark.org sandiego.org virginia.org washington.org uptowncharlotte.com
+visitors | wynwoodmiami.com miamiandbeaches.com downtownokc.com deepellumtexas.com lajollabythesea.com sanjose.org downtownelpaso.com visitjacksonville.com
+visitors | gotolouisville.com downtowntempe.com atpearl.com libertystation.com visittucson.org downtownmemphis.com discoversantaclara.org fifthavenuesouth.com
+visitors | santacruz.org arts4mc.org littlerock.com harvardsquare.com visitdetroit.com baltimore.org dtjax.com coralgables.com
+
+list     | trivianearme.net sffmc.org hotelcasamunras.com openmikes.org salsavida.com denveropenmic.pages.dev grass.camp 19hz.info funcheap.com lamag.com 7x7.com
+list     | atlantamusicguide.com gulfsider.com riverwestcurrents.org queersocialclub.com westseattleblog.com okcjazz.life 901today.com eastsidemusicscene.com comedy.vegas
+list     | dancemanhattan.com mkemeetups.com dancersgroup.org ilovememphisblog.com luckymanonline.com lavishvegas.com modernvegas.com montereycountyweekly.com
+list     | montereycountynow.com montereybayparent.com whatsupmonterey.com ediblemontereybay.com missionlocal.org chicagogallerynews.com happeningnext.com allevents.in
+list     | hashnyc.com nycnoise.com newyorkfamily.com qns.com gaycitynews.com lgbtbrooklyn.org littlerocksoiree.com matternews.org paloaltoonline.com
+list     | thesocialbook.com sdtechscene.org sosayweallonline.com wgcu.org secretparty.io eventsta.com kxci.org tangomontereybay.com californiabluegrass.org timessquares.nyc
+list     | instagram.com facebook.com google.com yahoo.com resident-advisor.net bandsintown.com songkick.com meetup.com pools.events mahjnearme.com
+
+one      | qns.com newyorkfamily.com gaycitynews.com amny.com brooklynpaper.com longislandpress.com bronxtimes.com caribbeanlifenews.com
+one      | montereycountyweekly.com montereycountynow.com
+one      | ticketmaster.com iloveny.com bandsintown.com songkick.com livenation.com ticketweb.com
