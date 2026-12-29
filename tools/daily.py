@@ -23,6 +23,7 @@ ROOT = TOOLS.parent
 WORK = ROOT / "work"
 PAGE, OUT = WORK / "nights", WORK / "out"  # the branch "nights" as it is, and what this morning finds
 LAST = date(2027, 1, 24)  # the last morning that was agreed on
+OWN = Path(__file__).read_bytes()  # this very program, as it was started
 BY = ["-c", "user.name=Morning reading", "-c", "user.email=reading@volume-nights.invalid"]  # nobody's own name on a public page
 
 
@@ -85,6 +86,8 @@ def ready():
     """The latest program in place, and the last reading in PAGE."""
     fetch()
     run("git", "merge", "-q", "--ff-only", "origin/main")
+    if Path(__file__).read_bytes() != OWN:  # this program, too, is newer now, and the new one goes on from here
+        sys.exit(subprocess.call([sys.executable, "-X", "utf8", __file__, *sys.argv[1:]], creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)))
     if not (PAGE / ".git").exists():
         run("git", "worktree", "prune")
         run("git", "worktree", "add", "-q", "--force", "--detach", PAGE, "origin/nights")
@@ -101,6 +104,14 @@ def read(*only):
     return run(sys.executable, "-X", "utf8", "-m", "gather", "nights", "--out", OUT, "--before", PAGE, "--more", 0, *only, at=TOOLS, minutes=150).splitlines()[0]
 
 
+def put_right():
+    """What somebody read on the places' own pages and wrote down in corrections.json is put right in the new lists as well."""
+    try:
+        return run(sys.executable, "-X", "utf8", "corrections.py", OUT, at=TOOLS).splitlines()[-1]
+    except Failed as e:  # the reading is worth more than a correction
+        return f"no corrections: {e}"
+
+
 def publish(line):
     """One more commit on the branch, on top of whatever has come there since this morning."""
     fetch()
@@ -115,7 +126,8 @@ def due():
     """Whether this morning still needs its reading."""
     now = datetime.now().astimezone()
     five = now.replace(hour=5, minute=0, second=0, microsecond=0)
-    at = datetime.fromisoformat(json.loads((PAGE / "index.json").read_text(encoding="utf-8"))["at"].replace("Z", "+00:00"))
+    index = json.loads((PAGE / "index.json").read_text(encoding="utf-8"))
+    at = datetime.fromisoformat(index.get("read", index["at"]).replace("Z", "+00:00"))  # a correction since then is no reading (corrections.py)
     return at < five <= now
 
 
@@ -129,7 +141,8 @@ def morning():
         if things(OUT) * 2 < before:
             line = f"far less than last time, so the last reading stays: {line}"
         else:
-            for old in PAGE.glob("more-*.json"):  # a city that has no big night any more
+            line = f"{line}, {put_right()}"
+            for old in (*PAGE.glob("more-*.json"), *PAGE.glob("corrections.txt")):  # a city that has no big night any more, and yesterday's corrections
                 old.unlink()
             shutil.copytree(OUT, PAGE, dirs_exist_ok=True)
     except Failed as e:
