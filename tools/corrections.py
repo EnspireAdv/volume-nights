@@ -83,8 +83,10 @@ def right(row, now, first):
         new[0] = (date.fromisoformat(now["night"]) - first).days
     if isinstance(now.get("hour"), list):
         some = [written(hour) for hour in now["hour"]]
-        new[2] = ", ".join(some[:-1]) + " and " + some[-1]
-        new[8], new[9] = number(now["hour"][0]), number(now["hour"][-1]) + 0.75
+        start, last = number(now["hour"][0]), number(now["hour"][-1])
+        last += 24 * (last < start)  # a late show after midnight still belongs to this evening
+        new[2] = ", ".join(some[:-1]) + " and " + some[-1] + " AM" * (last > 24)
+        new[8], new[9] = start, last + 0.75
     elif "hour" in now:
         start = number(now["hour"])
         new[2], new[8], new[9] = written(now["hour"]), start, start + 0.75
