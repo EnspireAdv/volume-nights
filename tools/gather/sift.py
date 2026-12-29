@@ -42,7 +42,7 @@ YOUNG = re.compile(r"\b(kid|child|teen|youth|toddler|infant|preschool|tween|fami
 GROWN = re.compile(r"\b(adult|all ages|everyone|public|community|general|anyone|senior|21|18)", re.I)
 OURS = re.compile(r"\b(student|faculty|staff|employee|undergrad|graduate|alumni|current)", re.I)
 FAR = re.compile(r"\b(online|virtual|zoom|webinar|livestream|web ?ex|teams meeting|youtube|facebook live)\b", re.I)
-OUT = re.compile(r"\b(lights|zoo|garden|hike|parade|fireworks|drive[- ]thru|ice rink|skating|stargazing|walk|bike ride|run club|night market|farmers'? market|outdoors?)\b", re.I)
+OUT = re.compile(r"\b(lights|zoo|garden|hike|parade|fireworks|drive[- ]thru|ice rink|skating|stargazing|walk|bike ride|run club|night market|farmers'? market|outdoors?|block party|street (fest(ival)?|fair|party))\b", re.I)
 WEEKLY = re.compile(r"\b(weekly|every (mon|tues|wednes|thurs|fri|satur|sun)day|(mon|tues|wednes|thurs|fri|satur|sun)days|(monday|tuesday|wednesday|thursday) nights?)\b", re.I)
 # A room of a house, and words that stand where the name of a house should.
 ROOM = re.compile(r"\b(rooms?|stage|screen|galler(y|ies)|pavilion|plaza|lounge|patio|tap ?room|upstairs|downstairs|rooftop|terrace|lobby|studio|auditorium|floor|level|foyer|courtyard|classroom|library|cellar|basement|mezzanine|education center|back ?yard|(living|front|back) room|parlor|loft|garage)\b", re.I)
@@ -60,6 +60,13 @@ IN_TOWN = re.compile(r"(?P<town>[A-Z][\w .'\u2019-]{2,28}), (?P<state>(?:[A-Z][a
 SPORT = re.compile(r"\b(basketball|hockey|football|tennis|gymnastics|volleyball|wrestling|swimming|soccer|baseball|softball|lacrosse|golf|track|rowing|squash|fencing)\b", re.I)
 # What stands where the place should: a telephone number, a map's coordinates, an hour, an address on the web, the piece of a sentence.
 VAIN = re.compile(r"\W*(\(?\d{3}\)?[-. ]+\d{3}[-. ]\d{4}|-?\d+\.\d{4,}\W+-?\d+\.\d{4,}|\d{1,2}(:\d\d)?\s*[ap]\.?m\.?|(https?:)?//.*|\([^()]*\)|in[- ]?(store|person)|full venue|location in rsvp|see .*\b(link|description|details|website)\b.*|the .*\bare)\W*", re.I)
+# what begins by day and is still on in the evening belongs to the evening, however early it began: a street party from four in the morning to nine at night is something to go to at six.
+# opening hours, the kitchen's specials and a day full of football look just the same, though, so the name has to say what one would go for. six hours of music are still music, and a party may go on all day
+PLAYS_ON = re.compile(r"\b(live|djs?|karaoke|trivia|bingo|open mic|jazz|blues|bluegrass|trio|quartet|quintet|band|concerts?|comedy|comedians?|drag|burlesque|salsa|bachata|swing|danc(e|es|ing)|mahjong|games? night|show ?tunes|piano|acoustic|after dark|rave|techno|house music|disco|orchestra|symphony)\b", re.I)
+ALL_DAY = re.compile(r"\b(part(y|ies)|bash|\w*fest|festival|rave|gala|day one|industry night|pop-?up|celebration|day ?club|marathon|hair of the dog)\b", re.I)
+ITS_EVE = re.compile(r"\bnew year['\u2019]?s?['\u2019]? eve\b|\bnye\b", re.I)
+BY_DAY = re.compile(r"\b(football|nfl|nba|nhl|bowl|game ?day|(watch|viewing) part(y|ies)|tacos?|food trucks?|brunch|tastings?|menu|hours|open 12|open calls?|class(es)?|workshops?|rehearsals?|kids?|children|famil(y|ies)|funday|afternoon|matinees?|lunch|terms|conditions|reservations?|registration|to be announced|auditions?|tours?|lessons?|camps?|sale|closed)\b", re.I)
+OPEN_LATE = re.compile(r"\brink\b|\bflower show\b|^(gallery|arts|civic|community|museum|square|market) .*\bfirst fridays?\b|^museum .*\b(late hours|open late)\b|^garden .*\b(christmas|holiday|winter)\b", re.I)  # what stands in front is the kind of house: in a bar, the first Friday is a price
 SHUT = re.compile(r"\b(library|city hall|recreation|community (center|room)|senior center|museum)\b", re.I)  # they stay dark on Christmas Day and on New Year's Day, whatever the calendar repeats
 HOUSE = re.compile(r".*\b(church|cathedral|synagogue|temple|chapel|hall|theat(er|re)|cent(er|re)|auditorium|library|school|h\.s\.|museum|park|club|bar|cafe|brewery|arena|stadium|pavilion|lounge|tavern|saloon|winery|vineyards?)[^,]*, (?P<town>[^,]+)(, [A-Z]{2})?", re.I)
 # What calendars write when nobody gave a name.
@@ -207,10 +214,38 @@ def called(key, link, name, where, was=None):
     return name, where
 
 
+def slipped(e, kind):
+    """"9am to 2am": nobody dances for seventeen hours, so this is nine at night. On the first of January some do, unless they call it a night."""
+    h, long = e.start.hour + e.start.minute / 60, (e.end - e.start).total_seconds() / 3600 if e.end else 0
+    if kind not in ("electronic", "club") or not 5 <= h <= 10.5 or not 15 <= long <= 22 or not (kind == "electronic" or ALL_DAY.search(e.title) or PLAYS_ON.search(e.title) or re.search(r"\bnight\b", e.title, re.I)):
+        return False
+    return (e.start.month, e.start.day) != (1, 1) or bool(re.search(r"\bnight\b", e.title, re.I))
+
+
+def till_noon(e, source, h, long):
+    """Clubs that dance until noon, and a last evening that somebody wrote a day too late: when it begins is what counts. Ten to twelve hours are a house that is open, and no event."""
+    if h < 17 or not 12 < long <= 36 or source["kind"] in ("museum", "library", "games") or e.again and not source.get("dated") and not e.sure:
+        return False
+    return not re.search(r"\b(pass(es)?|package|overnight|sleep-?overs?|camp\w*|adoration|retreat|\d+[- ](weeks?|days?))\b", e.title, re.I) and not BY_DAY.search(e.title)
+
+
+def goes_on(e, source, long):
+    """Is this, begun by day, still something to go to in the evening? The name says so, or a list that names nothing but parties."""
+    if source["kind"] == "electronic":
+        return True
+    if BY_DAY.search(e.title) or e.again and not source.get("dated") and not e.sure:
+        return False  # the week of a bar as somebody wrote it down: "3 to 7" stands beside the trivia, and means the happy hour
+    if (e.start.month, e.start.day) == (12, 31) and ITS_EVE.search(e.title) and e.start.hour + long > 24:
+        return True
+    return bool(ALL_DAY.search(e.title) or long <= 6 and (PLAYS_ON.search(e.title) or re.search(r"\d ?[ap]m\b", e.title, re.I)))
+
+
 def sift(e, place, source, first, nights, why):
     """One event as (row, how good a find, what kind), or None. source: name, kind, lat, lon, whether many places share it, and the towns around."""
     key, city = place[0], place[1]
     told = f"{e.title} {e.kinds}"
+    if slipped(e, source["kind"]):
+        e = replace(e, start=e.start + timedelta(hours=12))
     day, h = (e.start.date() - first).days, e.start.hour + e.start.minute / 60
     if h < 4:
         h, day = h + 24, day - 1
@@ -364,20 +399,22 @@ def sift(e, place, source, first, nights, why):
     walk_in = re.search(r"\b(market|lights|lantern|festival|fair|skating|ice rink|exhibit\w*|open studios?|art walk|happy hour|jam|carnival)\b", told, re.I)
     weekend = e.start.weekday() >= 5
     if h < (14 if weekend or holiday else 16.5):
-        if not ((walk_in or e.sure) and 3 <= long <= 14 and h + long >= 19):
+        closes = h + long
+        drop_in = (walk_in or e.sure or OPEN_LATE.search(f"{source['kind']} {told}")) and 3 <= long <= 14 and closes <= 23.99
+        if closes < 19 or not (drop_in or closes <= 28.5 and goes_on(e, source, long)):
             return no("over before the evening")
-        opens, closes = 17, h + long
-        start, h, end = f"Open to {clock(e.end)}", 17.0, closes - 0.75
-        if not 17.5 <= closes <= 23.99:
-            return no("over before the evening")
+        until = clock(e.end) + (" AM" if closes >= 24 else "")
+        start, h, end = (f"Open to {until}", 17.0, closes - 0.75) if drop_in or h < 14 else (f"{clock(e.start)} to {until}", h, closes - 0.75)
     else:
         start, end = clock(e.start), h + 0.75
         if h > 25.5:
             return no("deep in the night")
-        if long > 10:
+        if long > 10 and source["kind"] != "electronic" and not (h < 16.5 and long <= 16 and goes_on(e, source, long)) and not till_noon(e, source, h, long):
             return no("not an hour")
         if walk_in and long >= 2.5 and h + long < 27.5:
             start, end = f"{start} to {clock(e.end)}", h + long - 0.75
+        elif h < 16.5 and 19 <= h + long <= 28.5 and goes_on(e, source, long):  # somebody may still come at seven
+            start, end = f"{start} to {clock(e.end)}{' AM' if h + long > 24 else ''}", h + long - 0.75
 
     where = e.venue or source["many"] and e.beside or source["name"]
     if not (source["many"] or e.sure) and e.venue:

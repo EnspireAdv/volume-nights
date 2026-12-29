@@ -414,9 +414,8 @@ def offered(x):
     n = []
     for o in offers:
         for k in ("lowPrice", "price", "highPrice"):
-            v = re.sub(r"[^\d.]", "", str(o.get(k) if o.get(k) is not None else ""))
-            if v and v != ".":
-                n.append(float(v) if v.count(".") < 2 else 0)
+            said = html.unescape(str(o.get(k) if o.get(k) is not None else ""))
+            n += [float(v.replace(",", "")) for v in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?", said)]  # "15 \u2013 22" are two prices
     if n:
         return "Free" if max(n) == 0 else f"${min(n):g} - ${max(n):g}"
     return "Free" if str(x.get("isAccessibleForFree")).lower() == "true" else ""
@@ -1258,7 +1257,7 @@ def nineteen(web, region, first, last, zone):
         cells = [c.replace("</td>", "") for c in re.split(r"<td[^>]*>", row, flags=re.I)[1:]]
         if len(cells) < 4:
             continue
-        when = re.search(r"\((\d{1,2})(?::(\d\d))?\s*([ap])m", cells[0], re.I)
+        when = re.search(r"\((\d{1,2})(?::(\d\d))?\s*([ap])m(?:\s*[-\u2013]\s*(\d{1,2})(?::(\d\d))?\s*([ap])m)?", cells[0], re.I)
         day = re.search(r"(20\d\d)/(\d\d)/(\d\d)", row)
         what = re.search(r"<a[^>]*href=['\"]([^'\"]+)['\"][^>]*>(.*?)</a>\s*(?:@\s*(.*))?$", cells[1].strip(), re.S | re.I)
         if not when or not day or not what:
@@ -1269,9 +1268,12 @@ def nineteen(web, region, first, last, zone):
         m = re.match(r"(.*?)\s*\(([^()]*)\)\s*$", venue)
         if m:
             venue, town = m[1], m[2]
-        start = datetime(d.year, d.month, d.day, h, int(when[2] or 0))  # one in the morning is one in the morning of that day
+        start, end = datetime(d.year, d.month, d.day, h, int(when[2] or 0)), None  # one in the morning is one in the morning of that day
+        if when[4] and h < 17:  # what begins by day may still be on in the evening
+            end = start.replace(hour=int(when[4]) % 12 + 12 * (when[6].lower() == "p"), minute=int(when[5] or 0))
+            end += timedelta(end <= start)
         if first <= d <= last + timedelta(1):
-            out.append(Event(plain(what[2]), venue, start, None, html.unescape(what[1]), plain(cells[3]).split("|")[0].strip(), "electronic, dj, " + plain(cells[2]), "", town))
+            out.append(Event(plain(what[2]), venue, start, end, html.unescape(what[1]), plain(cells[3]).split("|")[0].strip(), "electronic, dj, " + plain(cells[2]), "", town))
     return out
 
 

@@ -1612,3 +1612,17 @@ miami/https://www.eventbrite.com/o/on-the-b-side | The B Side | - | -
 miami/https://www.eventbrite.com/o/on-the-b-side | Mellow Dramatic | Mellow Dramatic Mondays Open Mic Poetry Party | Katz Lounge, North Miami
 miami/https://www.eventbrite.com/o/on-the-b-side | .* | = | Katz Lounge, North Miami
 unexpectedproductions.org | .*Jules Maes.* | = | Jules Maes Saloon
+mfpinball.org | League schedule | - | -
+monterey/https://app.matchplay.events | LMF\b(?!.*league).* | \g<0>, the youth pinball league | Lynn's Arcade
+monterey/https://app.matchplay.events | MF Strikes\W* | MF Strikes, a pinball tournament | Lynn's Arcade
+gabhall.com | Cover Story Acoustic | - | -
+garfieldconservatory.org | Art After Dark\b.* | - | -
+longwoodgardens.org | Taste of Christmas\b.* | - | -
+sunsetwalk.com | .* | - | -
+unitedskates.com/mlk-skating | .* | = | MLK Skating & Bowling Center
+san-francisco/ | (?i).*breakfast of champions 2027.* | - | -
+san-francisco/ | (?i).*sunrise street fest.* | Sunrise Street Fest | 11th Street, Folsom to Harrison
+san-francisco/ | @ F8 1192 Folsom.* | = | F8
+thegroundmiami.com | @ Terrace | - | -
+Goodsidepizza.com | (Today )?New Year's Eve\b.* | - | -
+theorbar.com | New Years Eve 26 | New Year's Eve | =

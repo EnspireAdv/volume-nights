@@ -4020,6 +4020,7 @@ san-diego | Warwick's | 32.8453,-117.2744 | bookstore
 san-diego | Whistle Stop | 32.7290,-117.1300 | bar
 san-diego | Wicked West | 32.7023,-117.1479 | party_and_event_planning
 san-diego | Winstons | 32.7471,-117.2507 | music
+san-francisco | 11th Street, Folsom to Harrison | 37.7712,-122.4132 | street
 san-francisco | 1015 Folsom | 37.7782,-122.4059 | club
 san-francisco | 111 Minna Gallery | 37.7873,-122.3995 | art_gallery
 san-francisco | 1111 Geary Boulevard | 37.7855,-122.4222 | gallery
@@ -4207,7 +4208,7 @@ san-francisco | The Hibernia | 37.7813,-122.4122 | music_venue
 san-francisco | The Independent | 37.7755,-122.4376 | music
 san-francisco | The Jay, Autograph Collection | 37.7947,-122.4007 | hotel
 san-francisco | The Knockout | 37.7451,-122.4200 | party_and_event_planning
-san-francisco | The Midway | 37.7822,-122.4183 | club
+san-francisco | The Midway | 37.7492,-122.3856 | club
 san-francisco | The Plough and Stars | 37.7832,-122.4606 | music
 san-francisco | The Polish Club | 37.7558,-122.4153 | civic_organization
 san-francisco | The Ramp | 37.7641,-122.3871 | bar
