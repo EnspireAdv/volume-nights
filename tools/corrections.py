@@ -33,6 +33,7 @@ for that very night, and because somebody opened that page and read it. What has
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
 """
 import argparse
+import functools
 import hashlib
 import json
 import re
@@ -49,6 +50,7 @@ DAYS = "Mon Tue Wed Thu Fri Sat Sun".split()
 OPENS = 50  # as many things as the app has up when it opens a night that holds more than a screen
 
 
+@functools.lru_cache(maxsize=None)  # the same names are asked for once per correction, 26 million times in all
 def plain(text):
     """A name without what may change from one reading to the next: capitals, accents of punctuation, a "the" in front."""
     return re.sub(r"^the ", "", " ".join(re.findall(r"[^\W_]+", re.sub(r"['\u2019]", "", text.lower()))))
