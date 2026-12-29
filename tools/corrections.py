@@ -11,7 +11,7 @@ for that very night, and because somebody opened that page and read it. What has
     nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Fri Sat"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
-            hour may be several, ["17:00", "19:15"], and "night": "2027-01-10" moves it to the night its page names
+            hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names
     says, link, read      the page's own words, the page, and when it was read
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
@@ -69,6 +69,8 @@ def right(row, now, first):
         if "to" in now:
             end = number(now["to"]) + 24 * (number(now["to"]) < start)
             new[2], new[9] = f"{new[2]} to {written(now['to'])}{' AM' if end > 24 else ''}", max(end - 0.75, start)
+    elif "open" in now:
+        new[2], new[8], new[9] = f"Open to {written(now['open'])}", 17.0, number(now["open"]) - 0.75
     for n, x in ((3, "title"), (4, "place"), (5, "price"), (7, "link")):
         new[n] = now.get(x, new[n])
     return new
