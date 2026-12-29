@@ -11,7 +11,8 @@ for that very night, and because somebody opened that page and read it. What has
     nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Fri Sat"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
-            hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names
+            hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names,
+            and "outdoors": false takes the weather away from what only sounds as if it were outside
     host    instead of nights, title, place and now: ["www-club-com.seatengine.com", "www.club.com"]. Every link of that city that leads to the first leads to the second,
             where the same pages stand under the place's own name
     add     instead of title, place and now: a listing the reading missed, for one night, {"loud": 97, "open": "21:00", "title": "...", "place": "...", "at": [...],
@@ -79,6 +80,8 @@ def right(row, now, first):
         new[2], new[8], new[9] = f"Open to {written(now['open'])}", 17.0, number(now["open"]) - 0.75
     for n, x in ((3, "title"), (4, "place"), (5, "price"), (7, "link")):
         new[n] = now.get(x, new[n])
+    if "outdoors" in now:
+        new[6] = new[6].replace("O", "") + "O" * now["outdoors"]
     return new
 
 
