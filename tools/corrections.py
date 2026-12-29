@@ -11,6 +11,7 @@ for that very night, and because somebody opened that page and read it. What has
     nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Mon"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
+            hour may be several, ["17:00", "19:15"], and "night": "2027-01-10" moves it to the night its page names
     says, link, read      the page's own words, the page, and when it was read
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
@@ -53,15 +54,21 @@ def written(clock):
     return f"{(h - 1) % 12 + 1}:{m:02d}"
 
 
-def right(row, now):
+def right(row, now, first):
     """The listing as it should be."""
     new = list(row)
-    if "hour" in now:
+    if "night" in now:
+        new[0] = (date.fromisoformat(now["night"]) - first).days
+    if isinstance(now.get("hour"), list):
+        some = [written(hour) for hour in now["hour"]]
+        new[2] = ", ".join(some[:-1]) + " and " + some[-1]
+        new[8], new[9] = number(now["hour"][0]), number(now["hour"][-1]) + 0.75
+    elif "hour" in now:
         start = number(now["hour"])
         new[2], new[8], new[9] = written(now["hour"]), start, start + 0.75
         if "to" in now:
             end = number(now["to"]) + 24 * (number(now["to"]) < start)
-            new[2], new[9] = f"{new[2]} to {written(now['to'])}{' AM' if end >= 24 else ''}", max(end - 0.75, start)
+            new[2], new[9] = f"{new[2]} to {written(now['to'])}{' AM' if end > 24 else ''}", max(end - 0.75, start)
     for n, x in ((3, "title"), (4, "place"), (5, "price"), (7, "link")):
         new[n] = now.get(x, new[n])
     return new
@@ -78,8 +85,8 @@ def packed(what):
 class City:
     """The list of one city together with the rest of its big nights, night by night."""
 
-    def __init__(self, folder, key, first):
-        self.key, self.first, self.file, self.more = key, first, folder / f"{key}.json", folder / f"more-{key}.json"
+    def __init__(self, folder, key, first, nights=45):
+        self.key, self.first, self.nights, self.file, self.more = key, first, nights, folder / f"{key}.json", folder / f"more-{key}.json"
         self.rows = json.loads(self.file.read_text(encoding="utf-8"))
         self.big = json.loads(self.more.read_text(encoding="utf-8")) if self.more.exists() else None
 
@@ -94,12 +101,22 @@ class City:
         for rows in [self.rows, *(night[0] for night in (self.big or {"nights": {}})["nights"].values())]:
             for n, row in enumerate(rows):
                 if row is old:
-                    if new is None:
+                    if new is None or new[0] != old[0]:
                         self.drop(old)
                         del rows[n]
                     else:
                         rows[n] = new
-                    return
+                    break
+        if new and new[0] != old[0]:
+            self.rows = sorted([*self.rows, new], key=lambda e: (e[0], e[1], e[3]))
+
+    def room(self, night):
+        """Whether something can be put onto a night: it has to be one of those the list holds, with less on than fits on a screen. A full one would have to be put in order anew."""
+        return 0 <= night < self.nights and sum(row[0] == night for row in self.every()) < areas.SCREEN
+
+    def has(self, new):
+        """Whether the same thing is up on that night already."""
+        return any(row[0] == new[0] and plain(row[3]) == plain(new[3]) and plain(row[4]) == plain(new[4]) for row in self.every())
 
     def drop(self, old):
         """Takes something out of the numbers of its night, before it leaves the list itself."""
@@ -141,8 +158,13 @@ class City:
             at.pop("m", None), at.pop("all", None)
 
 
-def told(row):
-    return " · ".join(x for x in (row[2], row[3], row[4], row[5]) if x)
+def told(row, day=None):
+    return " · ".join(x for x in (day and f"on {day}", row[2], row[3], row[4], row[5]) if x)
+
+
+def became(new, old, first):
+    """What it says now, with the night only where that is another one."""
+    return told(new, new[0] != old[0] and first + timedelta(new[0])) if new else "off"
 
 
 def put_right(folder, corrections, look=False):
@@ -153,15 +175,17 @@ def put_right(folder, corrections, look=False):
     for key in sorted({c["city"] for c in corrections}):
         if key not in index["cities"]:
             continue
-        city, before = City(folder, key, first), len(done)
+        city, before = City(folder, key, first, index["n"]), len(done)
         for c in (c for c in corrections if c["city"] == key):
             about, found = nights_of(c), False
             for row in city.every():
                 day = city.day(row)
                 if about(day) and plain(row[4]) == plain(c["place"]) and plain(row[3]) == plain(c["title"]) and c.get("hour", row[2]) == row[2]:
-                    new = None if c["now"] == "off" else right(row, c["now"])
+                    new = None if c["now"] == "off" else right(row, c["now"], first)
                     if new == row:
                         continue
+                    if new and new[0] != row[0] and (not city.room(new[0]) or city.has(new)):
+                        new = None  # not on this night in any case
                     city.change(row, new)
                     if new:
                         city.moved(new, c["now"].get("at"))
@@ -176,7 +200,7 @@ def put_right(folder, corrections, look=False):
         index["at"] = f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}"
         (folder / "index.json").write_text(packed(index), encoding="utf-8")
         head = "What was put right by hand in this reading, because the page itself says so for that very night: night | city | as it was read | now | the page's words | the page"
-        lines = [f"{day} | {key} | {told(old)} | {told(new) if new else 'off'} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
+        lines = [f"{day} | {key} | {told(old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
         (folder / "corrections.txt").write_text("\n".join([head, *lines]) + "\n", encoding="utf-8")
     return done, idle
 
@@ -189,8 +213,9 @@ def main():
     a = p.parse_args()
     corrections = json.loads((HERE / "corrections.json").read_text(encoding="utf-8"))
     done, idle = put_right(a.folder, corrections, a.look)
+    first = date.fromisoformat(json.loads((a.folder / "index.json").read_text(encoding="utf-8"))["first"])
     for c, key, day, old, new in done:
-        print(f"{c['nr']:4} {day} {key}: {told(old)}  ->  {told(new) if new else 'off'}")
+        print(f"{c['nr']:4} {day} {key}: {told(old)}  ->  {became(new, old, first)}")
     for c in idle:
         print(f"{c['nr']:4} found nothing: {c['city']}, {c['title']} @ {c['place']}, {c['nights']}")
     if a.record:
