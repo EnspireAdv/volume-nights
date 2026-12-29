@@ -74,10 +74,19 @@ class Pages(Web):
         for x in self.kept, self.why, self.opened, self.turn:
             x.clear()
 
+    def _turn(self, site):
+        """A site that has said no once isn't asked for another page that day."""
+        if site.get("no"):
+            raise Closed(f"{site['root']} said no")
+        super()._turn(site)
+
     def _read(self, url, accept, cap, send=None, **more):
         said = super()._read(url, accept, cap, send, **more)
-        if send is None and not url.endswith("/robots.txt"):
-            self.keep(said, url)
+        if not url.endswith("/robots.txt"):
+            if said[0] in (401, 403) and not self.shelf:
+                self._site(url)["no"] = True
+            if send is None:
+                self.keep(said, url)
         return said
 
     def keep(self, said, address):
