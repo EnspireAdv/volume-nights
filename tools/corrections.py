@@ -12,6 +12,8 @@ for that very night, and because somebody opened that page and read it. What has
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
             hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names
+    host    instead of nights, title, place and now: ["www-club-com.seatengine.com", "www.club.com"]. Every link of that city that leads to the first leads to the second,
+            where the same pages stand under the place's own name
     says, link, read      the page's own words, the page, and when it was read
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
@@ -110,7 +112,12 @@ class City:
                         rows[n] = new
                     break
         if new and new[0] != old[0]:
-            self.rows = sorted([*self.rows, new], key=lambda e: (e[0], e[1], e[3]))
+            self.put(new)
+
+    def put(self, new):
+        """Puts something into the list where its loudness and its name belong. Nothing else moves, for a big night counts its things by their places."""
+        n = next((n for n, row in enumerate(self.rows) if (row[0], row[1], row[3]) > (new[0], new[1], new[3])), len(self.rows))
+        self.rows.insert(n, new)
 
     def room(self, night):
         """Whether something can be put onto a night: it has to be one of those the list holds, with less on than fits on a screen. A full one would have to be put in order anew."""
@@ -145,7 +152,8 @@ class City:
         if self.big:
             for day, (rest, order, *_) in list(self.big["nights"].items()):
                 if len(order) <= areas.SCREEN:
-                    self.rows = sorted(self.rows + rest, key=lambda e: (e[0], e[1], e[3]))
+                    for row in rest:
+                        self.put(row)
                     del self.big["nights"][day]
         text = packed(self.rows)
         self.file.write_text(text, encoding="utf-8")
@@ -165,8 +173,27 @@ def told(row, day=None):
 
 
 def became(new, old, first):
-    """What it says now, with the night only where that is another one."""
-    return told(new, new[0] != old[0] and first + timedelta(new[0])) if new else "off"
+    """What it says now, with the night only where that is another one, and the link only where nothing else is."""
+    if not new:
+        return "off"
+    return f"leads to {new[7]}" if new[:7] == old[:7] else told(new, new[0] != old[0] and first + timedelta(new[0]))
+
+
+def rehost(city, c, done):
+    """The same pages under the place's own name, for whatever leads there, also where the listing was put right already."""
+    was, now = c["host"]
+    found = False
+    for row in city.every():
+        if re.match(rf"https?://{re.escape(was)}/", row[7]):
+            new = [*row[:7], re.sub(rf"^https?://{re.escape(was)}/", f"https://{now}/", row[7]), *row[8:]]
+            city.change(row, new)
+            n = next((n for n, x in enumerate(done) if x[4] is row), None)
+            if n is None:
+                done.append((c, city.key, city.day(row), row, new))
+            else:
+                done[n] = (*done[n][:4], new)
+            found = True
+    return found
 
 
 def put_right(folder, corrections, look=False):
@@ -178,7 +205,11 @@ def put_right(folder, corrections, look=False):
         if key not in index["cities"]:
             continue
         city, before = City(folder, key, first, index["n"]), len(done)
-        for c in (c for c in corrections if c["city"] == key):
+        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: "host" in c):
+            if "host" in c:
+                if not rehost(city, c, done):
+                    idle.append(c)
+                continue
             about, found = nights_of(c), False
             for row in city.every():
                 day = city.day(row)
@@ -219,7 +250,7 @@ def main():
     for c, key, day, old, new in done:
         print(f"{c['nr']:4} {day} {key}: {told(old)}  ->  {became(new, old, first)}")
     for c in idle:
-        print(f"{c['nr']:4} found nothing: {c['city']}, {c['title']} @ {c['place']}, {c['nights']}")
+        print(f"{c['nr']:4} found nothing: {c['city']}, {c.get('title') or c['host']} @ {c.get('place')}, {c.get('nights')}")
     if a.record:
         a.record.write_text(json.dumps([{"nr": c["nr"], "city": key, "night": str(day), "old": old, "new": new, "says": c["says"], "link": c["link"], "read": c["read"]} for c, key, day, old, new in done],
                                        ensure_ascii=False, indent=1), encoding="utf-8")
