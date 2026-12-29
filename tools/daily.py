@@ -24,6 +24,8 @@ ROOT = TOOLS.parent
 WORK = ROOT / "work"
 PAGE, OUT, RAW = WORK / "nights", WORK / "out", WORK / "raw"  # the branch "nights" as it is, what this morning finds, and that before anything is put right
 NOTES = WORK / "notes"  # what the rules say about tonight, for whoever mends them
+PAGES = WORK / "pages"  # the pages of the last four mornings, as they were answered, to try a change to the program on (kept.py)
+KEPT = date(2027, 1, 2)  # the last morning whose pages are kept: on that day the program changes
 LAST = date(2027, 1, 24)  # the last morning that was agreed on
 OWN = Path(__file__).read_bytes()  # this very program, as it was started
 BY = ["-c", "user.name=Morning reading", "-c", "user.email=reading@volume-nights.invalid"]  # nobody's own name on a public page
@@ -103,7 +105,17 @@ def read(*only):
     except Failed as e:
         print("No new forecasts:", e)
     shutil.rmtree(OUT, ignore_errors=True)
-    return run(sys.executable, "-X", "utf8", "-m", "gather", "nights", "--out", OUT, "--before", PAGE, "--more", 0, *only, at=TOOLS, minutes=150).splitlines()[0]
+    how = ["-m", "gather"]
+    try:
+        PAGES.mkdir(exist_ok=True)
+        for old in PAGES.iterdir():
+            if old.name[:10] <= str(date.today() - timedelta(4)):
+                old.unlink()
+        if date.today() <= KEPT and shutil.disk_usage(PAGES).free > 20 * 2**30:
+            how = ["kept.py", "keep", PAGES / f"{date.today()}{'-try' if only else ''}.pages"]
+    except OSError as e:
+        print("No pages are kept:", e)
+    return run(sys.executable, "-X", "utf8", *how, "nights", "--out", OUT, "--before", PAGE, "--more", 0, *only, at=TOOLS, minutes=150).splitlines()[0]
 
 
 def put_right():
@@ -205,6 +217,8 @@ def main():
     if line.startswith(("stopped", "no reading", "far less")):
         return True
     if not line.startswith(("nothing to do", "a try")):
+        if (pages := PAGES / f"{date.today()}.pages").exists():
+            note(f"pages kept: {pages.stat().st_size >> 20} MB", WORK / "log.txt")
         note(f"the rules on tonight: {judge()}", WORK / "log.txt")
 
 
