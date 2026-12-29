@@ -23,8 +23,9 @@ for that very night, and because somebody opened that page and read it. What has
             "price": "...", "link": "...", "outdoors": true}. It stays away as soon as the reading has it by itself, which its name or its link tells;
             "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front
     says, link, read      the page's own words, the page, and when it was read
-    why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind"
-    twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way
+    why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind". "" where the page gives no reason, null where nothing was called off and only the listing was wrong
+    twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way.
+            Or the title of the listing that stays, where it stands at another house or shares no word with this one. false: it isn't on at all
     moved   true where another "place" is not a better name but really somewhere else
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.

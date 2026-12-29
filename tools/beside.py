@@ -20,7 +20,8 @@ from gather import areas, kinds
 
 TWICE = re.compile(r"stands? (once more|beside|as)\b|\bsame (evening|night|show|event|thing|run|class|party|dinner|music|session|quiz|trivia|game|run)\b|(second|two|three) times?\b|twice|\bstays?\b"
                    r"|its own (row|line|listing)|\bis up\b", re.I)
-CANCELLED = re.compile(r"cancel|called off|postponed", re.I)
+CANCELLED = re.compile(r"cancel|called off|postponed|\bclos(ed|ing)\b|on (pause|break|hiatus)\b|dates off|\bno events? (on|this|until)\b|\bno (\w+ ){0,3}(trivia|shows?|class(es)?|danc(e|es|ing)|music|karaoke|bingo)\b"
+                       r"|\bno \w+ on (mon|tues|wednes|thurs|fri|satur|sun)day|\bnot on (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
 OUT = re.compile(r"(\d+) miles\b", re.I)  # beyond the reach of the city's list, and on all the same
 NEAR = 40  # farther away than that it isn't the house somebody took it for
 
@@ -55,8 +56,11 @@ def letters(city):
     return out
 
 
-def twin(city, old, plain):
-    """The listing that an evening stands under as well: at the same house, at the same time, or with that hour as its second show."""
+def twin(city, old, plain, named=True):
+    """The listing that an evening stands under as well: at the same house, at the same time, or with that hour as its second show. named: its title, where the correction tells."""
+    if isinstance(named, str):
+        same = [row for row in city.every() if row[0] == old[0] and plain(row[3]) == plain(named)]
+        return min(same, key=lambda row: abs(row[8] - old[8]), default=None)
     place, words = plain(old[4]), set(plain(old[3]).split())
     near = [row for row in city.every() if row[0] == old[0] and (abs(row[8] - old[8]) <= 1 or old[2] in re.findall(r"\d+:\d\d", row[2]) and " and " in row[2])
             and (plain(row[4]) in place or place in plain(row[4]))]
@@ -67,7 +71,7 @@ def twin(city, old, plain):
 def still(c):
     """Whether an evening that was taken off the list is on all the same."""
     far = OUT.search(c["says"])
-    return c.get("twin", bool(TWICE.search(c["says"])) or bool(far) and int(far[1]) <= NEAR)
+    return c.get("twin", int(far[1]) <= NEAR if far else bool(TWICE.search(c["says"])))
 
 
 def went(city, done, plain):
@@ -85,10 +89,11 @@ def went(city, done, plain):
             on = next((row for row in city.every() if str(city.day(row)) == now["night"] and (plain(row[3]), plain(row[4])) == (plain(title), plain(place))), None)
             how = ["at", now["night"], key(on[3], on[4])] if on else ["wrong"]
         elif new is None and still(c):
-            on = twin(city, old, plain)
+            on = twin(city, old, plain, c.get("twin")) if "twin" in c or not OUT.search(c["says"]) else None  # what lies too far away has no other listing here
             how = ["as", str(city.day(on)), key(on[3], on[4])] if on else ["as"]
         elif new is None:
-            how = ["off", c.get("why", "")] if "why" in c or CANCELLED.search(c["says"]) else ["wrong"]
+            off = c["why"] is not None if "why" in c else bool(CANCELLED.search(c["says"])) and not OUT.search(c["says"])
+            how = ["off", c.get("why") or ""] if off else ["wrong"]
         elif new[0] != old[0] or key(new[3], new[4]) != was:
             how = ["at" if c.get("moved") or new[0] != old[0] else "as", str(city.first + timedelta(new[0])), key(new[3], new[4])]
         if how:
