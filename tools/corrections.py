@@ -33,6 +33,7 @@ from gather.nights import folded
 
 HERE = Path(__file__).resolve().parent
 DAYS = "Mon Tue Wed Thu Fri Sat Sun".split()
+OPENS = 50  # as many things as the app has up when it opens a night that holds more than a screen
 
 
 def plain(text):
@@ -114,7 +115,7 @@ class City:
                     else:
                         rows[n] = new
                     break
-        if new and new[0] != old[0]:
+        if new and new[0] != old[0] and not self.behind(new):
             self.put(new)
 
     def put(self, new):
@@ -122,14 +123,17 @@ class City:
         n = next((n for n, row in enumerate(self.rows) if (row[0], row[1], row[3]) > (new[0], new[1], new[3])), len(self.rows))
         self.rows.insert(n, new)
 
+    def order(self, night):
+        """What a night that holds more than a screen has beside its list: the rest of its rows, then the numbers, kinds and parts of all of them, best first. None on any other."""
+        return (self.big or {"nights": {}})["nights"].get(str(night))
+
     def room(self, night):
-        """Whether something can be put onto a night: it has to be one of those the list holds, with less on than fits on a screen. A full one would have to be put in order anew."""
-        return 0 <= night < self.nights and sum(row[0] == night for row in self.every()) < areas.SCREEN
+        """Whether something can move to a night: it has to be one of those the list holds, with less on than fits on a screen, or else with an order it can stand in."""
+        return 0 <= night < self.nights and (bool(self.order(night)) or sum(row[0] == night for row in self.every()) < areas.SCREEN)
 
     def top(self, new, at):
         """Puts something onto a night that holds more than a screen, in front of everything else on it."""
-        night = (self.big or {"nights": {}})["nights"].get(str(new[0]))
-        if not night:
+        if not (night := self.order(new[0])):
             return False
         self.put(new)
         here = next(n for n, row in enumerate(row for row in self.rows if row[0] == new[0]) if row is new)
@@ -140,14 +144,24 @@ class City:
         parts.insert(0, part)
         return True
 
+    def behind(self, new):
+        """Puts something onto a night that holds more than a screen, right behind the ones it opens with."""
+        if not (night := self.order(new[0])):
+            return False
+        part, house = areas.Town(self.key).where(new, {})
+        rest, order, sorts, parts = night
+        for x, what in (order, sum(row[0] == new[0] for row in self.rows) + len(rest)), (sorts, kinds.kind(new, "other", house)), (parts, part):
+            x.insert(OPENS, what)
+        rest.append(new)
+        return True
+
     def has(self, new):
         """Whether the same thing is up on that night already."""
         return any(row[0] == new[0] and plain(row[3]) == plain(new[3]) and plain(row[4]) == plain(new[4]) for row in self.every())
 
     def drop(self, old):
         """Takes something out of the numbers of its night, before it leaves the list itself."""
-        night = (self.big or {"nights": {}})["nights"].get(str(old[0]))
-        if night:
+        if night := self.order(old[0]):
             rest, order, kinds, parts = night
             gone = next(n for n, row in enumerate([row for row in self.rows if row[0] == old[0]] + rest) if row is old)
             at = order.index(gone)
@@ -157,8 +171,7 @@ class City:
 
     def moved(self, row, at):
         """Writes down the part of the city that something is really in."""
-        night = (self.big or {"nights": {}})["nights"].get(str(row[0]))
-        if night and at:
+        if at and (night := self.order(row[0])):
             n = next(n for n, x in enumerate([x for x in self.rows if x[0] == row[0]] + night[0]) if x is row)
             part, _ = areas.Town(self.key).where(row, {row[4]: (tuple(at), "")})
             night[3][night[1].index(n)] = part
@@ -225,9 +238,7 @@ def added(city, c, first):
     if not 0 <= night < city.nights or city.has(new) or a.get("alone", True) and any(row[0] == night and row[7].split("?")[0] == new[7].split("?")[0] for row in city.every()):
         return None
     if not city.top(new, a["at"]):
-        if not city.room(night):
-            return None
-        city.put(new)
+        city.put(new)  # where exactly a screen is on, too: without an order the app has everything up
     return new
 
 
@@ -241,7 +252,7 @@ def put_right(folder, corrections, look=False):
             continue
         city, before = City(folder, key, first, index["n"]), len(done)
         mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
-        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: "host" in c):
+        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""))):  # what moves waits until its place is free
             if "host" in c:
                 if not rehost(city, c, done):
                     idle.append(c)
