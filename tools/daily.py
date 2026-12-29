@@ -5,7 +5,8 @@ nights on the branch "nights", where the app looks for them.
     python -X utf8 tools/daily.py --try   reads only Monterey and keeps it on this computer, to see whether everything is in place
 
 On Windows, tools/daily.ps1 sets it all up and lets it start by itself. Elsewhere it takes pip install -r tools/requirements.txt and a git
-that may push here. Its own things lie in work/. How every morning went is in work/log.txt, and in mornings.txt beside the nights.
+that may push here. Its own things lie in work/. How every morning went is in work/log.txt, and in mornings.txt beside the nights. Once
+everything is sent, the rules look at tonight's evenings (tools/check). What they say stays on this computer, in work/notes.
 """
 import argparse
 import json
@@ -15,13 +16,14 @@ import shutil
 import subprocess
 import sys
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 WORK = ROOT / "work"
 PAGE, OUT, RAW = WORK / "nights", WORK / "out", WORK / "raw"  # the branch "nights" as it is, what this morning finds, and that before anything is put right
+NOTES = WORK / "notes"  # what the rules say about tonight, for whoever mends them
 LAST = date(2027, 1, 24)  # the last morning that was agreed on
 OWN = Path(__file__).read_bytes()  # this very program, as it was started
 BY = ["-c", "user.name=Morning reading", "-c", "user.email=reading@volume-nights.invalid"]  # nobody's own name on a public page
@@ -169,6 +171,18 @@ def morning():
     return line
 
 
+def judge():
+    """The rules on tonight's evenings, as they are shown. They change nothing. The pages behind what isn't right are kept for a week, the notes for a month."""
+    try:
+        NOTES.mkdir(exist_ok=True)
+        for old in NOTES.iterdir():
+            if old.name[:10] < str(date.today() - timedelta(7 if old.suffix == ".zip" else 30)):
+                old.unlink()
+        return run(sys.executable, "-X", "utf8", "-m", "check", PAGE, NOTES, "--keep", at=TOOLS, minutes=30).splitlines()[-1]
+    except (Failed, OSError, IndexError) as e:
+        return f"no notes: {e}"
+
+
 def trial():
     ready()
     line = read("--only", "monterey")
@@ -188,7 +202,10 @@ def main():
         line = f"stopped: {e}"
     note(line, WORK / "log.txt")
     print(line)
-    return line.startswith(("stopped", "no reading", "far less"))
+    if line.startswith(("stopped", "no reading", "far less")):
+        return True
+    if not line.startswith(("nothing to do", "a try")):
+        note(f"the rules on tonight: {judge()}", WORK / "log.txt")
 
 
 if __name__ == "__main__":
