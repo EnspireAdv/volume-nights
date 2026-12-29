@@ -34,3 +34,4 @@
 2026-12-29 07:55 UTC  put right by hand: 919 listings off and 3410 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 08:02 UTC  put right by hand: 919 listings off and 3460 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 08:53 UTC  put right by hand: 931 listings off and 3966 with another hour, place or price, each because its page says so for that night (corrections.txt)
+2026-12-29 10:51 UTC  put right by hand: 1161 listings off and 4603 with another hour, place or price, each because its page says so for that night (corrections.txt)
