@@ -4,6 +4,9 @@
     python -X utf8 kept.py play FOLDER nights --out ...  reads what was kept in the files of a folder, and asks nobody
 
 A page that cannot be kept is no reason to stop: the reading then goes on as if this program were not there. The files stay on this computer.
+
+As long as it runs, a calendar that gives no answer keeps its evenings for WAIT mornings instead of nights.KEEP: about a hundred houses have been
+silent since Christmas, and on the morning of December 31 New Year's Eve would have lost them all at once.
 """
 import json
 import runpy
@@ -11,6 +14,8 @@ import sys
 import threading
 import zlib
 from pathlib import Path
+
+WAIT = 8
 
 
 def named(url, send=None):
@@ -103,14 +108,21 @@ def play(folder):
     web.Web.__init__, web.Web._read = init, read
 
 
+def wait():
+    from gather import nights
+    nights.KEEP = WAIT
+
+
 if __name__ == "__main__":
     how, where = sys.argv[1:3]
     sys.argv = ["gather", *sys.argv[3:]]
     if how == "play":
         play(where)
+        wait()
     else:
         try:
             keep(Path(where))
+            wait()
         except Exception:  # the reading is worth more than its pages; daily.py looks whether they are there
             pass
     runpy.run_module("gather", run_name="__main__", alter_sys=True)

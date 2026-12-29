@@ -33,7 +33,7 @@ Kava Lounge | club | https://kavalounge.com
 Coin-Op | games | https://www.coinopsd.com
 American Comedy Co. | comedy | https://www.americancomedyco.com
 The Comedy Store La Jolla | comedy | https://thecomedystore.com/la-jolla
-Mic Drop Comedy | comedy | https://www-micdropcomedysandiego-com.seatengine.com/events
+Mic Drop Comedy | comedy | https://www.micdropcomedysandiego.com
 National Comedy Theatre | comedy | https://www.nationalcomedy.com
 Mockingbird Improv | comedy | https://www.mockingbirdimprov.com
 Finest City Improv | comedy | https://www.finestcityimprov.com
@@ -400,9 +400,10 @@ The Duce | dance | https://www.theducephx.com
 Char's Has the Blues | music | https://charshastheblues.com
 Copper Blues | music | https://copperblueslive.com
 Womack | bar | https://www.thewomack.us
-Tempe Improv | comedy | https://www-tempeimprov-com.seatengine.com/events
+Tempe Improv | comedy | https://www.tempeimprov.com
 Stand Up Live | comedy | https://phoenix.standuplive.com/events
-CB Live | comedy | https://www.cblive.com
+Desert Ridge Improv | comedy | https://www.desertridgeimprov.com
+CB Live | comedy | https://phxrestaurant.cblive.com
 House of Comedy | comedy | https://az.houseofcomedy.net
 The Bridge Improv | comedy | https://www.thebridgeimprov.com
 Phoenix Theatre | theater | https://phoenixtheatre.com
@@ -756,7 +757,7 @@ Blackbox Theater | club | https://www.blackboxtheaterclt.com
 World Nightclub | club | https://www.worldclt.com
 The Scorpio | club | https://www.thescorpio.com
 Puerta | club | https://puertaclt.com
-The Comedy Zone | comedy | https://www-cltcomedyzone-com.seatengine.com/events
+The Comedy Zone | comedy | https://www.cltcomedyzone.com
 Charlotte Comedy Theater | comedy | https://charlottecomedytheater.com
 Blumenthal Arts | theater | https://www.blumenthalarts.org
 Theatre Charlotte | theater | https://theatrecharlotte.org
@@ -988,7 +989,7 @@ Supernova | club | https://www.supernovaseattle.com
 Century Ballroom | dance | https://centuryballroom.com
 Little Red Hen | dance | https://littleredhen.com
 Dance Underground | dance | https://www.dancegroundseattle.com
-Emerald City Comedy | comedy | https://www-emeraldcitycomedy-com.seatengine.com/events
+Emerald City Comedy | comedy | https://www.emeraldcitycomedy.com
 Laughs Comedy Club | comedy | https://www.laughscomedyclub.com
 Unexpected Productions | comedy | https://www.unexpectedproductions.org
 Jet City Improv | comedy | https://www.jetcityimprov.org
@@ -1050,7 +1051,7 @@ The Black Box | club | https://blackboxdenver.co
 Tracks | club | https://tracksdenver.com
 Temple | club | https://templedenver.com
 Comedy Works | comedy | https://www.comedyworks.com
-Denver Comedy Underground | comedy | https://www-denvercomedyunderground-com.seatengine.com/events
+Denver Comedy Underground | comedy | https://www.denvercomedyunderground.com
 Rise Comedy | comedy | https://risecomedy.com
 Bovine Metropolis | comedy | https://www.bovinemetropolis.com
 Chaos Bloom | comedy | https://www.chaosbloomtheater.com
@@ -1499,7 +1500,7 @@ Portal | music | https://www.portalky.com
 Clifton Center | music | https://cliftoncenter.org
 Art Sanctuary | arts | https://www.art-sanctuary.org
 Play Louisville | club | https://playdancebar.com/louisville
-Louisville Comedy Club | comedy | https://www-louisvillecomedy-com.seatengine.com/events
+Louisville Comedy Club | comedy | https://www.louisvillecomedy.com
 The Caravan | comedy | https://www.thecaravancomedy.com
 Actors Theatre | theater | https://www.actorstheatre.org
 Kentucky Performing Arts | theater | https://www.kentuckyperformingarts.org
@@ -1583,7 +1584,7 @@ Vagabond Players | theater | https://www.vagabondplayers.org
 Fells Point Corner Theatre | theater | https://www.fpct.org
 Baltimore Symphony Orchestra | music | https://www.bsomusic.org
 Lyric Baltimore | theater | https://www.lyricbaltimore.com
-Magooby's Joke House | comedy | https://www-magoobysjokehouse-com.seatengine.com/events
+Magooby's Joke House | comedy | https://www.magoobysjokehouse.com
 Baltimore Improv Group | comedy | https://www.bigimprov.org
 Port Comedy | comedy | https://www.portcomedy.com
 Baltimore Museum of Art | museum | https://artbma.org
@@ -1907,7 +1908,7 @@ This Is It! | bar | https://www.thisisitbar.com
 Landmark Lanes | games | https://www.landmarklanes.com
 Up-Down MKE | games | https://www.updownarcadebar.com/milwaukee
 @naples
-Off the Hook Comedy Club | comedy | https://www-offthehookcomedy-com.seatengine.com/events
+Off the Hook Comedy Club | comedy | https://www.offthehookcomedy.com
 Snappers Comedy Club | comedy | https://www.snapperscomedyclub.com/events
 Celebration Park | music | https://www.celebrationparknaples.com/events
 Sugarshack Downtown | music | https://www.sugarshackdowntown.com

@@ -3,7 +3,7 @@ listing https://mccollcenter.org https://mccollcenter.org/programs/events https:
 listing https://neighborhoodtheatre.com https://neighborhoodtheatre.com/calendar/ https://neighborhoodtheatre.com/event/corduroy-cadets-live-in-concert/ https://neighborhoodtheatre.com/event/tropidelic/ | Neighborhood Theatre | music | 35.23,-80.84 | 3/3 | 01-08 19:00 Donna the Buffalo @  | https://neighborhoodtheatre.com
 listing https://www.theatrecharlotte.org/ https://www.theatrecharlotte.org/season-99 https://www.theatrecharlotte.org/tickets | Theatre Charlotte | theater | 35.23,-80.84 | 1/1 | 01-22 19:30 Lost in Yonkers @  | https://theatrecharlotte.org
 page https://independentpicturehouse.org/upcoming-films/ | The Independent Picture House | cinema | 35.23,-80.84 | 58/100 | 01-01 16:05 Queen at Sea - 1/1/27 @ 4:05 pm @  | https://independentpicturehouse.org
-page https://www-cltcomedyzone-com.seatengine.com/events | The Comedy Zone | comedy | 35.23,-80.84 | 58/58 | 12-25 19:00 Closed @ The Comedy Zone - Charlotte | https://www-cltcomedyzone-com.seatengine.com/events
+page https://www.cltcomedyzone.com/calendar | The Comedy Zone | comedy | 35.23,-80.84 | 50/65 |  | https://www.cltcomedyzone.com
 squarespace https://themilestone.club/calendar | The Milestone | music | 35.23,-80.84 | 23/23 | 12-26 20:00 SIDEQUEST: TECHNO, BREAKS & ELECTRO ALL NIGHT with DJ RPG, F @  | https://www.themilestone.club
 tribe https://danielstoweconservancy.org | Daniel Stowe Garden | garden | 35.23,-80.84 | 9/13 | 12-24 17:00 Holidays at the Garden: Christmas Eve @  | https://www.dsbg.org
 tribe https://heistbrewery.com | Heist Brewery | brewery | 35.23,-80.84 | 3/5 | 01-03 18:00 HBBA: CLT Blues Society @ Barrel Arts Location | https://heistbrewery.com

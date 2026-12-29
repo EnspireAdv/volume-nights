@@ -1,7 +1,7 @@
 communico https://auroraco.libnet.info | Aurora Public Library | library | 39.73,-104.83 | 0/0 |  | https://www.auroralibrary.org
 listing https://comedyworks.com/ https://comedyworks.com/events?location=Downtown https://comedyworks.com/events?location=Landmark https://comedyworks.com/shows/calendar | Comedy Works | comedy | 39.74,-104.99 | 2/2 | 12-26 19:00 Cameron Esposito @ Comedy Works Downtown | https://www.comedyworks.com
 listing https://www.denverartmuseum.org/en https://www.denverartmuseum.org/en/calendar https://www.denverartmuseum.org/en/fundraising-events https://www.denverartmuseum.org/en/event-rental | Denver Art Museum | museum | 39.74,-104.99 | 1/2 | 12-29 17:30 DIVA After Dark with Sofia Young @ Hamilton Building, Level 1 | https://www.denverartmuseum.org
-page https://www-denvercomedyunderground-com.seatengine.com/events | Denver Comedy Underground | comedy | 39.74,-104.99 | 60/61 | 12-26 19:30 Secret Late Night Comedy Show! Plus Free Pizza! @ Denver Comedy Underground | https://www-denvercomedyunderground-com.seatengine.com/events
+page https://www.denvercomedyunderground.com/calendar | Denver Comedy Underground | comedy | 39.74,-104.99 | 57/57 |  | https://www.denvercomedyunderground.com
 page https://www.theorientaltheater.com | The Oriental Theater | music | 39.74,-104.99 | 15/15 | 12-27 19:00 2nd Annual Lemmy Kilmister Celebration of Life @  | https://www.theorientaltheater.com
 squarespace https://www.herbsbar.com/live-music-calendar-1 | Herb's | music | 39.74,-104.99 | 11/11 | 12-24 21:30 Dave Randon Trio @  | https://www.herbsbar.com
 tnew https://my.denverzoo.org | Denver Zoo | garden | 39.74,-104.99 | 136/229 | 12-24 18:00 Conservation Carousel @  | https://denverzoo.org

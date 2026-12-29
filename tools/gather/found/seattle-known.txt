@@ -4,7 +4,7 @@ page https://centuryballroom.com/calendar/ | Century Ballroom | dance | 47.61,-1
 page https://hiddenhall.com/events/calendar/ | Hidden Hall | music | 47.61,-122.33 | 51/51 | 12-26 20:00 TRUE LOVES with guests mega cat @ Nectar Lounge | https://hiddenhall.com
 page https://hiddenhall.com/events/calendar/ | High Dive | music | 47.61,-122.33 | 51/51 | 12-26 20:00 TRUE LOVES with guests mega cat @ Nectar Lounge | https://www.highdiveseattle.com
 page https://nectarlounge.com/events/calendar/ | Nectar Lounge | music | 47.61,-122.33 | 51/51 | 12-26 20:00 TRUE LOVES with guests mega cat @ Nectar Lounge | https://nectarlounge.com
-page https://www-emeraldcitycomedy-com.seatengine.com/calendar | Emerald City Comedy | comedy | 47.61,-122.33 | 57/59 | 12-24 18:00 Closed for Christmas @ Emerald City Comedy Club | https://www-emeraldcitycomedy-com.seatengine.com/events
+page https://www.emeraldcitycomedy.com/calendar | Emerald City Comedy | comedy | 47.61,-122.33 | 61/61 |  | https://www.emeraldcitycomedy.com
 tribe https://hugohouse.org | Hugo House | books | 47.61,-122.33 | 12/12 | 12-29 17:00 DUNE Mini-Comics Night @  | https://hugohouse.org
 tribe https://mohai.org | MOHAI | museum | 47.61,-122.33 | 3/4 | 01-14 18:00 Visible by Design: Rev. Samuel B. McKinney’s Fashion and Leg @ Faye G. Allen Grand Atrium | https://mohai.org
 tribe https://www.unexpectedproductions.org | Unexpected Productions | comedy | 47.61,-122.33 | 32/37 | 12-25 19:30 Improv Holiday Happy Hour 12/25 @ Unexpected Productions | https://www.unexpectedproductions.org

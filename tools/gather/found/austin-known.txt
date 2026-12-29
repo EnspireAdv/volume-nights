@@ -3,7 +3,7 @@ listing https://www.acllive.com https://www.acllive.com/events https://www.aclli
 listing https://www.acllive.com/stages/3ten https://www.acllive.com/events https://www.acllive.com/full-calendar https://www.acllive.com/events/venue/acl-live-at-3ten | 3TEN | music | 30.27,-97.74 | 3/3 | 12-26 20:00 Toadies @ ACL Live at The Moody Theater | https://3tenaustin.com
 listing https://www.thestoryoftexas.com https://www.thestoryoftexas.com/calendar/ | Bullock Museum | museum | 30.27,-97.74 | 1/2 | 01-03 17:00 H-E-B Free First Sunday @ Texas History Galleries | https://www.thestoryoftexas.com
 page https://eastaustincomedy.com | East Austin Comedy | comedy | 30.27,-97.74 | 21/21 | 12-24 19:00 Live Stand-Up Comedy, Thursday 7 PM @  | https://eastaustincomedy.com
-page https://www-capcitycomedy-com.seatengine.com | Cap City Comedy Club | comedy | 30.27,-97.74 | 103/104 | 12-26 19:00 Special Event: Aries Spears @ Cap City Comedy Club | https://www-capcitycomedy-com.seatengine.com
+page https://www.capcitycomedy.com/calendar | Cap City Comedy Club | comedy | 30.27,-97.74 | 110/111 |  | https://www.capcitycomedy.com
 page https://www.capcitycomedy.com | Cap City Comedy | comedy | 30.27,-97.74 | 103/104 | 12-26 19:00 Special Event: Aries Spears @ Cap City Comedy Club | https://www.capcitycomedy.com
 tnew https://my.thelongcenter.org | Long Center | theater | 30.27,-97.74 | 4/4 | 01-09 16:00 BHumn Arts Ensemble Presents @  | https://thelongcenter.org
 tnew https://tickets.zachtheater.org | ZACH Theatre | theater | 30.27,-97.74 | 10/33 | 12-26 19:00 A Christmas Carol @  | https://zachtheatre.org

@@ -4,7 +4,7 @@ listing https://everymantheatre.org https://everymantheatre.org/plays-events/ ht
 listing https://thecharles.com https://thecharles.com/events/ | The Charles Theatre | cinema | 39.29,-76.61 | 1/2 | 12-31 21:00 Batman (1966) @  | https://thecharles.com
 listing https://www.unioncraftbrewing.com https://www.unioncraftbrewing.com/visit https://www.unioncraftbrewing.com/events/pajama-pants-day | Union Craft Brewing | brewery | 39.29,-76.61 | 1/3 | 12-31 20:15 G.O.A.T Watch Party Ravens vs. Bengals @ UNION Craft Brewing | https://www.unioncraftbrewing.com
 page https://the8x10.com/ | The 8x10 | music | 39.29,-76.61 | 27/27 | 12-26 20:00 Left Bench & Friends @ The 8x10 | https://www.the8x10.com
-page https://www-magoobysjokehouse-com.seatengine.com/calendar | Magooby's Joke House | comedy | 39.29,-76.61 | 36/37 | 12-24 20:00 COMEDY CANTONESE Featuring Raanan Hershberg @ Magoobys Joke House | https://www-magoobysjokehouse-com.seatengine.com/events
+page https://www.magoobysjokehouse.com/calendar | Magooby's Joke House | comedy | 39.29,-76.61 | 38/39 |  | https://www.magoobysjokehouse.com
 tnew https://my.bsomusic.org | Baltimore Symphony Orchestra | music | 39.29,-76.61 | 13/21 | 01-01 20:00 Beethoven's Ninth: New Year's Celebration @  | https://www.bsomusic.org
 tribe https://catseyepub.com | Cat's Eye Pub | music | 39.29,-76.61 | 9/11 | 12-24 18:00 A Very Merry Matt Kelley @  | https://catseyepub.com
 tribe https://peabodyheightsbrewery.com | Peabody Heights Brewery | brewery | 39.29,-76.61 | 30/30 | 12-24 17:00 Craft & Beer Social Club @ Peabody Heights Brewery | https://www.peabodyheightsbrewery.com
