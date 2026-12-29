@@ -15,7 +15,8 @@ for that very night, and because somebody opened that page and read it. What has
     host    instead of nights, title, place and now: ["www-club-com.seatengine.com", "www.club.com"]. Every link of that city that leads to the first leads to the second,
             where the same pages stand under the place's own name
     add     instead of title, place and now: a listing the reading missed, for one night, {"loud": 97, "open": "21:00", "title": "...", "place": "...", "at": [...],
-            "price": "...", "link": "...", "outdoors": true}. Only where somebody asked for that very thing. It stays away as soon as the reading has it by itself
+            "price": "...", "link": "...", "outdoors": true}. It stays away as soon as the reading has it by itself, which its name or its link tells;
+            "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front
     says, link, read      the page's own words, the page, and when it was read
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
@@ -27,7 +28,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from gather import areas
+from gather import areas, kinds
 from gather.nights import folded
 
 HERE = Path(__file__).resolve().parent
@@ -125,6 +126,20 @@ class City:
         """Whether something can be put onto a night: it has to be one of those the list holds, with less on than fits on a screen. A full one would have to be put in order anew."""
         return 0 <= night < self.nights and sum(row[0] == night for row in self.every()) < areas.SCREEN
 
+    def top(self, new, at):
+        """Puts something onto a night that holds more than a screen, in front of everything else on it."""
+        night = (self.big or {"nights": {}})["nights"].get(str(new[0]))
+        if not night:
+            return False
+        self.put(new)
+        here = next(n for n, row in enumerate(row for row in self.rows if row[0] == new[0]) if row is new)
+        part, house = areas.Town(self.key).where(new, {new[4]: (tuple(at), "")})
+        rest, order, sorts, parts = night
+        order[:] = [here, *(n + (n >= here) for n in order)]
+        sorts.insert(0, kinds.kind(new, "seasonal" if new[6] else "other", house))
+        parts.insert(0, part)
+        return True
+
     def has(self, new):
         """Whether the same thing is up on that night already."""
         return any(row[0] == new[0] and plain(row[3]) == plain(new[3]) and plain(row[4]) == plain(new[4]) for row in self.every())
@@ -207,9 +222,12 @@ def added(city, c, first):
     a = c["add"]
     night = (date.fromisoformat(c["nights"][0]) - first).days
     new = right([night, a["loud"], "", "", "", "", "O" if a.get("outdoors") else "", "", 0, 0], a, first)
-    if not city.room(night) or city.has(new) or any(row[0] == night and row[7].split("?")[0] == new[7].split("?")[0] for row in city.every()):
+    if not 0 <= night < city.nights or city.has(new) or a.get("alone", True) and any(row[0] == night and row[7].split("?")[0] == new[7].split("?")[0] for row in city.every()):
         return None
-    city.put(new)
+    if not city.top(new, a["at"]):
+        if not city.room(night):
+            return None
+        city.put(new)
     return new
 
 
