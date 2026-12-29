@@ -21,7 +21,7 @@ for that very night, and because somebody opened that page and read it. What has
             where the same pages stand under the place's own name
     add     instead of title, place and now: a listing the reading missed, for one night, {"loud": 97, "open": "21:00", "title": "...", "place": "...", "at": [...],
             "price": "...", "link": "...", "outdoors": true}. It stays away as soon as the reading has it by itself, which its name or its link tells;
-            "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front
+            "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front, the loudest first
     says, link, read      the page's own words, the page, and when it was read
     why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind". "" where the page gives no reason, null where nothing was called off and only the listing was wrong
     twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way.
@@ -300,7 +300,7 @@ def put_right(folder, corrections, look=False):
             continue
         city, before = City(folder, key, first, index["n"]), len(done)
         mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
-        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""))):  # what moves waits until its place is free
+        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""), c.get("add", {}).get("loud", 0))):  # what moves waits until its place is free, and of what is added the biggest comes last, so it stands in front
             try:
                 found = mend(city, c, first, mended, done)
             except (AttributeError, KeyError, StopIteration, TypeError, ValueError) as e:  # a slip in one of them is no reason to go without the others
