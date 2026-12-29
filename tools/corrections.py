@@ -8,7 +8,7 @@ for that very night, and because somebody opened that page and read it. What has
 
     nr      its number, for the record
     city    as in the name of its list
-    nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Mon"}, without "on" for every one of them
+    nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Fri Sat"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
     now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
             hour may be several, ["17:00", "19:15"], and "night": "2027-01-10" moves it to the night its page names
@@ -40,7 +40,7 @@ def nights_of(c):
     n = c["nights"]
     if isinstance(n, list):
         return lambda day: str(day) in n
-    return lambda day: n["from"] <= str(day) <= n["to"] and n.get("on", DAYS[day.weekday()]) == DAYS[day.weekday()]
+    return lambda day: n["from"] <= str(day) <= n["to"] and DAYS[day.weekday()] in n.get("on", " ".join(DAYS))
 
 
 def number(clock):
