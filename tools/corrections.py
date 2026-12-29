@@ -21,7 +21,8 @@ for that very night, and because somebody opened that page and read it. What has
             where the same pages stand under the place's own name
     add     instead of title, place and now: a listing the reading missed, for one night, {"loud": 97, "open": "21:00", "title": "...", "place": "...", "at": [...],
             "price": "...", "link": "...", "outdoors": true}. It stays away as soon as the reading has it by itself, which its name or its link tells;
-            "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front, the loudest first
+            "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front, the loudest first,
+            or with "front": false behind the ones such a night opens with: an evening that the last lists had and this reading lost
     says, link, read      the page's own words, the page, and when it was read
     why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind". "" where the page gives no reason, null where nothing was called off and only the listing was wrong
     twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way.
@@ -167,11 +168,11 @@ class City:
         parts.insert(0, part)
         return True
 
-    def behind(self, new):
+    def behind(self, new, at=None):
         """Puts something onto a night that holds more than a screen, right behind the ones it opens with."""
         if not (night := self.order(new[0])):
             return False
-        part, house = areas.Town(self.key).where(new, {})
+        part, house = areas.Town(self.key).where(new, {new[4]: (tuple(at), "")} if at else {})
         rest, order, sorts, parts = night
         for x, what in (order, sum(row[0] == new[0] for row in self.rows) + len(rest)), (sorts, kinds.kind(new, "other", house)), (parts, part):
             x.insert(OPENS, what)
@@ -260,7 +261,7 @@ def added(city, c, first):
     new = right([night, a["loud"], "", "", "", "", "O" if a.get("outdoors") else "", "", 0, 0], a, first)
     if not 0 <= night < city.nights or city.has(new) or a.get("alone", True) and any(row[0] == night and row[7].split("?")[0] == new[7].split("?")[0] for row in city.every()):
         return None
-    if not city.top(new, a["at"]):
+    if not (city.top if a.get("front", True) else city.behind)(new, a["at"]):
         city.put(new)  # where exactly a screen is on, too: without an order the app has everything up
     return new
 
