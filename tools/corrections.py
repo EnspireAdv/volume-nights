@@ -10,7 +10,7 @@ for that very night, and because somebody opened that page and read it. What has
     city    as in the name of its list
     nights  the nights it is about: ["2026-12-29"], or {"from": "2026-12-28", "to": "2027-01-31", "on": "Mon"}, without "on" for every one of them
     title, place, hour    the listing as it was read. hour is left out where the night goes whatever the hour, and a listing that doesn't match is left alone
-    now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "..."}
+    now     "off", or what is right instead: {"hour": "19:30", "to": "21:30", "title": "...", "place": "...", "at": [latitude, longitude], "price": "...", "link": "..."}
     says, link, read      the page's own words, the page, and when it was read
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
