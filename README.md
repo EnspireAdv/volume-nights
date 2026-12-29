@@ -6,7 +6,7 @@ Every entry keeps the title its listing gave it and links to that listing. Nothi
 
 **The nights** are on the branch [`nights`](../../tree/nights), always only the latest reading:
 
-- `index.json`: when it was read, the first night, how much is on in every place on every night, and the evening weather
+- `index.json`: when it was read, the first night, how much is on in every place on every night, the evening weather, and for listings whose title or place was put right by hand the numbers of the names they had before (`s`), so that whoever keeps a mark on one finds it again
 - `<place>.json`: the things themselves, as `[night, how loud it may be, hours, title, venue, price, notes, link, starts, last hour worth going]`
 - `more-<place>.json`: the nights that hold more than 60 things, whole. For each of them what the list above leaves out, the numbers of all things from the best to the least (first those in the list, in its order, then the ones here), and for each its kind of evening and its part of the city, both by number, with the names, the middle of every part and the outlines of the counties beside them
 - `report.txt`: how each calendar did, what it cost, and why things were left out; `mornings.txt`: how the last readings went
