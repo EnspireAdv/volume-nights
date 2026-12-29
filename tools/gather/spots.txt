@@ -4100,7 +4100,7 @@ san-francisco | F8 | 37.7753,-122.4099 | club
 san-francisco | Fairfax Community Church | 37.9950,-122.5951 | dance
 san-francisco | Fairmont San Francisco | 37.7924,-122.4106 | hotel
 san-francisco | First Congregational Church | 37.9931,-122.5345 | community
-san-francisco | First United Methodist Church |  | dance
+san-francisco | First United Methodist Church | 37.4489,-122.1566 | dance
 san-francisco | Fluid510 | 37.8060,-122.2700 | lounge
 san-francisco | Forest Hill Christian Church | 37.7498,-122.4609 | community
 san-francisco | Fort Mason Center | 37.7414,-122.4467 | arts

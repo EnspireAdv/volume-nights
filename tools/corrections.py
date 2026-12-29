@@ -14,6 +14,8 @@ for that very night, and because somebody opened that page and read it. What has
             hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names,
             and "outdoors": false takes the weather away from what only sounds as if it were outside, "weekly": false the "every Thursday"
             from what runs for a few days only
+    then    what a weekly evening's page says holds for the weeks behind the end of the list as well: [{"on": "Tue Wed", "to": "2027-03-31", "hour": "8:00", "link": "https://..."}].
+            From the day after the last of its nights on, for as long as the same thing is read in the same words, hour and link, and no longer than "to"
     host    instead of nights, title, place and now: ["www-club-com.seatengine.com", "www.club.com"]. Every link of that city that leads to the first leads to the second,
             where the same pages stand under the place's own name
     add     instead of title, place and now: a listing the reading missed, for one night, {"loud": 97, "open": "21:00", "title": "...", "place": "...", "at": [...],
@@ -49,6 +51,11 @@ def nights_of(c):
     if isinstance(n, list):
         return lambda day: str(day) in n
     return lambda day: n["from"] <= str(day) <= n["to"] and DAYS[day.weekday()] in n.get("on", " ".join(DAYS))
+
+
+def again(c, day, row):
+    """Whether a weekly evening that was put right comes back on a later week, read just as it was then."""
+    return any(max(c["nights"]) < str(day) <= t["to"] and DAYS[day.weekday()] in t["on"] and (row[2], row[7]) == (t["hour"], t["link"]) for t in c.get("then", ()))
 
 
 def number(clock):
@@ -248,6 +255,34 @@ def added(city, c, first):
     return new
 
 
+def mend(city, c, first, mended, done):
+    """Does what one correction says, writes it down in done, and tells whether there was anything to do."""
+    if "host" in c:
+        return rehost(city, c, done)
+    if "add" in c:
+        if new := added(city, c, first):
+            done.append((c, city.key, city.day(new), None, new))
+        return bool(new)
+    about, found = nights_of(c), False
+    for row in city.every():
+        day = city.day(row)
+        if id(row) in mended:
+            continue
+        if plain(row[4]) == plain(c["place"]) and plain(row[3]) == plain(c["title"]) and (about(day) and c.get("hour", row[2]) == row[2] or again(c, day, row)):
+            new = None if c["now"] == "off" else right(row, c["now"], first)
+            if new == row:
+                continue
+            if new and new[0] != row[0] and (not city.room(new[0]) or city.has(new)):
+                new = None  # not on this night in any case
+            city.change(row, new)
+            if new:
+                mended.add(id(new))
+                city.moved(new, c["now"].get("at"))
+            done.append((c, city.key, day, row, new))
+            found = True
+    return found
+
+
 def put_right(folder, corrections, look=False):
     """Every listing that was put right: (the correction, its city, its night, the old row, the new one or None), and the corrections that found nothing."""
     index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
@@ -259,33 +294,11 @@ def put_right(folder, corrections, look=False):
         city, before = City(folder, key, first, index["n"]), len(done)
         mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
         for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""))):  # what moves waits until its place is free
-            if "host" in c:
-                if not rehost(city, c, done):
-                    idle.append(c)
-                continue
-            if "add" in c:
-                if new := added(city, c, first):
-                    done.append((c, key, city.day(new), None, new))
-                else:
-                    idle.append(c)
-                continue
-            about, found = nights_of(c), False
-            for row in city.every():
-                day = city.day(row)
-                if id(row) in mended:
-                    continue
-                if about(day) and plain(row[4]) == plain(c["place"]) and plain(row[3]) == plain(c["title"]) and c.get("hour", row[2]) == row[2]:
-                    new = None if c["now"] == "off" else right(row, c["now"], first)
-                    if new == row:
-                        continue
-                    if new and new[0] != row[0] and (not city.room(new[0]) or city.has(new)):
-                        new = None  # not on this night in any case
-                    city.change(row, new)
-                    if new:
-                        mended.add(id(new))
-                        city.moved(new, c["now"].get("at"))
-                    done.append((c, key, day, row, new))
-                    found = True
+            try:
+                found = mend(city, c, first, mended, done)
+            except (AttributeError, KeyError, StopIteration, TypeError, ValueError) as e:  # a slip in one of them is no reason to go without the others
+                print(f"{c.get('nr')} can't be read: {type(e).__name__}: {e}")
+                found = False
             if not found:
                 idle.append(c)
         if len(done) > before and not look:

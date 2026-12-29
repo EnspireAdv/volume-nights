@@ -12,7 +12,6 @@ tribe https://yaranyc.com | Yara | restaurant | 40.7565,-73.9662 | 12/12 | 12-29
 wix https://www.therosenyc.com/ | The Rose | restaurant | 40.745,-73.9942 | 2/2 | 12-25 21:00 +537 Reparto NYC: Christmas Edition @ The Rose NYC | http://Www.therosenyc.com/
 written http://tradesmanbar.com/ | Tradesman | bar | 40.7082,-73.9402 | 6/6 | 12-27 19:00 Trivia @  | http://www.tradesmanbar.com
 written http://www.UncleBarrys.com/ | Uncle Barry's | bar | 40.6813,-73.9773 | 6/6 | 12-30 20:00 TRIVIA @  | http://www.UncleBarrys.com/
-written http://www.areperaguacuco.com http://www.areperaguacuco.com/pages/events.html http://www.areperaguacuco.com/pages/visit.html | Arepera Guacuco | restaurant | 40.7046,-73.9247 | 6/6 | 12-30 19:30 Trivia Night @  | http://www.areperaguacuco.com
 written http://www.fieldprojectsgallery.com/ | Field Projects | gallery | 40.7501,-74.0042 | 1/1 | 01-10 23:59 OPEN CALL @  | http://fieldprojectsgallery.com/
 written https://87sussex.com/ https://87sussex.com/events/ | 87 Sussex | restaurant | 40.7144,-74.0374 | 1/1 | 12-31 17:00 Menus @  | http://www.87Sussex.com/
 written https://arnoristorante.com/ https://arnoristorante.com/events https://arnoristorante.com/events?source=pop_up&spot_id=11662&destination=events&promotion=nye_party | Arno | restaurant | 40.7535,-73.9883 | 1/1 | 12-31 16:00 Celebrate the New Year with us and join us on New Year's Eve @  | http://www.arnoristorante.com/

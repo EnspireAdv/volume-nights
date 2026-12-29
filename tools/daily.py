@@ -21,7 +21,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 WORK = ROOT / "work"
-PAGE, OUT = WORK / "nights", WORK / "out"  # the branch "nights" as it is, and what this morning finds
+PAGE, OUT, RAW = WORK / "nights", WORK / "out", WORK / "raw"  # the branch "nights" as it is, what this morning finds, and that before anything is put right
 LAST = date(2027, 1, 24)  # the last morning that was agreed on
 OWN = Path(__file__).read_bytes()  # this very program, as it was started
 BY = ["-c", "user.name=Morning reading", "-c", "user.email=reading@volume-nights.invalid"]  # nobody's own name on a public page
@@ -108,17 +108,35 @@ def put_right():
     """What somebody read on the places' own pages and wrote down in corrections.json is put right in the new lists as well."""
     try:
         return run(sys.executable, "-X", "utf8", "corrections.py", OUT, at=TOOLS).splitlines()[-1]
-    except Failed as e:  # the reading is worth more than a correction
+    except Failed as e:  # the reading is worth more than a correction, and half of the corrections would leave lists that no phone takes
+        shutil.rmtree(OUT, ignore_errors=True)
+        shutil.copytree(RAW, OUT)
         return f"no corrections: {e}"
 
 
-def publish(line):
-    """One more commit on the branch, on top of whatever has come there since this morning."""
+def take(folder):
+    """The lists of a folder in place of the ones on the branch, also where a city has no big night any more."""
+    for old in (*PAGE.glob("more-*.json"), *PAGE.glob("corrections.txt")):
+        old.unlink()
+    shutil.copytree(folder, PAGE, dirs_exist_ok=True)
+
+
+def keep(what):
+    run("git", "add", "-A", at=PAGE)
+    run("git", *BY, "commit", "-q", "-m", what, at=PAGE)
+
+
+def publish(line, new):
+    """What this morning found, on top of whatever has come to the branch since: first as it was read, so that everything put right can be taken back, then as it is shown."""
     fetch()
     run("git", "reset", "-q", "--soft", "origin/nights", at=PAGE)
+    at = f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC"
+    if new:
+        take(RAW)
+        keep(f"Read on {at}")
+        take(OUT)
     note(line, PAGE / "mornings.txt")
-    run("git", "add", "-A", at=PAGE)
-    run("git", *BY, "commit", "-q", "-m", f"Read on {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC", at=PAGE)
+    keep("What the places' own pages say, put right in the reading of this morning" if new else f"No reading on {at}")
     online("push", "-q", "origin", "HEAD:refs/heads/nights", at=PAGE)
 
 
@@ -135,19 +153,18 @@ def morning():
     ready()
     if not due():
         return "nothing to do, it is not five yet or today's reading is there"
-    before = things(PAGE)
+    before, new = things(PAGE), False
     try:
         line = read()
         if things(OUT) * 2 < before:
             line = f"far less than last time, so the last reading stays: {line}"
         else:
-            line = f"{line}, {put_right()}"
-            for old in (*PAGE.glob("more-*.json"), *PAGE.glob("corrections.txt")):  # a city that has no big night any more, and yesterday's corrections
-                old.unlink()
-            shutil.copytree(OUT, PAGE, dirs_exist_ok=True)
+            shutil.rmtree(RAW, ignore_errors=True)
+            shutil.copytree(OUT, RAW)
+            line, new = f"{line}, {put_right()}", True
     except Failed as e:
         line = f"no reading: {e}"
-    publish(line)
+    publish(line, new)
     return line
 
 

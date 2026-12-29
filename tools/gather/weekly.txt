@@ -27,8 +27,8 @@ monterey | https://aptosstbbq.com/events/ | Thu | 18:00-20:00 | Live music: Back
 monterey | https://aptosstbbq.com/events/ | Fri | 18:00-20:00 | Live music: Preacher Boy
 monterey | https://seascaperesort.com/eat-drink | out | Live Music
 monterey | https://seascaperesort.com/eat-drink | Fri | 17:30 | Live Music
-monterey | https://pgdance.org/calendar/ | out | .*
-monterey | https://pgdance.org/calendar/ | Sat | 19:00 | Dance Party
+monterey | https://sites.google.com/site/chdanceclub/ | out | .*
+monterey | https://sites.google.com/site/chdanceclub/ | Sat | 19:00-21:00 | Dance Party | Chautauqua Hall, Pacific Grove | $15, $10 for members, lesson at 6:00
 monterey | https://www.nahaumana.org/classes | out | .*
 monterey | https://www.tangomontereybay.com/ | out | .*
 monterey | https://www.tangomontereybay.com/ | Tue | 20:00 | Tango: Tuesday Practica | N Space Dance | $10
@@ -1193,6 +1193,7 @@ san-francisco | https://boardroomsf.com/events/ | out | (?i:.*(trivia).*)
 san-francisco | https://boardroomsf.com/events/ | Tue | 19:30 | Tequila Trivia Tuesdays
 san-francisco | https://www.fairmont-san-francisco.com/dine/tonga-room-hurricane-bar/ | out | (?i:(the )?island groove.*)
 san-francisco | https://www.fairmont-san-francisco.com/dine/tonga-room-hurricane-bar/ | Wed Thu Fri Sat | 19:00 | The Island Groove
+san-francisco | https://bacds.org/ical | out | Palo Alto Contra.*|New Year's Eve Contra Ball.*
 seattle | https://www.sarajevonightclub.com/events | out | (?i:(latin friday|sexy saturday).*)
 seattle | https://www.sarajevonightclub.com/events | Fri | 22:00 | Latin Fridays
 seattle | https://www.sarajevonightclub.com/events | Sat | 22:00 | Sexy Saturdays
