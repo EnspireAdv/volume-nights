@@ -27,6 +27,7 @@ for that very night, and because somebody opened that page and read it. What has
     twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way.
             Or the title of the listing that stays, where it stands at another house or shares no word with this one. false: it isn't on at all
     moved   true where another "place" is not a better name but really somewhere else
+    was     where a correction was changed after it had been live: the app's own numbers for the names that it gave before (beside.key), so that a phone knows the listing again
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
 """
@@ -321,6 +322,7 @@ def put_right(folder, corrections, look=False):
         (folder / "corrections.txt").write_text("\n".join([head, *lines]) + "\n", encoding="utf-8")
         try:
             beside.write(folder, [City(folder, key, first, index["n"]) for key in index["cities"]], index, done, plain)
+            (folder / "index.json").write_text(packed(index), encoding="utf-8")  # with the names that listings had before
         except (AttributeError, IndexError, KeyError, StopIteration, TypeError, ValueError) as e:  # the lists are worth more than what stands beside them
             print(f"nothing beside the lists: {type(e).__name__}: {e}")
             shutil.rmtree(folder / "beside", ignore_errors=True)

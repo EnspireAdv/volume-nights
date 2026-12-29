@@ -11,6 +11,9 @@ the app says nothing.
            "as", "2026-12-31", key       the same evening under its right name, or beside it under another one. Without the last two it is on, and that is all there is to say
 
 A key is what the app makes of a name and a place. Nothing here says who has saved what: that stays on the phone.
+
+index.json gets the shorter half of it, for the page itself: s of a city, {"its key now": "the keys it had before"}, so that a listing with a better name isn't new to
+somebody who has seen it, and what they kept or sent under the old name is still there.
 """
 import json
 import re
@@ -78,6 +81,9 @@ def went(city, done, plain):
     """What became of the listings that are gone from this city's list, one way or another."""
     out, there = [], {(row[0], key(row[3], row[4])) for row in city.every()}
     for c, _, day, old, new in done:
+        for name in c.get("was", []) if new else []:  # a name that an earlier correction gave it
+            if (new[0], name) not in there:
+                out.append([str(day), name, "as", str(city.first + timedelta(new[0])), key(new[3], new[4])])
         if old is None:
             continue
         was = key(old[3], old[4])
@@ -101,9 +107,22 @@ def went(city, done, plain):
     return out
 
 
+def names(gone):
+    """The names that a listing had before, for each of those that go by another one now: {its key: "the older keys"}. What has moved to another night or house stays out: that is news."""
+    out = {}
+    for day, was, how, *to in gone:
+        if how == "as" and len(to) == 2 and to[0] == day and to[1] != was:
+            out.setdefault(to[1], {})[was] = 1
+    return {now: " ".join(before) for now, before in sorted(out.items())}
+
+
 def write(folder, cities, index, done, plain):
-    """One file for every city, beside the lists."""
+    """One file for every city, beside the lists, and what the page itself needs of it in the index."""
     (folder / "beside").mkdir(exist_ok=True)
     for city in cities:
-        what = {"v": 1, "f": index["cities"][city.key]["f"], "k": letters(city), "went": went(city, [d for d in done if d[1] == city.key], plain)}
+        about = index["cities"][city.key]
+        what = {"v": 1, "f": about["f"], "k": letters(city), "went": went(city, [d for d in done if d[1] == city.key], plain)}
         (folder / "beside" / f"{city.key}.json").write_text(json.dumps(what, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        about.pop("s", None)
+        if known := names(what["went"]):
+            about["s"] = known
