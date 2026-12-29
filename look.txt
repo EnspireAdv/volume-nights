@@ -1,63 +1,92 @@
-59874 things to do in 37 places, 6763 calendars, 5330 of them with something on, 4126 at rest, {'asked': 9662, 'bytes': 328461841, 'asked to wait': 48, 'closed': 21}, 1472 seconds, 1057 MB of memory at most
+60822 things to do in 37 places, 6761 calendars, 5370 of them with something on, 0 at rest, {'asked': 23496, 'bytes': 843653901, 'asked to wait': 8, 'closed': 41}, 3500 seconds, 1150 MB of memory at most
 New since the look of 2026-12-26:
 
 == nights that lost more than a fifth: 0
 
-== calendars that hold much less than before: 5
+== calendars that hold much less than before: 10
+12-29 51, then 0: chicago page https://www.rosaslounge.com/ 
 12-27 43, then 0: atlanta written https://www.americandive.com/ https://www.americandive.com/live-music-downtown-atlanta/ https: 
+12-29 24, then 0: los-angeles page https://www.thecomedychateau.com/ 
+12-29 21, then 0: new-york page https://nitehawkcinema.com/prospectpark/ 
 12-27 17, then 0: boston spothopper https://biltmoretavern.com/events 
 12-28 14, then 1: washington tribe https://www.three-whistles.com 
+12-29 13, then 1: houston written https://www.faces.net https://www.faces.net/events 
 12-27 11, then 0: new-york weekly https://birds-nyc.com/?y_source=1_MjAyODE0NDI3NS00ODMtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D 
 12-27 8, then 0: san-diego written https://www.fleetscience.org/events/two-scientists-walk-bar https://www.fleetscience.org/eve 
+12-29 8, then 0: dallas written https://www.silversaloonterrell.com/ https://www.silversaloonterrell.com/event/4538/eli-young-b 
 
-== probably one thing listed twice: 3
-12-27 new-york Mon 12-28 7:00 Trivia @ Mad Dog & Beans, Midtown [maddogandbeans.com] | 7:00 Live Jazz: Denis Liburd @ MAD Bar & Lounge [madbar-nyc.com]
+== probably one thing listed twice: 9
+12-27 new-york Mon 01-04 7:00 Trivia @ Mad Dog & Beans, Midtown [maddogandbeans.com] | 7:00 Live Jazz: Denis Liburd @ MAD Bar & Lounge [madbar-nyc.com]
 12-27 washington Sat 01-09 7:00 Thank Me Later Comedy Show @ Union Stage [unionstagepresents.com/shows/don-grayer-] | 7:00 Comedy Show Dance Party Featuring Paris Sashay @ Union Stage [abttown.com/event/comedy-show-dance-part]
 12-28 phoenix Sun 01-03 7:00 Karaoke @ The Pemberton [visitphoenix.com/event/karaoke-at-the-pe] | 7:00 Themed BINGO @ The Pemberton [dtphx.org/do/themed-bingo]
+12-29 columbus Fri 01-01 7:00 Friday Night Fights Comedy Roast Battle @ The Attic Comedy Club [experiencecolumbus.com/event/friday-nigh] | 7:00 New Year, Same You: New Year's Day Comedy Show @ The Attic Comedy Club [theatticcomedyclub.com/comedy-shows-colu]
+12-29 los-angeles Mon 01-04 8:00 Community Art & Open Mic @ TR!P Santa Monica [tripsantamonica.com/trip-santa-monica-ev] | 8:00 Karaoke Night @ The Whaler Santa Monica [whalerbeachbar.com/]
+12-29 louisville Thu 01-07 6:30 Silent BookClub @ Wine Shop [visitindiana.in.gov/event/silent-bookclu] | 6:30 Trivia Night @ The Shop Louisville [theshoplouisville.com/upcoming-events/fx]
+12-29 naples Fri 01-08 6:00 Live Music with Kellee Kasey at SpeakEasy @ The SpeakEasy [visitmarcoislander.com/event/live-music-] | 6:00 Live Music @ The SpeakEasy Marco Island [speakeasymarco.com/]
+12-29 oklahoma-city Thu 02-11 7:00 Gabriel Rutledge @ Bricktown Comedy Club [bricktowncomedy.com/shows/381755] | 7:00 Live Trivia @ Deep Deuce Grill - Bricktown [challengeentertainment.com/show/deep-deu]
+12-29 tucson Sat 01-02 4:00 to 8:00 Sutured Reality - ARTwalk @ Steinfeld Gallery & Studios [visittucson.org/event/sutured-reality-ar] | 4:00 Steinfeld First Saturday ArtWalk @ Steinfeld Gallery [kxci.org/events/off-the-wall-box-truck-g]
 
-== days or hours that contradict each other: 8
+== days or hours that contradict each other: 24
 12-27 Thu 01-21 8:00 Rommii @ The Hollywood Palladium https://ticketmaster.evyy.net/c/253158/264167/4272 | Fri 01-22 10:00 Rommii @ Avalon Hollywood https://www.tixr.com/groups/avalonhollywood/events/rommii-213712
 12-27 Fri 01-22 10:00 Rommii @ Avalon Hollywood https://avalonhollywood.com/event/rommii-nightclub-near-me-discover-avalon-hollywood-2027-january-22-best-nigh | Thu 01-21 8:00 Rommii @ The Hollywood Palladium https://ticketmaster.evyy.net/c/253158/264167/4272
 12-27 charlotte Sat 01-16 7:30 Sunday Supper @ CATCh https://www.venvyapp.com/catch/public/events/sunday-supper/2027-01-16-730pm
 12-27 5 of 7: monterey page https://www.bargetto.com/events/upcoming | -1 Thu 02-11 6:00 Anthony Arya @ Bargetto Winery https://bargetto.com/events/upcoming/thursday-night-music-anthony-arya-2027-02-12
-12-27 1 of 10: charlotte written https://catch.theater/ https://catch.theater/shows https://catch.theater | +1 Sat 01-02 8:30 Hoover Improv w/ Adrian Parrish @ CATCh https://www.venvyapp.com/catch/public/events/hoover-improv/2027-01-01-730pm
-12-28 Sun 12-27 8:00 Reggae Fest Presents Popcaan No Borders @ Barclays Center https://www.barclayscenter.com/events/detail/reggae-fest-x-unruly-fest-presents-popcaan-2026 | Mon 12-28 8:00 Reggae Fest Presents Popcaan No Borders @ Barclays Center https://www.iloveny.com/event/reggae-fest-presents-popcaan-no-borders/tm_1kgzvpr6ga11spd/
-12-28 Sat 01-02 5:00 Spittin Barz @ The Nines https://ninesbar.com/event/270117dp/ | Sun 01-03 5:00 Spittin Barz @ The Nines https://www.deepellumtexas.com/event/spittin-barz-open-mic-competition-4_2027-01-03-17-00/
-12-28 1 of 27: los-angeles written https://thecomedystore.com https://thecomedystore.com/shows https://th | -3 Mon 12-28 7:30 Learnmore Jonasi @ The Comedy Store https://thecomedystore.com/calendar/show/4883/2026-12-31t200000-0800-learnmore-jonasi
+12-27 1 of 13: charlotte written https://catch.theater/ https://catch.theater/shows https://catch.theater | +1 Sat 01-02 8:30 Hoover Improv w/ Adrian Parrish @ CATCh https://www.venvyapp.com/catch/public/events/hoover-improv/2027-01-01-730pm
+12-29 Thu 01-21 7:00 2027 Vision Board Workshop @ Silver Branch Lagerhaus https://2027visionboardworkshoprockville.eventbrite.com | Tue 01-19 7:00 2027 Vision Board Workshop @ Silver Branch Lagerhaus https://www.silverbranchbrewing.com/event/2027-vision-board-workshop-silver-spring/
+12-29 Wed 12-30 7:00 A New Year's Celebration @ Blue Note Los Angeles https://www.bluenotejazz.com/la/tm-event/a-new-years-celebration-with-seth-macfarlane-his-orchestra/ | Thu 12-31 4:00 to 7:00 New Year's Eve Celebration @ SUSHISAMBA Los Angeles https://www.sushisamba.com/los-angeles/whats-on/new-years-eve
+12-29 Fri 01-15 8:00 Yonder Mountain String Band @ Cervantes Masterpiece Ballroom https://visitdenver.com/event/yonder-mountain-string-band/149286/ | Sat 01-16 8:00 Yonder Mountain String Band @ Cervantes' Masterpiece Ballroom https://cervantesmasterpiece.com/event/yonder-mountain-string-band-w-pixie-the-partygrass-boys-saturday-1-16/c
+12-29 Thu 12-31 6:00 Live comedy in RiNo @ Colorado Sake Co https://denvercomedylounge.com/shows/new-year-s-eve-comedy-early-show-6-30pm-2026-12-31?utm_source=coloradosak | Thu 12-31 10:00 New Year's Eve party in RiNo @ Colorado Sake Co https://www.coloradosakeco.com/events/special/tokyo-midnight-2027-nye-party-2005978572911
+12-29 Sat 01-16 7:00 Anthony Jeselnik @ The Wilbur https://www.meetboston.com/event/anthony-jeselnik/93830/ | Thu 01-14 7:30 Anthony Jeselnik @ The Wilbur https://thewilbur.com/event/anthony-jeselnik-wrath-of-man/
+12-29 washington Tue 01-05 6:30 to 9:30 Potter's Violins 1st and 3rd Tuesday Jam @ DC Bluegrass Union https://dcbu.org/events/potters-violins-tuesday-jam/
+12-29 seattle Wed 12-30 7:00 Andy Coe Band NYE @ Hidden Hall https://www.tixr.com/groups/hiddenhall/events/andy-coe-band-nye-2-nights--210887
+12-29 san-diego Wed 12-30 7:00 Night Before New Year's Eve @ The Shout! House https://theshouthouse.com/event/dueling-pianos-san-diego-wednesday-2/
+12-29 san-diego Fri 01-08 Open to 7:00 First Friday @ Krista Schumacher Art Gallery https://www.kristaschumacherart.com/event-details/first-friday-at-krista-schumacher-art-gallery-2027-01-08-16-
+12-29 new-york Wed 12-30 1:30 Caribbean New Year's Eve @ SOB's https://sobs.com/events/caribbean-new-years-eve/
+and 9 more
 
 == links or places in another town: 1
 12-27 1 of 3: new-york written https://sandboxpercussion.com/ https://sandboxpercussion.com/ca | baltimore | 02-12 Peabody Percussion Group @ Peabody Institute, Baltimore MD [sandboxpercussion.com/calendar/peabody-percussion-group]
 
 == too much at one house, or one thing at many: 0
 
-== titles, hours or places that look wrong: 5
+== titles, hours or places that look wrong: 12
 12-27 chicago Wed 12-30 7:30 Lakeshore Beverage C vs TBD @ Blackhawks Ice Center [blackhawksicecenter.com/calendar]
 12-27 dallas Fri 01-22 7:00 TAS General Meeting @ Texas Astronomical Society: who plays, not where [texasastro.org]
 12-27 seattle Wed 12-30 8:00 Duo Comedy Showcase 2026 @ Unexpected Productions: who plays, not where [unexpectedproductions.org/event/duo-comedy-showcase-2026/2026-12-30/]
 12-27 tucson Thu 12-31 4:00 Beverage Menu @ Kingfisher Bar & Grill [kingfishertucson.com/]
 12-28 san-francisco Wed 02-10 5:00 Open for Dinner @ Curio Bar [curiobarsf.com/curio-events/open-for-dinner-gk4fz-nm9nr-pam5a]
+12-29 austin Tue 12-29 8:00 9-Hole PinGolf Tournament @ Austin Pinball Collective: who plays, not where [austinpinballcollective.org/calendar/]
+12-29 austin Sat 01-02 8:00 Gary Clark Jr. w/ Support TBA @ Antone's [antonesnightclub.com/tm-event/gary-clark-jr/]
+12-29 boston Thu 02-11 7:00 The Wreck of the Circus Ship Royal Tar @ Medford Historical Society: who plays, not where [medfordhistorical.org/events/]
+12-29 milwaukee Thu 12-31 6:30 New Years Eve -appetizer Menu & More @ Art Lounge [artloungewi.com/event-details/new-years-eve-appetizer-menu-more]
+12-29 philadelphia Wed 01-13 6:30 The Lost Founder @ Historical Society: who plays, not where [visitpa.com/event/the-lost-founder%3a-james-wilson-and-the-fight-for-a-peoples-c]
+12-29 phoenix Tue 12-29 Open to 8:00 New Years Champagne & Caviar Celebration @ The Wine Collective: who plays, not where [experiencescottsdale.com/event/new-years-champagne-%26-caviar-celebration/375065]
+12-29 san-francisco Thu 12-31 1:30 NYE Official After Party w/ Polaris @ 1015 Folsom [1015.com/events/nye-official-after-party-w-polaris-b3489a66-f04/]
 
-== on nearly every night: 9
-12-27 atlanta 31 of 45 nights from Mon 12-28 5:00 Aperitivo Italiano @ Antica Posta [anticaposta.com/atlanta-buckhead-antica-posta-events#3819426]
-12-27 chicago 22 of 34 nights from Tue 12-29 Open to 9:00 Charles White Across Media: A Visual Archive @ Logan Center, Gallery [events.uchicago.edu/live/events/charles-white-across-media]
-12-27 fort-worth 31 of 45 nights from Mon 12-28 5:00 Social Girl Dinner @ The Social House [socialhousefortworth.com/fort-worth-west-7th-entertainment-district-at-artisan-c]
-12-27 houston 14 of 22 nights from Mon 12-28 5:00 to 10:00 Ice Rink @ Discovery Green [downtownhouston.org/do/ice-rink-at-discovery-green]
+== on nearly every night: 12
+12-27 atlanta 31 of 45 nights from Tue 12-29 5:00 Aperitivo Italiano @ Antica Posta [anticaposta.com/atlanta-buckhead-antica-posta-events#3837034]
+12-27 chicago 21 of 27 nights from Tue 01-05 Open to 9:00 Charles White Across Media: A Visual Archive @ Logan Center, Gallery [events.uchicago.edu/event/273577-charles-white-across-media-a-visual-archive]
+12-27 fort-worth 31 of 45 nights from Tue 12-29 5:00 Social Girl Dinner @ The Social House [socialhousefortworth.com/fort-worth-west-7th-entertainment-district-at-artisan-c]
+12-27 houston 13 of 21 nights from Tue 12-29 5:00 to 10:00 Ice Rink @ Discovery Green [downtownhouston.org/do/ice-rink-at-discovery-green]
 12-27 new-york 16 of 23 nights from Fri 01-01 7:00 and 9:15 New York Comedy Club Presents @ New York Comedy Club [newyorkcomedyclub.com/events/new-york-comedy-club-presents-2026-12-18190000]
 12-27 new-york 15 of 24 nights from Fri 01-01 6:00 and 8:15 New York Comedy Club Presents @ New York Comedy Club on 4th [newyorkcomedyclub.com/events/new-york-comedy-club-presents-2027-01-01180000]
-12-27 phoenix 30 of 44 nights from Tue 12-29 5:00 Five Nights of FnB @ FnB Restaurant [experiencescottsdale.com/event/five-nights-of-fnb%3a-now-open-tuesdays/374729/]
-12-28 las-vegas 11 of 12 nights from Mon 12-28 6:00 All Shook Up @ Athena Showlounge [modernvegas.com/event/1854182/tickets]
-12-28 washington 10 of 13 nights from Fri 01-29 8:00 Mexodus @ Arena Stage [tickets.arenastage.org/40005/40233]
+12-27 phoenix 31 of 45 nights from Tue 12-29 5:00 Five Nights of FnB @ FnB Restaurant [experiencescottsdale.com/event/five-nights-of-fnb%3a-now-open-tuesdays/374729/]
+12-28 las-vegas 11 of 12 nights from Tue 12-29 6:00 All Shook Up @ Athena Showlounge [modernvegas.com/event/1854183/tickets]
+12-28 washington 11 of 14 nights from Fri 01-29 8:00 Mexodus @ Arena Stage [tickets.arenastage.org/40005/40233]
+12-29 atlanta 11 of 11 nights from Mon 02-01 Open to 10:00 Cupid's Cove: Valentine Pop-up @ AltaToro [altatoro.com/atlanta-midtown-atlanta-altatoro-events#3807755]
+12-29 las-vegas 12 of 18 nights from Mon 01-25 4:30 ESL PM High Beginning Class @ East Las Vegas Library [events.thelibrarydistrict.org/event/18307145]
+12-29 philadelphia 13 of 13 nights from Tue 12-29 Open to 11:00 A Longwood Christmas @ Longwood Gardens [longwoodgardens.org/events-performances/events/longwood-christmas_1]
 
 == picked by chance, to look up: 12
-austin Wed 12-30 6:30 Magic: Commander Night @ Emerald Tavern Games & Cafe https://emeraldtaverngames.com/event/commander-night-2-2/2026-12-30/
-chicago Sun 01-03 7:00 Bright New Morning @ Painting with a Twist https://www.paintingwithatwist.com/studio/chicago-downtown/event/4436270/
-dallas Tue 12-29 8:00 Jeopardy! Bar League @ Buffalo Wild Wings - Addison https://www.geekswhodrink.com/venues/3311700556
-denver Mon 12-28 7:00 Monday Night Poker @ Highline Lounge https://highlinelounge303.com/events/jokers-wild-9-18-monday-night-poker/
-el-paso Sat 01-02 6:00 WinterFest Holiday Fiestas @ San Jacinto Plaza https://downtownelpaso.com/event/winterfest-holiday-fiestas-jan-2/
-houston Sat 01-02 2:00 Texas Southern vs Southern @ H&PE Arena https://www.espn.com/womens-college-basketball/game/_/gameId/401923346
-jacksonville Tue 12-29 6:00 Tuesday Yoga @ Riverside Amphitheater @ Riverside Arts Market https://dtjax.com/events/tuesday-yoga-riverside-amphitheater-ram/2026-12-29/
-little-rock Fri 01-01 7:00 Winter Twilight--New Art @ Painting with a Twist https://www.paintingwithatwist.com/studio/west-little-rock/event/4437558/
-milwaukee Fri 01-01 9:00 Music Bingo @ Fat Daddy's https://fatdaddyball.com/events/
-new-york Sat 01-02 8:30 Meghan Fitton @ Lucinda's https://www.lucindasnyc.com/
-san-diego Sun 01-03 9:00 Karaoke @ Werewolf https://thewerewolf.net/happenings
-seattle Sat 01-02 7:00 Seattle U vs Loyola Marymount @ Redhawk Center https://www.espn.com/mens-college-basketball/game/_/gameId/401917596
+atlanta Wed 12-30 8:00 Outspoken Team Trivia @ The Nook on Piedmont Park https://thenookatlanta.com/news-events/
+dallas Wed 12-30 10:00 G-Space, Furtha, Zondo @ Creator's Don't Die https://events.ticketleap.com/tickets/wdd-tx/g-space
+denver Tue 12-29 7:00 Karaoke @ Choc Lit City Lounge https://www.choclitcitylounge.com/
+detroit Sat 01-02 5:00 Michigan Hardcore 10 for $10.00 @ The Sanctuary (TSDMAAC) https://tsdmaac.org/wp/tm-event/michigan-hardcore-10-for-10-00/
+el-paso Wed 12-30 7:00 Small Batch Trivia @ Gamescape by Cinemark https://www.geekswhodrink.com/venues/3386493918
+jacksonville Wed 12-30 6:30 Bingo @ Outreach of America, Orange Park https://outreachbingo.com/
+las-vegas Tue 12-29 Open to 10:00 Rock Rink @ Downtown Summerlin https://summerlin.com/event/rock-rink
+los-angeles Wed 12-30 9:00 Cowboy Karaoke @ Desert 5 Spot https://www.desertfivespot.com/
+new-york Mon 01-04 7:00 Beginner Salsa Class @ Salsa Fever On 2 Dance Academy https://salsafeveron2.com/classes/
+portland Mon 01-04 7:00 Casual Karaoke w/ KJ Kate @ The Snug https://snugpdx.com/event/casual-karaoke-w-kj-kate-5/
+san-antonio Tue 12-29 6:30 Open Mic Night @ The Lion & Rose British https://thelionandrose.com/
+seattle Thu 12-31 8:00 Año Nuevo en el Sur 2027 @ Club Sur https://seattleclubsur.com/e/a-o-nuevo-en-el-sur-a-new-year-s-gala-2006095975064/
