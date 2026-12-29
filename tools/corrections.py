@@ -22,6 +22,9 @@ for that very night, and because somebody opened that page and read it. What has
             "price": "...", "link": "...", "outdoors": true}. It stays away as soon as the reading has it by itself, which its name or its link tells;
             "alone": false says that several things of that night share the link. On a night that holds more than a screen it stands in front
     says, link, read      the page's own words, the page, and when it was read
+    why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind"
+    twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way
+    moved   true where another "place" is not a better name but really somewhere else
 
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
 """
@@ -29,9 +32,11 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import beside
 from gather import areas, kinds
 from gather.nights import folded
 
@@ -310,6 +315,11 @@ def put_right(folder, corrections, look=False):
         head = "What was put right by hand in this reading, because the page itself says so for that very night: night | city | as it was read | now | the page's words | the page"
         lines = [f"{day} | {key} | {told(old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
         (folder / "corrections.txt").write_text("\n".join([head, *lines]) + "\n", encoding="utf-8")
+        try:
+            beside.write(folder, [City(folder, key, first, index["n"]) for key in index["cities"]], index, done, plain)
+        except (AttributeError, IndexError, KeyError, StopIteration, TypeError, ValueError) as e:  # the lists are worth more than what stands beside them
+            print(f"nothing beside the lists: {type(e).__name__}: {e}")
+            shutil.rmtree(folder / "beside", ignore_errors=True)
     return done, idle
 
 

@@ -1,0 +1,104 @@
+"""What a phone can't tell from the lists alone, in beside/<city>.json, for the Android app's notes about what somebody has saved there.
+
+corrections.py writes it together with the lists it has put right, so it belongs to exactly one list: f is the same as that city's f in index.json, and where it isn't,
+the app says nothing.
+
+    k      {"3": "aab-l..."}: a letter for every listing of a night, in the order of its list, the rest of a big night behind it. a is the first kind in gather/kinds.py, - is none
+    went   what became of a listing that was put right and isn't there under its name any more: [its night, its key, how, ...]
+           "off", "High wind"            it doesn't happen, and why, where the page says so in a word or two
+           "wrong"                       it never was on that night
+           "at", "2026-12-31", key       it takes place somewhere else, or on another night
+           "as", "2026-12-31", key       the same evening under its right name, or beside it under another one. Without the last two it is on, and that is all there is to say
+
+A key is what the app makes of a name and a place. Nothing here says who has saved what: that stays on the phone.
+"""
+import json
+import re
+from datetime import timedelta
+
+from gather import areas, kinds
+
+TWICE = re.compile(r"stands? (once more|beside|as)\b|\bsame (evening|night|show|event|thing|run|class|party|dinner|music|session|quiz|trivia|game|run)\b|(second|two|three) times?\b|twice|\bstays?\b"
+                   r"|its own (row|line|listing)|\bis up\b", re.I)
+CANCELLED = re.compile(r"cancel|called off|postponed", re.I)
+OUT = re.compile(r"(\d+) miles\b", re.I)  # beyond the reach of the city's list, and on all the same
+NEAR = 40  # farther away than that it isn't the house somebody took it for
+
+
+def key(title, place):
+    """The app's own number for a name at a place (hash in app.js)."""
+    h = 2166136261
+    said = f"{title}|{place}".encode("utf-16-le")
+    for low, high in zip(said[::2], said[1::2]):
+        h = ((h ^ (low | high << 8)) * 16777619) & 0xFFFFFFFF
+    out = ""
+    while h:
+        h, n = divmod(h, 36)
+        out = "0123456789abcdefghijklmnopqrstuvwxyz"[n] + out
+    return out or "0"
+
+
+def letters(city):
+    """The kinds of everything, night by night."""
+    town, nights = areas.Town(city.key), {}
+    for row in city.rows:
+        nights.setdefault(row[0], []).append(row)
+    out = {}
+    for night, rows in sorted(nights.items()):
+        if big := city.order(night):
+            rest, order, sorts, _ = big
+            by = dict(zip(order, sorts))
+            some = [by.get(n, -1) for n in range(len(rows) + len(rest))]
+        else:
+            some = [kinds.kind([row[0], 0, *row[2:]], "other", town.where(row, {})[1]) for row in rows]  # loudness alone is no kind
+        out[night] = "".join("-" if n < 0 else chr(97 + n) for n in some)
+    return out
+
+
+def twin(city, old, plain):
+    """The listing that an evening stands under as well: at the same house, at the same time, or with that hour as its second show."""
+    place, words = plain(old[4]), set(plain(old[3]).split())
+    near = [row for row in city.every() if row[0] == old[0] and (abs(row[8] - old[8]) <= 1 or old[2] in re.findall(r"\d+:\d\d", row[2]) and " and " in row[2])
+            and (plain(row[4]) in place or place in plain(row[4]))]
+    rank = [(-len(words & set(plain(row[3]).split())), abs(row[8] - old[8])) for row in near]  # the most words in common, then the nearest hour
+    return near[rank.index(min(rank))] if rank and rank.count(min(rank)) == 1 else None
+
+
+def still(c):
+    """Whether an evening that was taken off the list is on all the same."""
+    far = OUT.search(c["says"])
+    return c.get("twin", bool(TWICE.search(c["says"])) or bool(far) and int(far[1]) <= NEAR)
+
+
+def went(city, done, plain):
+    """What became of the listings that are gone from this city's list, one way or another."""
+    out, there = [], {(row[0], key(row[3], row[4])) for row in city.every()}
+    for c, _, day, old, new in done:
+        if old is None:
+            continue
+        was = key(old[3], old[4])
+        if (old[0], was) in there:  # another show of the same evening is still there
+            continue
+        now, how = c.get("now"), None
+        if new is None and isinstance(now, dict) and "night" in now:  # it stood on the right night already
+            title, place = now.get("title", old[3]), now.get("place", old[4])
+            on = next((row for row in city.every() if str(city.day(row)) == now["night"] and (plain(row[3]), plain(row[4])) == (plain(title), plain(place))), None)
+            how = ["at", now["night"], key(on[3], on[4])] if on else ["wrong"]
+        elif new is None and still(c):
+            on = twin(city, old, plain)
+            how = ["as", str(city.day(on)), key(on[3], on[4])] if on else ["as"]
+        elif new is None:
+            how = ["off", c.get("why", "")] if "why" in c or CANCELLED.search(c["says"]) else ["wrong"]
+        elif new[0] != old[0] or key(new[3], new[4]) != was:
+            how = ["at" if c.get("moved") or new[0] != old[0] else "as", str(city.first + timedelta(new[0])), key(new[3], new[4])]
+        if how:
+            out.append([str(day), was, *how])
+    return out
+
+
+def write(folder, cities, index, done, plain):
+    """One file for every city, beside the lists."""
+    (folder / "beside").mkdir(exist_ok=True)
+    for city in cities:
+        what = {"v": 1, "f": index["cities"][city.key]["f"], "k": letters(city), "went": went(city, [d for d in done if d[1] == city.key], plain)}
+        (folder / "beside" / f"{city.key}.json").write_text(json.dumps(what, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

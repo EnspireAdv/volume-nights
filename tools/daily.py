@@ -118,6 +118,7 @@ def take(folder):
     """The lists of a folder in place of the ones on the branch, also where a city has no big night any more."""
     for old in (*PAGE.glob("more-*.json"), *PAGE.glob("corrections.txt")):
         old.unlink()
+    shutil.rmtree(PAGE / "beside", ignore_errors=True)
     shutil.copytree(folder, PAGE, dirs_exist_ok=True)
 
 
