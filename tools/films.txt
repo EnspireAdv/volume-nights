@@ -168,5 +168,6 @@ museumofinterestingthings.org | . | film
 lydiaartsalon.com | Nineteen Eighty-Four|\bmovies?\b | film
 contemporarysa.org | ^Threeasfour: Full Circle|\bScreening\b | film
 dtphx.org/do/fotot-and | King Kong | film
+sbdac.com | ^Thank God It.s Monday\b | film
 @ the charles theatre | . | film
 @ harvard film archive | . | film
