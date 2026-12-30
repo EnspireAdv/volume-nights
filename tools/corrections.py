@@ -332,7 +332,7 @@ def put_right(folder, corrections, look=False):
     for key in sorted(index["cities"]):
         city, before = City(folder, key, first, index["n"]), len(done)
         mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
-        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""), c.get("add", {}).get("loud", 0))):  # what moves waits until its place is free, and of what is added the biggest comes last, so it stands in front
+        for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""), "then" in c, c.get("add", {}).get("loud", 0))):  # what moves waits until its place is free, a night that is named goes before the weeks a weekly line carries on for, and of what is added the biggest comes last, so it stands in front
             try:
                 found = mend(city, c, first, mended, done)
             except (AttributeError, KeyError, StopIteration, TypeError, ValueError) as e:  # a slip in one of them is no reason to go without the others
