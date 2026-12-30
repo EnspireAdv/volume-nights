@@ -3,13 +3,13 @@
 # The first line that fits decides. What no line names is told by its title, its link and its place.
 
 # What stays, however much its title, its link or its place sounds like a film
-@ austin film society | ^(Class: )?Intro to|Media Policy|Workshop|Podcasting|After Effects|Blackmagic | live
+@ austin film society | ^(Class: )?Intro to|Media Policy|Workshop|Podcasting|After Effects|Blackmagic|Continuing Education | live
 independentpicturehouse.org | Being Torn Asunder|Civil War Photo|Creative Conversation|First 3 Pages | live
 thetexastheatre.com | Hold & Her Wilderness|Kristin Key|David Cross | live
 redfordtheatre.com | Tour The Theatre | live
 senatetheater.com | Theatre Organ 101 | live
 cstpdx.com | JurASSic Park Drag|AI Could Never|Song of Sunset | live
-portlandartmuseum.org | The Weight Of Inheritance|Getting to Know You\[Tube\]|Right in the Eye|Data Consciousness | live
+portlandartmuseum.org | The Weight Of Inheritance|The Stars We Do Not See|Getting to Know You\[Tube\]|Right in the Eye|Data Consciousness | live
 4-star-movies.com/calendar-of-events/live-music | . | live
 4-star-movies.com/calendar-of-events/comedy | . | live
 @ ron robinson theater | CALS Speaker Series | live
@@ -108,10 +108,11 @@ chipublib.bibliocommons.com | ^Screen and Stitch|^Star Wars: The Mandalorian | f
 events.uchicago.edu | ^From the Inside Out | film
 haymarkethouse.org | ^Code of the Freaks | film
 starsandgarterstheater.com | ^Air Bud|^Pretty Woman | film
-experiencecolumbus.com | ^Parasite|Hieronymus Bosch|^Abby's List | film
+experiencecolumbus.com | ^Parasite|Hieronymus Bosch|^Abby's List|^Tuesday Trivia and A Movie | film
 bugtheatre.org | Filmmaker's Project | film
 events.elpasotexas.gov | Creeps Horror Club | film
 houstonlibrary.org | ^Marvel Mondays | film
+discoverygreen.com | ^Screen on the Green | film
 events.rice.edu | ^Euzhan Palcy | film
 mfah.org | ^Fire in the East|^Gone to Earth|^Sugar Cane Alley | film
 indianapolis.libnet.info | ^You Can't Say You Can't Play | film
@@ -151,7 +152,7 @@ minnesotastreetproject.com | ^Deny, Defend, Depose | film
 thecastro.com | ^(2001: A Space Odyssey|Chicago|Doc Meets World|George Michael: The Faith Tour|The Women) @ | film
 thetech.org | ^Dune | film
 tolokacenter.org | ^Beyond the Screen | film
-dclibrary.libnet.info | ^Cin[eé]\b | film
+dclibrary.libnet.info | ^Cin[eé]\b|^MLK Docs\b | film
 foxtucson.com | ^Daughters of the Forest | film
 edcjcc.org | ^(Behind Her Eyes|The Choice|The Ring) @ | film
 si.edu | ^(Head to Head|Outcry) @ | film
@@ -164,3 +165,8 @@ havana-nights-at-the-scott | . | film
 visitdenver.com/event/vino-%26-vintage | . | film
 mcadenver.org | ^Dario Robleto: Ancient Beacons Long for Notice @ | film
 museumofinterestingthings.org | . | film
+lydiaartsalon.com | Nineteen Eighty-Four|\bmovies?\b | film
+contemporarysa.org | ^Threeasfour: Full Circle|\bScreening\b | film
+dtphx.org/do/fotot-and | King Kong | film
+@ the charles theatre | . | film
+@ harvard film archive | . | film
