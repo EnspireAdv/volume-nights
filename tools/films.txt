@@ -22,6 +22,7 @@ nchmuseum.org | . | live
 sailorandthedock.com | . | live
 sbxlive.app.getcuebox.com | . | live
 wl.seetickets.us | . | live
+cmnw.org | ^Four Rational People | film
 cmnw.org | . | live
 eventbrite.com | Movie Masquerade|^Ready, Set, Film | live
 obrienspubboston.com | . | live
@@ -155,5 +156,6 @@ foxtucson.com | ^Daughters of the Forest | film
 edcjcc.org | ^(Behind Her Eyes|The Choice|The Ring) @ | film
 si.edu | ^(Head to Head|Outcry) @ | film
 spainculture.us | ^Sunrise: A Song | film
+kitchenklassifieds.com | Immersive Din|^How Stella Got Her Groove Back | film
 unionstagepresents.com | ^Doc Meets World | film
 washington.org | ^From the Archives: Eternal Enemies | film
