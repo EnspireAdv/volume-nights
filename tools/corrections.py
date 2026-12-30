@@ -27,6 +27,7 @@ for that very night, and because somebody opened that page and read it. What has
             Called off after it was added: "now": "off" and "why" beside it, so that whoever has saved it hears so
     says, link, read      the page's own words, the page, and when it was read
     why     in a word or two what is behind an "off", as the app may say it to somebody who has saved the evening: "High wind". "" where the page gives no reason, null where nothing was called off and only the listing was wrong
+    by      with "add": who found it, ["The Bold Italic", "https://events.thebolditalic.com/"], for the small line under the open evening (found.py)
     twin    true where an "off" only takes away one of two listings of the same evening, or something that is on beyond the city's reach, and "says" doesn't put it that way.
             Or the title of the listing that stays, where it stands at another house or shares no word with this one. false: it isn't on at all
     moved   true where another "place" is not a better name but really somewhere else
@@ -47,6 +48,7 @@ from pathlib import Path
 
 import beside
 import films
+import found as finders
 from gather import areas, kinds
 from gather.nights import folded
 
@@ -356,6 +358,11 @@ def put_right(folder, corrections, look=False):
         except (AttributeError, IndexError, KeyError, StopIteration, TypeError, ValueError) as e:  # the lists are worth more than what stands beside them
             print(f"nothing beside the lists: {type(e).__name__}: {e}")
             shutil.rmtree(folder / "beside", ignore_errors=True)
+        try:
+            finders.write(folder, [City(folder, key, first, index["n"]) for key in index["cities"]], index, corrections)
+            (folder / "index.json").write_text(packed(index), encoding="utf-8")  # with who found an evening
+        except (AttributeError, IndexError, KeyError, StopIteration, TypeError, ValueError) as e:
+            print(f"nobody is named as the finder: {type(e).__name__}: {e}")
     return done, idle
 
 
