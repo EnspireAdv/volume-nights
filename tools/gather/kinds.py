@@ -3,7 +3,8 @@ night, then what the reading program took it for. Sorting anew what was read nee
 import re
 
 # The kinds as the app shows them: the name, how it stands in a small circle where that is shorter, and how many of them may be up when a big night opens, where that
-# is not as many as of the others. What is none of these has the number -1.
+# is not as many as of the others. What is none of these has the number -1. Nothing is "Film" any more, since the app shows no films (films.py): it stands here only because
+# the numbers of the others hang on their places.
 KINDS = [
     ["Live music", ""], ["Jazz", ""], ["DJs", ""], ["Comedy", ""], ["Film", ""],
     ["Dance", ""], ["Sport", ""], ["Stage", ""], ["Food and drink", "Food"], ["Outdoors and ice", "Outdoors"],
@@ -20,7 +21,6 @@ TITLE = [(kind, re.compile(says, re.I)) for kind, says in (
     ("Crafts", r"paint(ing)?\b(?!ed lady)|\bsip (and|&) (paint|sew|stitch)|pottery|ceramic|\bclay\b|\bcraft(s|ing|ernoon|y)?\b(?! (beer|cocktail|brew|distill))|\bknit|crochet|\bsew(ing)?\b|quilt|embroider|needle|\bfiber arts?|macram|candle[- ]?(mak|pour)|soap mak|terrarium|wreath|make (and|&|n|&amp;) take|\bdiy\b|wood ?(work|burn|turn|shop)|stained glass|glass ?(blow|fus)|jewelry|print ?making|screen ?print|\bweav|collage|origami|scrapbook|coloring|sketch|figure draw|life draw|drawing (class|club|night|session)|watercolor|maker ?space|3d print|welding|blacksmith|bookbind|journal(ing)? (club|workshop)|calligraph|floral (design|arrang)|bouquet|vision board|art (class|night|party|workshop|studio)|open studio"),
     ("Quiz and games", r"\bchess\b|mahjong|mah[- ]jongg?|\bpoker\b|board ?game|game night|games? (night|day|club)|\bd&d\b|d ?& ?d\b|dungeons|pinball|tabletop|\btcg\b|magic:? the gathering|\bmtg\b|commander night|warhammer|\bcribbage|\beuchre|\bdominoes|scrabble|\bbridge (club|game|group)|\buno\b|smash bros|video ?game|\bbunco|cornhole|\bdarts?\b|\bpool (league|tournament)|billiards|free play|pokemon|pokémon|yu-gi-oh|lorcana|puzzle|escape room|mario kart|arcade"),
     ("Stage", r"burlesque|\bdrag\b(?! race sunday viewing)|\bmagic(ian|al)?\b(?! (kingdom|city|hour happy))|cabaret|nutcracker|\bmusical\b|\bballet\b|\bopera\b|circus|cirque|storytell|the moth|puppet|\bplay reading|broadway|a christmas carol|rockettes|variety show|poetry slam|slam poetry|vaudeville|mentalist|hypnoti"),
-    ("Film", r"screening|\bmovies?\b|\bfilms?\b|cinema\b|35 ?mm|70 ?mm|open caption|matinee movie|anime (club|night)|documentary"),
     ("Sport", r"\bvs\.?\b|\bat .* (bulls|knicks)\b|basketball|\bhockey|football (game|sunday)|\bbowl game|run(ning)? club|group run|\b(\d+ ?k|5k|10k) (run|race)|pub run|social run|fun run|\bwwe\b|\baew\b|wrestling|boxing (match|night)|\bmma\b|\byoga|pilates|zumba|pickleball|volleyball|\btennis|badminton|ping ?pong|table tennis|\bbowling|\bskate night|roller (skat|derby)|open skate|\bcycling|bike ride|\bhike|rock ?climb|climbing|tai chi|\bfitness|barre\b|workout|\bmarathon|\bufc\b|archery|axe throw|golf|\bsoccer|kickball|meditation"),
     ("Outdoors and ice", r"\bice (rink|skat)|\brink\b|skating|lantern|\blights?\b(?! out)|zoo ?lights|holiday (lights|village|market)|illuminat|enchant|igloo|stargaz|astronomy|telescope|star party|\bgarden (glow|lights)|drive[- ]thru|winter(fest| wonderland| village)|tree lighting|snow (tub|day)|sledding"),
     ("Food and drink", r"\bdinner\b|tasting|\bsupper|happy hour|\bbrunch|mixology|cooking (class|demo)|\bcooking\b|wine (night|wednesday|dinner|down|club|flight|\d)|beer (dinner|release|fest)|cocktail|\bpizza\b|taco tuesday|\btacos?\b|\bwings?\b|\bbbq\b|steak night|burger night|oyster|crab (feast|night)|\bfeast\b|sushi|\bpairing|whiske?y|bourbon|prix fixe|food truck|farmers'? market|chef'?s table|potluck|\btea (party|time|service)|\bbake|baking|cookie|chocolate"),
@@ -36,13 +36,11 @@ NAMED = [(kind, re.compile(says, re.I)) for kind, says in (
     ("Jazz", r"\bjazz\b|birdland|blue note|smalls|mezzrow|django|ornithology|dizzy's|cellar dog|village vanguard|baked potato|sam first|yoshi'?s|green mill|andy's|dakota|dazzle|snug harbor jazz"),
     ("Comedy", r"comedy|\bimprov\b|laugh|funny bone|punch ?line|helium|zanies|the stand$|grisly pear|comedy cellar|macdougal street|second city|\bio theater|\bpit\b|tiny cupboard|groundlings|wiseguys|skankfest|cap city"),
     ("Crafts", r"painting with a twist|pinot'?s palette|board (&|and) brush|ar workshop|muse paintbar|makerspace|yaymaker|brush crazy"),
-    ("Film", r"cinema\b|cinemas\b|film (forum|center|society|house)|filmhouse|drive-in|nitehawk|metrograph|movie"),
     ("Quiz and games", r"\bgames\b|game (cafe|store|room)|arcade|board game|hobbies|comics"),
 )]
 # What goes on in a house every night, by what its calendar or the open map calls it.
 HOUSE = {word: kind for kind, words in {
     "Comedy": "comedy comedy_club",
-    "Film": "cinema movie_theater",
     "Live music": "music music_venue concert_hall piano_bar church christian_place_of_worship",
     "Jazz": "jazz_and_blues_venue",
     "Dance": "dance dance_studio dance_school",
@@ -63,7 +61,6 @@ GUESSED = {word: kind for kind, words in {
     "Comedy": "comedy",
     "DJs": "club",
     "Dance": "dance",
-    "Film": "film",
     "Stage": "stage",
     "Art": "art",
     "Sport": "sport",
@@ -74,7 +71,7 @@ GUESSED = {word: kind for kind, words in {
     "Live music": "music classical",
 }.items() for word in words.split()}
 STEPS = re.compile(r"danc|ballroom|salsa|bachata|swing|tango|contra|studio|ballet|latin", re.I)  # a house for dancing, and not one with a dance floor
-SOFT = {"Talks", "Art", "Film", "Live music", "Food and drink", "Jazz", "Outdoors and ice", "DJs"}  # what almost any title can hint at
+SOFT = {"Talks", "Art", "Live music", "Food and drink", "Jazz", "Outdoors and ice", "DJs"}  # what almost any title can hint at
 
 
 def kind(row, guess, house):
@@ -93,7 +90,7 @@ def _settled(row, guess, said, home, name):
         return name
     if said and said not in SOFT:
         return "Jazz" if said == "Live music" and home == "Jazz" else said
-    if home in ("Comedy", "Film", "Dance") and guess in ("other", "comedy", "film", "dance", "art", "stage", "words", "music", "making", "club"):
+    if home in ("Comedy", "Dance") and guess in ("other", "comedy", "film", "dance", "art", "stage", "words", "music", "making", "club"):
         if said in (None, "Talks", "Live music", "Art", "Outdoors and ice", "Jazz") or said in ("Food and drink", "DJs") and home == "Comedy":
             return home
     if home == "Jazz" and said in (None, "Live music", "DJs", "Talks", "Food and drink") and guess in ("other", "music", "classical"):
@@ -102,7 +99,7 @@ def _settled(row, guess, said, home, name):
         return GUESSED[guess]
     if said:
         return said
-    if home and home not in ("Comedy", "Film", "Dance", "Karaoke") and guess in ("other", "art", "words"):
+    if home and home not in ("Comedy", "Dance", "Karaoke") and guess in ("other", "art", "words"):
         return "Art" if home in ("Talks", "Outdoors and ice") and guess == "art" else home
     if guess in GUESSED:
         return GUESSED[guess]

@@ -84,7 +84,7 @@ def went(city, done, plain):
         for name in c.get("was", []) if new else []:  # a name that an earlier correction gave it
             if (new[0], name) not in there:
                 out.append([str(day), name, "as", str(city.first + timedelta(new[0])), key(new[3], new[4])])
-        if old is None:
+        if old is None or "film" in c:  # a film is on all the same, and nobody needs to hear that the lists hold none
             continue
         was = key(old[3], old[4])
         if (old[0], was) in there:  # another show of the same evening is still there

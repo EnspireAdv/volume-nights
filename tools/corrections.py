@@ -32,6 +32,8 @@ for that very night, and because somebody opened that page and read it. What has
     moved   true where another "place" is not a better name but really somewhere else
     was     where a correction was changed after it had been live: the app's own numbers for the names that it gave before (beside.key), so that a phone knows the listing again
 
+Last of all the films go, in every city: films.py tells which listings are some, by the names they have once the corrections are through.
+
 It works on finished lists, so it reads nothing, changes nothing about the reading, and takes a second. The daily reading runs it before it sends the new lists.
 """
 import argparse
@@ -44,6 +46,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import beside
+import films
 from gather import areas, kinds
 from gather.nights import folded
 
@@ -300,14 +303,33 @@ def mend(city, c, first, mended, done):
     return found
 
 
+def screens(city, done):
+    """Takes every film off a city's list, and writes it down in done: under the name it was read by where a correction has put it right, and not at all where one has added it."""
+    wrote, film = {id(new): n for n, (*_, new) in enumerate(done) if new}, kinds.NUMBER["Film"]
+    for row in city.every():
+        if films.film(city.key, row):
+            about = {"nr": 0, "film": True, "city": city.key, "now": "off", "says": "a film, and the app shows none", "link": row[7], "read": str(city.first)}
+            n = wrote.get(id(row))
+            what = (about, city.key, city.day(row), row, None) if n is None else (about, *done[n][1:4], None)
+            city.change(row, None)
+            if n is None:
+                done.append(what)
+            else:
+                done[n] = what
+    done[:] = [x for x in done if x[3] or x[4]]
+    town = areas.Town(city.key)
+    for night, (rest, order, sorts, _) in (city.big or {"nights": {}})["nights"].items():  # what is live in a cinema was read as a film as well
+        if film in sorts:
+            rows = [row for row in city.rows if row[0] == int(night)] + rest
+            sorts[:] = [kinds.kind(rows[n], "other", town.where(rows[n], {})[1]) if kind == film else kind for n, kind in zip(order, sorts)]
+
+
 def put_right(folder, corrections, look=False):
     """Every listing that was put right: (the correction, its city, its night, the old row, the new one or None), and the corrections that found nothing."""
     index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
     first = date.fromisoformat(index["first"])
     done, idle = [], []
-    for key in sorted({c["city"] for c in corrections}):
-        if key not in index["cities"]:
-            continue
+    for key in sorted(index["cities"]):
         city, before = City(folder, key, first, index["n"]), len(done)
         mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
         for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""), c.get("add", {}).get("loud", 0))):  # what moves waits until its place is free, and of what is added the biggest comes last, so it stands in front
@@ -318,6 +340,7 @@ def put_right(folder, corrections, look=False):
                 found = False
             if not found:
                 idle.append(c)
+        screens(city, done)
         if len(done) > before and not look:
             city.save(index)
     if done and not look:
@@ -325,7 +348,7 @@ def put_right(folder, corrections, look=False):
         index["at"] = f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}"
         (folder / "index.json").write_text(packed(index), encoding="utf-8")
         head = "What was put right by hand in this reading, because the page itself says so for that very night: night | city | as it was read | now | the page's words | the page"
-        lines = [f"{day} | {key} | {told(old and 'key' in c and [*old[:3], '...', *old[4:]] or old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"]))]
+        lines = [f"{day} | {key} | {told(old and 'key' in c and [*old[:3], '...', *old[4:]] or old)} | {became(new, old, first)} | {c['says']} | {c['link']}" for c, key, day, old, new in sorted(done, key=lambda x: (x[2], x[1], x[0]["nr"])) if "film" not in c]
         (folder / "corrections.txt").write_text("\n".join([head, *lines]) + "\n", encoding="utf-8")
         try:
             beside.write(folder, [City(folder, key, first, index["n"]) for key in index["cities"]], index, done, plain)
@@ -352,7 +375,8 @@ def main():
     if a.record:
         a.record.write_text(json.dumps([{"nr": c["nr"], "city": key, "night": str(day), "old": old, "new": new, "says": c["says"], "link": c["link"], "read": c["read"]} for c, key, day, old, new in done],
                                        ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(done)} listings put right by {len(corrections) - len(idle)} corrections, {sum(new is None for *_, new in done)} of them off")
+    out = sum("film" in c for c, *_ in done)
+    print(f"{len(done) - out} listings put right by {len(corrections) - len(idle)} corrections, {sum(new is None for *_, new in done) - out} of them off, and {out} films left out")
 
 
 if __name__ == "__main__":

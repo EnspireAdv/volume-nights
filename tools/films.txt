@@ -1,0 +1,159 @@
+# Which listings are films, house by house. The app shows none, but whatever is live stays, also in an old cinema.
+# where: a part of "city/link", "@ " and a part of the name of the place, or * | what stands in "title @ place", a regular expression | film: all of it, mostly: but not what its title calls live (films.py), live: it stays
+# The first line that fits decides. What no line names is told by its title, its link and its place.
+
+# What stays, however much its title, its link or its place sounds like a film
+@ austin film society | ^(Class: )?Intro to|Media Policy|Workshop|Podcasting|After Effects|Blackmagic | live
+independentpicturehouse.org | Being Torn Asunder|Civil War Photo|Creative Conversation|First 3 Pages | live
+thetexastheatre.com | Hold & Her Wilderness|Kristin Key|David Cross | live
+redfordtheatre.com | Tour The Theatre | live
+senatetheater.com | Theatre Organ 101 | live
+cstpdx.com | JurASSic Park Drag|AI Could Never|Song of Sunset | live
+portlandartmuseum.org | The Weight Of Inheritance|Getting to Know You\[Tube\]|Right in the Eye|Data Consciousness | live
+4-star-movies.com/calendar-of-events/live-music | . | live
+4-star-movies.com/calendar-of-events/comedy | . | live
+@ ron robinson theater | CALS Speaker Series | live
+@ regal rooms | . | live
+@ palevsky cinema | Folk | live
+@ sarratt cinema | Commemorative Speaker | live
+arlingtondrafthouse.com | . | live
+burkemuseum.org | ^Honoring the Past | live
+nchmuseum.org | . | live
+sailorandthedock.com | . | live
+sbxlive.app.getcuebox.com | . | live
+wl.seetickets.us | . | live
+cmnw.org | . | live
+eventbrite.com | Movie Masquerade|^Ready, Set, Film | live
+obrienspubboston.com | . | live
+chipublib.bibliocommons.com | ^40 Years, 40 Horror Films|Movie Theater History | live
+dorothydownstairs.com | Creature Drag | live
+events.depaul.edu | Cinema 4D | live
+thewilddetectives.com | . | live
+cap.ucla.edu | . | live
+lacma.org | Film Photography | live
+mdpls.org | ^Anime Club | live
+crowdwork.com | ^PandaCorp | live
+hollywoodtheatre.org | Movie Madness Member | live
+thereser.org | A Family Concert | live
+* | \bMaking Movies\b|\bB[- ]Movie Kings\b | live
+
+# Cinemas, and houses where nearly every evening is a film
+austinfilm.org | . | mostly
+@ hyperreal film club | . | mostly
+thecharles.com | . | film
+brattlefilm.org | . | mostly
+harvardfilmarchive.org | . | film
+independentpicturehouse.org | . | mostly
+siskelfilmcenter.org | . | mostly
+gatewayfilmcenter.org | . | mostly
+drexel.net | . | mostly
+thetexastheatre.com | Bowie DJ Set | film
+thetexastheatre.com | . | mostly
+lookcinemas.com | . | film
+mca80238.com | Cube Cinema | film
+redfordtheatre.com | . | mostly
+senatetheater.com | Centennial Encore | film
+senatetheater.com | . | mostly
+@ rice cinema | . | mostly
+@ ron robinson theater | BINGOFLIX | film
+@ ron robinson theater | . | mostly
+thenewbev.com | . | film
+vidiotsfoundation.org | . | mostly
+ticketing.uswest.veezi.com | . | film
+cinema.ucla.edu | . | mostly
+now-instant.la | . | mostly
+niteowldrivein.com | . | film
+o-cinema.org | . | mostly
+rooftopcinemaclub.com | . | mostly
+@ coral gables art cinema | . | mostly
+belcourt.org | . | mostly
+alpinecinemas.com | . | film
+cinemartcinemas.com | . | film
+cinemavillage.com | . | film
+ifccenter.com | . | mostly
+metrograph.com | . | mostly
+movingimage.org | . | mostly
+filmforum.org | . | mostly
+nitehawkcinema.com | . | mostly
+roxycinemanewyork.com | ^Cabaret Boys | film
+roxycinemanewyork.com | . | mostly
+uniondocs.org | . | mostly
+lightboxfilmcenter.org | . | film
+cstpdx.com | . | mostly
+portlandartmuseum.org | . | mostly
+slabcinemaarthouse.com | . | mostly
+digitalgym.org | . | mostly
+balboamovies.com | . | mostly
+roxie.com | . | mostly
+voguemovies.com | . | mostly
+4-star-movies.com | . | mostly
+nwfilmforum.org | . | mostly
+thebeacon.film | . | film
+loftcinema.org | ^The Labyrinth | film
+loftcinema.org | . | mostly
+4eyefilmcenter.org | . | mostly
+sunscinema.com | . | mostly
+theavalon.org | . | mostly
+themiracletheatre.com | . | mostly
+
+# Films, and evenings around one, in houses that mostly have something else
+eyedrum.org | ^Zashikiro | film
+fulcolibrary.bibliocommons.com | ^Let Me Tell You About Joan | film
+austintheatre.org | ^Master Pancake | film
+meetboston.com | ^Happy Feet | film
+therockwell.org | SLC Punk | film
+thecarolina.com | ^Cameron Winter at Carnegie Hall | film
+chipublib.bibliocommons.com | ^Screen and Stitch|^Star Wars: The Mandalorian | film
+events.uchicago.edu | ^From the Inside Out | film
+haymarkethouse.org | ^Code of the Freaks | film
+starsandgarterstheater.com | ^Air Bud|^Pretty Woman | film
+experiencecolumbus.com | ^Parasite|Hieronymus Bosch|^Abby's List | film
+bugtheatre.org | Filmmaker's Project | film
+events.elpasotexas.gov | Creeps Horror Club | film
+houstonlibrary.org | ^Marvel Mondays | film
+events.rice.edu | ^Euzhan Palcy | film
+mfah.org | ^Fire in the East|^Gone to Earth|^Sugar Cane Alley | film
+indianapolis.libnet.info | ^You Can't Say You Can't Play | film
+jaxpubliclibrary.libnet.info | ^Wednesday Rewinds | film
+wjct.org/events/film/ | . | film
+thelibrarydistrict.org | ^Dark Stacks|^Minions & Monsters|^Robin Hood Saturdays | film
+arkmfa.org | ^O Brother, Where Art Thou | film
+bobbakermarionettetheater.com | ^Latin Clowns Evolution | film
+hammer.ucla.edu | ^(Flux|Burnt Money|Moonrise|Nine Queens|One Night Stand|Record of a Tenement|Stories From the Blacklist|The Headless Woman|The Official Story|Time for Revenge) | film
+lodgeroomhlp.com | ^Nirvanna The Band The Show: Season | film
+palsbarla.com | ^Match/Cut | film
+themiracleinglewood.com | Sing-A-Long | film
+wendemuseum.org | ^Destination Moon | film
+mdpls.org | ^Journeys Through Time | film
+visitflorida.com | ^MsFF | film
+cactusclubmilwaukee.com | ^Steal This Story | film
+uwm.edu/studentaffairs/ | ^(Resoundings|The Fantastic Mr\. Fox|The Umbrellas of Cherbourg) | film
+xrayarcade.com | ^Severin | film
+seemonterey.com | ^HER SONG | film
+bigarts.org/programs/film-series | . | film
+bigarts.org | ^The Debut | film
+arthouseproductions.org | ^Monty Python and the Holy Grail | film
+bsec.org | ^Inside America's Largest | film
+crowdwork.com | ^Watch an Episode of | film
+csaad.nyu.edu | ^Amazing Grace: YorubaWorlds | film
+scandinaviahouse.org | Nordic Shorts|film screening | film
+sullalunanyc.com | ^La Freccia Azzurra | film
+@ walter reade theater | . | mostly
+wonderville.nyc | ^Infinite Good Times | film
+okcmoa.com | ^The Phoenician Scheme | film
+sanantonio | ^(We Met at Grossinger's|Safe Room|Dust Bowls|Lansky|The Mad Dog of Europe) | film
+san-antonio | ^(We Met at Grossinger's|Safe Room|Dust Bowls|Lansky|The Mad Dog of Europe|We Are the Dream) | film
+@ fleet science center | ^Arctic | film
+calendar.ucsd.edu | ^(Everything Everywhere All At Once|Moonlight|No Country for Old Men|Spider-Man: Brand New Day) @ | film
+carlsbadca.gov | ^Reel Wednesday | film
+minnesotastreetproject.com | ^Deny, Defend, Depose | film
+thecastro.com | ^(2001: A Space Odyssey|Chicago|Doc Meets World|George Michael: The Faith Tour|The Women) @ | film
+thetech.org | ^Dune | film
+tolokacenter.org | ^Beyond the Screen | film
+dclibrary.libnet.info | ^Cin[eé]\b | film
+foxtucson.com | ^Daughters of the Forest | film
+edcjcc.org | ^(Behind Her Eyes|The Choice|The Ring) @ | film
+si.edu | ^(Head to Head|Outcry) @ | film
+spainculture.us | ^Sunrise: A Song | film
+unionstagepresents.com | ^Doc Meets World | film
+washington.org | ^From the Archives: Eternal Enemies | film
