@@ -15,6 +15,7 @@ for that very night, and because somebody opened that page and read it. What has
             hour may be several, ["17:00", "19:15"], "open": "22:00" is for what is on all day until then, and "night": "2027-01-10" moves it to the night its page names,
             and "outdoors": false takes the weather away from what only sounds as if it were outside, "weekly": false the "every Thursday"
             from what runs for a few days only
+            "until": "23:45" beside an hour is how long it is on at the least, where nobody says when it ends: the line doesn't show it, but the evening keeps it so long
     then    what a weekly evening's page says holds for the weeks behind the end of the list as well: [{"on": "Tue Wed", "to": "2027-03-31", "hour": "8:00", "link": "https://..."}].
             From the day after the last of its nights on, for as long as the same thing is read in the same words, hour and link, and no longer than "to"
     host    instead of nights, title, place and now: ["www-club-com.seatengine.com", "www.club.com"]. Every link of that city that leads to the first leads to the second,
@@ -98,6 +99,8 @@ def right(row, now, first):
         if "to" in now:
             end = number(now["to"]) + 24 * (number(now["to"]) < start)
             new[2], new[9] = f"{new[2]} to {written(now['to'])}{' AM' if end > 24 else ''}", max(end - 0.75, start)
+        elif "until" in now:  # it is still on then, and nobody says when it ends
+            new[9] = number(now["until"]) + 24 * (number(now["until"]) < start) - 0.75
     elif "open" in now:
         new[2], new[8], new[9] = f"Open to {written(now['open'])}", 17.0, number(now["open"]) - 0.75
     for n, x in ((3, "title"), (4, "place"), (5, "price"), (7, "link")):
