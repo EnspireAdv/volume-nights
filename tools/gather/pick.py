@@ -5,6 +5,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import timedelta
 
+import films
 from words import SMALL
 
 from .find import ELSEWHERE
@@ -118,11 +119,13 @@ def turned(finds, own=""):
 
 
 def once(finds):
-    """What one page holds, without the second hour of an evening: it is when the evening ends, or when the band begins after the doors."""
+    """What one page holds, without the second hour of an evening: it is when the evening ends, or when the band begins after the doors.
+    "Trivia" in one bar and an hour later in the next are two."""
     starts = defaultdict(set)
-    for (day, _, _, title, *_, link, start, _), *_ in finds:
-        starts[day, title, link].add(start)
-    return [f for f in finds if (e := f[0])[8] - min(starts[e[0], e[3], e[7]]) > 4 or e[8] == min(starts[e[0], e[3], e[7]])]
+    for (day, _, _, title, place, *_, link, start, _), *_ in finds:
+        starts[day, title, place, link].add(start)
+    first = lambda e: min(starts[e[0], e[3], e[4], e[7]])
+    return [f for f in finds if (e := f[0])[8] - first(e) > 4 or e[8] == first(e)]
 
 
 MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
@@ -173,6 +176,25 @@ def told_twice(x, y):
     return abs(x[8] - y[8]) < 0.1 and x[3].lower() == y[3].lower() and house(x[7]) != "" and house(x[7]) == house(y[7])
 
 
+def showings(x, y, kind, own=False):
+    """Whether two rows of one house's own calendar are two showings of a film, a comedian's early and late show, or a band's two sets, and not one evening told twice.
+    own: each of them has a page of its own, with its own tickets."""
+    apart = abs(x[8] - y[8])
+    if kind == "cinema":
+        return apart > 0.2
+    if x[3].lower() != y[3].lower():
+        return False
+    if kind == "comedy" and apart > 1.3:
+        return True
+    if not own or x[7] == y[7]:
+        return False
+    here, there = (re.sub(r"[\W_]+", "", fold(r[4])).lower() for r in (x, y))
+    if here != there:  # a club and its second house, or two branches of a library. "Gray Area" and "Gray Area Grand Theater" are one
+        return apart > 0.1 and (kind == "comedy" or here not in there and there not in here)
+    a = min(x, y, key=lambda r: r[8])
+    return x[9] != y[9] and (kind == "comedy" and apart > 0.9 or apart > a[9] - a[8] + 0.74)  # the first is over when the second begins. What ends at one hour is one evening, with a ticket for every hour somebody may come
+
+
 def one_page(x, y):
     """Whether two calendars send people to the same page for a thing of the same name: then it is one evening, whatever hour each of them has."""
     return x[7] == y[7] and x[3].lower() == y[3].lower()
@@ -195,21 +217,33 @@ def by_its_calendar(finds):
             or any(day == f[0][0] % 7 and abs(at - f[0][8]) < 0.6 for k in told for day, at in k)]
 
 
-def join(finds, city=""):
+def join(finds, city="", key=""):
     """finds: [(row, good, kind, source kind, (read from a page, which calendar))] of one city, the last part only where there is one.
-    Gives back (row, good, kind, source kind) without doubles, an early and a late show as one."""
-    nights = defaultdict(list)
+    Gives back (row, good, kind, source kind) without doubles, an early and a late show as one, and without films: the app shows none. They only leave here,
+    because the cinema's own calendar may know what the concert agency's only calls "Chicago @ The Castro"."""
+    nights, leads = defaultdict(list), defaultdict(set)
     for f in finds:
         nights[f[0][0]].append(f)
+        if f[4:]:
+            leads[f[4][1], f[0][7]].add(f[0][0])  # the evenings for which a calendar sends people to one page
+    own = lambda which, *rows: all(len(leads[which[0][1], r[7]]) == 1 for r in rows)
     out = []
     for night in nights.values():
         night.sort(key=lambda f: (-TRUST.get(f[3], 2), bool(f[4:]) and f[4][0], f[0][8]))
-        by, kept = defaultdict(list), []
+        by, kept, shows = defaultdict(list), [], defaultdict(list)
+        for f in night:
+            if f[4:]:
+                shows[f[4][1], f[0][3].lower(), f[0][4].lower()].append(f[0])
         for f in night:
             row, good, kind, where, *which = f
             t, v = words(row[3]), whereabouts(row[4], city)
             twin = None
             for n in {n for w in t | v for n in by[w]}:
+                if which and which == kept[n][6] and showings(row, kept[n][0], which[0][3], own(which, row, kept[n][0])):
+                    continue
+                if which and which != kept[n][6] and any(abs(r[8] - kept[n][0][8]) < abs(row[8] - kept[n][0][8]) - 0.2 and showings(row, r, which[0][3], own(which, row, r))
+                                                         for r in shows[which[0][1], row[3].lower(), row[4].lower()]):
+                    continue  # what another calendar has at 9:00 is this one's show at 9:00, not the one at 7:30
                 if where == kept[n][3] == "place" and told_twice(row, kept[n][0]) or (where, which) != (kept[n][3], kept[n][6]) and one_page(row, kept[n][0]) or (where, kept[n][3]) != ("hand", "hand") and same((row, t, v), (kept[n][0], kept[n][4], kept[n][5])):  # what was read by hand is sorted out already
                     twin = kept[n]
                     break
@@ -219,14 +253,16 @@ def join(finds, city=""):
                 if not twin[0][5] and row[5]:
                     twin[0][5] = row[5]
                 twin[1] = max(twin[1], good) + (2 if where != twin[3] else 0)  # two calendars agree: it is on
+                twin[7].append(2 if kind == "screen" else films.verdict(key, row))
                 continue
             n = len(kept)
-            kept.append([list(row), good, kind, where, t, v, which])
+            kept.append([list(row), good, kind, where, t, v, which, [2 if kind == "screen" else films.verdict(key, row)]])
             for w in t | v:
                 by[w].append(n)
+        kept = [k for k in kept if not films.together(k[7])]
         # "Live music, Fridays at 7": who plays there on this one says more
         tonight = [(k[0][4].lower(), k[0][8]) for k in kept if "W" not in k[0][6]]
-        kept = [k for k in kept if not ("W" in k[0][6] and GENERAL.fullmatch(k[0][3]) and any(p == k[0][4].lower() and abs(h - k[0][8]) <= 1 for p, h in tonight))]
+        kept = [k for k in kept if not ("W" in k[0][6] and GENERAL.fullmatch(k[0][3]) and any(f", {p}".endswith(f", {k[0][4].lower()}") and abs(h - k[0][8]) <= 1 for p, h in tonight))]  # also in one of its rooms: "MQ Stage, The Triple Door"
         # an early and a late show of the same thing are one event with two times
         first = {}
         for k in sorted(kept, key=lambda k: k[0][8]):
@@ -236,13 +272,14 @@ def join(finds, city=""):
             o = first.get(name)
             if o is None:
                 first[name] = k
-            elif re.fullmatch(r"[\d:]+", o[0][2]) and re.fullmatch(r"[\d:]+", row[2]) and o[0][2] != row[2]:
-                o[0][2], o[0][9] = f"{o[0][2]} and {row[2]}", max(o[0][9], row[9])
             else:
+                hours = re.findall(r"[\d:]+", o[0][2]) if re.fullmatch(r"[\d:]+((, [\d:]+)* and [\d:]+( AM)?)?", o[0][2]) and re.fullmatch(r"[\d:]+", row[2]) else [row[2]]
+                if row[2] not in hours and len(hours) < 5:  # a cinema's five showings: "6:00, 8:10 and 10:15"
+                    o[0][2] = f"{', '.join(hours)} and {row[2]}" + " AM" * (row[8] >= 24.25 and o[0][8] < 24)
                 o[0][9] = max(o[0][9], row[9])
         # five painters who open together in one gallery are one evening: two of them stand for it
         crowd = Counter()
-        for k in sorted(first.values(), key=lambda k: -k[1]):
+        for k in sorted(first.values(), key=lambda k: ("W" in k[0][6], -k[1])):  # who plays on this very evening goes before the trivia of every week
             spot = k[0][4].lower(), k[0][8] if house(k[0][7]) not in ALIKE else ""
             crowd[spot] += 1
             if crowd[spot] < 3 or k[3] == "hand":

@@ -178,7 +178,7 @@ table (service|reservations?)
 (\d+ taprooms )?closing( @.*)?
 teams? \d+
 .*\btemplate
-(the )?(back ?yard|(living|main|front|back) room|upstairs|downstairs|rooftop|patio|terrace|main (stage|floor|space))( (at|in) .*)?
+(the )?(back ?yard|(living|main|front|back) room|upstairs|downstairs|rooftop|patio|terrace|main (stage|floor|space))( (at|in) [^:]*)?
 the evening
 (the )?(first|last|second|third|1st|2nd|3rd|early|late)? ?seatings?\b.*
 (the )?(music|show|class|event|party|dinner|service|fun|games?|tournament|bingo|trivia|karaoke|dancing|lessons?|storytelling|food|live music) (begins?|starts?)
@@ -406,3 +406,32 @@ Title of the Event
 .+ on (Instagram|Facebook|TikTok)
 reservation request
 Next At The Velv
+explore (the|our) menu
+explore (the )?(music|events?|shows?|calendar)( (&|and) \w+)?
+\d+ (more )?(tickets?|seats?) (added|left|remaining)
+(get|buy|find) tix\b.*
+tix( from)?( \$?[\d.,]+)?
+show, get
+see the (party|show|shows|calendar|lineup|full .*)
+ticket questions?
+event details and
+live now
+party options?
+join (the )?wait ?list
+today, (open|closed)\b.*
+(dinner|lunch|brunch|kitchen|bar|doors?), open (from|until|till)\b.*
+((mon|tues|wednes|thurs|fri|satur|sun)day )?venue information
+taproom
+cocktail bar
+(nba|nfl|nhl|mlb|mls|league) pass
+(\+ ?\d+ )?(more )?(nba|nfl|nhl|mlb|mls|ncaa) games?
+pwhl|wnba|nwsl
+all locations
+[\w']+( \w+)? home games?
+on today
+.*\bshots? menu
+ordering closes\b.*
+hrs
+all starters\b.*
+ticketed (separately|happenings\b.*)
+rated \d.*\b(stars|google|yelp)\b.*

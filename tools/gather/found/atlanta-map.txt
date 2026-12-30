@@ -7,7 +7,7 @@ listing https://www.terminusmbt.com/ https://www.terminusmbt.com/support/special
 page https://churchillgroundsjazz.com/events | Mary Lou Williams Jazz Center | music | 33.7728,-84.2954 | 8/8 | 12-26 19:30 Melodie Fort Featuring ASAP Live Music - After Christmas Spe @ Churchill Grounds | http://Www.churchillgroundsjazz.com/
 page https://upperroomatl.com/ | The Upper Room ATL | bar | 33.7729,-84.3657 | 6/6 | 01-08 19:00 Cocktail Making Class: Vusa Vodka @ The Upper Room ATL, Ponce City Market | http://www.upperroomatl.com/
 page https://www.atl404exe.com/events/home-for-the-holidays-f5wb2 | 404.exe | club | 33.774,-84.3632 | 1/1 | 12-24 22:00 I’LL BE HOME FOR CHRISTMAS — 404.EXE @ 404.EXE | http://www.atl404exe.com/
-page https://www.lookcinemas.com/brookhaven/home/ | LOOK Dine-In Cinemas | cinema | 33.8714,-84.3375 | 10/20 | 12-24 16:10 Jumanji: Open World @  | https://www.lookcinemas.com/brookhaven/home/
+# only films: page https://www.lookcinemas.com/brookhaven/home/ | LOOK Dine-In Cinemas | cinema | 33.8714,-84.3375 | 10/20 | 12-24 16:10 Jumanji: Open World @  | https://www.lookcinemas.com/brookhaven/home/
 page https://www.mjqofficial.com/events/mjq-nye-te5sz | MJQ Concourse | club | 33.7519,-84.3893 | 1/1 | 12-31 22:00 NYE: DOOMSDAY — MJQ CONCOURSE @ MJQ Concourse | http://www.mjqofficial.com/
 spothopper https://benchwarmersgrill.com/decatur-bench-warmers-sports-grill-events | Bench Warmers Sports Grill | bar | 33.8384,-84.311 | 1/1 | 12-29 19:30 Team Trivia Tuesdays! @  | http://benchwarmersgrill.com/
 spothopper https://blackbeartavern.net/atlanta-buckhead-black-bear-tavern-events | Black Bear Tavern | bar | 33.8075,-84.3936 | 6/14 | 12-24 19:00 2026 - 27 NHL Hockey Games @  | http://blackbeartavern.net/

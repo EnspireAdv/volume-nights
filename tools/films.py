@@ -22,7 +22,7 @@ LINES = _lines()
 # What a title says for sure when a film is shown: "Movie Night: ...", "Film Screening", "16mm", or the year of the film behind its name,
 SURE = re.compile(r"^(?!.{0,40}(trivia|quiz|bingo|books?\b|music|songs?\b|sounds?\b|scores?\b|concert))[^:]{0,40}\b(movies?|films?|cinema|screenings?|documentary)( (night|screening|matinee|club|series|discussion))?\s*[:|]"
                   r"|\b(film|movie|documentary|cinema)s? (screening|festival|fest|tour|premiere|marathon|matinee)s?\b|\bscreening (of|and|&|\+|with)\b|\bconcert (film|movie|screening)\b|\b(film|movie|documentary) (with|and|&|\+) (a )?(panel|talk|discussion|conversation|q ?& ?a|director|filmmaker)\b|rocky horror picture show|\b(16|35|70) ?mm\b"
-                  r"|\((19[1-9]\d|20[01]\d|202[0-5])\)|\((19|20)\d\d, [a-z][^)]*\)", re.I)
+                  r"|\((19[1-9]\d|20[01]\d|202[0-5])\)|\((19|20)\d\d, [a-z][^)]*\)|\w ?[-\u2013\u2014:|(] ?((film|movie|documentary) )?screening\)?$", re.I)
 # what only sounds like one,
 SHOWN = re.compile(r"\bscreenings?\b|\bmovies?\b|\bfilms?\b|\bfilmfest|\bcinemas?\b|\bcin[eé][- ]?club|\bcinemath[eè]que|\bdocumentar(y|ies)\b", re.I)
 # what stands in its address,
@@ -36,13 +36,26 @@ LIVE = re.compile(r"\btrivia|\bquiz|\bbingo|jeopardy|bar league|karaoke|\bin con
                   r"\bsongs? (of|from)\b|\bmusic (of|from|by)\b|\b(movie|film|cinema) (music|scores?|soundtracks?|songs?|themes?)\b", re.I)
 
 
-def film(city, row):
-    """Whether a listing, as it stands in the lists, is a film."""
+def verdict(city, row, whole=""):
+    """What a listing tells of itself: 2 a film, says films.txt or its own name, 1 it sounds like one or runs in a cinema, 0 nothing about films, -1 its title names something live,
+    -2 it is live, says films.txt. whole: the name its page gives it, which may tell more than the tidied one ("... - Screening")."""
     title, place, link = row[3], row[4], row[7]
     at, name = f"{city}/{link}".lower(), f"{title} @ {place}"
     says = next((says for where, what, says in LINES if (where == "*" or (where[2:] in place.lower() if where.startswith("@ ") else where in at)) and what.search(name)), None)
     if says in ("film", "live"):
-        return says == "film"
-    if SURE.search(title):
-        return True
-    return not LIVE.search(title) and bool(says or SHOWN.search(title) or PAGE.search(link.split("?")[0]) or HOUSE.search(place))
+        return 2 if says == "film" else -2
+    if SURE.search(title) or SURE.search(whole):
+        return 2
+    if LIVE.search(title):
+        return -1
+    return int(bool(says or SHOWN.search(title) or PAGE.search(link.split("?")[0]) or HOUSE.search(place)))
+
+
+def film(city, row, whole=""):
+    """Whether a listing is a film."""
+    return verdict(city, row, whole) > 0
+
+
+def together(verdicts):
+    """Whether an evening is a film that several calendars tell of: the surest has the word, and of two who are as sure the one who knows it to be live."""
+    return max(verdicts, key=lambda v: (abs(v), v < 0)) > 0

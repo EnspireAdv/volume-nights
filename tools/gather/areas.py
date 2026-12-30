@@ -8,9 +8,13 @@ import math
 import re
 from pathlib import Path
 
+from places import PLACES
+from words import once
+
 from . import kinds
 
 HERE = Path(__file__).parent
+NAMES = {p[0]: p[1] for p in PLACES}
 SCREEN = 60  # as many things as a phone shows without crowding. a night with more is a big one
 FAR = 26  # kilometers from the nearest neighborhood on the list, from where on something is in no part of the city any more
 STUDIO = re.compile(r"paintingwithatwist\.com/studio/([a-z0-9-]+)")  # all of them have the same name
@@ -28,7 +32,7 @@ class Town:
     """One city: its parts, and where its places stand."""
 
     def __init__(self, city):
-        self.parts, self.around, self.spots, mine = [], [], {}, False
+        self.name, self.parts, self.around, self.spots, mine = NAMES[city], [], [], {}, False
         for line in (HERE / "areas.txt").read_text(encoding="utf-8").splitlines():
             if not line or line.startswith("#"):
                 continue
@@ -47,7 +51,8 @@ class Town:
     def where(self, row, homes):
         """The number of the part of the city something is in, or -1, and what kind of house it is on in. homes: {place: (its spot, its kind)}, from its own calendar."""
         studio = STUDIO.search(row[7])
-        at, house = self.spots.get(f"{row[4]}|{studio[1]}" if studio else row[4]) or homes.get(row[4]) or (None, "")
+        names = dict.fromkeys((row[4], once(row[4], self.name), row[4].partition(", ")[0] if studio else row[4]))
+        at, house = next((x for n in names if (x := self.spots.get(f"{n}|{studio[1]}" if studio else n))), None) or homes.get(row[4]) or (None, "")
         far, part = min(((km(at, a), n) for a, n in self.around), default=(FAR, -1)) if at else (FAR, -1)
         return part if far < FAR else -1, house
 

@@ -86,7 +86,6 @@ written https://www.pinsandwheels.com/ https://www.pinsandwheels.com/events http
 written https://www.stargazerbar.com/ https://www.stargazerbar.com/events | Stargazer Cocktails & Coffee | bar | 30.2627,-97.6962 | 6/10 | 12-24 17:00 All-Day Holiday Happy Hour @  | http://www.stargazerbar.com/
 written https://www.stillaustin.com/ https://www.stillaustin.com/live-music https://www.stillaustin.com/tours | Still Austin Whiskey Co. | bar | 30.2173,-97.7615 | 20/20 | 01-08 20:00 Monica Valli @ The Music Room | http://www.stillaustin.com/
 written https://www.thepubtriangle.com/ https://www.thepubtriangle.com/events | The Pub - Triangle | bar | 30.3156,-97.7342 | 12/12 | 12-29 19:00 Trivia Night @  | https://www.thepubtriangle.com/
-written https://www.thevelveetaroom.com/ https://www.thevelveetaroom.com/tonight | The Velveeta Room | comedy | 30.2665,-97.7375 | 1/1 | 01-01 22:00 NEXT AT THE VELV: · New Year's Day Spectacular! · 8 @  | http://www.thevelveetaroom.com
 written https://www.wallyworkmangallery.com/ https://www.wallyworkmangallery.com/calendar.html https://www.wallyworkmangallery.com/group-show.html | Wally Workman Gallery | gallery | 30.273,-97.7575 | 1/1 | 01-09 18:00 Opening reception on @  | http://www.wallyworkmangallery.com/
 written https://www.walnutcreekpub.com/ | Walnut Creek Pub | bar | 30.389,-97.6835 | 13/13 | 12-30 19:00 Trivia @  | http://www.walnutcreekpub.com/
 written https://www.watertroughrestaurant.com/ | The Water Trough | bar | 30.395,-97.7264 | 3/3 | 12-24 21:00 Austin Mayse @  | https://www.watertroughrestaurant.com/

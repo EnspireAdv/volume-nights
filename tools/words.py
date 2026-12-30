@@ -95,7 +95,7 @@ def title(text, venue, city, top=46):
     rest = re.sub(rf"[\s,@|\u2013-]*\b(at|@|in|live at|live from)?\s*{re.escape(squash(venue))}.*$", "", t, flags=re.I)
     if rest != t and rest.lower().endswith(" of"):  # "The Best of [The Secret Group] Comedy Showcase"
         rest = t
-    while rest != t and " " in rest and rest.split(" ")[-1].lower() in SMALL | {"en"} and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
+    while rest != t and " " in rest and (rest.split(" ")[-1].lower() in SMALL | {"en"} or re.search(r"(?<!night) live$", rest, re.I) and re.match(r"\s+(at|from|in) the\b", t[len(rest):], re.I)) and not re.search(r"\b(drop|walk|dine|sit|sing|check|sleep)[ -]in$", rest, re.I):  # "Women Artists in the [David Geffen Galleries]"
         rest = rest.rsplit(" ", 1)[0]
     if not VAGUE.fullmatch(rest):
         t = rest if len(rest) > 5 and " " in rest or len(rest) > 7 or len(rest) > 2 and re.match(r"\s*[|@\u2013-]\s", t[len(rest):]) else t
@@ -134,14 +134,41 @@ def title(text, venue, city, top=46):
     return t.strip(" -\u2013\u2014|:.,&@/\u00b7")
 
 
-def room(text, city, top=32):
+def once(place, city, label=""):
+    """A place as the lists had it up to January 2027, when they cut every name after 32 letters, sometimes with a label in front. Phones, corrections and spots.txt may still know it by that one."""
+    return room(place, city, 32 - len(label)) if len(place) > 32 - len(label) else place
+
+
+LABEL = re.compile(r"^((the )?[Vv]enue|VENUE|[Ll]ocation|LOCATION|[Ww]here|WHERE|[Pp]lace|[Hh]eld at|[Hh]osted at|[Ii]n[- ][Pp]erson)( [Nn]ame)?\s*:\s*(?=\S{3})|^At\s+(?=(the )?[A-Z][\w'.]+ [A-Z])")  # "Venue: Highland Capital", "In-Person: The Frick Collection", "At Mingei International Museum"
+LEGAL = re.compile(r",? (LLC|Llc|L\.L\.C\.?|PLLC|LLP)$|, (Inc|INC|Ltd)\.?$|(?<=\S{3}) (Inc|INC)\.?$")  # "Grey House Studio, LLC". A gallery is really called "Modernism Inc", so without a comma it takes two words in front
+
+
+# What stands behind a name that is too long for one line: praise, a street, a floor, the town once more.
+BEHIND = [re.compile(r"\s*(\s[-\u2013\u2014|]|:)\s+(an?|your|where|best|the best|home of|now|serving|restaurant|no cover|cocktails?)\b.*$|\s*::.*$|\s*\([^()]*,[^()]*\)$", re.I),  # "Dad's Place - A Chicago Gathering Spot"
+          re.compile(r"(?<=\w{3}),\s+(?!and |the |of |at |in |on )[a-z]{4,}.*$"),  # "VERS, cocktails, snacks and events"
+          re.compile(r",\s*(\d+(st|nd|rd|th) (floor|flr?|FL)\b|\d{2,5} [NSEW\d]|\d{2,5} [A-Z]\w+, |[A-Z][\w ]+ (St|Street|Ave|Avenue|Broadway) at\b|NYC$).*$"),  # "Elsie Rooftop, 1412 Broadway, NYC"
+          re.compile(r"^In Store - (?=\S{4})")]
+HOUSES = r"museum|librar|cent(er|re)\b|theat|school|church|club|hall\b|universit|college|institut|foundation|society|orchestra|opera|ballet|symphony|garden|zoo|hotel|brew|arena|stadium|conservatory|comedy|improv"
+
+
+def bare(place):
+    """The name without a label in front of it and without a company's legal ending."""
+    place = LABEL.sub("", place)
+    short = LEGAL.sub("", place)
+    return short if "," in place or place.endswith(("LLC", "Llc")) or " " in short else place
+
+
+def room(text, city, top=48):
     v = re.sub(r"^(sign|log) in to\b.*$|\((soft open|[^)]*21[^)]*)\)", "", re.sub(r"\S+@\S+\.\w+", " ", squash(text))).strip()
-    v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", re.sub(r"^(AT|@|Live at)\s+(?=[A-Z])", "", v))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
+    v = re.sub(r"^(.{7,}?)\s+\1\b.*$", r"\1", bare(re.sub(r"^(AT|@|Live at)\s+(?=[A-Z])", "", v)))  # "AT The Funhouse", "El Coraz\u00f3n El Coraz\u00f3n Eastlake Ave"
     v = re.sub(r"\s*[-\u2013|,]\s*(1st|2nd|3rd|first|second|third|ground) floor$", "", v, flags=re.I) or v
-    v = re.sub(rf"\s*[-,|(\u2013]\s*({re.escape(city)}).*$", "", v, flags=re.I) or v
+    v = re.sub(rf"\s*[-,|(\u2013\u2014]\s*({re.escape(city)})(?! [^,]*({HOUSES})).*$", "", v, flags=re.I) or v  # but "Hamilton Building, Denver Art Museum"
     v = re.split(r" \| |\s*[\u00b7\u2022|,-]*\s*\bdoors\b\s*[:@\d]", v, flags=re.I)[0] or v  # "DC9 \u00b7 Doors: \u2022 Show"
     v = re.sub(rf"^(.{{4,}}?)[\s,]+{re.escape(city)}\s*,\s*[A-Z]{{2}}$|^(.{{4,}}?)\s+[-\u2013]\s+([A-Z][\w. ]+), [A-Z]{{2}}$", lambda m: m[1] or f"{m[2]}, {m[3]}", v)  # "Club Sur Seattle , WA", "The Light Horse - Alexandria, VA"
     v = re.sub(r"(?<=[\w'.!)]{3})[\s,\u00b7\u2013-]+\d{2,5} ([NSEW]\.? )?[\w'.]+( [\w'.]+){0,2} (st|ave|blvd|rd|dr|ln|pl|street|avenue|road|drive|boulevard|pkwy|parkway|way|lane|place|highway|hwy)\b.*$|(?<=\w{3}),\s*\d{2,5} [A-Z][a-z]+$", "", v, flags=re.I)  # "Cafe du Nord, 2174 Market St"
+    if len(v) > 32:
+        for end in BEHIND:
+            v = short if len(short := end.sub("", v)) > 3 else v
     if len(v) > top:
         v = re.split(r"\s+[-|\u2013(]\s*|, ", v)[0]
     if len(v) > top:
@@ -175,7 +202,7 @@ def price(text, free=False):
         return ""
     lo, hi = min(n), max(n)
     if hi == 0:
-        return "Free"
+        return "" if re.match(r"\s*from\b", c, re.I) else "Free"
     if re.match(r"\s*from", c, re.I) and lo:
         return f"From ${lo}"
     return f"${lo}" if lo == hi else f"Free to ${hi}" if lo == 0 else f"${lo} to ${hi}"

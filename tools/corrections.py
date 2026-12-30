@@ -44,6 +44,7 @@ import json
 import re
 import shutil
 from datetime import date, datetime, timedelta, timezone
+from functools import lru_cache
 from pathlib import Path
 
 import beside
@@ -51,6 +52,7 @@ import films
 import found as finders
 from gather import areas, kinds
 from gather.nights import folded
+from words import LABEL, bare, once, title
 
 HERE = Path(__file__).resolve().parent
 DAYS = "Mon Tue Wed Thu Fri Sat Sun".split()
@@ -277,7 +279,33 @@ def added(city, c, first):
     return new
 
 
-def mend(city, c, first, mended, done):
+@lru_cache(maxsize=None)
+def called(place, town, label=""):
+    """All the ways a correction may have written this place: as it stands, without a label or a legal ending, cut short as it was until January 2027, or the house without the room."""
+    return frozenset(plain(name) for name in (place, bare(place), once(place, town, label), place.rpartition(", ")[2]))
+
+
+@lru_cache(maxsize=None)
+def house(place):
+    """A chain's name without the part of town behind it. Corrections older than January 2027 only knew "Painting with a Twist", so the link has to be the same, too."""
+    return plain(place.partition(", ")[0])
+
+
+def learned(corrections):
+    """What the corrections taught about the name of a house: {(city, the place as they found it): the places they write instead}. Once the reading calls it so by itself, they must still find it."""
+    out = {}
+    for c in corrections:
+        if isinstance(c.get("now"), dict) and "place" in c["now"]:
+            out.setdefault((c["city"], plain(bare(c["place"]))), set()).add(plain(c["now"]["place"]))
+    return out
+
+
+def same(one, other):
+    """Are these two links the same page?"""
+    return bool(one) and one.split("?")[0].rstrip("/") == other.split("?")[0].rstrip("/")
+
+
+def mend(city, c, first, mended, done, better=None, ways=(False, True)):
     """Does what one correction says, writes it down in done, and tells whether there was anything to do."""
     if "host" in c:
         return rehost(city, c, done)
@@ -285,12 +313,32 @@ def mend(city, c, first, mended, done):
         if new := added(city, c, first):  # with "now": "off" the house has called it off since: the list goes without it, and whoever has saved it hears why
             done.append((c, city.key, city.day(new), *((new, None) if c.get("now") == "off" else (None, new))))
         return bool(new)
-    about, found = nights_of(c), False
-    for row in city.every():
-        day = city.day(row)
-        if id(row) in mended:
-            continue
-        if plain(row[4]) == plain(c["place"]) and (beside.key(row[3], row[4]) == c["key"] if "key" in c else plain(row[3]) == plain(c["title"])) and (about(day) and c.get("hour", row[2]) == row[2] or again(c, day, row)):
+    about, town, said = nights_of(c), areas.NAMES[city.key], LABEL.sub("", c["place"])
+    want, label = plain(bare(said)), c["place"][:len(c["place"]) - len(said)]
+    better = (better or {}).get((c["city"], want), set())
+
+    def is_it(row, day, anew):
+        """anew: the reading names this house right by now, as a correction does, or with its part of town. Then it has to be the same page. The hour may be right by now, too."""
+        names = called(row[4], town, label)
+        if anew == "page":  # the house has got quite another name, but the page is the same and knows only this one house
+            if not same(c.get("link"), row[7]) or len({r[4] for r in city.every() if id(r) not in mended and same(c["link"], r[7])}) > 1:
+                return False
+        elif not (better & names or want == house(row[4]) and same(c.get("link"), row[7]) if anew else want in names):
+            return False
+        if "key" in c:
+            if c["key"] not in (beside.key(row[3], x) for x in {row[4], once(row[4], town), c["place"]}):
+                return False
+        elif plain(row[3]) != plain(c["title"]) and not (anew and plain(row[3]) == plain(title(c["title"], row[4], town))):
+            return False  # "Jon Regen LIVE at Roxy Bar" is only "Jon Regen" once the place is right
+        known = c.get("hour", row[2]) == row[2] or anew and c["now"] != "off" and "hour" in c["now"] and right(row, {"hour": c["now"]["hour"]}, first)[2] == row[2].split(" to ")[0]
+        return about(day) and known or again(c, day, row)
+
+    for anew in ways:
+        found = False
+        for row in city.every():
+            day = city.day(row)
+            if id(row) in mended or not is_it(row, day, anew):
+                continue
             new = None if c["now"] == "off" else right(row, c["now"], first)
             if new == row:
                 continue
@@ -302,7 +350,9 @@ def mend(city, c, first, mended, done):
                 city.moved(new, c["now"].get("at"))
             done.append((c, city.key, day, row, new))
             found = True
-    return found
+        if found:
+            return True
+    return False
 
 
 def screens(city, done):
@@ -330,18 +380,19 @@ def put_right(folder, corrections, look=False):
     """Every listing that was put right: (the correction, its city, its night, the old row, the new one or None), and the corrections that found nothing."""
     index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
     first = date.fromisoformat(index["first"])
-    done, idle = [], []
+    done, idle, better = [], [], learned(corrections)
     for key in sorted(index["cities"]):
         city, before = City(folder, key, first, index["n"]), len(done)
-        mended = set()  # listings a correction has written. Only what was read is looked for, or one correction would undo another
+        mended, left = set(), []  # listings a correction has written. Only what was read is looked for, or one correction would undo another
         for c in sorted((c for c in corrections if c["city"] == key), key=lambda c: ("host" in c, "night" in c.get("now", ""), "then" in c, c.get("add", {}).get("loud", 0))):  # what moves waits until its place is free, a night that is named goes before the weeks a weekly line carries on for, and of what is added the biggest comes last, so it stands in front
             try:
-                found = mend(city, c, first, mended, done)
+                found = mend(city, c, first, mended, done, better)
             except (AttributeError, KeyError, StopIteration, TypeError, ValueError) as e:  # a slip in one of them is no reason to go without the others
                 print(f"{c.get('nr')} can't be read: {type(e).__name__}: {e}")
-                found = False
+                found = None
             if not found:
-                idle.append(c)
+                left.append((c, found))
+        idle += [c for c, found in left if found is None or "host" in c or "add" in c or not mend(city, c, first, mended, done, better, ("page",))]  # the others know their listing better
         screens(city, done)
         if len(done) > before and not look:
             city.save(index)

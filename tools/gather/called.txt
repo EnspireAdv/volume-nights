@@ -10,7 +10,7 @@ ticketmaster.com/butler | Butler University .*Basketball.* | = | Hinkle Fieldhou
 indycdandvinyl.com | .* | = | Indy CD & Vinyl
 bobbymckeys.com | (Fri-Sat|\d+PM)\b.* | Dueling Pianos | Bobby McKey's Dueling Piano Bar
 welldonecc.com | .* | = | Well Done Cooking Classes
-divadance.com | .* | Dance class: \g<0> | DivaDance
+/divadance.com | .* | Dance class: \g<0> | DivaDance
 hipboneartstudio.com | .* | Figure Drawing | Hipbone Art Studio
 bostonhash.com | ([^,]+), \d+ .* | Hash run: Boston Hash House Harriers | \1
 opentapclt.com | Nominated Best Run Club | Run Club | OpenTap
@@ -68,7 +68,7 @@ paintingwithatwist.com | (BOGO|Date Night|Monday Special) | Painting: \1 | =
 visithoustontexas.com/event/christmas-village | .* | Christmas Village at Bayou Bend | =
 post460.org | Celebrate New York New Year's at.* | Celebrate New York New Year's with champagne | =
 piazza1909.com/events/a-taste-of-new-years-eve | Price Per Person | A Taste of New Year's Eve | =
-los-angeles/https://www.stonebrewing.com | @ .*Kettner.* | - | -
+los-angeles/https://www.stonebrewing.com | @ .*(Kettner|World Bistro|Liberty Station|Escondido|Oceanside).* | - | -
 san-francisco/https://www.caesars.com/silver-legacy | .* | - | -
 bbu.org | @ (South County Museum|Crook Point Brewing|Loading Dock|The Word Barn|Wright Farm|Whately Town Hall|MrSippy BBQ) | - | -
 baronscreekvineyards.com | @ (Granbury|Fredericksburg|Durango) | - | -
@@ -585,12 +585,12 @@ boston/https://bostonarts.org/support | .* | - | -
 boston/https://boylstonchess.org | Round Times|Boylston CC website | - | -
 boston/https://www.bostonsculptors.com | Sowa | SoWa First Friday | =
 boston/https://www.meetboston.com/event/sunday-night-trivia-at-noir | .* | - | -
-boston/ | @ Christopher Kimball's Milk | = | Milk Street Cooking School
+boston/ | @ Christopher Kimball's Milk\b.* | = | Milk Street Cooking School
 boston/https://www.eventbrite.com/e/intensive-pizza | .* | Intensive: Pizza, From Italy to New York | =
 boston/https://www.eventbrite.com/e/in-person-class-mediterranean-mezze | .* | Mediterranean Mezze with Laura Jarvis | =
 boston/https://www.eventbrite.com/e/culinary-retreat-new-england | .* | Culinary Retreat: New England Winter Cooking | =
 boston/ | Tours at City Winery|.*VIP\+ Pick Up Party | - | -
-boston/https://murdermysterydinnerboston.com | See \d+ dates | Murder Mystery Dinner | =
+boston/https://murdermysterydinnerboston.com | See \d+ dates.* | - | -
 boston/http://www.drawdownbrewing.com | RPDR Watch Party | RuPaul's Drag Race Watch Party | =
 boston/http://www.drawdownbrewing.com | (Fleet (@|v) .*|Unrivaled) | Watch party: \1 | =
 boston/https://events.bc.edu | Legal History Roundtable.*|.*Mandatory.*|.*Involvement Fair|Public Interest Community Dinner|Access MBA.*|Manresa Experience.* | - | -
@@ -602,7 +602,7 @@ boston/https://gabhall.com | (.*?) Doors · Show | \1 | =
 boston/https://avenueticket.com | Get (Joshua Tree) | \1 | Great American Beer Hall
 boston/ | @ Haymarket Lounge | = | Haymarket Lounge at City Winery
 boston/https://hillel.harvard.edu | .*Services|Shiur.* | - | -
-boston/https://grubstreet.org | @ In-Person: Seaport | = | GrubStreet, Seaport
+boston/https://grubstreet.org | @ (In-Person: )?Seaport | = | GrubStreet, Seaport
 boston/https://bpl.bibliocommons.com | Silver Tech|Friends of the .* | - | -
 boston/https://bpl.bibliocommons.com | @ (Hyde Park|Parker Hill) | = | \1 Library
 boston/https://medfordhistorical.org | Charlotte and William Bloomberg.* | - | -
@@ -722,7 +722,7 @@ phoenix/ | @ 555 W Middle Verde Rd | - | -
 phoenix/ | @ 92nd Street Cafe Llc | = | 92nd Street Cafe
 phoenix/ | @ StandUpLive Phoenix | = | Stand Up Live
 phoenix/ | @ East Lake Park Underpass | = | Eastlake Park
-phoenix/ | @ Virginia g piper center | = | Virginia G. Piper Center
+phoenix/ | @ (?i:Virginia g\.? piper center\b.*) | = | Virginia G. Piper Center
 phoenix/https://saltfirebrewingtaphouse.com | Sunday Supper.* | - | -
 phoenix/https://www.dinkanddine.com | Save My Spot | - | -
 phoenix/https://www.azpost62.com | If the qualified.* | - | -
@@ -1416,6 +1416,9 @@ sct.org | (CLASS|Donor Benefits.*) | - | -
 afseattle.org | (Alliance Française de|Bellevue Highland Community Center) | - | -
 level1arcade.bar | New Year's Eve 2026 Party Bash | - | -
 westseattleblog.com | DJ night at Revelry Room | DJ night | Revelry Room
+westseattleblog.com | Admiral Pub Trivia | Trivia | Admiral Pub
+westseattleblog.com | Free track run with West Seattle Runner | = | West Seattle Runner
+westseattleblog.com | West Seattle Runner.s free group run | = | West Seattle Runner
 nationallanding.org | (.+) @ Crystal City Sports.* | \1 | Crystal City Sports Pub
 theurbanwinery.com | Events At A Glance.* | - | -
 washington/https://www.eventbrite.com | Free Event - Reserve a Spot.* | - | -
@@ -1633,3 +1636,35 @@ san-francisco/ | @ F8 1192 Folsom.* | = | F8
 thegroundmiami.com | @ Terrace | - | -
 Goodsidepizza.com | (Today )?New Year's Eve\b.* | - | -
 theorbar.com | New Years Eve 26 | New Year's Eve | =
+paintingwithatwist.com/studio/chicago-downtown/ | .* | = | Bottle & Bottega, South Loop
+paintingwithatwist.com/studio/chicago-lakeview/ | .* | = | Bottle & Bottega, Lakeview
+paintingwithatwist.com/studio/portland/ | .* | = | Bottle & Bottega Portland
+paintingwithatwist.com/studio/campbell/ | .* | = | Bottle & Bottega, Campbell
+paintingwithatwist.com/studio/fortworthwest/ | .* | = | Painting with a Twist, Fort Worth West
+eaglespointtexas.com/ep-burleson | .* | = | Eagle's Point, Burleson
+eaglespointtexas.com/ep-saginaw | .* | = | Eagle's Point, Saginaw
+gameonboston.com | .* | = | Game On! Fenway
+belladivadance.com | .* | = | Bella Diva World Dance
+san-diego/https://rooftopcinemaclub.com/us/miami | .* | - | -
+miami/https://rooftopcinemaclub.com/us/san-diego | .* | - | -
+rooftopcinemaclub.com/us/miami | .* | = | Rooftop Cinema Club, South Beach
+rooftopcinemaclub.com/us/san-diego | .* | = | Rooftop Cinema Club, Little Italy
+sweetcarolinebar.com | .* | = | Sweet Caroline Karaoke Bar, Brickell
+naples/https://stevietomato.com | .* | = | Stevie Tomato's Sports Page, Cape Coral
+tnbrew.com | .* | = | Tennessee Brew Works
+roxybarnyc.com | .* | = | Roxy Bar
+alexandrianicolecellars.com | .* | = | Alexandria Nicole Cellars, Woodin Creek
+washington/https://witdc.org | .* | = | Studio Theatre
+siskelfilmcenter.org/la-gradiva | .* | La Gradiva | =
+siskelfilmcenter.org/babe | .* | Babe | =
+siskelfilmcenter.org/mouse | .* | Mouse | =
+thetexastheatre.com/series-and-programs | .* | - | -
+coloradosakeco.com/events/weekly/dim-sum-brunch | .* | - | -
+coloradosakeco.com | (Sushi, small plates|Open from|Today, open|New Year's Eve 2026).* | - | -
+chicagogallerynews.com/events/creatures-great-and-small | .* | - | -
+universitycity.org/vm-event/dance-workshops | .* | - | -
+universitycity.org/vm-event/wednesday-nights-live | .* | - | -
+universitycity.org/vm-event/speakeasy-open-mic-night | .* | - | -
+danelectros.com/food-beverage | .* | - | -
+houston/fleetfeet.com | Fleet Feet Katy\b.* | - | -
+indianapolis.heliumcomedy.com | Upstairs at Helium: (.+) | \1 | =

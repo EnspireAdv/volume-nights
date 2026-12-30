@@ -7,8 +7,9 @@ import copy
 import re
 import urllib.parse
 from collections import Counter, defaultdict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from functools import cache
+from zoneinfo import ZoneInfo
 
 import lxml.html
 
@@ -18,8 +19,8 @@ _W = r"(?P<w>mon|tues?|weds?|thu(?:rs?)?|fri|sat(?=\b|u)|sun(?=\b|d))(?:day|nesd
 _M = r"(?P<m>jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\.?"
 _W2 = r"(?:[\s,.|(/\u00b7\u2022-]{1,4}" + _W.replace("P<w>", "P<w2>") + ")?"
 DAYS = [re.compile(p, re.I) for p in (
-    rf"(?:\b{_W}[\s,.|/@&:\u00b7\u2022\u2013\u2014-]*(?:the\s+)?)?\b{_M}\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\b(?!\s*(?::|am\b|pm\b))(?:\s*,?\s*(?P<y>20\d\d)\b)?{_W2}",  # Friday, January 8th, 2027
-    rf"(?:\b{_W}[\s,.|/:\u00b7\u2022\u2013\u2014-]*(?:the\s+)?)?\b(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\s+(?:of\s+)?{_M}(?:\s*,?\s*(?P<y>20\d\d)\b)?{_W2}",  # Fri 8 Jan 2027
+    rf"(?:\b{_W}[\s,.|/@&:\u00b7\u2022\u2013\u2014-]*(?:the\s+)?)?\b{_M}\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\b(?!\s*(?::|am\b|pm\b)|/[0-3]?\d/\d\d)(?:\s*,?\s*(?P<y>(?:19[5-9]|20\d)\d)\b)?{_W2}",  # Friday, January 8th, 2027
+    rf"(?:\b{_W}[\s,.|/:\u00b7\u2022\u2013\u2014-]*(?:the\s+)?)?\b(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\s+(?:of\s+)?{_M}(?:\s*,?\s*(?P<y>(?:19[5-9]|20\d)\d)\b)?{_W2}",  # Fri 8 Jan 2027
     rf"(?:\b{_W}[\s,.|(:\u00b7\u2022\u2013\u2014-]*)?(?<![\d/$.-])(?P<m>[01]?\d)[/.](?P<d>[0-3]?\d)(?:[/.](?P<y>(?:20)?\d\d))?(?![\d/%.]|\s*(?:am|pm|off|price)\b){_W2}",  # Fri 1/8/27
     r"\b(?P<y>20\d\d)-(?P<m>\d\d)-(?P<d>\d\d)(?:T(?P<at>\d\d:\d\d))?",
 )]
@@ -116,6 +117,28 @@ def lines(el, whose=None):
     return said
 
 
+_SO_ON = r"\s*(?P<by>(?:(?:,|&|\+|-|\u2013|\u2014|to\b|and\b|through\b|thru\b|until\b|till?\b)\s*){1,3})"
+_AND_ON = re.compile(rf"{_SO_ON}(?:{_W}[\s,.]*)?(?:{_M}\s*)?(?P<d>[0-3]?\d)(?:st|nd|rd|th)?(?!\d|\s*(?::|/|am\b|pm\b))(?:\s+(?:of\s+)?{_M.replace('P<m>', 'P<m2>')})?(?P<y>\s*,?\s*(?:19[5-9]|20\d)\d\b)?", re.I)
+_AND_TO = re.compile(rf"{_SO_ON}(?:{_W}[\s,.]*)?(?P<m>[01]?\d)[/.](?P<d>[0-3]?\d)(?:[/.](?P<y>(?:20)?\d\d))?(?![\d/.])", re.I)
+
+
+def year_behind(m, month):
+    """The year at the end of a range or a list, which goes for all its days: "January 8 - February 13, 2016", "Jan 12th, March 9th, and June 8th 2018".
+    And whether the day is one evening of several: the first day of weeks on end may be a show on the wall, with its opening on another day."""
+    at, last, more, one = m.end(), month, _AND_TO if m["m"].isdigit() else _AND_ON, None
+    for _ in range(8):
+        if not (day := more.match(m.string, at)):
+            return None, True
+        if said := day["m"] or day.groupdict().get("m2"):
+            last = int(said) if said.isdigit() else MONTH[said.lower().rstrip(".")]
+        if one is None:
+            one = not re.search(r"[-\u2013\u2014]|to|th|til", day["by"], re.I) or 0 <= (last - month) % 12 * 30 + int(day["d"]) - int(m["d"]) < 5
+        if day["y"]:
+            return int(day["y"].strip(" ,\t\n\u00a0")) % 100 + (1900 if re.search(r"19\d\d", day["y"]) else 2000) - (last < month), one  # "December 30 to January 2, 2027" begins the year before
+        at = day.end()
+    return None, True
+
+
 def day_of(m, first):
     """A written day as a date, and what speaks for it: 1 when its year or its weekday proves it, 0 when nothing does, -1 when the weekday is wrong."""
     g = m.groupdict()
@@ -125,15 +148,32 @@ def day_of(m, first):
         return None, 0
     w = w or g.get("w2")
     w = next((i for i, n in enumerate(("mon", "tue", "wed", "thu", "fri", "sat", "sun")) if w and w.lower().startswith(n)), None)
-    for year in [int(y) % 100 + 2000] if y else (first.year, first.year + 1, first.year - 1):
+    y = int(y) % 100 + (1900 if y.startswith("19") and len(y) == 4 else 2000) if y else None
+    one = True
+    if not y or y < 2000:  # a year further on in the line, or a film's: "Friday, January 8 1994"
+        if not y:
+            y, one = year_behind(m, month)
+        try:
+            y = y if not y or w is None or date(y, month, d).weekday() == w else None
+        except ValueError:
+            y = None
+    for year in [y] if y else (first.year, first.year + 1, first.year - 1):
         try:
             on = date(year, month, d)
         except ValueError:
             continue
         if not y and not -40 < (on - first).days < 325:
             continue
-        return on, (1 if w == on.weekday() else -1) if w is not None else int(bool(y))
+        return on, (1 if w == on.weekday() else -1) if w is not None else int(bool(y) and one)
     return None, 0
+
+
+_DOOR = re.compile(r"\bdoors?\b(?:\s*open(?:s|ing)?\b)?", re.I)
+_SHOW = r"(?:show(?:time)?s?|starts?|music|concert|performance|bands?|begins?|curtain)"
+_BARE = re.compile(rf"(?<![\d:$.])(?P<h>1[0-2]|[1-9])(?::(?P<n>[0-5]\d))?(?=\s*{_SHOW}\b)|\b(?!shows?\s+\d\d?\b(?!:))(?:doors?|{_SHOW})\b\W*(?:open|at|@|is)?\W*\b(?P<h2>1[0-2]|[1-9])(?::(?P<n2>[0-5]\d))?(?![\d:.,/%+]|\s*(?:[ap]\.?\s?m\b|-|\u2013))", re.I)  # but not "Show 1", "Show 2"
+
+
+_TILL = re.compile(r"\s*(-|\u2013|\u2014|to|until|till?)\s*", re.I)  # what stands between the two ends of a time
 
 
 def hours_of(text):
@@ -156,18 +196,32 @@ def hours_of(text):
             continue
         at = (720 if m["noon"].lower() == "noon" else 1440) if m["noon"] else int(m["h"]) % 12 * 60 + int(m["n"] or 0) + 720 * (m["half"].lower() == "p")
         found.append((m.start(), at, None, m.end()))
-    found = [f for f in found if not re.search(r"\b(until|till?|before|by|ends?( at)?|closes?( at)?)\s*$", text[max(0, f[0] - 12):f[0]], re.I) or f[2]]
+    if _DOOR.search(text) and re.search(rf"\b{_SHOW}\b", text, re.I):  # "7pm doors / 7:30 start", "DOORS 7:00 | SHOW 8:00": both mean the evening
+        for m in _BARE.finditer(text):
+            k = "h" if m["h"] else "h2"
+            if not any(a <= m.start(k) < b for a, _, _, b in found):
+                found.append((m.start(k), int(m[k]) % 12 * 60 + int(m["n" if k == "h" else "n2"] or 0) + 720, None, m.end()))
+    found = [f for f in found if not re.search(r"\b(until|till?|before|by|through|thru|ends?( at)?|closes?( at)?|no\b[^\d.]{0,24} after)\s*$", text[max(0, f[0] - 32):f[0]], re.I) or f[2]]
     if not found:
         return None, None
     found.sort()
+    doors = set()  # the hour before the word ("7:00 PM doors | 8:00 PM show") or behind it ("Doors: 7 PM"); between two hours it means the earlier one
+    for m in _DOOR.finditer(text):
+        near = [f for f in found if f[3] <= m.start() and not re.search(r"\w|\$", text[f[3]:m.start()]) and m.start() - f[3] < 4][-1:]
+        near += [f for f in found if f[0] >= m.end() and f[0] - m.end() < 15 and not re.search(r"\d", text[m.end():f[0]])][:1]
+        if near:
+            doors.add(min(near, key=lambda f: f[1]))
     if show:
         later = [f for f in found if f[0] >= show.end() - 1]
-        found = later or found
+        found = [f for f in later if f not in doors] or later or [f for f in found if f not in doors] or found
     else:
-        doors = [f for f in found if re.search(r"\b(doors?|food|kitchen|bar|happy hour)\b[^\d]{0,14}$", text[:f[0]], re.I)]
-        found = [f for f in found if f not in doors] or doors
+        early = []
+        for f in found:  # "Happy hour 5pm to 7pm" ends at seven, and the "Main Bar 7:30pm to 10pm" has no trivia at ten
+            if f in doors or re.search(r"\b(food|kitchen|bar|happy hour)\b[^\d]{0,14}$", text[:f[0]], re.I) or early and early[-1] not in doors and _TILL.fullmatch(text[early[-1][3]:f[0]]):
+                early.append(f)
+        found = [f for f in found if f not in early] or early
     _, start, end, stop = found[0]
-    if end is None and len(found) > 1 and re.fullmatch(r"\s*(-|\u2013|\u2014|to|until|till?)\s*", text[stop:found[1][0]]):
+    if end is None and len(found) > 1 and _TILL.fullmatch(text[stop:found[1][0]]):
         end = found[1][1] if found[1][1] > start else found[1][1] + 1440
     return start, end
 
@@ -203,8 +257,16 @@ def leads(x):
     return (a.get("href") or "") if a is not None else ""
 
 
+def crew(text):
+    """A long line of people, "Tom Van Horn (Last Comic Standing), Meghan Hanley (Dry Bar Comedy), ...": the first three, without what each is known for."""
+    who = [squeeze(p) for p in re.sub(r"\([^()]*\)", "", text).split(",")]
+    named = [p for p in who if p[:1].isupper() and re.fullmatch(r"[\w.'\u2019-]+(?: [\w.'\u2019-]+){1,3}", p)]
+    return f"{', '.join(who[:3])} and more" if len(named) > 3 and named[:3] == who[:3] else text
+
+
 def fit(text):
     """A line as the name of an event, without its day and hour, or "" when it is none."""
+    text = crew(text) if len(text) > 140 and text.count(",") > 2 else text
     text = re.sub(r"^(.{4,70}?)(?:[\s:|\u2013\u2014-]+\1)+$", r"\1", undated(text))  # said twice, once for the picture
     return text if 3 <= len(text) <= 140 and re.search(r"[a-z]{2}", text, re.I) and not (")" in text and "(" not in text) and not GENERIC.match(text.replace("\u2019", "'").strip(" ()[]*+<>\u203a\u2039\u00bb\u00ab\u2190\u2192\u2197")) and not PIECE.match(text) and not TOWN.fullmatch(text) else ""
 
@@ -267,7 +329,7 @@ ADDRESS = re.compile(rf"\b\d{{1,6}} [A-Z\d][^|,]{{2,50}}, [^|,]{{3,40}}, {_STATE
 def place_in(said, name=""):
     """Where one event is, from the lines of its own page: what follows "Location:", or stands before an address, or the address itself."""
     def good(text):
-        text = squeeze(re.sub(r"^\W*(location|venue|where|place|address|at)\W+|[\s,;:|@\u2013\u2014-]+$", "", text, flags=re.I))
+        text = squeeze(re.sub(r"^\W*(location|venue|where|place|address|at)\W+|[\s,;:|@\u00b7\u2022\u2013\u2014-]+$", "", text, flags=re.I))
         return text if 3 <= len(text) <= 70 and len(text.split()) <= 9 and re.match(r"[A-Z\d\u201c\"'(]", text) and text.lower() != name.lower() and not re.search(r"[.!?]\s|\d:\d\d|[ap]m\b", text) and not GENERIC.match(text) and not NOPLACE.search(text) and not TOWN.fullmatch(text) and undated(text) == text else ""
 
     for n, line in enumerate(said):
@@ -307,6 +369,9 @@ def link_of(block, named, at):
     return at
 
 
+_ODD = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x84\x86-\x9f\ufdd0-\ufdef\ufffe\uffff]")  # characters that no tree takes, though a page may hold them
+
+
 def grown(text):
     """A page as a tree, without what nobody reads on it."""
     try:
@@ -319,7 +384,7 @@ def grown(text):
         elif x.tag != "button" and x.getparent() is not None:
             x.drop_tree()
     for x in tree.iter("br"):
-        x.tail = " " + (x.tail or "")  # or "December 26, 2026<br>8:00 PM to 11:00 PM" would run together, and begin at eleven
+        x.tail = " " + _ODD.sub("", x.tail or "")  # or "December 26, 2026<br>8:00 PM to 11:00 PM" would run together, and begin at eleven
     return tree
 
 
@@ -330,14 +395,14 @@ _read = {}
 aged = {}  # pages that tell of nights every week and name no month of the last year, with the latest one they name: somebody should see whether that still holds
 
 
-def understood(text, at, first, last):
+def understood(text, at, first, last, zone=None):
     """What a page tells, with an hour and without one: (written, promised). Several readers ask for the same page, so it is read once."""
-    key = at, hash(text), first, last
+    key = at, hash(text), first, last, zone
     if key in _read:
         return _read[key]
     tree, loose, out, links = grown(text), [], [], defaultdict(set)
     if tree is not None:
-        out = list(dated(tree, at, first, last, loose))
+        out = list(dated(tree, at, first, last, loose, zone))
         for e in out:
             links[e[0].lower()].add(e[3])
         # a name that stands above many different events is a heading, not a name
@@ -346,6 +411,8 @@ def understood(text, at, first, last):
         out = [e for e in out if not (m := _EVERY.search(e[0])) or (days := weekdays(e[0])[0]) and e[1].weekday() in days]
         # nor does "2nd Saturdays: Drag Show" belong to the fourth one
         out = [e for e in out if not ORDINAL.search(e[0]) or not (days := weekdays(e[0])[0]) or any(on.date() == e[1].date() for d in days for on in turns(d, e[0], first, last))]
+        # nor "TUESDAYS \u00b7 7 PM", when the Thursday stands somewhere else on the page
+        out = [e for e in out if not elsewhen(e[6], e[1])]
         # nor is "january-13-february-25-2023" a page about this winter
         fresh = lambda link, on: not (years := [int(y) for y in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", link)]) or max(years) >= on.year - 1
         out, loose = [e for e in out if fresh(e[3], e[1])], [e for e in loose if fresh(e[2], e[1])]
@@ -381,29 +448,113 @@ def newest(tree):
     return max((f"{year}-{month:02d}" for year, month in named if 0 < month < 13), default="")
 
 
-def written(text, at, first, last):
+def written(text, at, first, last, zone=None):
     """Everything a page writes down: [(name, start, end, link, price, whether it repeats, the lines it stands in, the venue, what else its link names)]."""
-    return understood(text, at, first, last)[0]
+    return understood(text, at, first, last, zone)[0]
 
 
-def promised(text, at, first, last):
+def promised(text, at, first, last, zone=None):
     """Events that a page names with a day and a page of their own, but without an hour: [(name, day, link, venue, price)]."""
-    return understood(text, at, first, last)[1]
+    return understood(text, at, first, last, zone)[1]
 
 
 LABEL = re.compile(r"\b(doors?|show ?times?|shows?|starts?|begins?|times?|when|curtain|hours|performance)\b[^\d]{0,24}", re.I)
 
 
-def behind(text, at, days, first):
-    """The hours that an event's own page gives for some days: ({day: (start, end)}, venue, price)."""
+_AFAR = r"(?:virtual|online|webinar|zoom)(?: (?:event|program|class|workshop|session|meeting|talk|lecture|only|webinar))?(?:\s*[-,(\u2013\u2014]?\s*(?:(?:via|on|over|through) )?zoom(?: webinar| meeting)?\)?)?"
+_AFAR_AT = re.compile(rf"\W*(?:venue|where|location|place|event type|type of event|format)\s*[:|]?\s+{_AFAR}\W*", re.I)
+_AFAR_ALONE = re.compile(rf"\W*{_AFAR}\W*", re.I)
+_AFAR_SAID = re.compile(r"""\bthis (?:\d+-minute )?webinar\b|\bthis (?:is|will be) (?:an? )?(?:free |live |interactive )*(?:virtual|online)(?:,? (?:free|live|interactive))* (?:event|program|class|workshop|session|meeting|talk|lecture|course|webinar)\b|\b(?:event|program|class|workshop|session|meeting|talk|lecture|course|club)(?:e?s)? (?:(?:is|are|will be|takes?|will take) )(?:now |place |held |hosted |offered |conducted |taught |entirely |fully |completely |monthly |weekly |(?:two|three|four) times )*(?:virtual(?:ly)?|online|(?:via|on|over) zoom)\b(?! (?:(?:and|or) (?:in|on|at)|registration|at)\b)|\bhas no physical location\b|\ball of our classes are virtual\b""", re.I)
+_BOTH_WAYS = re.compile(r"\bin[- ]?person\b|\bhybrid\b|\bon[- ]?site\b|\blive[- ]?stream|\bsimulcast\b|\b(?:or|and) (?:online|virtual(?:ly)?|(?:via|on) zoom)\b|\b(?:online|virtual(?:ly)?|zoom) (?:or|and|&) (?:in|on|at)\b", re.I)
+
+
+def afar(said, days, first):
+    """The words by which an event's own page says that it takes place on a screen only: there is no evening to go to. Menus and filters say "Virtual", too."""
+    on = [{day_of(m, first)[0] for p in DAYS for m in p.finditer(line)} - {None} if len(line) < 400 else set() for line in said]
+    near, many = set(), len(set().union(*on)) > 8
+    for n in (n for n, d in enumerate(on) if d & days):  # on a page of many days only as far as the next one begins
+        for way, far in ((1, 30), (-1, 12)):
+            for k in range(n, n + way * far, way):
+                if not 0 <= k < len(said) or many and on[k] and not on[k] & days:
+                    break
+                near.add(k)
+    if any(_BOTH_WAYS.search(said[n]) for n in near):
+        return ""
+    for n in sorted(near):
+        line = said[n]
+        if len(line) < 90 and (_AFAR_AT.fullmatch(line) or _AFAR_ALONE.fullmatch(line) and (
+                "zoom" in line.lower() or n and re.fullmatch(r"\W*(venue|where|location|place|event type|type of event|format)\W*", said[n - 1], re.I))):
+            return line
+        if m := _AFAR_SAID.search(line):
+            return line[max(0, m.start() - 40):m.end() + 40]
+    return ""
+
+
+_POSTED = re.compile(r'article:published_time"\s+content="(20\d\d-[01]\d-[0-3]\d)')
+_TOUCHED = re.compile(r'(?:article:modified_time|og:updated_time)"\s+content="(20\d\d-[01]\d-[0-3]\d)')
+
+
+_PLACE = re.compile(r"\W*(?:location|venue|where|place)\W*", re.I)
+
+
+def _goes_past(box):
+    """How many days lie between the first and the last day in the head of a Squarespace event."""
+    on = [date.fromisoformat(x.get("datetime")) for x in box.iter("time") if "event-date" in (x.get("class") or "").split() and re.fullmatch(r"20\d\d-[01]\d-[0-3]\d", x.get("datetime") or "")]
+    return (on[-1] - on[0]).days if on else 0
+
+
+def alone(text, days, first):
+    """An event's own page as a tree, without its boxes about other events, which would only confuse."""
     tree = grown(text)
     if tree is None:
-        return {}, "", ""
-    for x in list(tree.iter()):  # other events beside this one would only confuse
+        return None
+    for x in tree.xpath("//*[contains(@class, 'event-datetime-divider')]"):  # Squarespace: behind its dash stands when the evening ends
+        box, after = x.getparent(), list(x.itersiblings())
+        if box is None:
+            continue
+        if any("event-date" in (y.get("class") or "").split() for y in after):  # "Friday, January 1, 2027 2:00 AM"
+            if _goes_past(box) > 1:
+                x.text = "until"  # the last of several evenings, or the end of a festival
+                continue
+            for y in after:
+                box.remove(y)
+        elif "24hr" in (box.get("class") or "") and box.getparent() is not None:
+            box.getparent().remove(box)  # the same hours once more
+        else:
+            both = " ".join(y.text_content() for y in x.itersiblings(preceding=True)), " ".join(y.text_content() for y in after)
+            for y in list(box):
+                box.remove(y)
+            box.text = squeeze(" \u2013 ".join(both))
+    for x in tree.xpath("//li[contains(@class, 'eventitem-meta-date')][.//*[contains(@class, 'event-time-localized-end')]][not(.//*[contains(@class, 'event-time-localized-start')])]"):
+        if _goes_past(x.getparent()) > 1:
+            x.text = "until " + (x.text or "")
+        else:
+            x.drop_tree()  # the day on which it ends, on a line of its own
+    for x in list(tree.iter()):
         if isinstance(x.tag, str) and x.tag in ("aside", "section", "div", "ul") and re.search(r"related|upcoming|more-events|other-events|sidebar|recommend|similar|you-may", (x.get("class") or "") + (x.get("id") or ""), re.I) and x.getparent() is not None and len(x.text_content()) < len(tree.text_content()) * 0.7:
             if not any(day_of(m, first)[0] in days for m in DAYS[0].finditer(squeeze(x.text_content())[:4000])):
                 x.drop_tree()
-    said, hours, said_on = lines(tree), {}, {}
+    return tree
+
+
+def buttons(tree):
+    """The lines of a page on which every hour that is a link or a button stands for itself: "7:00 PM / 9:15 PM" are two shows, "7:00 PM 9:15 PM" is one with its end.
+    SeatEngine says without words that a show is sold out: its button can't be pressed."""
+    for x in list(tree.iter("a", "button", "span")):
+        sort = (x.get("class") or "").split()
+        if "inactive" in sort and "event-btn-inline" in sort:
+            x.tail = " (Sold Out) / " + (x.tail or "")
+        elif x.tag != "span" and HOUR.fullmatch(squeeze(x.text_content())):
+            x.tail = " / " + (x.tail or "")
+    return lines(tree)
+
+
+def behind(text, at, days, first, tree=None):
+    """The hours that an event's own page gives for some days: ({day: (start, end)}, venue, price)."""
+    tree = alone(text, days, first) if tree is None else tree
+    if tree is None:
+        return {}, "", ""
+    said, hours, said_on, told, gone = lines(tree), {}, {}, defaultdict(set), defaultdict(set)
     for n, line in enumerate(said):
         if len(line) < 400:
             for p in DAYS:
@@ -411,6 +562,22 @@ def behind(text, at, days, first):
                     on, proof = day_of(m, first)
                     if on in days and proof >= 0:
                         said_on.setdefault(n, []).append(on)
+                        told[on].add(9 if re.search(rf"\b{on.year}\b|/{on.year % 100}\b", line) else proof)
+                    elif on and proof >= 0 and on < first - timedelta(200):
+                        gone[on.month, on.day].add(on)
+    past = set()
+    for on in days:  # "January 8 - February 13, 2016" on the same page as "Opening: January 8, 6 PM", or a post that was written days before it, years ago
+        if before := gone.get((on.month, on.day)):
+            if 9 not in told[on] and not (1 in told[on] and all(x.weekday() != on.weekday() for x in before)):
+                past.add(on)
+        elif not told[on] - {0} and (at_ := _POSTED.search(text)) and (then := date.fromisoformat(at_[1])) < first - timedelta(400):
+            if 0 <= (on.replace(year=then.year + ((on.month, on.day) < (then.month, then.day)), day=min(on.day, 28)) - then).days < 100 and not any(x[1] > str(then + timedelta(60)) for x in _TOUCHED.finditer(text)):
+                past.add(on)
+    if past:
+        days = days - past
+        said_on = {n: left for n, on in said_on.items() if (left := [d for d in on if d in days])}
+    if not days:
+        return {}, "", ""
     for n, on in said_on.items():
         for near in (said[n], " | ".join(said[n:n + 2]), " | ".join(said[n:n + 4]), " | ".join(said[max(0, n - 2):n + 1])):
             start, end = hours_of(near)
@@ -427,10 +594,69 @@ def behind(text, at, days, first):
                     hours = {d: (start, end) for d in days}
                     break
     venue = venue_of(tree, "")
+    # what stands above the event's own day belongs to the site
+    below = [said[max(0, n - 2):n + 40] for n in [*sorted(said_on)[:4], *([] if said_on else [0])]]
     if not venue:
-        # what stands above the event's own day belongs to the site
-        venue = next((v for v in (place_in(said[max(0, n - 2):n + 40]) for n in [*sorted(said_on)[:4], *([] if said_on else [0])]) if v), "")
+        venue = next((v for v in map(place_in, below) if v), "")
+    elif said.count(venue) > 1 and (named := next((v for part in below for n, line in enumerate(part) if _PLACE.fullmatch(line) and (v := place_in(part[n:n + 2])) and not STREET.match(v)), "")):
+        venue = named  # the first name on the page belonged to the first of the other evenings below this one
+    elif STREET.match(venue):  # an address alone, while the name stands under "Location"
+        venue = next((v for part in below for n, line in enumerate(part) if _PLACE.fullmatch(line) and (v := place_in(part[n:n + 2])) and "/" not in v and not STREET.match(v)), venue)
     return hours, venue, cost_in(" | ".join(said[:400]))
+
+
+# Whom an evening is for, where its own page says so: a list under "Age Group", a sentence ("This show is for kids between 6 and 14."), a line of its own ("For Young Pianists Ages 9-18").
+_CHILD = r"(?:kids?|child(?:ren)?|(?:pre-?)?teen(?:ager)?s?|tweens?|youths?|youngsters|toddlers?|pre-?school(?:er)?s?|famil(?:y|ies)|school[- ]aged?|juniors?|girls|boys|students?|elementary|middle|high|school(?:ers)?|babies|infants?)"
+_AGE = r"(?:\d{1,2}(?:\.5|st|nd|rd|th)?|pre-?k|k)"
+_AGED = rf"(?:ages?|aged|grades?|gr\.?|between(?: the ages of)?)\W{{0,3}}{_AGE} ?(?:-|\u2013|\u2014|to|through|thru|and|&) ?{_AGE}\b"
+_AUDIENCE = re.compile(r"\W*(?:age (?:groups?|range|level|recommendation)s?|ages?|audiences?|(?:target|intended|suggested|recommended) (?:audience|ages?)|grades?|grade levels?|who(?: is (?:this|it) for| should attend)?|for whom|open to)\s*(?:[:|\u2013\u2014-]\s*(?P<rest>\w.{0,80})?)?\W*", re.I)
+_LABELS = re.compile(rf"\W*(?:(?:for|ages?|aged|grades?|gr|{_CHILD}|(?:young |older |new |emerging )?adults?|seniors?|early|late|lower|upper|years?|yrs?|months?|mos|old|and|&|to|or|up|older|under|over|only|{_AGE})\b\W*)+", re.I)
+_EVERYBODY = re.compile(r"\W*(?:the )?(?:(?:older |new )?adults?|seniors?|general(?: public)?|public|members?|everyone|everybody|anyone|intergenerational|all ages|(?:18|21)\+|(?:18|21) (?:and|&) (?:over|up|older))(?!\w)", re.I)
+_MEANT = re.compile(rf"\b(?:is|are)\b[^.!?|$]{{0,60}}?\b(?:for|to|towards?) (?:the )?(?:{_CHILD}\b[^.!?|$]{{0,25}}?)?{_AGED}|\bmust be under (?:the age of )?1\d\b", re.I)
+_MEANT_ALONE = re.compile(rf"\W*(?:(?:best|designed|geared|intended|made|meant|recommended|suitable|appropriate|open|created|perfect)\b[^.!?|$]{{0,20}}?)?\b(?:for|to|towards?)\b[^.!?|$]{{0,50}}?{_AGED}(?: ?(?:years?|yrs?)(?:[- ]old)?)?\W*", re.I)
+_PRICED = re.compile(r"\$|\b(?:tickets?|pric(?:e|es|ed|ing)|admission|discount\w*|free|fees?|rates?|seats?|costs?|camps?|menus?|meals?|rentals?|lessons|part(?:y|ies)|birthdays?|not|valid)\b|n't\b", re.I)
+_UPWARD = re.compile(r"\d ?(?:years? ?)?(?:\+|(?:and|&|or) (?:up|over|older|above))", re.I)
+_CHILDREN = re.compile(rf"\b(?:{_CHILD}|young adults?|ages?|aged|grades?|under)\b", re.I)
+
+
+def meant(tree, days, first):
+    """For whom an evening is, in the words of its own page around its day: the labels, joined by " | ", or nothing. What a child's ticket costs is none."""
+    said = lines(tree) if tree is not None else []
+    if not any(map(_CHILDREN.search, said)):
+        return ""
+    named = {n: {on for p in DAYS for on, proof in (day_of(m, first) for m in p.finditer(line)) if on and proof >= 0} for n, line in enumerate(said) if len(line) < 400}
+    at, near = [n for n, on in named.items() if on & days] or [0], set()
+    for n in [n for n in at if n < at[0] + 40][:3]:
+        end = n + 1
+        while end < min(len(said), n + 26) and (not named.get(end) or named[end] & days or end - max(k for k in range(n, end) if named.get(k) or k == n) < 9):
+            end += 1  # where another evening begins, its own words begin; a show's further dates stand close together
+        near.update(range(max(0, n - 6), end))
+    near = [said[k] for k in sorted(near)]
+    sure, hints, n = [], [], 0
+    while n < len(near):
+        line, n = near[n], n + 1
+        if (head := _AUDIENCE.fullmatch(line)) and (head["rest"] or n < len(near)):
+            found, strange = [head["rest"]] if head["rest"] else [], 0
+            while not head["rest"] and n < len(near) and strange < 2 and len(near[n]) < 60:
+                if re.search(r"\w", near[n]):
+                    known = _LABELS.fullmatch(near[n]) or _EVERYBODY.match(near[n]) or re.search(r"\(\D{0,8}\d\d?\D", near[n])
+                    strange = 0 if known else strange + 1
+                    found += [near[n]] if known else []
+                n += 1
+            sure += [m[0] if (m := _EVERYBODY.match(x)) and not _LABELS.fullmatch(x) else x for x in found if _EVERYBODY.match(x) or _LABELS.fullmatch(x) or re.search(r"\(\D{0,8}\d\d?\D", x)]
+            if found:
+                continue
+        if len(line) < 60 and re.search(r"\d", line) and _CHILDREN.search(line) and _LABELS.fullmatch(line) and not _UPWARD.search(line):
+            hints += [line] if not any(_PRICED.search(x) for x in near[max(0, n - 2):n + 1]) else []
+        elif len(line) < 60 and (m := _EVERYBODY.match(line)):
+            hints.append(m[0])
+        elif len(line) < 90 and _MEANT_ALONE.fullmatch(line) and not _PRICED.search(line):
+            sure.append(line)
+        else:
+            for m in _MEANT.finditer(line):
+                if not _PRICED.search(re.split(r"[.!?|]", line[:m.start()])[-1] + m[0]):
+                    sure.append(m[0])
+    return " | ".join(dict.fromkeys(re.sub(r"\bbetween(?: the ages of)? (\d+) and (\d+)", r"ages \1-\2", x.replace("|", " "), flags=re.I).strip() for x in sure or hints))
 
 
 def weighed(tree):
@@ -511,13 +737,19 @@ _STAMP = re.compile(r"(?P<y>20\d\d)([-/]?)(?P<m>\d\d)\2(?P<d>\d\d)")
 
 
 _ABOVE = re.compile(rf"\W*(?P<lead>events (?:for|in) )?{_M}\W*(?P<y>20\d\d)?\W*", re.I)
+def evening(on, zone):
+    """What the clock says here, in minutes, when a day begins in Greenwich."""
+    there = datetime(on.year, on.month, on.day, tzinfo=timezone.utc).astimezone(ZoneInfo(zone) if isinstance(zone, str) else zone)
+    return there.hour * 60 + there.minute
+
+
 _NTH = re.compile(r"\W*(?P<d>[0-3]?\d)(?:st|nd|rd|th)(?:\W*(?:-|&|and|to)?\W*[0-3]?\d(?:st|nd|rd|th))*\W*", re.I)
 
 
 _FULL = re.compile(rf"\b{_M}\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?,?\s+(?P<y>20[012]\d)\b", re.I)
 
 
-def marks(tree, first, boxes={}, weight=None):
+def marks(tree, first, boxes={}, weight=None, zone=None):
     """The smallest elements that hold a day: {element: (day, what speaks for it)}. Boxes are the days of a month drawn as a table."""
     found = {x: (on, 1) for x, on in boxes.items()}
     much, digit = weight or weighed(tree)
@@ -535,7 +767,8 @@ def marks(tree, first, boxes={}, weight=None):
                 shown = next((day_of(m, on - timedelta(1))[0] for p in DAYS if (m := p.search(read))), None)
                 if shown and abs((shown - on).days) < 2:
                     on = shown
-                elif not shown and greenwich[1] < "09" and greenwich[1] + greenwich[2] != "0000" and hours_of(read)[:1] != (int(greenwich[1]) * 60 + int(greenwich[2]),):
+                elif not shown and greenwich[1] < "09" and hours_of(read)[:1] != (int(greenwich[1]) * 60 + int(greenwich[2]),) and (
+                        greenwich[1] + greenwich[2] != "0000" or zone and HOUR.fullmatch(read) and hours_of(read)[0] in (evening(on, zone), 960)):  # there nobody gave an hour, unless people read "6:00 pm" beside it: midnight in Greenwich is six in Chicago, and four where many of those who build pages sit
                     on -= timedelta(1)
             if on:
                 found[x] = (on, 1)
@@ -579,16 +812,34 @@ def marks(tree, first, boxes={}, weight=None):
                 if year or -40 < (on - first).days < 325:
                     found[x] = (on, 1)
                     break
-    # "Jan 9" on a page that also speaks of "Friday, January 9, 2026" is an evening of last year
-    named = {on for on, proof in found.values() if proof == 1}
+    # "Jan 9" on a page that also speaks of "Friday, January 9, 2026" is an evening of last year; and "Friday, January 8" on one that speaks of "January 8 - February 13, 2016"
+    # is one of 2016, although 2027 has the same weekdays
+    full = []
     for m in _FULL.finditer(tree.text_content()):
         try:
-            named.add(date(int(m["y"]), MONTH[m["m"].lower()], int(m["d"])))
+            full.append(date(int(m["y"]), MONTH[m["m"].lower()], int(m["d"])))
         except ValueError:
             pass
-    past = {(on.month, on.day) for on in named if on < first - timedelta(300)} - {(on.month, on.day) for on in named if on >= first - timedelta(40)}
-    for x in [x for x, (on, proof) in found.items() if not proof and (on.month, on.day) in past]:
-        del found[x]
+    told = lambda x, on: x in boxes or re.search(rf"\b{on.year}\b|/{on.year % 100}\b", " ".join([*(v for k, v in x.items() if k in ("datetime", "content") or k.startswith("data-")), squeeze(" ".join(x.itertext()))]))
+    gone = defaultdict(set)
+    for on in [*full, *(on for on, _ in found.values())]:
+        if on < first - timedelta(300):
+            gone[on.month, on.day].add(on.year)
+    if gone:
+        here = {x: on for x, (on, proof) in found.items() if on >= first - timedelta(40)}
+        if len(gone) > max(2, 5 * len({on for on in here.values() if first <= on < first + timedelta(46)})) and not any(on >= first - timedelta(300) for on in full) and not any(told(x, on) for x, on in here.items()):
+            # a page that tells of years gone by: what stands between two old dates is as old as they are, what stands above them all may be what comes next
+            line = [x for x in tree.iter() if x in found]
+            old = [n for n, x in enumerate(line) if x not in here]
+            gone = defaultdict(lambda ys=set().union(*gone.values()): ys)
+            here = {x: here[x] for n, x in enumerate(line) if x in here and old and old[0] < n < old[-1]}
+        else:
+            here = {x: on for x, on in here.items() if (on.month, on.day) in gone}
+        fits = lambda on: any(on.replace(year=y).weekday() == on.weekday() for y in gone[on.month, on.day] if (on.month, on.day) != (2, 29))
+        sure = {(on.month, on.day) for on in full if on >= first - timedelta(40)} | {(on.month, on.day) for x, on in here.items() if found[x][1] == 1 and (told(x, on) or not fits(on))}
+        for x, on in here.items():
+            if (on.month, on.day) not in sure and (not found[x][1] or fits(on)):
+                del found[x]
     for x in [x for x in found if x.tag == "time" and x.get("datetime")]:  # "<time datetime=...><span>Jan 7</span> 7:30 PM</time>" is one piece
         inside = [y for y in x.iterdescendants() if y in found]
         if all(found[y][0] == found[x][0] for y in inside):
@@ -641,11 +892,11 @@ def shared(x, block, under, much, sign):
     return None
 
 
-def dated(tree, at, first, last, loose=None):
+def dated(tree, at, first, last, loose=None, zone=None):
     """Events that stand beside their day, one block each, or in a list below it. Those without an hour go into loose."""
     weight = weighed(tree)
     boxes = grid(tree, first, weight)
-    days = marks(tree, first, boxes, weight)
+    days = marks(tree, first, boxes, weight, zone)
     if not days:
         return
     if sum(proof for _, proof in days.values()) < 1:
@@ -754,11 +1005,11 @@ def broken(x):
     if x.find("br") is None:
         return []
     rows = [lxml.html.Element("p")]
-    rows[0].text = x.text
+    rows[0].text = _ODD.sub("", x.text or "")
     for y in x:
         if y.tag == "br":
             rows.append(lxml.html.Element("p"))
-            rows[-1].text = y.tail
+            rows[-1].text = _ODD.sub("", y.tail or "")
         else:
             rows[-1].append(copy.deepcopy(y))
     rows = [r for r in rows if squeeze(r.text_content())]
@@ -820,6 +1071,24 @@ def after_hour(text, name):
     return place if place and len(place.split()) < 10 and place.lower() != name.lower() and undated(place) == place and not GENERIC.match(place) and not NOPLACE.search(place) and not re.match(r"\d+\W*$|\d+\+|\$", place) else ""
 
 
+_TICKET = re.compile(r"\W*(?:(?:buy|get|book|tickets?|show(?:time|ing)?s?|screening|at|for|early|late|matinee|oc|cc|open|captions?|captioned|subtitled|dubbed|35 ?mm|70 ?mm|3d|imax|pm|am)\b\W*)*", re.I)
+
+
+def apart(parts):
+    """The hours that stand each in a link of its own, the way cinemas sell every showing and clubs an early and a late show: [(start, None)], in their order."""
+    out, seen = [], set()
+    for a in (a for x in parts for a in x.iter("a")):
+        said = squeeze(a.text_content())
+        m = HOUR.search(said) if 3 < len(said) < 40 else None
+        if m and len(HOUR.findall(said)) == 1 and _TICKET.fullmatch(said[:m.start()] + " " + said[m.end():]) and (start := hours_of(m[0])[0]) is not None:
+            link = (a.get("href") or "").strip()
+            if not link or link.startswith(("#", "javascript")) or link in seen:
+                return []
+            seen.add(link)
+            out.append((start + 1440 if out and start < 300 and out[-1][0] >= 1080 else start, None))  # "9:50 PM", "12:15 AM": still the same night
+    return out if len({start for start, _ in out}) > 1 else []
+
+
 def entries(parts, at, above=None, clock=(None, None)):
     """The events inside some neighboring elements that share one day. Above is the name of what they tell, when it stands outside of them, and clock the hours that stand beside the day."""
     whole = [x for x in parts if isinstance(x.tag, str)]
@@ -846,7 +1115,8 @@ def entries(parts, at, above=None, clock=(None, None)):
     price = cost_in(joined)
     link = next((k for k in (link_of(x, named if above or any(named is y for y in x.iter()) else None, at) for x in whole) if k != at), at)
     beside = next((s for s in map(fit, lines(named)) if s and s != name and s not in name), "") if named is not None and not venue else ""
-    yield name, start, end, link, price, joined, venue, beside
+    for start, end in (apart(whole) if clock[0] is None else []) or [(start, end)]:
+        yield name, start, end, link, price, joined, venue, beside
 
 
 def weekdays(text):
@@ -878,6 +1148,9 @@ def called(what):
         if w.lower() in ("of", "the") and lead and re.fullmatch(r"[A-Z][a-z'\u2019]+", lead[-1]) and before:  # "Out of Bounds Trivia"
             before.insert(0, w)
             continue
+        if w.lower() == "new" and before and re.fullmatch(r"talents?|faces|voices|material|music|jokes|comics|comedians|orleans|york|wave|moon|jack|year\W?s?", before[0], re.I):  # "New Talent Open Mic"
+            before.insert(0, w)
+            break
         if not re.fullmatch(r"[A-Z][A-Za-z'\u2019&-]*", w) or w.endswith("-") or BESIDE.fullmatch(w):
             break
         before.insert(0, w)
@@ -894,19 +1167,56 @@ _OPENS = re.compile(r"\b(opens?|opening|open (daily|every|until)|closed?|hours|k
 _FIRST = re.compile(r"\bfirst (two|three|four|[234])\b(?=\W+(?:mon|tue|wed|thu|fri|sat|sun))", re.I)
 
 
+_LONG = re.compile(r"\b(?:holiday|long[- ]weekend) (?:weekend )?sundays?\b|\bsundays? (?:before|of|on) (?:a |all |every |each )?(?:monday )?(?:holidays?|long weekends?)\b", re.I)  # "Holiday Sundays: no work on Monday?"
+
+
+def monday_off(on):
+    """Whether most people are off on this Monday: a holiday that is always on a Monday, or one that falls on it or on the Sunday before."""
+    nth = (on.day + 6) // 7
+    if (on.month, nth) in ((1, 3), (2, 3), (9, 1), (10, 2)) or on.month == 5 and on.day > 24:
+        return True
+    return any((d.month, d.day) in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25)) for d in (on, on - timedelta(1)))
+
+
 def turns(day, said, first, last):
     """The midnights before every such weekday in these weeks, or only before those that a "1st and 3rd" in the words allows."""
     weeks = {int(m[0][0]) if m[0][0].isdigit() else ("first", "second", "third", "fourth", "last").index(m[0].lower()) + 1 for m in ORDINAL.finditer(said)}
     if m := _FIRST.search(said):  # "the first 3 Saturdays of every month"
         weeks |= {*range(1, 1 + ({"two": 2, "three": 3, "four": 4}.get(m[1].lower()) or int(m[1])))}
-    on = first + timedelta((day - first.weekday()) % 7)
+    on, long_only = first + timedelta((day - first.weekday()) % 7), day == 6 and _LONG.search(said)
     while on <= last:
-        if not weeks or (on.day + 6) // 7 in weeks or 5 in weeks and (on + timedelta(7)).month != on.month:
+        if (not weeks or (on.day + 6) // 7 in weeks or 5 in weeks and (on + timedelta(7)).month != on.month) and not (long_only and not monday_off(on + timedelta(1))):
             yield datetime(on.year, on.month, on.day)
         on += timedelta(7)
 
 
 _ANY = _W.replace("?P<w>", "?:")
+_DAY_NAMED = r"(?:(?:mon|tues|wednes|thurs|fri|satur|sun)days?|mon|tues?|weds?|thu(?:rs?)?|fri|sat)"
+_OF_THE_WEEK = re.compile(rf"\b(?:every|each|on)\s+{_DAY_NAMED}\b|\b(?:mon|tues|wednes|thurs|fri|satur|sun)days\b|\b{_DAY_NAMED}\b[\s,.@:\u00b7\u2022\u2013\u2014-]*(?:(?:doors?|at|from|starts?|nights?|evenings?)\W+)*\d{{1,2}}(?::\d\d)?\s*[ap]\.?m\b", re.I)
+
+
+_DAYS_OF = re.compile(r"\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\W{0,3}\d{1,2}\b", re.I)  # "December: 4-6, 10-23, 26-31"
+
+_INTO = re.compile(rf"(?:\b(?:to|till?|until|ends?)|[-\u2013\u2014])\s*(?:1[0-2]|[1-9])(?::\d\d)?\s*a\.?m\.?,?\s+{_DAY_NAMED}\b", re.I)
+
+
+def elsewhen(told, on):
+    """Whether an entry's own lines say on which days of the week it is, and this one isn't among them. Lines with a date of their own are taken at their word."""
+    parts, said = told.split(" | "), set()
+    if any(_DAYS_OF.search(x) or any(p.search(x) for p in DAYS) for x in parts):
+        return False
+    for x in parts:
+        days, _ = weekdays(x)
+        if days and not OPEN.search(x):
+            if _INTO.search(x):  # "10 PM to 2 AM Mon" is Sunday's night
+                days = days | {(d - 1) % 7 for d in days}
+            if on.weekday() in days:
+                return False
+            if not undated(x) or _OF_THE_WEEK.search(x) and hours_of(x)[0] == on.hour * 60 + on.minute:
+                said |= days
+    return bool(said)
+
+
 _SET = re.compile(rf"\b{_ANY}(?:\s*(?:,?\s*(?:and|or|to|thru|through)\b|[-\u2013\u2014,&+/])\s*{_ANY})*|\b(?:nightly|daily|every (?:single )?(?:night|day|evening)|(?:7|seven) (?:nights|days)(?: a week)?)\b", re.I)
 _AND = re.compile(r"[\s,&+/|\u2013\u2014-]*(?:\b(?:and|or|plus|to|till?|until|n)\b)?[\s,&+/|\u2013\u2014-]*", re.I)
 _PM = re.compile(r"(?:\bat|@)\s*(?P<h>1[01]|[5-9])(?::(?P<n>[0-5]\d))?\b(?![:.]?\d|\s*(?:[ap]\.?m|%|st|nd|rd|th)\b)", re.I)  # "Trivia is on Monday at 7:30"
@@ -961,6 +1271,8 @@ def pieces(line):
     return out
 
 
+_PMS = re.compile(r"\b(?:(?:mon|tues|wednes|thurs|fri|satur|sun)days|(?:every|each) (?:mon|tues|wednes|thurs|fri|satur|sun)day|(?:mon|tues|wednes|thurs|fri|satur|sun)day (?:nights?|evenings?))\b[,:\s]*(?:from )?(?P<h>[5-8])(?::(?P<n>[0-5]\d))?\s*(?:-|\u2013|\u2014|to|until|till)\s*(?P<h2>1[0-2]|[6-9])(?::(?P<n2>[0-5]\d))?\b(?![:.]?\d|\s*(?:[ap]\.?m|%|st|nd|rd|th|year|years|yrs?|mi|miles?)\b|\s*[-/]\s*\d)", re.I)  # "Trivia, Wednesdays 6-9"
+_BAR_OPENS = re.compile(r"\b(?:bar|kitchen|taproom|food|store|shop|caf[e\u00e9]|restaurant|house|we)(?:'s| is| are)?(?: opens?)?\s*$", re.I)  # "The bar opens at 5"
 _HAPPY = re.compile(r"\bhappy hours?\b\W*(?:(?:from|until|till?|is|daily|all day|every day)\W*)*\d[\d:.]*\s*(?:[ap]\.?m\b\.?)?(?:\s*(?:-|\u2013|\u2014|to|until|till?)\s*(?:\d[\d:.]*\s*(?:[ap]\.?m\b\.?)?|close|midnight))?", re.I)
 
 _DOORS = re.compile(r"\b\d{1,2}(?::[0-5]\d)?\s*[ap]\.?m\b\.?\W*doors?\b(?!\s*[:@\d])(?=.*\d\s*[ap]\.?m\b)", re.I)  # "6:30pm doors - 7:30pm showtime"
@@ -970,7 +1282,10 @@ def hour_in(said):
     """When something begins and ends, also where it only says "at 7:30": nobody holds a quiz in the morning."""
     said = _DOORS.sub(" ", _HAPPY.sub(" ", said))
     start, end = hours_of(said)
-    if start is None and (m := _PM.search(said)):
+    if start is None and (m := _PMS.search(said)):
+        start, end = (int(m[h]) * 60 + int(m[n] or 0) + 720 for h, n in (("h", "n"), ("h2", "n2")))
+        end = end if start < end else None
+    elif start is None and (m := next((m for m in _PM.finditer(said) if not _BAR_OPENS.search(said[:m.start()])), None)):
         start = int(m["h"]) * 60 + int(m["n"] or 0) + 720
     return start, end
 

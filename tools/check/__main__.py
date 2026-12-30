@@ -65,7 +65,7 @@ class Pages(Web):
     OPEN = 250
 
     def __init__(self, first):
-        super().__init__()
+        super().__init__(patience=300)
         self.first, self.kept, self.why, self.opened, self.turn, self.one = first, {}, {}, OrderedDict(), defaultdict(threading.Lock), threading.Lock()
         self.nation = {}  # what the lists of the whole country said, for the cities that come later
 

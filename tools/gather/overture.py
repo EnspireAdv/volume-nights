@@ -21,7 +21,7 @@ STORE = "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/"
 COLUMNS = ["confidence", "websites", "names.primary", "operating_status", "taxonomy.primary", "taxonomy.hierarchy", "addresses.list.element.locality", "addresses.list.element.country", "bbox.xmin", "bbox.ymin"]
 KINDS = {word: kind for kind, words in {
     "club": "dance_club nightlife_venue karaoke_venue gay_bar", "music": "music_venue jazz_and_blues_venue vinyl_record_store", "comedy": "comedy_club", "theater": "theatre_venue performing_arts_venue auditorium opera_house amphitheater",
-    "arts": "cultural_center festival_venue arts_and_crafts_space artist_studio cooking_school", "gallery": "art_gallery", "brewery": "brewery", "winery": "winery", "cinema": "movie_theater drive_in_theater",
+    "arts": "cultural_center festival_venue arts_and_crafts_space artist_studio cooking_school", "gallery": "art_gallery", "brewery": "brewery", "winery": "winery",
     "bar": "bar cocktail_bar sports_bar pub irish_pub dive_bar beer_bar wine_bar beer_garden gastropub lounge hotel_bar distillery hookah_bar whiskey_bar tiki_bar bar_and_grill_restaurant", "museum": "museum art_museum contemporary_art_museum history_museum planetarium aquarium science_museum",
     "garden": "botanical_garden zoo", "dance": "dance_studio", "books": "bookstore comic_books_store used_bookstore", "games": "arcade bowling_alley pool_billiards pool_hall bingo_hall hobby_shop", "sport": "stadium_arena ice_skating_rink roller_skating_rink skating_rink",
     "community": "community_center social_club veterans_organization fraternal_organization", "market": "farmers_market night_market flea_market", "hall": "event_venue fairgrounds"}.items() for word in words.split()}

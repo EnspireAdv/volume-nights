@@ -13,7 +13,8 @@ from html import unescape
 from pathlib import Path
 from urllib.parse import unquote
 
-from words import MONTH, NO, NOWHERE, clock, noise, price, room, title
+from films import film
+from words import MONTH, NO, NOWHERE, clock, noise, once, price, room, title
 
 from places import PLACES
 
@@ -30,7 +31,7 @@ DULL = re.compile(r"""\b(sacrament of|(christmas |holiday )?tree recycling|alumn
 |((computers?|internet|chromebooks?|smart ?phones?|iphones?|e-?books?|libby)( (&|and) \w+)?|microsoft \w+) (basics?|101|class(es)?|training|savvy)|microsoft (powerpoint|excel|word|office)|(getting|get) started with computers|how to use your (smart ?)?phone|digital (literacy|drop-in)|learn about libby|library 101|computaci[oó]n b[aá]sica
 |esl (class\w*|pre\w*|tests?)|english language learning|(conversational english|english conversation) class(es)?|conversational english|clases? de ingl[eé]s|driver'?s (test|license)|financial (literacy|advis[eo]rs?)|phases of an ira|long[- ]term care|home ?buyers? (101|class|workshop|seminar)|score mentoring|job resource\w*|triple p parenting|professional headshots
 |(machine|cricut) reservations?|(building|neighborhood) library tour|library building tour|planning board|safety meeting|special dependent district|friends'? monthly meeting|small business cyber\w*|human trafficking|leukemia|bluey|stuffed animal sleepover
-|board (meeting|of)|general body|gbm|(lab|board|delegate|watch|pta|hoa|abutters|team|rotary|task ?force|psa|election|association|fam|regular|assembly|alumni|roundtable|alliance) meeting|meeting: |sacrament meeting|(student|sunday|saturday|vigil|english|holy|candlelight|christmas( eve| day)?|midnight|daily|spanish|latin|\d\s*[ap]m) mass|\d+ ?wks\b|administrative hearings?|intake|music theory|(city|county|town|student|faculty) (council|senate)|council meeting|commission|committee|public hearing|task force|work session|office hours?|info(rmation)? session|(dissertation|thesis|phd|doctoral|masters?|final) defense|colloquium|deadline|last day (to|of|for)
+|board (meeting|of)|advisory (board|council)|neighborhood (association|council)\b(?!.*\b(party|social|picnic|potluck|concert|festival|night)\b)|public hearing|zoning (board|hearing|commission|meeting)|general body|gbm|(lab|board|delegate|watch|pta|hoa|abutters|team|rotary|task ?force|psa|election|association|fam|regular|assembly|alumni|roundtable|alliance) meeting|meeting: |sacrament meeting|(student|sunday|saturday|vigil|english|holy|candlelight|christmas( eve| day)?|midnight|daily|spanish|latin|\d\s*[ap]m) mass|\d+ ?wks\b|administrative hearings?|intake|music theory|(city|county|town|student|faculty) (council|senate)|council meeting|commission|committee|public hearing|task force|work session|office hours?|info(rmation)? session|(dissertation|thesis|phd|doctoral|masters?|final) defense|colloquium|deadline|last day (to|of|for)
 |registration (opens|closes|deadline|begins|ends)|add/drop|classes (begin|end|resume)|(semester|term|quarter) (begins|ends|starts)|spring break|winter break|(staff|faculty|employee|membership|members?|union|department|annual|business) meeting|(staff|faculty|professional) development|new hires?|onboarding|community meeting|review board|goal group|parents'? night out|coaches lessons
 |donation drive|vaccin\w*|flu shots?|(flu|health|legal|tax|law|dental) clinics?|health (fair|screening)|medicare|food (pantry|distribution|bank)|legal aid|notar(y|iz\w*)|warming (center|shelter)|test prep|senior planet|(sat|act|ged|gre) (prep|class)|legos?|minecraft|pok[eé]mon league|((day|summer|winter|kids'?|art|sports)|&|and) camps?|class(es)? (&|and) camps?|summer reading
 |closures?|holiday hours|office closed|will close|(be|is|are) closed|closed (for|on|at)|no events?|private(?! (lives|eyes?|dancer)\b)|reserved|rental|hold for|placeholder|(test|dummy) event|for (\w+ (&|and) )?(graduate|undergraduate|grad|transfer|incoming|first[- ]year|international|doctoral|phd)( (&|and) \w+)? students?|untitled|gift (certificates?|cards?)|season tickets?|subscriptions?|voucher|will call|vip tickets?|bookmobile|meet (and|&) greet|early entry|fast ?lane|lounge access|table (reservations?|service)|bottle service|\d[- ]day pass(es)?|locker
@@ -38,11 +39,28 @@ DULL = re.compile(r"""\b(sacrament of|(christmas |holiday )?tree recycling|alumn
 # Evenings that are about nakedness or sex: this is for finding company, and everybody should feel at ease in it.
 BLUSH = re.compile(r"\b(play part(y|ies)|kink (night|party|social|club|ball|extravaganza|\d+)|fetish|bdsm|bondage|shibari|naked (yoga|meet|night|men|karaoke|party|social)|nude (yoga|night|party|swim|social)|strip poker"
                    r"|smut slam|f?underwear (night|party|happy hour)|towel part(y|ies)|funderwear|underbear|jockstraps?|gear night|meet (&|and) sniff|bootblack\w*|leather (social|night|munch|happy hour)|leatherdyke|(queer|pet|pup|kink\w*|rope|poly\w*|group) munch|swinger lifestyle|sex (party|club))\b", re.I)
-YOUNG = re.compile(r"\b(kid|child|teen|youth|toddler|infant|preschool|tween|famil|baby|elementary|middle school|high school|grade)", re.I)
+YOUNG = re.compile(r"\b(kid|child|(pre-?)?teen|youth|toddler|infant|newborn|pre-?school|pre-?k\b|k-\d|tween|famil|bab(y|ies)|elementary|middle school|high school|school[- ]age|grades? )", re.I)
 GROWN = re.compile(r"\b(adult|all ages|everyone|public|community|general|anyone|senior|21|18)", re.I)
+_FROM_TO = re.compile(r"\b(\d{1,2})(?:\.5)? ?(?:-|\u2013|\u2014|to|through|thru) ?(\d{1,2})\b")
+_FROM = re.compile(r"\b(\d{1,2}) ?(?:y(?:ea)?rs?\.? ?)?(?:\+|(?:and|&|or) (?:up|over|older|above)\b)", re.I)
+_UP_TO = re.compile(r"\b(?:under|up to|below|younger than) (?:the )?(?:ages? )?(?:of )?(?:\d|1[0-8])\b|\b(?:\d|1[0-8]) ?(?:and|&|or) (?:under|younger)\b", re.I)
+# Made for children, though none of the plain words for them stands in the name: school grades, "Mommy & Me", and shows whose heroes only they know.
+MADE_FOR = re.compile(r"\b(gr\.?|grades?) ?(k|pre-?k|\d{1,2})\b|\b\d(st|nd|rd|th) ?(-|\u2013|to|through|&|and) ?\d{1,2}(st|nd|rd|th) graders?\b|\b[A-Za-z]+kids\b|\b(mommy|daddy|mom|dad|mother|father|parent|caregiver)( ?(&|and|-|/|\+|\u2013) ?| )(me|sons?|daughters?|child|tots?|toddlers?|baby)\b"
+                      r"|\b(blippi|paw patrol|sesame street|peppa pig|daniel tiger|cocomelon|baby shark|ms\.? rachel|dog man|cat kid comic|curious george|pete the cat|chicka chicka|lyle, lyle|wimpy kid|magic school bus|pinkalicious|elephant (&|and) piggie|hungry caterpillar|dragons love tacos|the wiggles|laurie berkner|junie b|mo willems|gruffalo|room on the broom|disney jr|disney junior)\b", re.I)
+FAMILY = re.compile(r"^(?!.*\b(raising|parenting)\b).*\bfamil(y|ies)\b(?!('s)? (histor|trees?\b|search|recipe|law|caregiv|archiv|stor|photo|research|financ|medic|estate|legac|feud|business|matters))", re.I)  # a library's word for parents with children. elsewhere it is a band, or a night at the rink
+THEIRS = re.compile(r"/(kids?|childrens?|teens?|tweens?|youth|family|families)(-(and|kids?|childrens?|teens?|youth|famil(y|ies)|events?|programs?|classes|activities|workshops))*/(?=[^/])", re.I)  # the shelf of a calendar where it lies
 OURS = re.compile(r"\b(student|faculty|staff|employee|undergrad|graduate|alumni|current)", re.I)
 FAR = re.compile(r"\b(online|virtual|zoom|webinar|livestream|web ?ex|teams meeting|youtube|facebook live)\b", re.I)
-OUT = re.compile(r"\b(lights|zoo|garden|hike|parade|fireworks|drive[- ]thru|ice rink|skating|stargazing|walk|bike ride|run club|night market|farmers'? market|outdoors?|block party|street (fest(ival)?|fair|party))\b", re.I)
+OUT = re.compile(r"\b(hike|parade|fireworks|drive[- ]thru|ice rink|stargazing|bike ride|run club|(night|farmers'?) market|outdoors?|block party|street (fest(ival)?|fair|party)|walk (and|&) talk|walking (tour|group|club)"
+                 r"|(art|gallery|wine|beach|pack|ghost|nature|bird|history|night|moonlight|full moon|destination|neighborhood|community|guided) walk|ghost tour|(holiday|christmas|garden|zoo|wild) ?lights|lightscape)\b", re.I)
+# Words that say it only together with the place: "Skating" at a pond, "Garden" in a park. In a club they are a band's name, in a studio what gets painted.
+AIRY = re.compile(r"\b(lights?|zoo|garden|skating|skate|walk)\b", re.I)
+SKY = re.compile(r"\b(zoo|gardens?|parks?|plaza|square|arboretum|farms?|beach|island|harbou?r|street|avenue|lawn|pond|ranch|estates?|conservatory|speedway|trail|pier|waterfront|downtown|cemetery|stadium|grounds|coffee roasters|"
+                 r"nature (center|preserve)|amphitheat(er|re)|patio|rooftop|canopy|light show|station|village|hotel del coronado|terrace|green|outside|fiesta de reyes)\b", re.I)
+NEVER_OUT = re.compile(r"\b(painting with|bottle & bottega|pinot'?s|board & brush|united skates|great skate|skate (zone|country|center|city|land|world)|skateland|skating (center|palace)|roller\w*)\b", re.I)
+ROOFED = re.compile(r"\b(librar(y|ies)|branch|theat(er|re)s?|cinemas?|arena|studios?|auditorium|playhouse|opera|indoors?|tap ?room|beer hall|convention center|expo center|ballroom|museum|center for the arts)\b", re.I)
+NOT_OUT = re.compile(r"\b(paint(ing)?|film|screening|movie|book club|open mic|(garden|seed)\w* (plan(s|ning)?|design|talk|club)|indoors?|winter market|winter farmers'? market|line dancing|exhibition)\b", re.I)
+STARS = re.compile(r"\b(stargazing|run club|bike ride|fireworks|outdoors?|parade|ghost|walking tour|(nature|bird|history|full moon) walk)\b", re.I)
 WEEKLY = re.compile(r"\b(weekly|every (mon|tues|wednes|thurs|fri|satur|sun)day|(mon|tues|wednes|thurs|fri|satur|sun)days|(monday|tuesday|wednesday|thursday) nights?)\b", re.I)
 # A room of a house, and words that stand where the name of a house should.
 ROOM = re.compile(r"\b(rooms?|stage|screen|galler(y|ies)|pavilion|plaza|lounge|patio|tap ?room|upstairs|downstairs|rooftop|terrace|lobby|studio|auditorium|floor|level|foyer|courtyard|classroom|library|cellar|basement|mezzanine|education center|back ?yard|(living|front|back) room|parlor|loft|garage)\b", re.I)
@@ -91,6 +109,7 @@ FEASTS = [(re.compile(p, re.I), a, b) for p, a, b in (
     (r"\b(hallowe'?en|friendsgiving|thanksgiving)\b", (9, 1), (12, 1)), (r"\b(gal|val)entine'?s\b", (1, 25), (2, 20)), (r"\bst\.? (patrick|paddy)", (2, 25), (3, 25)),
     (r"\bkentucky derby\b", (4, 15), (5, 10)), (r"\bcinco de mayo\b", (4, 25), (5, 8)), (r"\b(4th|fourth) of july\b", (6, 25), (7, 6)), (r"\bfall equinox\b", (9, 1), (10, 5)), (r"\bsummer (networking|solstice|kick-?off)\b", (5, 15), (9, 25)))]
 # Towns that are never around the corner, unless they are the one that is asked for.
+NAMES = {p[0]: p[1] for p in PLACES}
 AWAY = {bare(p[1]) for p in PLACES} | {bare(x) for x in "Berlin,London,Paris,Madrid,Barcelona,Rome,Milan,Vienna,Munich,Hamburg,Amsterdam,Brussels,Copenhagen,Stockholm,Oslo,Dublin,Edinburgh,Glasgow,Manchester,Tokyo,Osaka,Seoul,Hong Kong,Singapore,Sydney,Melbourne,Toronto,Montreal,Vancouver,Mexico City,Brooklyn,Orlando,Tampa,St. Louis,Kansas City,Minneapolis,Milwaukee,Cleveland,Cincinnati,Pittsburgh,Buffalo,New Orleans,Salt Lake City,Sacramento,Albuquerque,Boise,Honolulu,Raleigh,Richmond,Providence,Hartford,Omaha,Des Moines,Madison,Birmingham,Anchorage,Scottsdale,Aspen,Palm Beach,West Palm Beach,Santa Fe,Palm Springs,Fort Lauderdale,East Hampton,Southampton,Beaumont,Corpus Christi,Bossier City,Shreveport,Lubbock,Amarillo,Waco,Killeen,College Station,Laredo,McAllen,Tulsa,Baton Rouge,Mobile,Tallahassee,Chattanooga,Knoxville,Lexington,Dayton,Toledo,Grand Rapids".split(",")}
 # monqui.com/event/2000s-rave/spanish-ballroom/tacoma-washington/, how one ticket program writes its addresses.
 LINKED = re.compile(r"https?://[^/]+/(?:(?:locations?|venues?|city|cities)/)?(?P<town>[a-z_-]{4,24})/[^/?#]", re.I)
@@ -111,6 +130,13 @@ KIND = [("trivia", r"trivia|quiz|bingo"), ("karaoke", r"karaoke|sing-?along"), (
         ("making", r"workshop|class|craft|knit|stitch|paint|pottery|draw|cooking|candle|wreath|sew"), ("words", r"book|author|reading|poetry|writ|lecture|talk|discussion|conversation|storytelling|story slam"), ("club", r"\bdjs?\b|dance party|rave|night ?club|techno|house music|electronic|afterparty"),
         ("comedy", r"comedy|comedian|stand-?up|improv"), ("film", r"film|movie|cinema|screening"), ("sport", r" vs\.? |sports|basketball|hockey|wrestling|boxing|roller derby|run club|yoga|climb"), ("stage", r"theatre|theater|musical|play\b|ballet|opera|drag|burlesque|cabaret|circus|magic"),
         ("table", r"dinner|supper|tasting|wine|beer|whiskey|cocktail|brunch|food|pairing"), ("classical", r"symphony|orchestra|quartet|choir|chorus|recital|classical|chamber"), ("music", r"music|concert|band|live|jazz|blues|open mic|jam|singer|songwriter|acoustic|rock|folk|country|hip-?hop"), ("art", r"art|gallery|museum|exhibit"), ("seasonal", r"lights|skating|festival|market|parade|fair")]
+
+
+def outdoors(name, venue):
+    """Whether an evening is under the sky. A word in the title is not enough: it may be a band ("Pretty Lights"), a picture ("Misty Hike") or a rink with a roof."""
+    if NOT_OUT.search(name) or NEVER_OUT.search(venue) or ROOFED.search(venue) and not STARS.search(name):
+        return False
+    return bool(OUT.search(name) or AIRY.search(name) and SKY.search(venue))
 
 
 def kind_of(text):
@@ -139,6 +165,38 @@ def out_of_reach(town, place, state=""):
 
 
 MAGIC = re.compile(r"(casual |weekly |competitive )?(modern|pioneer|standard|pauper|c?edh|commander|legacy|vintage|draft|booster draft|sealed)( draft| league| night| tournament| showdown| party)?", re.I)
+
+
+def for_whom(label):
+    """Whom one label of a library means: "young", "grown", or nothing. "Teens (Ages 12 to 18)", "Young Adult (12-18)" and "Toddlers: 18 to 36 months" name an 18, but no
+    grown-ups; "Families (All Ages)" are children with their parents."""
+    label = re.sub(r"\byoung adults?\b", "teens", label, flags=re.I) if not (span := _FROM_TO.search(label)) or int(span[2]) < 20 else label
+    if re.search(r"\b(adult|senior|elder|everyone|anyone|public|community|general)|\ball ages\b(?!\))", label, re.I):
+        return "grown"  # "Kids of all ages" is everybody
+    if span:
+        return "young" if int(span[2]) < 20 or re.search(r"\bmonths?\b", label, re.I) else "grown"
+    if since := _FROM.search(label):
+        return "grown" if int(since[1]) > 11 else "young" if YOUNG.search(label) else ""
+    if _UP_TO.search(label):
+        return "young"
+    if YOUNG.search(label):
+        return "young"
+    return "grown" if re.search(r"\ball ages\b", label, re.I) else ""
+
+
+def whom(who):
+    """What the labels of an audience mean, all of them together: {"young", "grown"} or a part of it."""
+    return {for_whom(x) for x in re.split(r"[,;|](?![^(]*\))", who)} - {""}
+
+
+def for_the_young(who):
+    """Whether everybody a listing names as its audience is a child, a teenager or a family."""
+    return whom(who) == {"young"}
+
+
+def for_others(who):
+    """Why a label of an audience leaves out nearly everybody, or nothing."""
+    return "for children" if for_the_young(who) else "for members of the house" if who and OURS.search(who) and not GROWN.search(who) else ""
 
 
 def nameless(text):
@@ -199,6 +257,8 @@ def called(key, link, name, where, was=None):
             continue
         if says[:2] == "@ ":
             text = f"@ {where}" if not was or where != was[1] else None
+            if text and len(where) > 32 and not re.fullmatch(says, text):
+                text = f"@ {once(where, NAMES[key])}"  # most of these lines were written when a place was cut after 32 letters
         elif says[:2] == "/ ":
             text = f"/ {link}" if not was else None
         else:
@@ -268,6 +328,7 @@ def sift(e, place, source, first, nights, why):
         e = replace(e, venue=e.venue[:later.start()])
     if not (right := called(key, e.url, e.title, e.venue)):
         return no("left out by hand")
+    given = right[1] != e.venue  # called.txt says where it is
     e = replace(e, title=right[0], venue=right[1])
     if VAIN.fullmatch(e.venue):
         e = replace(e, venue="")
@@ -333,10 +394,12 @@ def sift(e, place, source, first, nights, why):
         return no("no hour")  # "7:13": the length of a video, the hour a page was written, a song on the radio
     if FAR.search(told) or FAR.search(e.venue) or NOWHERE.search(e.venue) or bare(e.venue) == "online":
         return no("nowhere to go")
-    if YOUNG.search(e.who) and not GROWN.search(e.who) or re.search(r"\b(children|teens|youth|toddlers|preschool|family programs?|storytime)\b", e.kinds, re.I) and not GROWN.search(e.kinds):
+    if MADE_FOR.search(e.title) or source["kind"] == "library" and FAMILY.search(e.title) and "grown" not in whom(e.who) or THEIRS.search(re.sub(r"^https?://[^/]*", "", e.url)):
         return no("for children")
-    if e.who and OURS.search(e.who) and not GROWN.search(e.who):
-        return no("for members of the house")
+    if re.search(r"\b(children|teens|youth|toddlers|preschool|family programs?|storytime)\b", e.kinds, re.I) and not GROWN.search(e.kinds):
+        return no("for children")
+    if others := for_others(e.who):
+        return no(others)
     if not e.url.startswith("http"):
         return no("no page of its own")
     if source["many"] and not (e.venue or e.beside) and (both := AT.fullmatch(e.title)):
@@ -420,13 +483,20 @@ def sift(e, place, source, first, nights, why):
     if not (source["many"] or e.sure) and e.venue:
         if HERE.fullmatch(e.venue.strip()) or not re.search(r"[a-z]{2}", e.venue, re.I) or bare(e.venue) in ("nyc", "la", "sf", "dc", "philly", "vegas", bare(city)) or bare(e.venue) in source["towns"]:
             where = source["name"]
-        elif ROOM.search(e.venue) and source["kind"] not in ("community", "dance", "words", "books") and not told_apart(e.venue) & told_apart(source["name"]):
+        elif not given and ROOM.search(e.venue) and source["kind"] not in ("community", "dance", "words", "books") and not told_apart(e.venue) & told_apart(source["name"]):
             initials = re.match(r"([A-Z]{2,3}) (?=((?:[A-Z]\w* ?){2,3})$)", e.venue)  # "OR Original Room"
             inside = e.venue[initials.end():] if initials and initials[1] == "".join(w[0] for w in initials[2].split()) else e.venue
-            inside = inside.split(",")[0]
-            where = f"{inside}, {source['name']}" if len(inside) + len(source["name"]) < 31 and not re.fullmatch(r"(the )?(main |big )?(stage|room|floor|space)", inside, re.I) else source["name"]  # nobody finds "Level 3" without its museum
+            inside = re.sub(r"\s+-\s+no cover!?$", "", inside.split(",")[0], flags=re.I)
+            if re.search(r"\w \w*librar(y|ies)$", inside, re.I) and not re.search(r"librar", source["name"], re.I):
+                where = inside  # a festival that is a guest there
+            elif len(inside) + len(source["name"]) < 47 and not re.fullmatch(r"(the )?(main |big )?(stage|room|floor|space)", inside, re.I) and not re.search(r"\bfloor\b.*\d", inside, re.I):
+                where = f"{inside}, {source['name']}"  # nobody finds "Level 3" without its museum
+            else:
+                where = source["name"]
     name, venue = title(re.sub(r"[\u2190-\u2bff\ufe0f\u200b-\u200d\U0001f000-\U0001faff]+", " ", e.title).strip(), e.venue or where, city), room(where, city)
     shorter = title(name, venue, city)  # what was cut off may have hidden another end: "at Rialto Theatre 8pm doors"
+    for house in dict.fromkeys((once(venue, city), source["name"] if source["name"] in venue else venue)):  # "at Sesamo", when the place is "SESAMO - Italian Restaurant Hell's Kitchen"
+        shorter = title(shorter, house, city) if house != venue else shorter
     if " " in shorter and not name.lower().startswith(f"{shorter.lower()}-"):
         name = shorter
     if source["kind"] in ("games", "books") and MAGIC.fullmatch(name):
@@ -439,7 +509,7 @@ def sift(e, place, source, first, nights, why):
         return no("no name or no place")
     if not e.sure and told_apart(name) - {"art", "arts", "events"} <= told_apart(venue) and not (SAYS.search(name) or source.get("dated") and DOES.search(name)):
         return no("only says where")
-    if re.match(r"^\d+ .*\b(st|ave|blvd|rd|dr|street|avenue|road)\b", venue, re.I) and not source["many"]:
+    if re.match(r"^\d+ .*\b(st|ave|blvd|rd|dr|street|avenue|road|broadway|[a-z]{2} \d{5})\b", venue, re.I) and not source["many"] and not re.search(r"\b(news|calendar|guide|events?|magazine|weekly)\b", source["name"], re.I):
         venue = room(source["name"], city)
 
     low = f"{name} {e.title} {e.kinds}".lower()
@@ -456,7 +526,7 @@ def sift(e, place, source, first, nights, why):
             v = 66  # a dance party in a ballroom, not in a club
     loud = max(3, min(99, round(v) + 6 * e.big + zlib.crc32((name + venue).encode()) % 9 - 4))
 
-    flags = ("W" if e.again or WEEKLY.search(e.title) else "") + ("O" if OUT.search(name) and source["kind"] not in ("music", "theater", "club", "cinema") and "karaoke" not in low else "")
+    flags = ("W" if e.again or WEEKLY.search(e.title) else "") + ("O" if outdoors(name, venue) and source["kind"] not in ("music", "theater", "club", "cinema") and "karaoke" not in low else "")
     cost = price(e.cost) or (f"${e.cost}" if re.fullmatch(r"\d{1,3}", e.cost) and e.cost != "0" else "")
 
     good = 50.0
@@ -468,4 +538,5 @@ def sift(e, place, source, first, nights, why):
     good += 7 if e.big else 0
     good -= 3 if "W" in flags else 0
     good -= 4 if NOBODY.fullmatch(name) else 0
-    return [day, loud, start, name, venue, cost, flags, re.sub(r"^(https?://[^/:]+):(80|443)(?=/|$)", r"\1", e.url), round(h, 2), round(end, 2)], good, kind_of(low if source["kind"] != "electronic" else "electronic dj")
+    row = [day, loud, start, name, venue, cost, flags, re.sub(r"^(https?://[^/:]+):(80|443)(?=/|$)", r"\1", e.url), round(h, 2), round(end, 2)]
+    return row, good, "screen" if film(key, row, e.title) else kind_of(low if source["kind"] != "electronic" else "electronic dj")  # pick.join() leaves films out, once it has seen who else tells of them

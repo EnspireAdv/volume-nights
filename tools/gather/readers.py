@@ -12,12 +12,13 @@ import zlib
 from collections import Counter
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
+from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from places import PLACES
 
-from . import plainly
+from . import plainly, runs
 from .web import Broken, Closed
 
 
@@ -161,7 +162,7 @@ def communico(web, base, first, last, zone):
         got = web.json(f"{base}/eeventcaldata?event_type=0&req={urllib.parse.quote(ask)}")
         for e in got if isinstance(got, list) else []:
             start, hour, _ = moment(e.get("event_start") or e.get("raw_start_time"), zone)
-            if not start or not hour or str(e.get("private_event")) == "1" or str(e.get("changed") or "") in ("cancelled", "2") or e.get("event_type") not in (None, "", "INPERSON", "HYBRID") or not first <= start.date() <= last:
+            if not start or not hour or str(e.get("private_event")) == "1" or str(e.get("changed") or "") in ("cancelled", "1", "2", "3") or e.get("event_type") not in (None, "", "INPERSON", "HYBRID") or not first <= start.date() <= last:
                 continue
             house, desk = plain(e.get("library")), plain(e.get("venue_name") or e.get("location"))
             cost = number(e.get("registration_cost"))
@@ -183,7 +184,7 @@ def biblio(web, name, first, last, zone):
             if not start or not hour or tag(x, "bc:is_cancelled") == "true" or tag(x, "bc:is_virtual") == "true" or not first <= start.date() <= last:
                 continue
             kinds = [plain(re.sub(r"<!\[CDATA\[|\]\]>", "", k)) for k in re.findall(r"<category>(.*?)</category>", x, re.S)]
-            who = [k for k in kinds if re.search(r"adult|child|kid|teen|famil|senior|ages?\b|student|baby|babies|toddler|everyone|grade", k, re.I)]
+            who = [k for k in kinds if re.search(r"adult|child|kid|teen|tween|famil|senior|ages?\b|student|baby|babies|infant|toddler|pre-?school|everyone|grade|\d+ (years?|months?|yrs)\b", k, re.I)]
             where = (re.search(r"<bc:location>(.*?)</bc:location>", x, re.S) or ["", ""])[1]
             house = tag(where, "bc:name")
             out.append(Event(tag(x, "title"), house if re.search("librar|center|park", house, re.I) or not house else f"{house} Library", start, moment(tag(x, "bc:end_date_local"), zone)[0], tag(x, "link"), "Free",
@@ -407,18 +408,34 @@ def gone(x):
     return bool(said) and all("SoldOut" in s for s in said)
 
 
-def offered(x):
-    """What it costs, out of schema.org offers."""
+FREELY = re.compile(r"\b(cost|price|admission|entry|entrance|cover|tickets?|(event|show|class|concert|night|program|screening|this|it|always)('s| is| are)?)\W{0,4}(is |are |always |completely |totally |100% )?free\b(?! (for|with|if|before|when|until|till)\b)"
+                    r"|\bfree (admission|entry|entrance|events?|shows?|concerts?|tickets?|rsvp|registration|class(es)?|(comedy |live )?(music|comedy|trivia|karaoke|bingo)|to (attend|enter|play|the public|all)|and open|with rsvp|open mic)\b(?! (for|with (purchase|membership|a paid)|if)\b)"
+                    r"|\bno cover\b(?! (for|before|with|if|until|till)\b)|\bopen to the public and free\b", re.I)
+FREE = re.compile(r"(?<![\w-])(?<!feel )(?<!toll )(?<!tax )(?<!hands )(?<!smoke )(?<!worry )(?<!stress )(?<!hassle )(?<!drug )(?<!gluten )(?<!dairy )(?<!buy one get one )free\b(?!-|\s*(\W\s*)?(parking|wi-?fi|shipping|delivery|gifts?|returns?|consultation|quote|drinks?|refills?|cancell|downloads?|trial|(\w+ ){0,2}(guide|guidebook|magazine|brochure|map|newsletter)s?\b|appetizer|"
+                  r"app\b|for (members|kids|children|students|military|veterans|seniors|ladies)|to (contact|reach|bring|call|email|join|ask|come|use|earn)))", re.I)
+
+
+@lru_cache(maxsize=8)
+def says_free(text):
+    """Whether a page says in words that it costs nothing. In a page's data a price of 0 often only means that nobody has filled it in, or it is a donation, or the price of an empty cart."""
+    seen = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style|noscript|template)\b.*?</\1>", " ", text, flags=re.S | re.I))))
+    return bool(FREELY.search(seen) or FREE.search(seen) and not re.search(r"\$\s?[1-9]", seen) or re.search(r'"(admission|entry|cost|price)"\s*:\s*"free\b', text, re.I))
+
+
+def offered(x, text):
+    """What it costs, out of schema.org offers on this page."""
     offers = x.get("offers") or []
     offers = [o for o in (offers if isinstance(offers, list) else [offers]) if isinstance(o, dict)]
-    n = []
+    n, free = [], str(x.get("isAccessibleForFree")).lower() == "true"
     for o in offers:
-        for k in ("lowPrice", "price", "highPrice"):
-            said = html.unescape(str(o.get(k) if o.get(k) is not None else ""))
-            n += [float(v.replace(",", "")) for v in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?", said)]  # "15 \u2013 22" are two prices
+        said = {k: html.unescape(str(o.get(k) if o.get(k) is not None else "")) for k in ("lowPrice", "price", "highPrice")}
+        said = {k: [float(v.replace(",", "")) for v in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?", v)] for k, v in said.items()}  # "15 \u2013 22" are two prices
+        if 0 in said["lowPrice"] + said["price"] and not free and not says_free(text):
+            said = {"price": [v for v in said["price"] if v]}  # nor does the dearest table say what it costs to come in
+        n += [v for k in said for v in said[k]]
     if n:
         return "Free" if max(n) == 0 else f"${min(n):g} - ${max(n):g}"
-    return "Free" if str(x.get("isAccessibleForFree")).lower() == "true" else ""
+    return "Free" if free else ""
 
 
 GOES_ON = re.compile(r"events?|calendars?|shows?|concerts?|schedule|what-?s-?on|performances?|programs?|agenda|happenings?|upcoming|tickets|gigs|music|films?|class(es)?|workshops|exhibitions?|comedy", re.I)
@@ -572,7 +589,7 @@ def page(web, address, first, last, zone):
             name, town, lat, lon = spot(x.get("location"))
             link = x.get("url") if isinstance(x.get("url"), str) else ""
             link = urllib.parse.urljoin(at, html.unescape(link)) if link else at
-            e = Event(plain(x["name"]), name, start, moment(x.get("endDate"), zone)[0], link, offered(x), re.sub(r"Event\b", "", kind), "", town, lat, lon)
+            e = Event(plain(x["name"]), name, start, moment(x.get("endDate"), zone)[0], link, offered(x, text), re.sub(r"Event\b", "", kind), "", town, lat, lon)
             if utc:
                 both.append((e, moment(re.sub(r"(Z|[+-]00:?00)$", "", str(x["startDate"]).strip()), zone)[0]))
             out.append(e)
@@ -584,12 +601,12 @@ def written(web, address, first, last, zone):
     """Any page that simply writes its events down for people to read (plainly.py). More addresses may follow, separated by spaces."""
     out = {}
     for text, at in leaves(web, address, first, last):
-        said = plainly.written(text, at, first, last)
+        said = plainly.written(text, at, first, last, zone)
         if STACK.search(text):  # what stands in a list with marks of its own is read by them, and only what comes back every week by the words
             exact = stacked(text, at, first, last)
             out |= {(e.title.lower(), e.start): e for e in exact}
             runs = {e.title.lower() for e in exact if e.end and e.end - e.start > timedelta(hours=20)}  # "January 30 to February 7": the evenings in between stand in its words
-            said = [e for e in said if e[5] or e[0].lower() in runs] + [e for e in plainly.written(STACK.sub("", text), at, first, last) if not e[5]]
+            said = [e for e in said if e[5] or e[0].lower() in runs] + [e for e in plainly.written(STACK.sub("", text), at, first, last, zone) if not e[5]]
         for name, start, end, link, price, again, _, venue, beside in said:
             out.setdefault((name.lower(), start), Event(name, venue, start, end, link, price, again=again, beside=beside))
     places = Counter(e.beside for e in out.values() if e.beside)
@@ -627,14 +644,14 @@ def dayful(text, at):
 
 def listing(web, address, first, last, zone):
     """Pages that give a name and a day, while the hour stands on each event's own page. What those pages said is noted for some days (web.notes)."""
-    todo, out, left, today = {}, [], web.deep, date.today()
+    todo, out, left, today, more = {}, [], web.deep, date.today(), []
     for text, at in leaves(web, address, first, last):
-        for name, on, link, venue, price in plainly.promised(text, at, first, last):
+        for name, on, link, venue, price in plainly.promised(text, at, first, last, zone):
             todo.setdefault(link, {}).setdefault(on, (name, venue, price))
         for _, x in described(text):
             start, hour, _ = moment(x["startDate"], zone)
             if start and not (hour and start.hour + start.minute) and first <= start.date() <= last and isinstance(x.get("url"), str) and not re.search("Cancel|Postpone", str(x.get("eventStatus") or "")):
-                todo.setdefault(urllib.parse.urljoin(at, html.unescape(x["url"])), {}).setdefault(start.date(), (plain(x["name"]), spot(x.get("location"))[0], offered(x)))
+                todo.setdefault(urllib.parse.urljoin(at, html.unescape(x["url"])), {}).setdefault(start.date(), (plain(x["name"]), spot(x.get("location"))[0], offered(x, text)))
         for name, on, link in dayful(text, at) if CARRIES.search(text) else ():
             if first <= on <= last:
                 todo.setdefault(link, {}).setdefault(on, (name, "", ""))
@@ -656,11 +673,39 @@ def listing(web, address, first, last, zone):
             hours = said["hours"].get(str(on))
             if hours:
                 start, end = (datetime.fromisoformat(h) if h else None for h in hours)
-                out.append(Event(name, said["place"][0] or venue, start, end, link, said["price"] or price, "", "", *said["place"][1:]))
+                out.append(Event(name, said["place"][0] or venue, start, end, link, said["price"] or price, "", said.get("who", ""), *said["place"][1:]))
                 for later in recurring(said.get("recurs"), on, min(last, date.fromisoformat(said.get("until") or str(last)))) if len(days) == 1 else ():
                     ahead = later - on
-                    out.append(Event(name, said["place"][0] or venue, start + ahead, end + ahead if end else None, link, said["price"] or price, "", "", *said["place"][1:], again=True))
-    return out
+                    out.append(Event(name, said["place"][0] or venue, start + ahead, end + ahead if end else None, link, said["price"] or price, "", said.get("who", ""), *said["place"][1:], again=True))
+        if said and said.get("run") and len({name for name, *_ in days.values()}) == 1:
+            more.append((name, venue, link, said, price))
+    return out + further(out, more, set(address.split()), last)
+
+
+def further(out, more, pages, last):
+    """The other performances of what a calendar names with one evening only: [(name, place, link, what its page said, price)]. What the calendar itself has in that
+    house at that hour stays as it is, and a course is nothing to join in the middle."""
+    new, own = [], {}
+    for e in out:
+        own.setdefault((e.title, e.url), []).append(e)
+    for name, venue, link, said, price in more:
+        place, same = said["place"][0] or venue, own.get((name, link), [])
+        price = said["price"] or price or next((e.cost for e in same if e.cost), "")
+        if link.split("#")[0] in pages or runs.COURSE.search(name):
+            continue
+        for shows in said["run"]:
+            start, end = (datetime.fromisoformat(h) if h else None for h in shows)
+            if runs.ONCE.search(name) and str(start.date()) in said["hours"]:
+                continue
+            there = [(e, abs(e.start - start)) for e in out + new if abs(e.start - start) < timedelta(minutes=45)]
+            if start.date() <= last and not any(e.title == name or e.url != link and (not place or e.venue in ("", place)) and apart < timedelta(minutes=20) for e, apart in there):
+                new.append(Event(name, place, start, end, link, price, "", said.get("who", ""), *said["place"][1:], again=bool(same) and all(e.again for e in same)))
+    return new
+
+
+def _stem(link):
+    """A link without what tells one evening of a series from the next: "/event/admiral-pub-trivia/?instance_id=751794", "/event/chess-club-2027-01-07"."""
+    return re.sub(r"[-/_]*(\d[\d/_-]*)?/?$", "", re.sub(r"[?#].*$", "", link))
 
 
 def placed(web, address, first, last, zone):
@@ -670,8 +715,8 @@ def placed(web, address, first, last, zone):
         if not (e.venue or e.beside) and e.url.split("#")[0] not in pages:
             said = web.notes.get(e.url)
             if not said or (today - date.fromisoformat(said["read"])).days > 5:
-                if e.title in where:
-                    said = where[e.title]  # every Tuesday in the same place
+                if (e.title, _stem(e.url)) in where:
+                    said = where[e.title, _stem(e.url)]  # every Tuesday in the same place. "Trivia" at another bar has another page
                 elif left:
                     left -= 1
                     try:
@@ -679,12 +724,17 @@ def placed(web, address, first, last, zone):
                     except (Broken, Closed):
                         pass
             if said and said["place"][0]:
-                where[e.title] = said
+                where[e.title, _stem(e.url)] = said
                 e.venue, e.town, e.lat, e.lon = said["place"]
                 e.cost = e.cost or said["price"]
+                e.who = e.who or said.get("who", "")
         if e.venue or e.beside:
             out.append(e)
-    return out
+    names = {}
+    for e in out:
+        names.setdefault(e.url, {}).setdefault(e.title, e)
+    more = [(e.title, e.venue, link, said, e.cost) for link, by in names.items() if len(by) == 1 and (said := web.notes.get(link)) and said.get("run") for e in by.values()]
+    return out + further(out, more, pages, last)
 
 
 RECURS = re.compile(r"Recurring (weekly|monthly) on (?:the )?(?:(first|second|third|fourth|last|[1-4](?:st|nd|rd|th)) )?((?:(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day(?:,? and |, ?| ?& ?| )?)+)", re.I)
@@ -702,27 +752,72 @@ def recurring(words, on, last):
     return [d for d in after if d.strftime("%a") in days and (nth is None or ((d + timedelta(7)).month != d.month if nth == 0 else (d.day + 6) // 7 == nth))]
 
 
+_ON_MAP = re.compile(r"""class=["']lat["'][^>]*>\s*(-?\d+\.\d+)\s*<.{0,60}?class=["']lng["'][^>]*>\s*(-?\d+\.\d+)""", re.S)  # where the map on an event's page puts its pin
+
+
 def opened(web, link, days, first, zone):
-    """What an event's own page says about some days: their hours, the place, the price."""
+    """What an event's own page says about some days: their hours, the place, the price. "run": the show's other performances, where the page lists them."""
     text, at = web.text(link)
-    hours, place, price, sure = {}, ["", "", None, None], "", True
+    hours, place, price, sure, plays = {}, ["", "", None, None], "", True, []
+    if re.search(r"\b(?:zoom|virtual|webinar)\b|(?:place|held|hosted|offered|monthly) online", text, re.I) and (tree := plainly.grown(text)) is not None and plainly.afar(plainly.lines(tree), days, first):
+        return {"recurs": "", "until": "", "hours": dict.fromkeys(map(str, days)), "place": place, "price": price}  # on a screen only
     for _, x in described(text):
         start, hour, utc = moment(x["startDate"], zone)
+        if start and hour and start.hour + start.minute and not utc and not gone(x) and not re.search("Cancel|Postpone", str(x.get("eventStatus") or "")):
+            plays.append((plain(x["name"]).lower(), start, moment(x.get("endDate"), zone)[0]))
         if start and hour and start.hour + start.minute and start.date() in days and start.date() not in hours:
-            hours[start.date()], place, price, sure = (start, moment(x.get("endDate"), zone)[0]), list(spot(x.get("location"))), offered(x), sure and not utc
+            hours[start.date()], place, price, sure = (start, moment(x.get("endDate"), zone)[0]), list(spot(x.get("location"))), offered(x, text), sure and not utc
+    tree = plainly.alone(text, days, first)
     if not sure or days - hours.keys() or not place[0]:
-        read, venue, cost = plainly.behind(text, at, days if not sure else days - hours.keys() or days, first)
+        read, venue, cost = plainly.behind(text, at, days if not sure else days - hours.keys() or days, first, tree)
         for on, (start, end) in read.items():
             if sure and on in hours:
                 continue
             midnight = datetime(on.year, on.month, on.day)
             hours[on] = midnight + timedelta(minutes=start), midnight + timedelta(minutes=end) if end else None
         place[0], price = place[0] or venue, price or cost
+    if place[2] is None and len(spots := set(_ON_MAP.findall(text))) == 1:
+        place[2:] = map(float, *spots)
     said, until = plain(text) if "Recurring " in text else "", ""
     if m := RECURS.search(said):
         run = re.search(r"\b([A-Z][a-z]{2})[a-z]*\.? \d{1,2}(?:st|nd|rd|th)?,? 20\d\d,? (?:to|through|until|-|\u2013|\u2014) ([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})(?:st|nd|rd|th)?,? (20\d\d)", said[max(0, m.start() - 300):m.end() + 300])
         until = f"{run[4]}-{MONTHS[run[2]]:02}-{int(run[3]):02}" if run and run[2] in MONTHS else ""
-    return {"recurs": m[0].strip() if m else "", "until": until, "hours": {str(d): [h and h.isoformat("T", "minutes") for h in hours[d]] if d in hours else None for d in days}, "place": place, "price": price}
+    noted = {"recurs": m[0].strip() if m else "", "until": until, "hours": {str(d): [h and h.isoformat("T", "minutes") for h in hours[d]] if d in hours else None for d in days}, "place": place, "price": price}
+    if not m and (run := also_on(plainly.buttons(tree) if tree is not None else [], hours, plays, first)):
+        noted["run"] = run
+    if who := plainly.meant(tree, days, first):
+        noted["who"] = who
+    return noted
+
+
+def labelled(web, events, pages, first, zone):
+    """Asks the page of each of these events for whom it is, where the calendar itself didn't say so. Libraries plan much for children, and only there every evening has such a label."""
+    left, today = web.deep, date.today()
+    for e in sorted(events, key=lambda e: e.start):
+        if e.who or not e.url.startswith("http") or e.url.split("#")[0] in pages:
+            continue
+        said = web.notes.get(e.url)
+        if left and (not said or str(e.start.date()) not in said["hours"] or (today - date.fromisoformat(said["read"])).days > 21):
+            left -= 1
+            try:
+                said = web.notes[e.url] = {"read": str(today), **opened(web, e.url, {e.start.date()}, first, zone)}
+            except (Broken, Closed):
+                pass
+        e.who = said.get("who", "") if said else ""
+
+
+def also_on(said, hours, plays, first):
+    """A show's other performances, by the lines of its page and by the page's data (plays): [[start, end]], as texts. hours: {day: (start, end)}, as far as they are known."""
+    minutes = lambda on, at: round((at - datetime(on.year, on.month, on.day)).total_seconds() / 60)
+    known = {on: (minutes(on, start), minutes(on, end) if end and start < end < start + timedelta(hours=12) else None) for on, (start, end) in hours.items()}
+    found = {on: [*shows] for on, shows in runs.others(said, known, first).items()} if known else {}
+    names = {name for name, start, _ in plays if start.date() in known and abs(known[start.date()][0] - minutes(start.date(), start)) < 6}
+    for name, start, end in sorted(plays, key=lambda x: x[1]):
+        on, at = start.date(), minutes(start.date(), start)
+        there, stop = found.setdefault(on, []), minutes(on, end) if end and start < end < start + timedelta(minutes=runs.LONGEST) else None
+        if name in names and on >= first and runs.apart(at, stop, [*([known[on]] if on in known else []), *there]):
+            there.append((at, stop))
+    return [[(datetime(on.year, on.month, on.day) + timedelta(minutes=m)).isoformat("T", "minutes") if m else None for m in show] for on in sorted(found) if on <= first + timedelta(60) for show in sorted(found[on])]
 
 
 # ---- pages that carry their events as data for their own scripts, whatever each of them calls it ----
@@ -1407,9 +1502,36 @@ def nightsky(web, _, first, last, zone):
 _ON = re.compile(rf"(?:{plainly._M}(?:\s*(?P<d>[0-3]?\d)(?:st|nd|rd|th)?\b)?|\b(?P<m2>1?\d)/(?P<d2>[0-3]?\d)\b)(?:,?\s*(?P<y>20\d\d))?", re.I)
 
 
+def rests(note, told, first):
+    """What stands beside a night that comes back: "ON HIATUS during December. Back on Tuesday, January 5th, 2027!" gives (the first day it is on again, the days
+    that fall out), and None for the day when it rests without an end. told: when the note was written."""
+    days = []
+    for m in _ON.finditer(note):
+        month, day = plainly.MONTH[m["m"].lower().rstrip(".")] if m["m"] else int(m["m2"]), int(m["d"] or m["d2"] or 1)
+        year = int(m["y"] or told.year + (month < told.month - 6))
+        try:
+            days.append((date(year, month, day), bool(re.search(r"\b(back|coming|until|begins?|starts?)\b[^.!;]*$", note[:m.start()], re.I))))
+        except ValueError:
+            pass
+    back = [d for d, starts in days if starts]
+    if not back and re.search(r"\b(hiatus|closed|paused?)\b", note, re.I):
+        return None, set()
+    return max([first, *back]), {d for d, starts in days if not starts}
+
+
 def nyctrivia(web, _, first, last, zone):
     """NYC Trivia League: the pub quizzes and bingo nights it hosts, each with a note when one rests, begins or falls out."""
-    out = []
+    aside = lambda text: " ".join(re.findall(r"\*\*(.+?)(?:\*\*|$)", plain(text)))
+    seldom = lambda note: re.search(r"\bmonthly\b", note, re.I) or plainly.SOMETIMES.search(_ON.sub(" ", note))  # "Back on January 5th" is not every fifth week
+    out, front, days = [], {}, set()
+    try:  # some of the notes stand only here, beside the bar's name under its day
+        for m in re.finditer(r"<h3\b.*?</h3>|<p>\s*<a\s[^>]*href=\"(?P<link>[^\"]+/listings/[^\"]+)\".*?</p>", web.text("https://nyctrivialeague.com/")[0], re.S):
+            if m["link"]:
+                front.update({(m["link"].rstrip("/"), day): aside(m[0]) for day in days})
+            else:
+                days = plainly.weekdays(plain(m[0]))[0]
+    except Broken:
+        pass
     for page in range(1, 9):
         try:
             got = web.json(f"https://nyctrivialeague.com/wp-json/wp/v2/job-listings?per_page=100&page={page}&_fields=title,link,modified,content,meta")
@@ -1419,33 +1541,47 @@ def nyctrivia(web, _, first, last, zone):
             raise
         for e in got:
             more, told = e.get("meta") or {}, date.fromisoformat(e["modified"][:10])
-            note, opens, off = " ".join(re.findall(r"\*\*(.+?)(?:\*\*|$)", plain((e.get("content") or {}).get("rendered")))), first, set()
-            if more.get("_filled") or told < first - timedelta(730) or re.search(r"\bmonthly\b", note, re.I) or plainly.SOMETIMES.search(note):
+            note = aside((e.get("content") or {}).get("rendered"))
+            if more.get("_filled") or told < first - timedelta(730) or seldom(note):
                 continue
-            days = []
-            for m in _ON.finditer(note):
-                month, day = plainly.MONTH[m["m"].lower().rstrip(".")] if m["m"] else int(m["m2"]), int(m["d"] or m["d2"] or 1)
-                year = int(m["y"] or told.year + (month < told.month - 6))
-                try:
-                    days.append((date(year, month, day), bool(re.search(r"\b(back|coming|until|begins?|starts?)\b[^.!;]*$", note[:m.start()], re.I))))
-                except ValueError:
-                    pass
-            back = [d for d, starts in days if starts]
-            if back:
-                opens = max(first, max(back))
-            elif re.search(r"\b(hiatus|closed|paused?)\b", note, re.I):
+            opens, off = rests(note, told, first)
+            if not opens:
                 continue
-            off = {d for d, starts in days if not starts}
             where = plain(more.get("_job_location")).removesuffix(", USA").split(", ")
             for piece in plain(more.get("_company_tagline")).split(" + "):
                 on, (start, end) = plainly.weekdays(piece)[0], plainly.hours_of(piece)
                 if not on or start is None or re.search(r"\bmonthly\b", piece, re.I) or plainly.SOMETIMES.search(piece):
                     continue
                 for day in on:
-                    out += [Event("Mixtape Bingo" if "bingo" in piece.lower() else "NYC Trivia League", plain(e["title"]["rendered"]), at + timedelta(minutes=start), None, e["link"], "", "trivia, bar", "", where[-2] if len(where) > 2 else "", again=True)
-                            for at in plainly.turns(day, piece, opens, last) if at.date() not in off]
+                    beside = front.get((e["link"].rstrip("/"), day), "")
+                    again, gone = rests(beside, first, first)
+                    if again and not seldom(beside):
+                        out += [Event("Mixtape Bingo" if "bingo" in piece.lower() else "NYC Trivia League", plain(e["title"]["rendered"]), at + timedelta(minutes=start), None, e["link"], "", "trivia, bar", "", where[-2] if len(where) > 2 else "", again=True)
+                                for at in plainly.turns(day, piece, max(opens, again), last) if at.date() not in off | gone]
         if len(got) < 100:
             break
+    return out
+
+
+TAPROOMS = {"Gowanus": (40.6798, -73.9822), "Greenpoint": (40.7304, -73.9578), "Governors Island": (40.6895, -74.0168), "Moynihan": (40.7518, -73.995), "Huntington": (40.872, -73.429)}
+
+
+def threes(web, address, first, last, zone):
+    """One list for all taprooms of Threes Brewing. The house stands behind the hours: "Doors 7:30pm. 8pm to 10pm \u00b7 Gowanus"."""
+    out, on, days = [], None, {f"{d:%B} {d.day}": d for d in (first + timedelta(n) for n in range((last - first).days + 1))}
+    text, at = web.text(address)
+    for m in re.finditer(r"<h3[^>]*>([^<]+)</h3>|<a\b[^>]*\bhref=\"([^\"]+)\"[^>]*>\s*<span class=\"evname\">(.*?)</span>\s*<span class=\"evtime\">(.*?)</span>", text, re.S):
+        if m[1]:
+            on = days.get(plain(m[1]).split(", ")[-1])
+            continue
+        hours, _, house = plain(m[4]).rpartition(" \u00b7 ")
+        start, end = plainly.hours_of(hours)
+        if on and start is not None:
+            begins, (lat, lon) = datetime.combine(on, datetime.min.time()), TAPROOMS.get(house, (None, None))
+            out.append(Event(plain(m[3]), f"Threes Brewing, {house}" if house != "Greenpoint" else "Threes Brewing Greenpoint", begins + timedelta(minutes=start), begins + timedelta(minutes=end) if end else None,
+                             urllib.parse.urljoin(at, html.unescape(m[2])), "" if "$" in m[3] + m[4] else "Free", lat=lat, lon=lon))  # "Free unless it says otherwise"
+    if not out and "evname" not in text:
+        raise Broken("no list of events on the page")
     return out
 
 
@@ -1456,7 +1592,10 @@ def nycparks(web, _, first, last, zone):
         (start, hour, _), (end, _, _) = moment(e.get("starttime"), zone), moment(e.get("endtime"), zone)
         if start and hour and first <= start.date() <= last:
             lat, lon = ([number(x) for x in str(e.get("coordinates") or "").split(",")] + [None, None])[:2]
-            out.append(Event(plain(e.get("title")), plain(e.get("parknames")) or plain(e.get("location")), start, end, str((e.get("link") or {}).get("url") or "").replace("http:", "https:"), "Free", plain(e.get("categories")).replace(" | ", ", "), "", "", lat, lon))
+            told = plain(e.get("description"))
+            paid = re.search(r"((?:start(?:s|ing)?(?: at)?|from) )?(\$\s?\d[\d.,]*(?:\s?(?:-|\u2013|to)\s?\$?\d[\d.,]*)?)", told, re.I)  # "Ticket prices start at $18"
+            cost = f"{'From ' if paid[1] else ''}{paid[2]}" if paid else "Free" if FREE.search(told) or FREELY.search(told) else ""
+            out.append(Event(plain(e.get("title")), plain(e.get("parknames")) or plain(e.get("location")), start, end, str((e.get("link") or {}).get("url") or "").replace("http:", "https:"), cost, plain(e.get("categories")).replace(" | ", ", "), "", "", lat, lon))
     return repeating(out)
 
 
@@ -1524,4 +1663,4 @@ def ticketed(lines, first, last):
                      number(pick(row, "venuelatitude")), number(pick(row, "venuelongitude")), big=pick(row, "hotevent").lower() == "true"), pick(row, "venuestatecode"), segment, genre)
 
 
-READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, mahj, challenge, nightsky, openmikes, geeks, nyctrivia, nycparks, crowdwork, tnew)}
+READERS = {f.__name__: f for f in (tribe, localist, trumba, communico, biblio, libcal, ical, page, carried, written, weekly, placed, listing, squarespace, wix, spothopper, livewhale, simpleview, civicplus, opencities, granicus, improv, nineteen, mahj, challenge, nightsky, openmikes, geeks, nyctrivia, threes, nycparks, crowdwork, tnew)}

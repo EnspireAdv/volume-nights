@@ -36,7 +36,6 @@ tribe https://asientosf.com | Asiento | bar | 37.7578,-122.4094 | 28/28 | 12-24 
 tribe https://burningman.org | Burning Man Project | music | 37.7649,-122.3897 | 1/7 | 01-14 18:00 BRC Placement Office Hours @  | http://www.burningman.com
 tribe https://dancersgroup.org | Dancers' Group Inc | dance | 37.7727,-122.421 | 42/96 | 12-25 19:45 Dance Fridays: Salsa & Bachata Dancing + Lessons @ Space 550 | https://dancersgroup.org
 tribe https://dresherensemble.org | Paul Dresher Ensemble | gallery | 37.7829,-122.4109 | 1/1 | 01-30 19:30 Clara Yang :: 88+ Piano Series @ Dresher Ensemble Studio | http://www.dresherensemble.org
-tribe https://fccenters.org | Family Connections Centers | community | 37.7182,-122.4399 | 1/158 | 01-29 16:30 Lunar New Year Celebration at Portola @ Family Connections • Portola | https://www.fccenters.org/
 tribe https://irishcentersf.org | United Irish Cultural Center | arts | 37.736,-122.5029 | 9/21 | 01-05 19:00 YOGA at the UICC @ United Irish Cultural Center | http://www.irishcentersf.org/
 tribe https://linesballet.org | Alonzo King LINES Ballet | dance | 37.7801,-122.4122 | 1/12 | 01-23 19:00 LINES Ballet in Modesto @ Mary Stuart Rogers Theater at Gallo Cent | http://linesballet.org/
 tribe https://peninsulabooks.org | Peninsula Books | books | 37.6995,-122.4827 | 4/10 | 01-03 17:30 Vision Board Workshop @ Peninsula Books | http://peninsulabooks.org

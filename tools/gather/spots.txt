@@ -461,6 +461,7 @@ boston | Fenway Park | 42.3468,-71.0987 | restaurant
 boston | Fields Corner Library | 42.2989,-71.0604 | library
 boston | First Church Dedham |  | music
 boston | First Crush | 42.3797,-71.0968 | bar
+boston | Game On! Fenway | 42.3471,-71.0978 | restaurant
 boston | Gasson Hall, 100 | 42.3357,-71.1704 | campus_building
 boston | Grana - The Langham | 42.3564,-71.0545 | hotel
 boston | Grossman Gallery + Anderson | 42.4046,-71.1191 | gallery
@@ -4331,6 +4332,7 @@ seattle | 1712 Studios | 47.5877,-122.3338 | party_and_event_planning
 seattle | 1928 Tap & Grill & Karaoke | 47.7350,-122.3455 | bar
 seattle | Admiral Pub | 47.5827,-122.3863 | bar
 seattle | Alaska Airlines Arena | 47.6520,-122.3023 | stadium_arena
+seattle | Alexandria Nicole Cellars, Woodin Creek | 47.7540,-122.1630 | bar
 seattle | Alley Cat Lounge | 47.6601,-122.3137 | speakeasy
 seattle | Artemis Coffee | 47.6689,-122.3791 | coffee_shop
 seattle | ARTS at King Street Station | 47.5984,-122.3301 | art_gallery
@@ -4741,6 +4743,7 @@ washington | Spanish Ballroom, Glen Echo Park | 38.8476,-77.3470 | dance
 washington | St. Andrew's Episcopal Church | 38.9662,-77.1388 | theater
 washington | Stella Point Grille - Kensington | 39.0331,-77.0742 | sports_bar
 washington | Strand | 38.9013,-77.0326 | dance_club
+washington | Studio Theatre | 38.9097,-77.0319 | theatre_venue
 washington | Suns Cinema | 38.9289,-77.0373 | cinema
 washington | The Anthem | 38.8800,-77.0260 | music
 washington | The Atlantis | 38.9182,-77.0236 | music

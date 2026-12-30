@@ -57,8 +57,8 @@ def row(on, loud, hours, title, place, price, outside, link, start, end):
 def evening(on, hours, title, place, price, link, loud):
     """A row, out of hours like "8:00", "8:00 and 10:30" or "8:00 to 1:00 AM". It fades three quarters of an hour after its last start, or before its end."""
     times = [hour(x) for x in re.split(r" to | and ", hours)]
-    end = times[-1] + (24 if times[-1] < times[0] else 0) - .75 if " to " in hours else times[-1] + .75
-    return row(on, loud, hours.replace(" AM", ""), title, place, price, "", link, times[0], end)
+    end = times[-1] + (12 if times[-1] < times[0] else 0) - .75 if " to " in hours else times[-1] + .75
+    return row(on, loud, hours, title, place, price, "", link, times[0], end)
 
 
 def evenings(lines):

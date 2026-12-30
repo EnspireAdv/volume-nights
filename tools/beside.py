@@ -18,8 +18,10 @@ somebody who has seen it, and what they kept or sent under the old name is still
 import json
 import re
 from datetime import timedelta
+from pathlib import Path
 
 from gather import areas, kinds
+from words import once
 
 TWICE = re.compile(r"stands? (once more|beside|as)\b|\bsame (evening|night|show|event|thing|run|class|party|dinner|music|session|quiz|trivia|game|run)\b|(second|two|three) times?\b|twice|\bstays?\b"
                    r"|its own (row|line|listing)|\bis up\b", re.I)
@@ -107,9 +109,23 @@ def went(city, done, plain):
     return out
 
 
-def names(gone):
+def renamed():
+    """What the reading program itself began to name otherwise, by renames.py: {city: {"key now": "the keys before"}}."""
+    try:
+        return json.loads((Path(__file__).parent / "renamed.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def names(gone, city):
     """The names that a listing had before, for each of those that go by another one now: {its key: "the older keys"}. What has moved to another night or house stays out: that is news."""
-    out = {}
+    out, known = {}, renamed().get(city.key, {})
+    for row in city.every():
+        now = key(row[3], row[4])
+        if (cut := once(row[4], areas.NAMES[city.key])) != row[4]:
+            out.setdefault(now, {})[key(row[3], cut)] = 1
+        if now in known:
+            out.setdefault(now, {}).update(dict.fromkeys(known[now].split()))
     for day, was, how, *to in gone:
         if how == "as" and len(to) == 2 and to[0] == day and to[1] != was:
             out.setdefault(to[1], {})[was] = 1
@@ -124,5 +140,5 @@ def write(folder, cities, index, done, plain):
         what = {"v": 1, "f": about["f"], "k": letters(city), "went": went(city, [d for d in done if d[1] == city.key], plain)}
         (folder / "beside" / f"{city.key}.json").write_text(json.dumps(what, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         about.pop("s", None)
-        if known := names(what["went"]):
+        if known := names(what["went"], city):
             about["s"] = known

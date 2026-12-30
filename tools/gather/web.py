@@ -1,4 +1,4 @@
-"""Reads public pages the polite way: what robots.txt closes stays closed, one request at a time per site, a second apart."""
+"""Reads public pages the polite way: what robots.txt closes stays closed, one request at a time per site, a second apart, or as long as robots.txt asks for."""
 import gzip
 import json
 import re
@@ -84,7 +84,7 @@ def rules(text):
                 continue
             if key == "crawl-delay":
                 try:
-                    wait = min(10, float(value))
+                    wait = float(value)
                 except ValueError:
                     pass
             else:
@@ -104,8 +104,10 @@ def open_to(path, said):
 
 
 class Web:
-    def __init__(self, gap=1.0, wait=20, shelf=None):
-        self.gap, self.wait, self.shelf = gap, wait, shelf
+    def __init__(self, gap=1.0, wait=20, shelf=None, patience=120):
+        """gap: seconds between two pages of one site. wait: for one answer. patience: how long one site that asks for more than ten seconds between two pages may take in all."""
+        self.gap, self.wait, self.shelf, self.patience = gap, wait, shelf, patience
+        self.slow = {}  # {site: seconds}, those that ask for more than ten
         self.sites, self.lock, self.told = {}, threading.Lock(), Counter()
         self.houses, self.own = {}, threading.local()
         self.notes, self.deep = {}, 100  # what single events' pages said, and how many of them one calendar may open in a day
@@ -176,9 +178,13 @@ class Web:
             raise Broken(f"{type(e).__name__}: {str(e)[:90]}") from None
 
     def _turn(self, site):
+        """Waits until a site's pause is over. One that asks for ten minutes gets them, and is asked for only as many pages as our patience allows."""
         now = time.monotonic()
-        if site["next"] > now and not self.shelf:
-            time.sleep(site["next"] - now)
+        if not self.shelf:
+            if site["gap"] > 10 and site["next"] > site.setdefault("until", now + self.patience):
+                raise Broken(f"asks for {site['gap']:.0f} seconds between two pages")
+            if site["next"] > now:
+                time.sleep(site["next"] - now)
         site["next"] = time.monotonic() + site["gap"]
 
     def _said(self, site):
@@ -194,6 +200,8 @@ class Web:
                 else:
                     said, wait = rules(body.decode("utf-8", "replace")) if status < 300 else ([], 0)
                     site["said"], site["gap"] = said, max(site["gap"], wait)
+                    if wait > 10:
+                        self.slow[urllib.parse.urlsplit(site["root"]).netloc] = wait
         if isinstance(site["said"], Broken):
             raise site["said"]
         return site["said"]

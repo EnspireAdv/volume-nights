@@ -6,7 +6,7 @@ page https://collections.humanitix.com/ecstatic-dance-fort-worth-2026 | Ecstatic
 page https://fortworth.blcomedy.com/ | Big Laugh Comedy Club | comedy | 32.7536,-97.3307 | 21/21 | 12-26 19:30 Fort Worth Legends: Post-Post-Christmas Edition @ Big Laugh Comedy Club Fort Worth - Funky | http://www.biglaughcomedyclub.com/
 page https://turningpointbeer.com/ | Turning Point Beer | brewery | 32.835,-97.1624 | 1/1 | 12-29 19:00 Trivia Night @ Turning Point Beer | http://www.turningpointbeer.com/
 page https://www.959theranch.com/ | 95 9 The Ranch Texas Music Series | bar | 32.749,-97.3609 | 3/3 | 12-25 19:00 Dusty Moats / Randy Brown @ Rhinestone Saloon | http://www.959theranch.com
-page https://www.lookcinemas.com/arlington/home/ | LOOK Dine-In Cinemas | cinema | 32.6764,-97.1954 | 9/20 | 12-24 16:00 The Angry Birds Movie 3 @  | https://www.lookcinemas.com/arlington/home
+# only films: page https://www.lookcinemas.com/arlington/home/ | LOOK Dine-In Cinemas | cinema | 32.6764,-97.1954 | 9/20 | 12-24 16:00 The Angry Birds Movie 3 @  | https://www.lookcinemas.com/arlington/home
 page https://www.rustynickelicehouse.com/events/24595/cigarettes-sunset-nye-at-rusty-nickel-icehouse | Rusty Nickel IceHouse | bar | 32.7101,-97.3464 | 1/1 | 12-31 17:00 Cigarettes @ Sunset   NYE at Rusty Nickel IceHouse @ Rusty Nickel IceHouse | http://www.rustynickelicehouse.com/
 simpleview https://www.cowtowncoliseum.com | Cowtown Coliseum | club | 32.7896,-97.3477 | 16/46 | 12-26 19:30 Stockyards Championship Rodeo 12/26 @ --TBD-- | http://www.cowtowncoliseum.com
 simpleview https://www.fortworth.com | Fort Worth Film Commission | cinema | 32.7541,-97.3316 | 171/251 | 12-24 18:00 Blackland Distillery Tour and Tasting @ Blackland Distillery | http://FilmFortWorth.com/
