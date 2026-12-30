@@ -6,3 +6,4 @@ tribe https://movingimage.org | Museum of the Moving Image | museum | 40.73,-73.
 tribe https://www.prospectpark.org | Prospect Park | square | 40.73,-73.98 | 1/65 | 12-31 22:00 New Year’s Eve Celebration in Prospect Park @  | https://www.prospectpark.org/events/
 page https://www.nycgovparks.org/events/online | NYC Parks | civic | 40.73,-73.98 | 14/19 | 12-28 19:30 Virtual Yoga @ Virtual/Online Events | https://www.nycgovparks.org/events
 written https://bryantpark.org/calendar https://bryantpark.org/contact-us/events-contact-info https://bryantpark.org/calendar/week https://bryantpark.org/calendar/month | Bryant Park | square | 40.73,-73.98 | 15/120 | 01-11 18:30 After 5 Society @  | https://bryantpark.org/calendar
+creators https://www.averagesocialite.com/nyc | Average Socialite | civic | 40.73,-73.98 | 34/69 | 01-12 20:00 | https://www.averagesocialite.com/nyc

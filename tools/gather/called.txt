@@ -1668,3 +1668,8 @@ universitycity.org/vm-event/speakeasy-open-mic-night | .* | - | -
 danelectros.com/food-beverage | .* | - | -
 houston/fleetfeet.com | Fleet Feet Katy\b.* | - | -
 indianapolis.heliumcomedy.com | Upstairs at Helium: (.+) | \1 | =
+crepeplace.squarespace | (?i).*\bat the rio theatre\b.* | = | Rio Theatre
+crepeplace.squarespace | (?i).*\bgrateful sunday\b.* | Grateful Sunday with Matt Hartle | =
+crepeplace.squarespace | (?i)(?:.*?\bpresents?(?::|\.\.\.) ?)?(.+?)[,:!]* (?:(?:sun|mon|tues|wednes|thurs|fri|satur)day,? [a-z]+ \d|(?:in|on) the garden|free show|\d{1,2}(?::\d\d)? ?(?:pm|to|-)).* | \1 | =
+gracecathedral.org | (?i).*(\b(the vine|eucharist|evensong|(morning|evening|midday) prayer|interfaith service|bible study|volunteer\w*)\b|\((zoom|online)\)).* | - | -
+gracecathedral.org | (?i)(?:litquake and )?the forum: (.+?)(?: \((?:in-person|online|zoom)[^)]*\))? | \1 | =

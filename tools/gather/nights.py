@@ -25,6 +25,7 @@ from urllib.parse import urlsplit
 from films import film
 
 from . import again, areas, doubts, look, pick, plainly, readers, weekly
+from . import creators  # noqa: F401  (a reader that signs itself in)
 from .find import DISTRICT, left_alone
 from .sift import GAME, apart, for_others, kind_of, sift
 from .tape import Tape
