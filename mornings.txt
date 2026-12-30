@@ -60,3 +60,4 @@
 2026-12-30 13:31 UTC  60986 things to do in 37 places, 6762 calendars, 5335 of them with something on, 3622 at rest, {'asked': 11045, 'bytes': 380791287, 'closed': 14}, 1745 seconds, 1003 MB of memory at most, 30629 listings put right by 20009 corrections, 2207 of them off, and 1593 films left out
 2026-12-30 14:41 UTC  put right by hand: 2313 listings off and 28969 with another hour, place or price, each because its page says so for that night (corrections.txt); 1600 films left out
 2026-12-30 14:46 UTC  put right by hand: 2359 listings off and 29301 with another hour, place or price, each because its page says so for that night (corrections.txt); 1600 films left out
+2026-12-30 15:03 UTC  put right by hand: 2380 listings off and 29340 with another hour, place or price, each because its page says so for that night (corrections.txt); 1600 films left out
