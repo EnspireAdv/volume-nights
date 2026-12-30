@@ -74,3 +74,4 @@
 2026-12-30 04:14 UTC  put right by hand: 1882 listings off and 25061 with another hour, place or price, each because its page says so for that night (corrections.txt); 1517 films left out
 2026-12-30 04:47 UTC  put right by hand: 1898 listings off and 27482 with another hour, place or price, each because its page says so for that night (corrections.txt); 1517 films left out
 2026-12-30 05:44 UTC  put right by hand: 1900 listings off and 27773 with another hour, place or price, each because its page says so for that night (corrections.txt); 1517 films left out
+2026-12-30 05:50 UTC  put right by hand: 1900 listings off and 27882 with another hour, place or price, each because its page says so for that night (corrections.txt); 1527 films left out
