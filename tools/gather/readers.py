@@ -856,6 +856,8 @@ def data_in(text):
             elif isinstance(y, str) and len(y) > 100 and '"' in y and CARRIES.search(y):
                 yield from pieces(y, deep)
 
+    if text.lstrip()[:1] in ("{", "["):  # the address gives nothing else
+        yield from pieces(text)
     for kind, code in re.findall(r"<script([^>]*)>(.*?)</script>", text, re.S | re.I):
         if "ld+json" not in kind and CARRIES.search(code):
             yield from pieces(code)
@@ -865,9 +867,13 @@ def data_in(text):
 
 
 def carried(web, address, first, last, zone):
-    """Pages that hold their events as data for their own scripts. More addresses may follow, separated by spaces."""
+    """Pages that hold their events as data for their own scripts. More addresses may follow, separated by spaces. The part after a # is the page a person should be sent to."""
+    address, _, home = address.partition("#")
     pages = leaves(web, address, first, last)
-    return gleaned(((x, at) for text, at in pages for x in data_in(text)), first, last, zone, sum((hours_on(text) for text, _ in pages), Counter()))
+    out = gleaned(((x, at) for text, at in pages for x in data_in(text)), first, last, zone, sum((hours_on(text) for text, _ in pages), Counter()))
+    for e in out if home else ():
+        e.url = home
+    return out
 
 
 def gleaned(pieces, first, last, zone, shown=Counter()):

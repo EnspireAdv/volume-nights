@@ -19,14 +19,6 @@ monterey | https://www.pgmeetinghouse.com/calendar | out | Patti Zlaket performs
 monterey | https://www.pgmeetinghouse.com/calendar | Tue | 18:30 | Tribe in the Sky
 monterey | https://www.pgmeetinghouse.com/calendar | Mon | 18:00-21:00 | Open Mic
 monterey | https://www.pgmeetinghouse.com/calendar | Wed | 18:00-21:00 | Trivia Night
-monterey | https://aptosstbbq.com/events/ | out | .*
-monterey | https://aptosstbbq.com/events/ | Sun Wed Sat | 18:00-20:00 | Live music: Mojo Mix
-monterey | https://aptosstbbq.com/events/ | Mon | 18:00-20:00 | Live music
-monterey | https://aptosstbbq.com/events/ | Tue | 18:00-20:00 | Live music: Broken Shades
-monterey | https://aptosstbbq.com/events/ | Thu | 18:00-20:00 | Live music: Back Porch Boys
-monterey | https://aptosstbbq.com/events/ | Fri | 18:00-20:00 | Live music: Preacher Boy
-monterey | https://seascaperesort.com/eat-drink | out | Live Music
-monterey | https://seascaperesort.com/eat-drink | Fri | 17:30 | Live Music
 monterey | https://sites.google.com/site/chdanceclub/ | out | .*
 monterey | https://sites.google.com/site/chdanceclub/ | Sat | 19:00-21:00 | Dance Party | Chautauqua Hall, Pacific Grove | $15, $10 for members, lesson at 6:00
 monterey | https://www.nahaumana.org/classes | out | .*
@@ -284,8 +276,14 @@ san-francisco | https://www.sffmc.org/community-folk-calendar/ | 4th Sun | 13:30
 san-jose | https://www.sffmc.org/community-folk-calendar/ | out | .*
 san-jose | https://www.sffmc.org/community-folk-calendar/ | Mon | 19:00 | Old time jam | UUCPA, Palo Alto
 san-jose | https://www.sffmc.org/community-folk-calendar/ | Wed | 19:00 | Bluegrass jam | UUCPA, Palo Alto
-monterey | https://www.sffmc.org/community-folk-calendar/ | out | .*
-monterey | https://www.sffmc.org/community-folk-calendar/ | Mon | 17:00 | Open mic | The Ugly Mug, Soquel
+santa-cruz | https://aptosstbbq.com/events/ | out | .*
+santa-cruz | https://aptosstbbq.com/events/ | Sun Wed Sat | 18:00-20:00 | Live music: Mojo Mix
+santa-cruz | https://aptosstbbq.com/events/ | Mon | 18:00-20:00 | Live music
+santa-cruz | https://aptosstbbq.com/events/ | Tue | 18:00-20:00 | Live music: Broken Shades
+santa-cruz | https://aptosstbbq.com/events/ | Thu | 18:00-20:00 | Live music: Back Porch Boys
+santa-cruz | https://aptosstbbq.com/events/ | Fri | 18:00-20:00 | Live music: Preacher Boy
+santa-cruz | https://seascaperesort.com/eat-drink | out | Live Music
+santa-cruz | https://seascaperesort.com/eat-drink | Fri | 17:30 | Live Music
 
 austin | https://www.brokenspokeaustintx.net/events-calendar | out | .*
 austin | https://www.brokenspokeaustintx.net/events-calendar | Wed Thu Fri Sat | 20:00 | Two-step and swing lessons
@@ -1208,3 +1206,70 @@ detroit | https://mixbricktown.com/ | Fri | 18:00 | Friday Night Mix
 detroit | https://mixbricktown.com/ | Sun | 17:00 | Sunday Wind Down
 fort-worth | http://www.bingo.post516.org | out | (?i:.*(bingo).*)
 fort-worth | http://www.bingo.post516.org | daily | 19:00 | Charity Bingo
+santa-cruz | https://rosiemccanns.com/events | out | .*
+santa-cruz | https://rosiemccanns.com/events | Mon | 21:00-00:00 | Comedy Night
+santa-cruz | https://rosiemccanns.com/events | Tue | 19:00-22:00 | Trivia Night
+santa-cruz | https://rosiemccanns.com/ | Fri Sat | 22:00-01:30 | DJ Night
+santa-cruz | https://melomelokavabar.com/ | out | .*
+santa-cruz | https://melomelokavabar.com/ | 2026-12-31 | 20:00 | New Year's Eve Kava Dance Party
+santa-cruz | https://melomelokavabar.com/ | Mon | 20:00 | Open Mic Night | = | Sign-ups at 7:00
+santa-cruz | https://the418project.org/upcoming | out | .*
+santa-cruz | https://the418project.org/upcoming | 2026-12-31 | 20:00-00:30 | New Year's Eve Afrobeats Nite with Big Klef, Orchestra Gold and DJ Monk Earl
+santa-cruz | https://the418project.org/upcoming | Mon | 18:00-19:00 | Bellydance with Sheena | = | By donation
+santa-cruz | https://the418project.org/upcoming | 1st 3rd Tue | 19:00-21:00 | Silly Sober Karaoke | = | By donation
+santa-cruz | https://the418project.org/upcoming | Wed | 18:00-19:00 | Tango Class | = | By donation
+santa-cruz | https://the418project.org/upcoming | Wed | 19:30-22:00 | Cielito Lindo Tango Practica | = | $10
+santa-cruz | https://the418project.org/upcoming | Thu | 17:00-18:30 | Congolese Dancing with Vivien Bassouamina | = | $20 suggested donation
+santa-cruz | https://the418project.org/upcoming | 2027-01-09 | 19:00-23:00 | Grateful Dead Dance | = | By donation
+santa-cruz | https://www.engferpizzaworks.com/ | out | .*
+santa-cruz | https://www.engferpizzaworks.com/ | 2027-01-20 2027-01-27 2027-02-03 | 18:30 | Homegrown Trivia
+santa-cruz | https://www.steelbon.net/events | out | (?i:the cheeky villain|.*celtic circle.*|pies & other british.*)
+santa-cruz | https://www.steelbon.net/events | 1st 3rd Mon | 18:30-20:30 | Celtic Circle with Jay Salter
+santa-cruz | https://boardwalkbowl.com/new-years-eve-party/ | out | .*
+santa-cruz | https://boardwalkbowl.com/new-years-eve-party/ | 2026-12-31 | 21:00-00:30 | New Year's Eve Party: atomic bowling | = | $189 a lane for up to 5, also 5:00 to 8:30
+santa-cruz | https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-events | out | .*
+santa-cruz | https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-events | 2026-12-31 | 22:00-01:30 | New Year's Eve at Zelda's
+santa-cruz | https://rcnv.org/events/ | out | (?i:nonviolence|kick off .*|tll yahda.*|bingo for .*)
+santa-cruz | https://rcnv.org/events/bingo-for-loving-justice-at-cocoa-vino-in-capitola/ | 2027-01-06 | 19:00 | Bingo for Loving Justice | Cocoa Vino, Capitola | $15 a card, 21+
+santa-cruz | https://santacruzsymphony.org/2026-27-concert-season-overview | out | .*
+santa-cruz | https://santacruzsymphony.org/2026-27-concert-season-overview | 2027-01-17 | 14:00-15:45 | Santa Cruz Symphony: Rachmaninoff's 3rd | Henry J. Mello Center, Watsonville
+santa-cruz | https://www.madsonwines.com/events-2 | out | (?i:sidepiece.*)
+santa-cruz | https://www.sevysbarandkitchen.com/events | out | Wine30 Thursdays|Burgers & Brews Wednesdays
+santa-cruz | https://www.diversitycenter.org/upcoming-events | out | Winter Survival.*
+santa-cruz | https://events.ucsc.edu | out | An Evening with Bonnie Garmus|Plant Keying Workshop.*
+santa-cruz | https://www.riotheatre.com/events-2/2027/1/21/jessecook | 2027-01-21 | 19:30 | Jesse Cook | = | $29.50, doors at 6:30
+santa-cruz | https://www.riotheatre.com/events-2/2027/1/22/traecrowder | 2027-01-22 | 20:00 | Trae Crowder | = | $25 to $50, doors at 7:00
+santa-cruz | https://www.riotheatre.com/events-2/2027/1/27/bonniegarmus | 2027-01-27 | 18:00 | An Evening with Bonnie Garmus | = | Free, doors at 5:00
+santa-cruz | https://www.satoriarts.org/upcoming-events | out | .*
+santa-cruz | https://www.satoriarts.org/upcoming-events | 2027-01-05 | 19:00 | Spoken word open mic with six featured readers
+santa-cruz | https://www.satoriarts.org/upcoming-events | 2027-01-19 | 19:00 | Spoken word open mic with poet Jen Siraganian
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | out | .*
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2026-12-31 | 17:30-20:30 | Live music: Shotgun Suitor
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-01 | 17:30-20:30 | Live music: Renatta Bratt
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-03 | 17:00-20:00 | Live music: Marty Dolciamore
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-04 | 17:30-20:30 | Live music: Alabama Annie
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-05 | 17:30-20:30 | Live music: Liam Gillespie
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-06 | 17:30-20:30 | Live music: 52 Pickup
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-07 | 17:30-20:30 | Live music: Jordan Joshua
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-08 | 17:30-20:30 | Live music: Daniel Paul Nelson
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-10 | 17:00-20:00 | Live music: Dave D'oh
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-11 | 17:30-20:30 | Live music: Ted Welty
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-12 | 17:30-20:30 | Live music: Dirty Hands
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-13 | 17:30-20:30 | Live music: Gabriel Lamp
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-14 | 17:30-20:30 | Live music: Ripatti & Rose
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-15 | 17:30-20:30 | Live music: Joe Leonard
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-17 | 17:00-20:00 | Live music: Ken Norton
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-18 | 17:30-20:30 | Live music: Jim Lewin & Diana Z
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-19 | 17:30-20:30 | Live music: Mark Van Haren
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-20 | 17:30-20:30 | Live music: Karin Phoenix
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-21 | 17:30-20:30 | Live music: Joli
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-22 | 17:30-20:30 | Live music: Daniel Paul Nelson
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-24 | 17:00-20:00 | Live music: Woody Bell
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-25 | 17:30-20:30 | Live music: The Nagging Doubts
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-26 | 17:30-20:30 | Live music: Christian L.
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-27 | 17:30-20:30 | Live music: Billy Reese
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-28 | 17:30-20:30 | Live music: Jimmy Dillon
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-29 | 17:30-20:30 | Live music: Etienne Franc
+santa-cruz | https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | 2027-01-31 | 17:00-20:00 | Live music: Double Clutch
+santa-cruz | https://www.cafeugly.com/live-music-the-mug | out | (?i:open mic\b.*)
+santa-cruz | https://www.cafeugly.com/live-music-the-mug | Mon | 17:00-20:00 | Open Mic | The Ugly Mug, Soquel

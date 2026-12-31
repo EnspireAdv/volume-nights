@@ -44,7 +44,7 @@ SORTS = {"areas.py", "kinds.py"}  # they put what was read in order, and change 
 TOLD = {"written", "weekly"}  # readers of plain text, for whom "every Tuesday" is a date
 LABELLED = {"communico", "biblio", "libcal", "trumba", "localist"}  # lists that say for whom each evening is
 REGIONS = {"atlanta": "Atlanta", "boston": "Massachusetts", "chicago": "CHI", "milwaukee": "CHI", "denver": "Denver", "detroit": "Detroit", "los-angeles": "LosAngeles", "san-diego": "LosAngeles", "miami": "Miami", "naples": "Miami", "phoenix": "Phoenix", "tucson": "Phoenix",
-           "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
+           "portland": "ORE", "san-francisco": "BayArea", "san-jose": "BayArea", "monterey": "BayArea", "santa-cruz": "BayArea", "seattle": "Seattle", "washington": "DC", "baltimore": "DC", "austin": "Texas", "dallas": "Texas", "houston": "Texas", "san-antonio": "Texas",
            "fort-worth": "Texas", "el-paso": "Texas"}
 
 # Pages of what is over: "/past-events", "/events/archive". A day without its year on them fits this year by chance. "/exhibitions-archive?category=Upcoming" and "/event-archive/jazz-jan-5-2027" are none.
@@ -55,7 +55,7 @@ TOWNS = {"atlanta": "Decatur-GA Marietta-GA", "austin": "Round+Rock-TX", "boston
          "detroit": "Ferndale-MI Royal+Oak-MI", "fort-worth": "Arlington-TX", "las-vegas": "Henderson-NV", "little-rock": "North+Little+Rock-AR", "los-angeles": "North+Hollywood-CA Santa+Monica-CA Burbank-CA Pasadena-CA Culver+City-CA Long+Beach-CA", "miami": "Miami+Beach-FL Coral+Gables-FL",
          "milwaukee": "Wauwatosa-WI West+Allis-WI Waukesha-WI", "naples": "Bonita+Springs-FL Fort+Myers-FL Estero-FL Marco+Island-FL",
          "monterey": "Salinas-CA Pacific+Grove-CA Carmel-CA Seaside-CA Marina-CA Moss+Landing-CA", "new-york": "Brooklyn-NY Queens-NY Astoria-NY", "phoenix": "Tempe-AZ Scottsdale-AZ Mesa-AZ Glendale-AZ Chandler-AZ Gilbert-AZ", "portland": "Beaverton-OR Vancouver-WA",
-         "san-diego": "La+Mesa-CA Oceanside-CA Encinitas-CA Escondido-CA Carlsbad-CA El+Cajon-CA", "san-francisco": "Oakland-CA Berkeley-CA", "san-jose": "Campbell-CA Santa+Clara-CA Mountain+View-CA Los+Gatos-CA", "seattle": "Bellevue-WA Kirkland-WA", "washington": "Arlington-VA Alexandria-VA Silver+Spring-MD"}
+         "san-diego": "La+Mesa-CA Oceanside-CA Encinitas-CA Escondido-CA Carlsbad-CA El+Cajon-CA", "san-francisco": "Oakland-CA Berkeley-CA", "san-jose": "Campbell-CA Santa+Clara-CA Mountain+View-CA Los+Gatos-CA", "santa-cruz": "Capitola-CA Aptos-CA Soquel-CA Scotts+Valley-CA Felton-CA Ben+Lomond-CA Boulder+Creek-CA Watsonville-CA", "seattle": "Bellevue-WA Kirkland-WA", "washington": "Arlington-VA Alexandria-VA Silver+Spring-MD"}
 
 
 def calendars(place, found=None):

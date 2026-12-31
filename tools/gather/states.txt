@@ -1,6 +1,6 @@
 # What the states themselves put on: their travel offices, parks, museums, historical societies, arts and humanities councils.
 # Read once for all the cities named above a list; only what says that it is in or near one of them is kept there.
-@san-diego los-angeles san-francisco san-jose monterey
+@san-diego los-angeles san-francisco san-jose monterey santa-cruz
 Visit California | state | https://www.visitcalifornia.com/events
 California State Parks | state | https://www.parks.ca.gov/events
 California Humanities | state | https://calhum.org/events

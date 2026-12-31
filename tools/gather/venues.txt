@@ -964,6 +964,96 @@ Fox Theater | music | https://thefoxoakland.com
 Starline Social Club | music | https://www.starlinesocialclub.com
 Ashkenaz | dance | https://www.ashkenaz.com
 American Bach Soloists | music | https://americanbach.org
+@santa-cruz
+The Catalyst | music | https://catalystclub.com
+Kuumbwa Jazz Center | music | https://www.kuumbwajazz.org
+Moe's Alley | music | https://moesalley.com
+Felton Music Hall | music | https://www.feltonmusichall.com
+Rio Theatre | music | https://www.riotheatre.com
+The Crepe Place | music | https://www.thecrepeplace.com
+Michael's on Main | music | https://www.michaelsonmain.net
+Michael's on Main Music | music | https://www.michaelsonmainmusic.com
+The Blue Lagoon | club | https://www.thebluelagoon.com
+Motiv | club | https://www.motivsc.com
+The Jury Room | bar | https://www.juryroomsantacruz.com
+The Crow's Nest | restaurant | https://crowsnest-santacruz.com
+Aptos St. BBQ | restaurant | https://aptosstbbq.com
+The Sand Bar Capitola | bar | https://thesandbarcapitola.com
+Zelda's on the Beach | restaurant | https://zeldasonthebeach.com
+Cork and Fork | bar | https://www.corkandforkcapitola.com
+Bargetto Winery | winery | https://www.bargetto.com
+Beauregard Vineyards | winery | https://www.beauregardvineyards.com
+Discretion Brewing | brewery | https://www.discretionbrewing.com
+Woodhouse Blending & Brewing | brewery | https://www.woodhousebrews.com
+Humble Sea Brewing | brewery | https://humblesea.com
+Shanty Shack Brewing | brewery | https://www.shantyshackbrewing.com
+New Bohemia Brewing | brewery | https://www.nubobrew.com
+Steel Bonnet Brewing | brewery | https://www.steelbon.net
+Laughing Monk, Scotts Valley | brewery | https://scottsvalley.laughingmonkbrewing.com
+Santa Cruz Mountain Brewing | brewery | https://www.santacruzmountainbrewing.com
+Sante Adairius Rustic Ales | brewery | https://www.rusticales.com
+Greater Purpose Brewing | brewery | https://www.greaterpurposebrewing.com
+Seabright Social | brewery | https://www.seabrightsocial.com
+Beer Thirty | bar | https://www.beerthirtysantacruz.com
+Lupulo Craft Beer House | bar | https://www.lupulosc.com
+Slough Brewing Collective | brewery | https://www.thesloughbrewing.com
+Corralitos Brewing | brewery | https://www.corralitosbrewingco.com
+Joe's Bar, Boulder Creek | bar | https://www.drinkatjoes.com
+Henflings Tavern | bar | https://www.henflingsslv.com
+The Brookdale Lodge | bar | https://www.thebrookdalelodge.com
+Trout Farm Inn | bar | https://www.troutfarminn.com
+The Cremer House | restaurant | https://www.cremerhouse.com
+Lille Aeske Arthouse | arts | https://www.lilleaeske.com
+Rosie McCann's | bar | https://www.rosiemccanns.com
+Britannia Arms, Capitola | bar | https://www.britanniaarmscapitola.com
+The Parish Publick House | bar | https://www.theparishpublickhouse.com
+The Reef Bar | bar | https://www.myreefbar.com
+Mission West | bar | https://www.missionwestbar.com
+Swing Set Lounge | bar | https://www.swingsetlounge.com
+The Cruz Room | bar | https://www.cruzroom831.com
+Severino's Bar and Grill | bar | https://www.severinosbarandgrill.com
+Cantine Winepub | bar | https://www.cantinewinepub.com
+Vino by the Sea | bar | https://www.vinobythesea.com
+Shadowbrook | restaurant | https://www.shadowbrook-capitola.com
+Hula's Island Grill | restaurant | https://www.hulastiki.com
+The 418 Project | dance | https://www.the418.org
+Palomar Ballroom | dance | https://palomarballroom.com
+Motion Pacific | dance | https://www.motionpacific.com
+Indexical | music | https://www.indexical.org
+Satori Arts | arts | https://www.satoriarts.org
+Radius Gallery | gallery | https://www.radius.gallery
+Tannery Arts Center | arts | https://www.tanneryartscenter.org
+Santa Cruz Art League | arts | https://scal.org
+Pajaro Valley Arts | arts | https://www.pvarts.org
+Santa Cruz Mountains Art Center | arts | https://mountainartcenter.org
+DNA's Comedy Lab | comedy | https://www.dnascomedylab.com
+Santa Cruz County Actors' Theatre | theater | https://santacruzactorstheatre.org
+Mountain Community Theater | theater | https://www.mctshows.org
+Cabrillo Stage | theater | https://www.cabrillostage.com
+Santa Cruz Shakespeare | theater | https://www.santacruzshakespeare.org
+Jewel Theatre | theater | https://www.jeweltheatre.net
+The Landing, Scotts Valley | theater | https://www.thelandingsv.org
+Santa Cruz Symphony | music | https://santacruzsymphony.org
+Santa Cruz Chamber Players | music | https://www.scchamberplayers.org
+Santa Cruz Baroque Festival | music | https://www.scbaroque.org
+Santa Cruz Chorale | music | https://www.santacruzchorale.org
+New Music Works | music | https://www.newmusicworks.org
+Espressivo | music | https://www.espressorch.org
+Tandy Beal & Company | dance | https://www.tandybeal.com
+Bookshop Santa Cruz | books | https://bookshopsantacruz.com
+Two Birds Books | books | https://www.twobirdsbooks.com
+Bad Animal | books | https://www.badanimalbooks.com
+Boardwalk Bowl | games | https://www.boardwalkbowl.com
+Chaminade Resort | bar | https://www.chaminade.com
+Hotel Paradox | bar | https://www.hotelparadox.com
+Dream Inn | bar | https://www.dreaminnsantacruz.com/activities/event-calendar
+Seascape Beach Resort | bar | https://seascaperesort.com
+Seascape Golf Club | bar | https://seascapegc.com
+Resource Center for Nonviolence | community | https://rcnv.org
+Pacific Cultural Center | arts | https://www.pacificcultural.org
+German American Hall | music | https://germanculturalcentersantacruz.org
+Eleventh Hour Coffee | cafe | https://www.eleventhhourcoffee.com
+The Apero Club | bar | https://www.theaperoclub.com
 @seattle
 The Crocodile | music | https://www.thecrocodile.com
 Neumos | music | https://www.neumos.com

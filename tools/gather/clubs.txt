@@ -358,6 +358,27 @@ The Commons | other | https://www.thesfcommons.com
 Euro Gaming League of San Francisco | games | https://www.sfegl.com
 Spinsters of San Francisco | other | https://www.sfspinsters.com
 Reading Rhythms | words | https://www.readingrhythms.co
+@santa-cruz
+Santa Cruz Contra Dance | dance | https://www.santacruzdance.org
+Swing Dance Santa Cruz | dance | https://www.swingdancesantacruz.com
+Santa Cruz Swing | dance | https://www.santacruzswing.com
+Santa Cruz Tango | dance | https://www.santacruztango.com
+Santa Cruz Folk Dancers | dance | https://www.santacruzfolkdance.org
+Ecstatic Dance Santa Cruz | dance | https://www.ecstaticdancesantacruz.com
+Santa Cruz Track Club | sport | https://www.santacruztrackclub.com
+Santa Cruz Derby Girls | sport | https://www.santacruzderbygirls.org
+Santa Cruz Roller Derby | sport | https://www.santacruzrollerderby.org
+Santa Cruz Warriors | sport | https://santacruz.gleague.nba.com/schedule
+Santa Cruz Astronomy Club | garden | https://www.astro.santa-cruz.ca.us
+Fungus Federation of Santa Cruz | garden | https://www.ffsc.us
+Poetry Santa Cruz | books | https://www.poetrysantacruz.org
+Santa Cruz Ukulele Club | music | https://www.ukuleleclubofsantacruz.com
+Santa Cruz Bluegrass Society | music | https://www.scbs.org
+Santa Cruz Comedy | comedy | https://www.santacruzcomedy.com
+Event Santa Cruz | civic | https://www.eventsantacruz.com
+Santa Cruz Mountains Trail Stewardship | sport | https://www.santacruztrails.org/events
+Santa Cruz Pride and the Diversity Center | community | https://www.diversitycenter.org
+Santa Cruz Jazz Society | music | https://www.santacruzjazzsociety.com
 @seattle
 Nerd Nite Seattle | words | https://seattle.nerdnite.com
 Century Ballroom | dance | https://www.centuryballroom.com
@@ -571,7 +592,6 @@ Boopos Blank Puppets | arts | https://booposblanks.com
 Monterey Institute for Research in Astronomy | garden | https://www.mira.org
 Monterey Contra Dance | dance | https://www.montereycontradance.org
 Monterey Bay Swing | dance | https://www.montereybayswing.com
-Santa Cruz Contra Dance | dance | https://www.santacruzdance.org
 Monterey County Theatre Alliance | theater | https://www.montereycountytheatre.org
 Fort Ord Rec Trail and Greenway | sport | https://fortag.org
 @little-rock

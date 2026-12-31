@@ -1,5 +1,5 @@
-"""The places Volume knows: key, name, code on the map, state, latitude, longitude, time zone, people in the city (thousands), in Monterey and around
-Naples in the county."""
+"""The places Volume knows: key, name, code on the map, state, latitude, longitude, time zone, people in the city (thousands), in Monterey, around
+Santa Cruz and around Naples in the county."""
 E, C, M, P = "America/New_York", "America/Chicago", "America/Denver", "America/Los_Angeles"
 PLACES = [
     ("atlanta", "Atlanta", "ATL", "GA", 33.75, -84.39, E, 520),
@@ -36,6 +36,7 @@ PLACES = [
     ("san-diego", "San Diego", "SD", "CA", 32.72, -117.16, P, 1404),
     ("san-francisco", "San Francisco", "SF", "CA", 37.77, -122.42, P, 827),
     ("san-jose", "San Jose", "SJ", "CA", 37.34, -121.89, P, 997),
+    ("santa-cruz", "Santa Cruz", "SC", "CA", 36.97, -122.03, P, 262),
     ("seattle", "Seattle", "SEA", "WA", 47.61, -122.33, P, 780),
     ("tucson", "Tucson", "TUS", "AZ", 32.22, -110.97, "America/Phoenix", 554),
     ("washington", "Washington", "DC", "DC", 38.91, -77.04, E, 702),

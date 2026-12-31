@@ -274,7 +274,6 @@ Carmel |  | in Carmel | 36.5523,-121.9253 | Carmel-by-the-Sea 36.5553,-121.9233;
 Carmel Valley |  | in Carmel Valley | 36.5285,-121.8198 | Carmel Valley Village 36.4800,-121.7330; Carmel Valley 36.4797,-121.7325; Quail Lodge 36.5290,-121.8570
 Seaside |  | in Seaside | 36.6305,-121.8212 | Seaside 36.6115,-121.8418; Sand City 36.6172,-121.8483; Del Rey Oaks 36.5933,-121.8350; Marina 36.6844,-121.8022; Preston Park 36.6685,-121.7741; CSUMB 36.6530,-121.7980; Laguna Seca 36.5850,-121.7530
 Salinas |  | in Salinas | 36.6751,-121.6556 | Salinas 36.6744,-121.6551; Spreckels 36.6219,-121.6469; North Salinas 36.7045,-121.6469; South Salinas 36.6620,-121.6638; Boronda 36.6989,-121.6750; Prunedale 36.7851,-121.6666; Castroville 36.7658,-121.7580; Oldtown Salinas 36.6740,-121.6560
-Santa Cruz |  | up in Santa Cruz | 36.9756,-121.9639 | Santa Cruz 36.9744,-122.0295; Capitola 36.9747,-121.9534; Aptos 36.9770,-121.8990; Soquel 36.9887,-121.9551; Live Oak 36.9715,-121.9847; Scotts Valley 37.0511,-122.0147; Felton 37.0513,-122.0733; Downtown Santa Cruz 36.9740,-122.0270
 Watsonville |  | around Watsonville | 36.9507,-121.8773 | Watsonville 36.9089,-121.7558; Moss Landing 36.7989,-121.7866; Freedom 36.9382,-121.7729; Corralitos 36.9888,-121.8068; La Selva Beach 36.9366,-121.8628; Pajaro 36.9041,-121.7485
 Big Sur |  | in Big Sur | 36.2656,-121.8008 | Big Sur 36.2700,-121.8070; Big Sur Village 36.2700,-121.8070; Lucia 36.0210,-121.5490; Gorda 35.8760,-121.4460
 

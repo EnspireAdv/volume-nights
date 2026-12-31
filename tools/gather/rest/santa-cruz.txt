@@ -1,0 +1,119 @@
+11th Hour Coffee | cafe | http://eleventhhourcoffee.com | 36.976 | -122.0288
+37th Parallel Wines | winery | http://www.37th-parallel.com/ | 37.0538 | -121.9975
+Abbott Square Bar Llc | restaurant | https://molloypartners.com | 36.9747 | -122.0256
+All Aboard | restaurant | http://www.abbottsquaremarket.com | 36.9745 | -122.0256
+Aptos St. BBQ | restaurant | http://www.aptosstbbq.com/ | 36.9768 | -121.8995
+Art Lab | gallery | http://www.mountainartcenter.org/ | 37.1244 | -122.1216
+Asian Express | restaurant | http://www.asianexpresscapitola.com | 36.9781 | -121.9662
+Bad Animal | books | http://www.badanimalbooks.com/ | 36.9754 | -122.0281
+Barceloneta | restaurant | http://www.eatbarceloneta.com | 36.9761 | -122.0272
+Bargetto Winery | winery | http://bargetto.com/ | 36.9953 | -121.9545
+Batik Cafe | cafe | http://batikcafe.com/ | 36.9802 | -122.0103
+Beauregard Vineyards | winery | http://www.beauregardvineyards.com | 37.0423 | -122.1504
+Beer Thirty Bottle Shop & Pour House | bar | http://www.beerthirtysantacruz.com | 36.9839 | -121.9564
+Betty Noodles | restaurant | https://www.bettynoodles.com/ | 36.9715 | -122.0246
+Boardwalk Bowl | games | https://boardwalkbowl.com/ | 36.9645 | -122.0207
+Bookshop Santa Cruz | books | http://www.bookshopsantacruz.com/ | 36.9754 | -122.0265
+Bouchees | cafe | http://www.bouchees.com | 36.9727 | -121.9523
+Cadillac Cafe | restaurant | http://www.cadillaccafe.net/ | 36.9639 | -121.8095
+Caffe Bene | cafe | http://caffebene.com | 36.9759 | -122.0282
+Cantine Winepub | bar | http://cantinewinepub.com/ | 36.9766 | -121.9006
+Capitola Community Center | community | http://www.cityofcapitola.gov/ | 36.9698 | -121.9601
+Capitola Tap House | brewery | http://401Capitolataphouse.com/ | 36.9739 | -121.9534
+Caruso's Tuscan Cuisine | restaurant | http://www.carusos-capitola.com | 36.9724 | -121.9516
+Catalyst Santa Cruz CA | club | http://www.catalystclub.com | 36.9756 | -121.9639
+Chinese Gourmet Express | restaurant | http://www.chinese-gourmet-express.com/frontend/default.asp | 36.9768 | -121.9647
+Ciao Bella II | restaurant | http://www.caohwy.com/c/ciaobell.htm | 37.0875 | -122.0889
+Cork And Fork Capitola | bar | http://www.CorkAndForkCapitola.com/ | 36.9779 | -121.9678
+Corralitos Brewing Company | brewery | http://www.corralitosbrewingco.com/ | 36.9499 | -121.7931
+Crocker Theater | theater | http://cabrillostage.com/venues1.html | 36.9872 | -121.9268
+Crow's Nest Restaurant | restaurant | http://www.crowsnest-santacruz.com/ | 36.9633 | -122.0014
+DNA's Comedy Lab | comedy | http://www.dnascomedylab.com | 36.9757 | -122.0243
+Discretion Brewing | brewery | http://www.discretionbrewing.com/ | 36.9857 | -121.9658
+Drive Inn | restaurant | http://www.falafelsdrivein.com | 37.1602 | -121.9456
+Dynasty Restaurant | restaurant | http://www.chinadynastyrestaurant.com | 36.9637 | -121.9692
+Equinox Sparkling Wine | winery | https://equinoxwine.com | 36.9592 | -122.0471
+Felton Music Hall | music | https://feltonmusichall.com/ | 37.0526 | -122.0735
+Freedom Blvd Dance Company | dance | https://freedomblvddance.com | 36.9641 | -121.8093
+Fresh Choice | restaurant | http://freshchoice.com/ | 36.9788 | -121.9694
+German Cultural Center Santa Cruz - German American Hall | music | https://www.germanculturalcentersantacruz.org | 36.9865 | -122.0225
+Heart O'The Mountain | winery | http://www.heartothemountain.com | 37.0868 | -121.9844
+Henflings Tavern | bar | https://www.henflingsslv.com/ | 37.0897 | -122.0889
+Holy Smokes Country Bbq And Catering | restaurant | http://www.holysmokescountrybbqandcatering.com | 36.9641 | -121.9897
+Hula's Island Grill | restaurant | http://www.hulastiki.com | 36.9715 | -122.0262
+Humble Sea Beer Garden on the Wharf | bar | http://HumbleSea.com/ | 36.9593 | -122.0189
+Jewel Theatre Co | theater | https://www.jeweltheatre.net | 36.9868 | -122.0296
+Jim Potterton Artworks | gallery | https://www.jimpotterton.com | 36.9699 | -122.0252
+Joe's Bar | bar | http://www.drinkatjoes.com/ | 37.1243 | -122.1218
+Kaiser Permanente Arena | sport | https://santacruz.gleague.nba.com/ | 36.9682 | -122.0231
+Kaito | restaurant | http://www.smilekaito.com | 36.9639 | -121.9648
+Kelly's French Bakery | cafe | http://www.kellysfrenchbakery.com/cafe/ | 36.9589 | -122.0483
+Kuumbwa Jazz Center | music | http://kuumbwajazz.org/ | 36.9699 | -122.0261
+Laughing Monk Brewing and Gastropub | brewery | https://scottsvalley.laughingmonkbrewing.com/ | 37.0481 | -122.0305
+Lille Aeske Arthouse | gallery | https://www.lilleaeske.com/checkout/donate?donatePageId=5e798501234ca9277c34db97 | 37.1248 | -122.1221
+Little Shanghai | restaurant | http://www.littleshanghai.com/ | 36.9752 | -122.0276
+Lúpulo | bar | http://www.lupulosc.com | 36.9713 | -122.0267
+M.G. Sushi | restaurant | https://www.santacruzmgsushi.com/ | 36.981 | -122.011
+Mama Mia's in Felton | restaurant | http://mamamias.com/ | 37.0525 | -122.0682
+Mary Porter Sesnon Art Gallery | gallery | http://sesnon.ucsc.edu/ | 36.9939 | -122.065
+Michele Hausman Art Studio | gallery | https://hausmanstudio.com/ | 37.0125 | -121.9475
+Mission West | bar | http://www.missionwestbar.com | 36.9607 | -122.0484
+Moe's Alley | music | http://www.moesalley.com/ | 36.9876 | -121.9829
+Motion Pacific | dance | http://www.motionpacific.com | 36.9679 | -122.0238
+Motiv | club | http://www.motivsc.com/ | 36.9731 | -122.026
+Mountain Community Theater | theater | https://mctshows.org/ | 37.089 | -122.0898
+Mr Toots Coffeehouse | cafe | http://www.tootscoffee.com/ | 36.9724 | -121.9525
+New Bohemia Brewing Co. | brewery | http://www.nubobrew.com | 36.9666 | -121.9647
+Pacific Coffee Roasting Co | cafe | http://pacificcoffeeroastingcompany.food74.com/ | 36.9813 | -121.9102
+Pacific Cultural Center | hall | https://pacificcultural.org | 36.9755 | -122.009
+Pajaro Valley Arts | gallery | https://pvarts.org | 36.9145 | -121.757
+Palomar Ballroom Santa Cruz | dance | http://www.palomarballroom.com/ | 36.9741 | -122.0261
+Pana Food Truck | restaurant | http://Panafoodtruck.com/ | 36.9747 | -122.0256
+Parish Publick House | bar | http://www.theparishpublickhouse.com/ | 36.9612 | -122.0438
+Paula's | restaurant | http://paulassantacruz.cupplanner.website | 36.9633 | -121.9704
+Pho Kitchen | restaurant | https://order.snackpass.co/sarahs-sweets-5f4fd3f42eaade00dd990faf | 36.9176 | -121.782
+Radius Gallery | gallery | http://radius.gallery | 36.9876 | -122.03
+Real Colima 2 Restaurant | restaurant | http://restaurants.watsonville.ypeek.com/ | 36.9262 | -121.746
+Redwood Ridge Estate | hall | http://www.redwoodridgeestate.com/ | 37.1592 | -122.0053
+Rio Theatre | music | http://riotheatre.com/ | 36.98 | -122.0104
+Rosie McCann's Irish Pub & Restaurant | bar | https://rosiemccanns.com/ | 36.9735 | -122.0257
+Royal Taj India Cuisine | restaurant | http://royaltajindiasantacruz.com/ | 36.9737 | -122.0217
+Samba Rock Acai Cafe | cafe | http://sambarockacaicafesantacruz.dishdesigner.website/ | 36.9793 | -122.0224
+Santa Cruz Art Center Rental | community | https://santacruzartcenter.com | 36.976 | -122.029
+Santa Cruz Ballet Theatre | dance | http://www.scbt.org | 36.9862 | -121.9697
+Santa Cruz Mountain Brewing | brewery | http://www.santacruzmountainbrewing.com | 36.9591 | -122.0482
+Santa Cruz Museum of Art & History | museum | http://www.santacruzmah.org/ | 36.9746 | -122.0254
+Santa Cruz Museum of Natural History | museum | http://www.santacruzmuseum.org/ | 36.9645 | -122.0096
+Santa Cruz Shakespeare | theater | https://www.santacruzshakespeare.org | 36.9939 | -121.988
+Santa Cruz Symphony | theater | https://santacruzsymphony.org/ | 36.9883 | -122.0299
+Sante Adairius Rustic Ales | brewery | http://www.rusticales.com/ | 36.9833 | -121.9496
+Satori | music | https://www.satoriarts.org/ | 36.9599 | -122.0441
+Scotts Valley Art, Wine & Beer Festival | arts | http://www.scottsvalleychamber.com | 37.0511 | -122.0313
+Shadowbrook Restaurant | restaurant | http://www.shadowbrook-capitola.com | 36.9746 | -121.9558
+Shanty Shack Brewing | brewery | http://www.shantyshackbrewing.com/ | 36.986 | -122.0318
+Star Bene | restaurant | http://www.star-bene.com | 36.9645 | -121.9928
+Steel Bonnet Brewing Company | brewery | http://www.steelbon.net/ | 37.0617 | -122.0062
+Swing Set Lounge | dance | http://swingsetlounge.com | 36.9792 | -122.0114
+Taqueria Los Gallos | restaurant | http://gashousepizza.com | 37.0614 | -122.0065
+The 418 | music | http://www.the418.org | 36.971 | -122.0239
+The Apero Club | bar | http://www.theaperoclub.com | 36.9592 | -122.0482
+The Blue Lagoon | club | http://www.thebluelagoon.com | 36.9706 | -122.0253
+The Cremer House | restaurant | http://cremerhouse.com | 37.0523 | -122.073
+The Crepe Place | restaurant | http://www.thecrepeplace.com/ | 36.9795 | -122.011
+The Cruz Room | music | https://www.cruzroom831.com/ | 36.967 | -122.0403
+The Diversity Center of Santa Cruz County | community | http://www.diversitycenter.org/ | 36.9794 | -122.0117
+The Landing, a Performing Arts Center | theater | http://thelandingsv.org/ | 37.049 | -122.0284
+The Reef | bar | http://www.myreefbar.com | 36.9759 | -122.0284
+The Sand Bar Capitola | bar | http://www.thesandbarcapitola.com | 36.9721 | -121.9522
+The Slough Brewing Collective | brewery | http://thesloughbrewing.com/ | 36.9275 | -121.7903
+The View Restaurant & Bar (at Chaminade Resort & Spa) | restaurant | https://www.chaminade.com/santa_cruz_restaurants | 36.9963 | -121.9853
+Thomas Kinkade Capitola Gallery | gallery | http://www.kinkadecapitola.com | 36.9728 | -121.9515
+Two Birds Books | books | http://www.twobirdsbooks.com/ | 36.9648 | -121.9651
+Uncle Kwok's | restaurant | http://unclekwoks.com/ | 36.9763 | -121.9058
+Vasili's Greek Restaurant | restaurant | http://vasilisgreekrestaurant.com/ | 36.967 | -122.0395
+Villa del Monte Winery | winery | http://villadelmontewinery.com/ | 37.131 | -121.9628
+White Raven | cafe | http://awhiteraven.com/ | 37.0522 | -122.0734
+Wines of the Santa Cruz Mountains | winery | https://winesofthesantacruzmountains.com/ | 36.9759 | -121.9044
+Woodhouse Blending & Brewing | brewery | http://www.woodhousebrews.com/ | 36.9826 | -122.0305
+Your Place | restaurant | http://www.yourplacesc.com | 36.965 | -122.0413
+Zelda's on the Beach | restaurant | http://www.zeldasonthebeach.com/ | 36.9719 | -121.9519

@@ -44,6 +44,7 @@ petcoparkinsider.com | @ Petco Park Insider | = | Petco Park
 paintingandvino.com | (?!.*([Pp]aint|[Pp]arty)).* | Painting: \g<0> | =
 frwsd.org | (.*\b(Avenue|Street|Drive|Way|Park|Road)\b.*) | Run from \1 | Front Runners San Diego
 greatoutdoors.wildapricot.org | (OCLB.*|Join waitlist|Duffy Boat Rentals) | - | -
+monterey/https://bargetto.com | @ Historic Winery & Tasting Room | - | -
 bargetto.com | @ Historic Winery & Tasting Room | = | Bargetto Winery
 monterey/https://app.matchplay.events | MFL?P .* | - | -
 oldmonterey.org | First Night.* | First Night Monterey | Downtown Monterey
@@ -1673,3 +1674,26 @@ crepeplace.squarespace | (?i).*\bgrateful sunday\b.* | Grateful Sunday with Matt
 crepeplace.squarespace | (?i)(?:.*?\bpresents?(?::|\.\.\.) ?)?(.+?)[,:!]* (?:(?:sun|mon|tues|wednes|thurs|fri|satur)day,? [a-z]+ \d|(?:in|on) the garden|free show|\d{1,2}(?::\d\d)? ?(?:pm|to|-)).* | \1 | =
 gracecathedral.org | (?i).*(\b(the vine|eucharist|evensong|(morning|evening|midday) prayer|interfaith service|bible study|volunteer\w*)\b|\((zoom|online)\)).* | - | -
 gracecathedral.org | (?i)(?:litquake and )?the forum: (.+?)(?: \((?:in-person|online|zoom)[^)]*\))? | \1 | =
+riotheatre.com | .* | = | Rio Theatre
+jazzalleylounge.com | .* | = | The Alley-Oop
+santa-cruz/https://bargetto.com | @ Cannery Row Tasting Room.* | - | -
+eventsantacruz.com/downtown-event/gadan | .* | - | -
+santacruzca.gov | Santa Cruz Symphony Rachmaninoff.* | Santa Cruz Symphony: Rachmaninoff's 3rd | Santa Cruz Civic Auditorium
+thelandingsv.org | (PCS Fusion Dance Company|Renegade Theater: Fiddler On The Roof) \(multiple.* | \1 | The Landing, Scotts Valley
+cafeugly.com | (.+?) · (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d.* | \1 | The Ugly Mug, Soquel
+cafeugly.com | @ The Ugly Mug | = | The Ugly Mug, Soquel
+abbottsquaremarket.com | (?i:nye indoor concert - the joint chiefs) | NYE indoor concert: The Joint Chiefs | =
+events.ucsc.edu | @ Theater Arts B100 Studio Theater | = | Theater Arts B100, UC Santa Cruz
+events.ucsc.edu | @ Elena Baskin Visual Arts Center | = | Elena Baskin Visual Arts Center, UCSC
+ucsc.edu | @ Music Center Recital Hall | = | Music Center Recital Hall, UCSC
+santa-cruz/https://www.ticketfairy.com | @ 418 Project | = | The 418 Project
+santacruzpl.libnet.info | @ Steel Bonnet Brewery.* | = | Steel Bonnet Brewing
+santacruzpl.libnet.info | Trivia On Tap.* | Trivia on Tap | =
+santacruzpl.libnet.info | @ Colligan Theater.* | = | Colligan Theater
+santacruzpl.libnet.info | Our Community Reads: More Than Honey | - | -
+indexical.org | Opening Performance | - | -
+woodhousebrews.com | BALLO LISCIO.* | Ballo Liscio Santa Cruz | =
+woodhousebrews.com | OUTERNATIONAL.* | OUTERNATIONAL Global Bass Dance Party | =
+woodhousebrews.com | Close New Year.* | - | -
+woodhousebrews.com | (.+?) \| Woodhouse Brew.* | \1 | =
+renegadetheaterco.org | .* | Fiddler on the Roof by Renegade Theater | The Landing, Scotts Valley

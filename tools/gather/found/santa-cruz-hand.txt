@@ -1,0 +1,5 @@
+squarespace https://crepeplace.squarespace.com/shows-list | The Crepe Place | music | 36.9834,-122.0085 | 66/68 | 12-30 19:30 WASABI | https://crepeplace.squarespace.com
+written https://seascaperesort.com/eat-drink https://seascaperesort.com/events https://seascaperesort.com/meetings-conferences | Sanderlings Restaurant | restaurant | 36.9507,-121.8773 | 13/13 | 12-25 17:30 Live Music @  | http://www.sanderlingsrestaurant.com/
+weekly https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/ | The View at Chaminade | restaurant | 36.9963,-121.9853 | 1/1 |  | https://www.chaminade.com
+weekly https://www.satoriarts.org/upcoming-events | Satori Arts | arts | 36.9599,-122.0441 | 1/1 |  | https://www.satoriarts.org
+carried https://www.woodhousebrews.com/api/events#https://www.woodhousebrews.com/calendar | Woodhouse Blending & Brewing | brewery | 36.9826,-122.0305 | 1/1 |  | https://www.woodhousebrews.com

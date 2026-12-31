@@ -50,6 +50,8 @@ MADE_FOR = re.compile(r"\b(gr\.?|grades?) ?(k|pre-?k|\d{1,2})\b|\b\d(st|nd|rd|th
 FAMILY = re.compile(r"^(?!.*\b(raising|parenting)\b).*\bfamil(y|ies)\b(?!('s)? (histor|trees?\b|search|recipe|law|caregiv|archiv|stor|photo|research|financ|medic|estate|legac|feud|business|matters))", re.I)  # a library's word for parents with children. elsewhere it is a band, or a night at the rink
 THEIRS = re.compile(r"/(kids?|childrens?|teens?|tweens?|youth|family|families)(-(and|kids?|childrens?|teens?|youth|famil(y|ies)|events?|programs?|classes|activities|workshops))*/(?=[^/])", re.I)  # the shelf of a calendar where it lies
 OURS = re.compile(r"\b(student|faculty|staff|employee|undergrad|graduate|alumni|current)", re.I)
+EDGE = {"santa-cruz": 17.4}  # miles, where the usual reach would take in a neighbor: Watsonville's fairgrounds are in, Los Gatos, over the mountains, is San Jose's
+NORTH = {"monterey": 36.88}  # latitude. from here on up it is Santa Cruz's list, which has been one of its own since New Year's Eve 2026
 FAR = re.compile(r"\b(online|virtual|zoom|webinar|livestream|web ?ex|teams meeting|youtube|facebook live)\b", re.I)
 OUT = re.compile(r"\b(hike|parade|fireworks|drive[- ]thru|ice rink|stargazing|bike ride|run club|(night|farmers'?) market|outdoors?|block party|street (fest(ival)?|fair|party)|walk (and|&) talk|walking (tour|group|club)"
                  r"|(art|gallery|wine|beach|pack|ghost|nature|bird|history|night|moonlight|full moon|destination|neighborhood|community|guided) walk|ghost tour|(holiday|christmas|garden|zoo|wild) ?lights|lightscape)\b", re.I)
@@ -339,7 +341,7 @@ def sift(e, place, source, first, nights, why):
             return no("too far away")  # the team plays away
         e = replace(e, title=e.title.removesuffix(e.venue).rstrip(" ,@|\u2013-") or e.title, venue=only["house"] or (city if source["kind"] == "university" else ""))
     if source["kind"] == "university":
-        if IN_HOUSE.search(e.url):
+        if IN_HOUSE.search(e.url) or re.search(r"\bDSAS\b", e.kinds):  # how Santa Cruz marks what its student affairs do for students
             return no("for those who study there")
         if SPORT.search(e.title) and bare(e.venue) in towns() and bare(e.venue) != bare(city) and out_of_reach(e.venue, place):
             return no("too far away")
@@ -434,8 +436,10 @@ def sift(e, place, source, first, nights, why):
         if any(x in TOWNS | AWAY for x in last) and not any(x in source["towns"] or x == bare(city) or x in bare(source["name"]) for x in last) and bare(e.venue) != bare(source["name"]):
             return no("too far away")
     miles = apart(place[4], place[5], lat, lon)
-    if miles > REACH.get(key, 16) / 1.609 * 1.35 + 3:
+    if miles > EDGE.get(key, REACH.get(key, 16) / 1.609 * 1.35 + 3):
         return no("too far away")
+    if lat > NORTH.get(key, 90):
+        return no("in the next place's list")
     if e.touched and e.again and e.touched < f"{first.year - 2}-{first.month:02d}":
         return no("nobody has touched it in two years")
     if e.again and not source["many"] and re.search(r"\bfest(a|ival)?\b", source["name"], re.I):

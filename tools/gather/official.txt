@@ -496,6 +496,43 @@ Mexican Heritage Plaza | square | https://www.schoolofartsandculture.org/events
 Mountain View | civic | https://www.mountainview.gov/our-city/events
 SPLU | civic | https://splu.org/events
 Local Color | square | https://www.localcolorsj.org/events
+@santa-cruz
+Santa Cruz | civic | https://www.santacruzca.gov/Things-to-Do/Events
+Santa Cruz, city calendar | civic | https://www.santacruzca.gov/Government/City-Calendar
+London Nelson Community Center | civic | https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Community-Spaces/London-Nelson-Community-Center/Events
+Santa Cruz Civic Auditorium | hall | https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Civic-Auditorium/Box-Office/Civic-Events
+Santa Cruz Wharf | civic | https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Santa-Cruz-Wharf/Upcoming-Events
+Santa Cruz County | civic | https://www.santacruzcountyca.gov
+Santa Cruz County Parks | civic | https://parks.santacruzcountyca.gov
+Capitola | civic | https://www.cityofcapitola.gov/calendar
+Scotts Valley | civic | https://www.scottsvalley.gov
+Watsonville | civic | https://www.watsonville.gov/calendar.aspx
+Downtown Santa Cruz | civic | https://downtownsantacruz.com/events
+First Friday Santa Cruz | civic | https://firstfridaysantacruz.com/events/
+Arts Council Santa Cruz County | civic | https://www.artscouncilsc.org/events
+Santa Cruz Chamber | civic | https://www.santacruzchamber.org/events
+Capitola-Soquel Chamber | civic | https://capitolachamber.com
+Aptos Chamber | civic | https://aptoschamber.com
+Scotts Valley Chamber | civic | https://www.scottsvalleychamber.com
+San Lorenzo Valley Chamber | civic | https://www.slvchamber.org
+Pajaro Valley Chamber | civic | https://www.pajarovalleychamber.com
+Santa Cruz Public Libraries | library | https://santacruzpl.libnet.info
+UC Santa Cruz | university | https://events.ucsc.edu
+UC Santa Cruz, the arts | university | https://arts.ucsc.edu/events
+The Humanities Institute, UC Santa Cruz | university | https://thi.ucsc.edu/events/
+Cabrillo College | university | https://www.cabrillo.edu/events/
+Santa Cruz Museum of Art & History | museum | https://www.santacruzmah.org/events
+Santa Cruz Museum of Natural History | museum | https://santacruzmuseum.org/events/
+Seymour Marine Discovery Center | museum | https://seymourcenter.ucsc.edu/visit/events/
+UCSC Arboretum | garden | https://arboretum.ucsc.edu
+Santa Cruz Beach Boardwalk | civic | https://beachboardwalk.com/events/
+Roaring Camp Railroads | civic | https://www.roaringcamp.com/events
+Santa Cruz County Fairgrounds | civic | https://www.santacruzcountyfair.com/events
+Abbott Square Market | market | https://www.abbottsquaremarket.com
+Santa Cruz Community Farmers' Markets | market | https://www.santacruzfarmersmarket.org
+Santa Cruz Mountains Winegrowers | civic | https://winesofthesantacruzmountains.com/events/
+Edible Monterey Bay | civic | https://ediblemontereybay.com/events/
+Santa Cruz Works | civic | https://www.santacruzworks.org/events
 @seattle
 Queer Social Club | civic | https://queersocialclub.com/events-seattle
 West Seattle Blog | civic | https://westseattleblog.com/events/

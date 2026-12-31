@@ -122,7 +122,7 @@ def again(city):
 
 # Whose turn comes first in a search, in case the time runs out: the newest places, San Diego, and the ones with little to do so far. The daily look also takes in
 # what nobody has got an answer from yet there, the places of the open map in rest/.
-THOROUGH = ("naples", "milwaukee", "san-diego", "monterey", "el-paso", "little-rock", "memphis", "louisville", "tucson", "jacksonville", "detroit", "san-jose", "oklahoma-city")
+THOROUGH = ("santa-cruz", "naples", "milwaukee", "san-diego", "monterey", "el-paso", "little-rock", "memphis", "louisville", "tucson", "jacksonville", "detroit", "san-jose", "oklahoma-city")
 
 
 def waiting(lists, places, day):
