@@ -1,14 +1,3 @@
-2026-12-29 05:12 UTC  put right by hand: 829 listings off and 2503 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 05:46 UTC  put right by hand: 835 listings off and 2611 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 06:02 UTC  put right by hand: 835 listings off and 2611 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 06:12 UTC  put right by hand: 858 listings off and 2742 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 06:36 UTC  put right by hand: 869 listings off and 2818 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 07:33 UTC  put right by hand: 909 listings off and 3127 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 07:55 UTC  put right by hand: 919 listings off and 3410 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 08:02 UTC  put right by hand: 919 listings off and 3460 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 08:53 UTC  put right by hand: 931 listings off and 3966 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 10:51 UTC  put right by hand: 1161 listings off and 4603 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 11:39 UTC  put right by hand: 1183 listings off and 4736 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 11:59 UTC  put right by hand: 1183 listings off and 4981 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 12:08 UTC  put right by hand: 1183 listings off and 4981 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 12:21 UTC  put right by hand: 1187 listings off and 5210 with another hour, place or price, each because its page says so for that night (corrections.txt)
@@ -68,3 +57,4 @@
 2026-12-30 16:38 UTC  put right by hand: 2417 listings off and 29557 with another hour, place or price, each because its page says so for that night (corrections.txt); 1602 films left out
 2026-12-30 16:56 UTC  put right by hand: 2417 listings off and 29558 with another hour, place or price, each because its page says so for that night (corrections.txt); 1602 films left out
 2026-12-31 11:12 UTC  put right by hand: 2420 listings off and 29570 with another hour, place or price, each because its page says so for that night (corrections.txt); 1602 films left out
+2026-12-31 13:34 UTC  61638 things to do in 37 places, 6762 calendars, 5290 of them with something on, 3492 at rest, {'asked': 13006, 'bytes': 445680226, 'asked to wait': 3, 'closed': 17}, 1917 seconds, 987 MB of memory at most, 30685 listings put right by 19898 corrections, 2244 of them off, and 1636 films left out
