@@ -511,7 +511,9 @@ Ticketmaster: no key yet
    = baltimore written https://thesenatortheatre.com https://thesenatortheatre.com/movies/events/  Broken: answered 403; kept 0 from 2026-12-27  [3 pages, 2 s]
    = baltimore written https://thecharles.com https://thecharles.com/events/  Broken: answered 403; kept 3 from 2026-12-27  [2 pages, 3 s]
    = baltimore written https://farpointcon.com/ https://farpointcon.com/departments/programming/live-performances/ https://farpointcon.com/event-appearances/  Broken: answered 403; kept 0 from 2026-12-25  [4 pages, 3 s]
-   = baltimore tribe http://oldmajorbaltimore.com  Broken: not JSON: <html> <head> <META NAME="robots" CONTENT="noindex,nofollo; kept 27 from 2026-12-25  [2 pages, 1 s]
+   = baltimore tribe http://oldmajorbaltimore.com  Broken: not JSON: <html>
+ <head>
+ <META NAME="robots" CONTENT="noindex,nofollo; kept 27 from 2026-12-25  [2 pages, 1 s]
    = baltimore listing https://thecharles.com https://thecharles.com/events/  Broken: answered 403; kept 4 from 2026-12-27  [3 pages, 2 s]
    9 of   12  baltimore written https://jimmysfamousseafood.com/ https://jimmysfamousseafood.com/famous-events/ https://jimmysfamousseafood.com/product/new-years-eve-concert-dec-31/  {'over before the evening': 1, 'a repeating night on a holiday': 1, 'only says where': 1}  [3 pages, 61 s]
    8 of   14  baltimore listing https://aqua.org https://aqua.org/visit/special-events https://aqua.org/contact-us/plan-an-event https://aqua.org/visit  {'over before the evening': 5, 'left out by hand': 1}  [23 pages, 215 s]
@@ -6960,3 +6962,75 @@ Ticketmaster: no key yet
    0 of    0  washington written https://www.2fiftybbq.com/    [2 pages, 11 s]
    0 of    0  washington written https://theanthemdc.com https://theanthemdc.com/calendar/ https://theanthemdc.com/event/hum/ https://theanthemdc.com/event/bunt/    [5 pages, 66 s]
    0 of    0  washington written https://hellocommas.com/ https://hellocommas.com/events/ https://hellocommas.com/event/vybez-karaoke-12-29-26/    [4 pages, 33 s]
+
+== Santa Cruz: 587 shown (0 more were found), 607 from calendars, 0 from Ticketmaster, 12 read by hand or searched, 84 KB
+   nights: 26 11 14 10 10 12 13 17 19 22 11 12 9 13 16 19 18 9 12 14 17 20 16 14 10 11 11 15 22 15 16 9 7 8 12 16 20 14 8 2 6 5 11 7 8
+   tickets left out: {}
+  65 of   66  santa-cruz squarespace https://crepeplace.squarespace.com/shows-list  {'over before the evening': 1}
+  37 of   39  santa-cruz written https://aptosstbbq.com/ https://aptosstbbq.com/events/  {'a repeating night on a holiday': 2}
+  30 of   36  santa-cruz written https://catalystclub.com https://catalystclub.com/events/ https://catalystclub.com/event/bastard-machine-saigon-and-more/  {'not an evening out': 1, 'a repeating night on a holiday': 1, 'no name': 1}
+  28 of   28  santa-cruz tribe https://www.kuumbwajazz.org  
+  27 of   28  santa-cruz spothopper https://crowsnest-santacruz.com/santa-cruz-the-crows-nest-events  {'a repeating night on a holiday': 1}
+  27 of   27  santa-cruz weekly https://www.chaminade.com/santa-cruz-restaurants/event-calendar-live-music/  
+  25 of   27  santa-cruz spothopper https://missionwestbar.com/santa-cruz-santa-cruz-westside-mission-west-bar-events  {'not an evening out': 1, 'over before the evening': 1}
+  25 of   26  santa-cruz written https://the418project.org/ https://the418project.org/calendar https://the418project.org/upcoming  {'a repeating night on a holiday': 1}
+  25 of   25  santa-cruz squarespace https://www.abbottsquaremarket.com/events  
+  23 of  593  santa-cruz communico https://santacruzpl.libnet.info  {'not an evening out': 240, 'over before the evening': 183, 'for children': 132}
+  23 of   23  santa-cruz written https://www.discretionbrewing.com https://www.discretionbrewing.com/events/  
+  22 of   29  santa-cruz written https://corralitosculturalcenter.org/ https://corralitosculturalcenter.org/events-calendar https://corralitosculturalcenter.org/classes  {'over before the evening': 5, 'a repeating night on a holiday': 2}
+  21 of   22  santa-cruz written https://rosiemccanns.com/ https://rosiemccanns.com/events  {'a repeating night on a holiday': 1}
+  19 of   20  santa-cruz written https://www.henflingsslv.com https://www.henflingsslv.com/ https://www.henflingsslv.com/entertainment  {'a repeating night on a holiday': 1}
+  18 of  136  santa-cruz tribe https://events.ucsc.edu  {'over before the evening': 80, 'not an evening out': 16, 'for those who study there': 10}
+  18 of   18  santa-cruz squarespace https://www.kbaawines.com/events  
+  18 of   18  santa-cruz squarespace https://www.jazzalleylounge.com/live-entertainment  
+  14 of   38  santa-cruz page https://thi.ucsc.edu/events/  {'over before the evening': 16, 'nowhere to go': 4, 'not an evening out': 4}
+  13 of   13  santa-cruz squarespace https://www.cafeugly.com/live-music-the-mug  
+  10 of   14  santa-cruz written https://www.steelbon.net https://www.steelbon.net/events https://www.steelbon.net/events/2026/9/10/bingo-w-bryce https://www.steelbon.net/music  {'something to eat': 3, 'a repeating night on a holiday': 1}
+  10 of   10  santa-cruz wix https://www.corkandforkcapitola.com/music-events  
+  10 of   10  santa-cruz carried https://www.woodhousebrews.com/api/events#https://www.woodhousebrews.com/calendar  
+   7 of  351  santa-cruz nineteen BayArea  {'too far away': 324, 'nowhere to go': 15, 'not an evening out': 4}
+   7 of   10  santa-cruz written https://www.indexical.org https://www.indexical.org/events https://www.indexical.org/exhibitions  {'over before the evening': 2, 'left out by hand': 1}
+   7 of    8  santa-cruz written https://www.woodstockspizza.com/locations/santa-cruz/ https://www.woodstockspizza.com/locations/santa-cruz/events/  {'over before the evening': 1}
+   7 of    7  santa-cruz written https://moesalley.com https://moesalley.com/calendar/ https://moesalley.com/live-music/  
+   6 of   18  santa-cruz squarespace https://www.diversitycenter.org/upcoming-events  {'over before the evening': 12}
+   6 of   10  santa-cruz page https://www.bargetto.com/events/upcoming  {'left out by hand': 2, 'over before the evening': 2}
+   6 of    7  santa-cruz written https://www.11thhourcoffee.com/ https://www.11thhourcoffee.com/pages/events  {'a repeating night on a holiday': 1}
+   6 of    7  santa-cruz written https://herrickgames.com/ https://herrickgames.com/pages/upcoming-events  {'a repeating night on a holiday': 1}
+   6 of    6  santa-cruz written https://melomelokavabar.com/  
+   6 of    6  santa-cruz tribe https://firstfridaysantacruz.com  
+   5 of    6  santa-cruz written https://seascaperesort.com/eat-drink https://seascaperesort.com/events https://seascaperesort.com/meetings-conferences  {'a repeating night on a holiday': 1}
+   5 of    5  santa-cruz listing https://www.riotheatre.com https://www.riotheatre.com/events-2/2027/2/lbayoflife https://www.riotheatre.com/events-2/2027/5/9/diiv https://www.riotheatre.com/events-2/2027/3/14/alok  
+   3 of    5  santa-cruz wix https://www.ffsc.us/ffsc-events  {'over before the evening': 1, 'too far away': 1}
+   3 of    3  santa-cruz written https://www.engferpizzaworks.com/  
+   2 of   14  santa-cruz wix https://www.sevysbarandkitchen.com/events  {'no name': 12}
+   2 of    9  santa-cruz listing https://www.santacruzca.gov/Government/City-Calendar https://www.santacruzca.gov/Events-directory https://www.santacruzca.gov/Government/City-Calendar?lang_update=639343143178086958  {'no place': 3, 'not an evening out': 3, 'over before the evening': 1}
+   2 of    3  santa-cruz placed https://www.eventsantacruz.com https://www.eventsantacruz.com/events/ https://www.eventsantacruz.com/eventsaroundtown/ https://www.eventsantacruz.com/event/new-music-january-2027/  {'left out by hand': 1}
+   2 of    2  santa-cruz written https://rcnv.org https://rcnv.org/events/ https://rcnv.org/events/categories/community/ https://rcnv.org/events/categories/antiracism/  
+   2 of    2  santa-cruz weekly https://www.satoriarts.org/upcoming-events  
+   2 of    2  santa-cruz tribe https://ias.ucsc.edu  
+   2 of    2  santa-cruz page https://thelandingsv.org/  
+   2 of    2  santa-cruz opencities https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Civic-Auditorium/Box-Office/Civic-Events  
+   1 of  125  santa-cruz tribe https://californiabluegrass.org  {'too far away': 111, 'no town': 7, 'no place': 6}
+   1 of    3  santa-cruz squarespace https://www.madsonwines.com/events-2  {'not an evening out': 2}
+   1 of    2  santa-cruz written https://www.tanneryartscenter.org https://www.tanneryartscenter.org/events https://www.tanneryartscenter.org/visit  {'a repeating night on a holiday': 1}
+   1 of    2  santa-cruz written https://www.radius.gallery https://www.radius.gallery/events-v1  {'a repeating night on a holiday': 1}
+   1 of    2  santa-cruz written https://scal.org https://scal.org/first-friday https://scal.org/gallery-calendar https://scal.org/classroom-calendar  {'a repeating night on a holiday': 1}
+   1 of    1  santa-cruz written https://zeldasonthebeach.com/ https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-events https://zeldasonthebeach.com/-events?source=pop_up&spot_id=81656&destination=events&promotion=nye_party  
+   1 of    1  santa-cruz written https://www.thevisionsanctuary.com/ https://www.thevisionsanctuary.com/fashion-show  
+   1 of    1  santa-cruz written https://www.germanculturalcentersantacruz.com/ https://www.germanculturalcentersantacruz.com/calendar-new-8-5-24 https://www.germanculturalcentersantacruz.com/german-classes  
+   1 of    1  santa-cruz written https://www.companionbakeshop.com/ https://www.companionbakeshop.com/sign-up-for-classes  
+   1 of    1  santa-cruz written https://santacruzsymphony.org https://santacruzsymphony.org/concert-rebroadcasts https://santacruzsymphony.org/youth-family-concerts https://santacruzsymphony.org/2026-27-concert-season-overview  
+   1 of    1  santa-cruz written https://boardwalkbowl.com/ https://boardwalkbowl.com/events-and-specials/  
+   1 of    1  santa-cruz written https://arboretum.ucsc.edu https://arboretum.ucsc.edu/visit/events/ https://arboretum.ucsc.edu/visit/  
+   1 of    1  santa-cruz tribe https://seascapegc.com  
+   0 of 5811  santa-cruz challenge all  {'too far away': 5811}
+   0 of 5590  santa-cruz geeks all  {'too far away': 5440, 'another night': 150}
+   0 of  264  santa-cruz nightsky all  {'too far away': 234, 'not an evening out': 13, 'no name': 12}
+   0 of  114  santa-cruz mahj all  {'too far away': 112, 'not an evening out': 2}
+   0 of   38  santa-cruz civicplus https://www.watsonville.gov  {'over before the evening': 20, 'not an evening out': 18}
+   0 of   12  santa-cruz tribe https://scottsvalleychamber.com  {'not an evening out': 6, 'too far away': 5, 'no name': 1}
+   0 of    5  santa-cruz civicplus https://www.cityofcapitola.gov  {'not an evening out': 3, 'left out by hand': 2}
+   0 of    4  santa-cruz placed https://calhum.org/events/  {'too far away': 4}
+   0 of    2  santa-cruz written https://www.santacruzmah.org/events https://www.santacruzmah.org/events/open-archives/2026/12/31 https://www.santacruzmah.org/events/toy-trains-2026-4/2026/12/27  {'not an evening out': 1, 'over before the evening': 1}
+   0 of    2  santa-cruz civicplus https://www.scottsvalley.gov  {'not an evening out': 2}
+   0 of    0  santa-cruz openmikes Santa+Cruz-CA Capitola-CA Aptos-CA Soquel-CA Scotts+Valley-CA Felton-CA Ben+Lomond-CA Boulder+Creek-CA Watsonville-CA  
