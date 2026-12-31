@@ -109,7 +109,8 @@ def right(row, now, first):
         elif "until" in now:  # it is still on then, and nobody says when it ends
             new[9] = number(now["until"]) + 24 * (number(now["until"]) < start) - 0.75
     elif "open" in now:
-        new[2], new[8], new[9] = f"Open to {written(now['open'])}", 17.0, number(now["open"]) - 0.75
+        end = number(now["open"]) + 24 * (number(now["open"]) < 17)
+        new[2], new[8], new[9] = f"Open to {written(now['open'])}{' AM' if end >= 24 else ''}", 17.0, end - 0.75
     for n, x in ((3, "title"), (4, "place"), (5, "price"), (7, "link")):
         new[n] = now.get(x, new[n])
     if "outdoors" in now:
