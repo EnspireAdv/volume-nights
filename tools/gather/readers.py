@@ -1031,6 +1031,19 @@ def squarespace(web, address, first, last, zone):
     return out
 
 
+def wix_way(text, slugs):
+    """What stands between a Wix site and the page of one event. The site says it itself, in the links on the page or in its own list of pages,
+    where "Event Details & Registration" lies at "event-details", "events", "event-details-1" and so on. A wrong one ends at "Page Not Found"."""
+    for slug in slugs[:12]:
+        if m := re.search(r"/([\w-]+)/" + re.escape(slug) + r"(?![\w-])", text):
+            return m[1]
+    for title, way in re.findall(r'"title":"([^"]{0,80})","pageUriSEO":"([\w-]+)"', text):
+        if re.search(r"event.{0,12}(detail|info|regist)|detail.{0,8}event", f"{title} {way}", re.I):
+            return way
+    m = re.search(r"/(event-details(?:-registration)?|event-info|events)/", text)
+    return m[1] if m else "event-details"
+
+
 def wix(web, address, first, last, zone):
     """The events of a Wix site, from the data the page carries for its own calendar."""
     text, at = web.text(address)
@@ -1057,7 +1070,7 @@ def wix(web, address, first, last, zone):
             except ValueError:
                 pass
     root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(at))
-    route = re.search(r"/(event-details(?:-registration)?|event-info|events)/", text)
+    way = wix_way(text, [x["slug"] for x in found.values() if x.get("slug")])
     for x in found.values():
         when = x["scheduling"].get("config") or {}
         if when.get("scheduleTbd") or not when.get("startDate"):
@@ -1069,7 +1082,7 @@ def wix(web, address, first, last, zone):
         low = (((x.get("registration") or {}).get("ticketing") or {}).get("lowestTicketPrice") or {}).get("amount")
         if place.get("type") == "ONLINE" or not start or not first <= start.date() <= last:
             continue
-        out.append(Event(plain(x["title"]), plain(place.get("name")), start, end, f"{root}/{route[1] if route else 'event-details'}/{x['slug']}" if x.get("slug") else at,
+        out.append(Event(plain(x["title"]), plain(place.get("name")), start, end, f"{root}/{way}/{x['slug']}" if x.get("slug") else at,
                          f"From ${float(low):g}" if low and re.fullmatch(r"[\d.]+", str(low)) else "", "", "", "", number(spot_.get("lat")), number(spot_.get("lng"))))
     return out
 
