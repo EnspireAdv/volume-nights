@@ -1,10 +1,3 @@
-2026-12-29 11:59 UTC  put right by hand: 1183 listings off and 4981 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 12:08 UTC  put right by hand: 1183 listings off and 4981 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 12:21 UTC  put right by hand: 1187 listings off and 5210 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 14:00 UTC  60822 things to do in 37 places, 6761 calendars, 5370 of them with something on, 0 at rest, {'asked': 23496, 'bytes': 843653901, 'asked to wait': 8, 'closed': 41}, 3500 seconds, 1150 MB of memory at most, 6196 listings put right by 3594 corrections, 1080 of them off
-2026-12-29 14:44 UTC  put right by hand: 1179 listings off and 5183 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 15:08 UTC  put right by hand: 1266 listings off and 6071 with another hour, place or price, each because its page says so for that night (corrections.txt)
-2026-12-29 15:34 UTC  put right by hand: 1300 listings off and 6638 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:12 UTC  put right by hand: 1321 listings off and 6757 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:30 UTC  put right by hand: 1332 listings off and 7072 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:33 UTC  put right by hand: 1338 listings off and 7214 with another hour, place or price, each because its page says so for that night (corrections.txt)
@@ -64,3 +57,4 @@
 2026-12-31 20:58 UTC  put right by hand: 2249 listings off and 28468 with another hour, place or price, each because its page says so for that night (corrections.txt); 1636 films left out
 2026-12-31 20:33 UTC  Santa Cruz is a place of its own from here on: 587 things to do, 162 listings of Santa Cruz County left Monterey County's list
 2026-12-31 21:05 UTC  put right by hand: 2250 listings off and 28600 with another hour, place or price, each because its page says so for that night (corrections.txt); 1636 films left out
+2027-01-01 14:13 UTC  61214 things to do in 38 places, 6805 calendars, 4922 of them with something on, 0 at rest, {'asked': 27509, 'bytes': 987420206, 'asked to wait': 6, 'closed': 42}, 4219 seconds, 1115 MB of memory at most, 27376 listings put right by 16720 corrections, 1755 of them off, and 6 films left out
