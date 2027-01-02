@@ -1,4 +1,3 @@
-2026-12-29 16:12 UTC  put right by hand: 1321 listings off and 6757 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:30 UTC  put right by hand: 1332 listings off and 7072 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:33 UTC  put right by hand: 1338 listings off and 7214 with another hour, place or price, each because its page says so for that night (corrections.txt)
 2026-12-29 16:50 UTC  put right by hand: 1387 listings off and 7245 with another hour, place or price, each because its page says so for that night (corrections.txt)
@@ -58,3 +57,4 @@
 2026-12-31 20:33 UTC  Santa Cruz is a place of its own from here on: 587 things to do, 162 listings of Santa Cruz County left Monterey County's list
 2026-12-31 21:05 UTC  put right by hand: 2250 listings off and 28600 with another hour, place or price, each because its page says so for that night (corrections.txt); 1636 films left out
 2027-01-01 14:13 UTC  61214 things to do in 38 places, 6805 calendars, 4922 of them with something on, 0 at rest, {'asked': 27509, 'bytes': 987420206, 'asked to wait': 6, 'closed': 42}, 4219 seconds, 1115 MB of memory at most, 27376 listings put right by 16720 corrections, 1755 of them off, and 6 films left out
+2027-01-02 13:39 UTC  61036 things to do in 38 places, 6805 calendars, 4885 of them with something on, 3455 at rest, {'asked': 12572, 'bytes': 431835628, 'asked to wait': 2, 'closed': 18}, 2199 seconds, 1063 MB of memory at most, 26823 listings put right by 16130 corrections, 1686 of them off, and 6 films left out
