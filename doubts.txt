@@ -1,28 +1,25 @@
-== links that name another day: 5
-13 of 69: chicago written https://greenmilljazz.com https://greenmilljazz.com/calendar/ https://gree | -1 Fri 02-12 12:30 Righteous Rooster Organ Trio @ Green Mill https://greenmilljazz.com/events/one-a-m-to-four-a-m-righteous-rooster-organ-trio-2027-02-13/
-5 of 6: santa-cruz page https://www.bargetto.com/events/upcoming | -1 Thu 02-11 6:00 Anthony Arya @ Bargetto Winery https://bargetto.com/events/upcoming/thursday-night-music-anthony-arya-2027-02-12
+== links that name another day: 6
+12 of 69: chicago written https://greenmilljazz.com https://greenmilljazz.com/calendar/ https://gree | -1 Fri 02-12 12:30 Righteous Rooster Organ Trio @ Green Mill https://greenmilljazz.com/events/one-a-m-to-four-a-m-righteous-rooster-organ-trio-2027-02-13/
+6 of 7: santa-cruz page https://www.bargetto.com/events/upcoming | -1 Thu 02-18 6:00 Big Bad Wolf @ Bargetto Winery https://bargetto.com/events/upcoming/thursday-night-music-big-bad-wolf-2027-02-19
 4 of 23: phoenix tribe https://mim.org | +2 Thu 12-31 8:00 Jim Brickman @ Musical Instrument Museum https://mim.org/events/jim-brickman-dec-29-2026/2026-12-31/2/
-1 of 16: chicago written https://replaylakeview.com/ https://replaylakeview.com/our-events/ https:/ | -3 Sun 01-31 9:00 Broadway Karaoke @ Replay Lakeview https://replaylakeview.com/events/broadway-karaoke-2027-02-03/
+1 of 15: chicago written https://replaylakeview.com/ https://replaylakeview.com/our-events/ https:/ | -3 Sun 01-31 9:00 Broadway Karaoke @ Replay Lakeview https://replaylakeview.com/events/broadway-karaoke-2027-02-03/
+1 of 199: atlanta placed https://www.downtownatl.com/events https://www.downtownatl.com/events/today | +1 Sat 02-13 5:00 Josh Johnson's Comedy Band Camp @ The Fox Theatre https://www.downtownatl.com/events/fox-theatre-josh-johnson-s-comedy-band-camp-2027-02-12
 1 of 2: new-york listing https://www.wolfhoundnyc.com/ https://www.wolfhoundnyc.com/calendar/1/wol | +3 Sun 01-03 9:00 Industry NYE @ The Wolfhound https://www.wolfhoundnyc.com/calendar/2026/12/31/industry-nye
 
-== titles that name another day: 86
+== titles that name another day: 70
 atlanta Fri 01-01 8:00 New Year's Eve @ Casa Almenara https://www.midtownatl.com/do/new-years-eve-at-casa-almenara
 atlanta Fri 01-01 9:00 New Year's Eve at Aveline @ Kimpton Shane Hotel https://www.midtownatl.com/do/new-years-eve-at-aveline
 atlanta Fri 01-01 9:00 New Year's Eve at Virtue Rooftop @ 5Church Midtown https://www.midtownatl.com/do/new-years-eve-at-virtue-rooftop-the-ultimate-all-inclusive-celebration
 atlanta Thu 01-28 10:00 Novachrome 10 @ Lore https://shotgun.live/en/events/nova-chrome-10
-austin Fri 01-01 9:00 Ephraim Owens' NEW YEAR's EVE Jazz Party @ Elephant Room https://elephantroom.com/go/events/4465603?feature_id=1319444&occurrence_id=793582412&popup=1
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/first-friday-now-then-forever-february-2027
 boston Fri 01-08 5:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/sowa-first-friday-now-then-forever-january-2027
 boston Fri 01-08 5:00 to 8:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/first-friday-now-then-forever-february-2027
 boston Fri 01-08 5:00 to 8:00 First Friday @ MassArt x SoWa Gallery https://calendar.massart.edu/event/sowa-first-friday-now-then-forever-january-2027
 boston Thu 01-07 7:00 Wednesday is Prince Spaghetti Day @ Larz Anderson Auto Museum https://www.larzanderson.org/event-details/wednesday-is-prince-spaghetti-day
 boston Tue 12-29 6:00 A New Year's Eve to Remember… or Forget @ Hull Lifesaving Museum https://hulllifesavingmuseum.org/events-programs/
-charlotte Fri 01-01 10:00 New Year's Eve 2027 @ Church and Union https://uptowncharlotte.com/do/new-years-eve-2027
-charlotte Fri 01-01 8:00 Clt NYE @ Truist Field https://uptowncharlotte.com/do/clt-nye-5
-charlotte Fri 01-01 8:00 New Year's Eve: All That Glitters @ Merchant & Trade https://uptowncharlotte.com/do/new-years-eve-all-that-glitters
 charlotte Sat 01-16 7:30 Sunday Supper @ CATCh https://www.venvyapp.com/catch/public/events/sunday-supper/2027-01-16-730pm
-chicago Fri 01-01 8:00 Baddie Baddie New Year's Eve @ Replay Lakeview https://replaylakeview.com/events/baddie-baddie-new-years-eve-2026/
 chicago Fri 01-08 5:00 January First Friday: Open Mic Night @ Chicago Gallery News https://www.chicagogallerynews.com/events
+chicago Sat 02-13 2:00 Valentine's Day- Bright Sunday @ Bottle & Bottega, Lakeview https://www.paintingwithatwist.com/studio/chicago-lakeview/event/4468381/
 chicago Thu 01-21 6:00 Sunday Soul 1st Set @ Andy's Jazz Club https://andysjazzclub.com/events/sunday-soul-1st-set/?occurrence=2027-01-21&time=1800554400
 chicago Thu 01-21 8:15 Sunday Soul 2nd Set @ Andy's Jazz Club https://andysjazzclub.com/events/sunday-soul-2nd-set/?occurrence=2027-01-21&time=1800562500
 chicago Thu 02-04 6:00 Sunday Soul 1st Set @ Andy's Jazz Club https://andysjazzclub.com/events/sunday-soul-1st-set/?occurrence=2027-02-04&time=1801764000
@@ -33,19 +30,17 @@ dallas Thu 01-21 7:00 1 Olive or 2 @ Friday Eve Paint & Sip Sale @ Painting with
 denver Fri 01-08 5:00 1st Friday: Free Craft Night @ Aurora Cultural Arts District https://www.auroraculturalartsdistrict.org/events/1st-friday-free-craft-night-winter-lanterns
 denver Fri 01-08 5:00 First Friday Aurora Arts @ Aurora Cultural Arts District https://www.auroraculturalartsdistrict.org/events/first-friday-aurora-arts-5rj2x-m9gyc-xr9ma-mw2cj-cgb2y-zwcsw
 fort-worth Thu 01-14 7:00 First Jason: Ari Lehman from Friday the 13th @ The Rail https://www.eventbrite.com/e/first-jason-ari-lehman-from-the-jason-voorhees-at-the-rail-tickets-2006470047926?
+fort-worth Thu 02-18 7:30 Bored Teachers: Is It Friday Yet?! Comedy Tour @ Will Rogers Memorial Center https://www.fortworth.com/event/bored-teachers%3a-is-it-friday-yet%3f!-comedy-tour-fort-worth-tx/43334/
 houston Fri 01-08 6:30 First Fridays: This Is How We Roll @ Well Done Cooking Classes https://welldonecc.com/public-classes/first-fridays-this-is-how-we-roll-a-sushi-experience-11/
 houston Fri 01-08 7:30 First Fridays Presents Laura Cesarco Eglin @ Inprint House https://inprinthouston.org/event/first-fridays-presents-laura-cesarco-eglin/
 houston Fri 01-15 10:00 Sunday's Best @ The Neon Rouge https://www.theneonrouge.com/upcoming-shows/neon-rouge-rodeo-show-hg7zn-w6hyh-jxa37-tk7t3-tn6zh-52w3l-7ykbn-lf
-indianapolis Fri 01-01 7:00 Indianapolis New Year's Eve Bar Crawl 2027 @ The Block Bistro https://downtownindy.org/do/indianapolis-new-years-eve-bar-crawl-2027-the-countdown-crawl
 indianapolis Fri 01-08 6:00 First Friday @ Factory Arts District https://www.factoryartsdistrict.com/upcoming-events/za2g5mhex8s522d2j3mdlnh5s7and9
 los-angeles Sat 01-02 9:00 New Year's Eve Potluck @ The Tango Room Dance Center http://www.thetangoroom.com/
 memphis Fri 01-08 7:00 Music Box: Featuring Saturday Sunset @ Hattiloo Culture Box https://hattiloo.org
 miami Wed 01-27 5:00 Fabric Thursdays @ Miami Beach Regional Library https://mdpls.org/event/18286034
-milwaukee Fri 01-01 3:00 Saint Kate's NYE Encore @ Saint Kate, The Arts Hotel https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01
 nashville Mon 01-25 5:00 Wednesday Singo Bingo @ Asian Cajun by Tipsy Thai https://asiancajunlive.com/
 new-york Sun 01-03 3:00 1st and 3rd Sundays Open Mic @ Brooklyn Music Kitchen https://brooklynmusickitchen.com/event/inspiredwordnyc-presents-1st-and-3rd-sundays-open-mic-music-poetry-come
 new-york Sun 01-03 9:00 Industry NYE @ The Wolfhound https://www.wolfhoundnyc.com/calendar/2026/12/31/industry-nye
-phoenix Fri 01-01 8:00 New Year's Eve Masquerade Ball @ Varsity Tavern https://www.downtowntempe.com/do/new-years-eve-masquerade-ball-at-varsity-tavern
 phoenix Fri 01-08 6:00 to 2:00 January First Friday Melrose Market @ Thunderbird Lounge https://www.ticketweb.com/event/january-first-friday-melrose-market-thunderbird-lounge-tickets/15066363?REFERR
 phoenix Sat 01-02 7:00 Second Saturday Social @ 309 Sports Lounge https://309sportslounge.com/events
 phoenix Sat 02-06 7:00 Second Saturday Social @ 309 Sports Lounge https://309sportslounge.com/events
@@ -53,7 +48,6 @@ phoenix Wed 01-20 6:00 to 9:00 Night Market 1.20 @ Jasmine Jo https://www.jasmin
 portland Sat 01-09 7:00 First Saturday Contra @ Fulton Park Hall https://portlandcountrydance.org/calendar/?mc_id=6672
 portland Sat 01-16 8:00 Tuesday String Band @ Tomorrow's Verse Taproom & Bottl https://www.youenjoymybeer.com/event-details/tuesday-string-band
 portland Sat 01-23 8:00 Six Sundays @ The Snug https://snugpdx.com/event/six-sundays/
-san-antonio Fri 01-01 7:00 San Antonio New Year's Eve Bar Crawl 2027 @ Paradise Unknown https://centrosanantonio.org/do/san-antonio-new-years-eve-bar-crawl-2027-the-countdown-crawl
 san-diego Fri 01-08 7:00 Mother America w/ Black Sunday @ Fast Times https://fasttimessd.com/san-diego-fast-times-events#3807936
 san-diego Fri 01-08 Open to 7:00 First Friday @ Krista Schumacher Art Gallery https://www.kristaschumacherart.com/event-details/first-friday-at-krista-schumacher-art-gallery-2027-01-08-16-
 san-diego Sat 01-02 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
@@ -66,60 +60,54 @@ san-diego Sat 02-13 4:00 Cinema Club Friday @ Carlsbad City Library https://www.
 san-diego Sun 01-03 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
 san-diego Sun 01-10 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
 san-diego Sun 01-17 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
+san-diego Sun 01-24 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
+san-diego Sun 01-31 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17
+san-diego Sun 02-07 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17?curm=2&cury=2027
+san-diego Sun 02-14 4:00 Cinema Club Friday @ Carlsbad City Library https://www.carlsbadca.gov/Home/Components/Calendar/Event/23312/17?curm=2&cury=2027
+san-francisco Thu 01-14 7:00 Queer Writing Circle 2nd and 4th Thursday @ Fabulosa Books https://www.fabulosabooks.com/events.html
+san-jose Fri 01-08 6:00 First Friday: Community Game Night @ San José Museum of Art https://sjmusart.org/event/first-friday-community-game-night
+san-jose Sat 01-09 5:30 Wip Wednesday Craft Night @ Isle of Gamers https://shop.illusivecomics.com/wip-wednesday-craft-night.html
 
-== one evening, two days or hours: 20
+== one evening, two days or hours: 22
+Thu 01-07 11:00 Raul Ayala @ Friends Bar https://www.friendsbar.com/event-details/raul-ayala-2027-01-07-23-00 | Fri 01-08 11:00 Friday With Raul Ayala @ Friends Bar https://www.austintexas.org/event/friday-with-raul-ayala/397397/
 Sat 01-16 7:00 Anthony Jeselnik @ The Wilbur https://www.meetboston.com/event/anthony-jeselnik/93830/ | Thu 01-14 7:30 Anthony Jeselnik @ The Wilbur https://thewilbur.com/event/anthony-jeselnik-wrath-of-man/
+Sat 01-02 7:30 Sister's Christmas Catechism @ The Charles Playhouse https://www.downtownboston.org/event/sisters-christmas-catechism-the-mystery-of-the-magis-gold/2027-01-02/ | Sat 01-02 2:00 Sisters Christmas Catechism @ Charles Playhouse https://www.seaportboston.com/events/boston/sisters-christmas-catechism-13137773
 Sat 02-06 10:00 ZINGARA - The Aliens Are Making Sounds Tour @ Ramova Theatre https://ramovachicago.com/ | Sat 02-06 8:00 Zingara - The Aliens Are Making Sounds Tour @ Ramova Theatre https://www.tixr.com/groups/ramovatheatre/events/zingara-the-aliens-are-making-sounds-tour-192017
 Thu 01-14 5:00 Headliners 003: Gwen Rose @ Bookclub Chicago https://bookclubchi.com/event/headliners-003-gwen-rose/bookclub/ | Thu 01-14 8:00 Headliners 003: Gwen Rose @ Bookclub Chicago https://www.etix.com/ticket/p/63162714/headliners-003gwen-rose-chicago-bookclub?partner_id=100
-Fri 01-15 8:00 Yonder Mountain String Band @ Cervantes Masterpiece Ballroom https://visitdenver.com/event/yonder-mountain-string-band/149286/ | Sat 01-16 8:00 Yonder Mountain String Band @ Cervantes' Masterpiece Ballroom https://cervantesmasterpiece.com/event/yonder-mountain-string-band-w-pixie-the-partygrass-boys-saturday-1-16/c
 Fri 01-15 7:00 Brian Hornbuckle Band @ Misfits Sports Bar and Grill https://misfitssportsbarandgrill.com/lakewood-misfits-sports-bar-and-grill-events#3780583 | Sat 01-16 7:00 Brian Hornbuckle Band @ The Rusty Bucket Bar and Grill https://the-rusty-bucket.com/lakewood-the-rusty-bucket-upcoming-events#3759213
+Fri 01-15 8:00 Yonder Mountain String Band @ Cervantes Masterpiece Ballroom https://visitdenver.com/event/yonder-mountain-string-band/149286/ | Sat 01-16 8:00 Yonder Mountain String Band @ Cervantes' Masterpiece Ballroom https://cervantesmasterpiece.com/event/yonder-mountain-string-band-w-pixie-the-partygrass-boys-saturday-1-16/c
 Sat 01-23 9:00 2027 Houston Symphony Ball @ The Post Oak Hotel at Uptown Hou https://houstonsymphony.org/special-events/2027-houston-symphony-ball/ | Sat 01-23 6:30 Houston Symphony Ball 2027 @ The Post Oak at Uptown https://thesocialbook.com/event/houston-symphony-ball-2027/
-Fri 02-05 8:00 Catarina @ Freud Playhouse https://goarts.ucla.edu/whats-on | Sat 02-06 8:00 Catarina @ Freud Playhouse https://cap.ucla.edu/event/catarina
+Sat 02-06 8:00 Catarina @ Freud Playhouse https://cap.ucla.edu/event/catarina | Fri 02-05 8:00 Catarina @ Freud Playhouse https://goarts.ucla.edu/whats-on
 Fri 01-22 10:00 Rommii @ Avalon Hollywood https://avalonhollywood.com/event/rommii-nightclub-near-me-discover-avalon-hollywood-2027-january-22-best-nigh | Thu 01-21 8:00 Rommii @ The Hollywood Palladium https://ticketmaster.evyy.net/c/253158/264167/4272
 Fri 01-22 10:00 Rommii @ Avalon Hollywood https://avalonhollywood.com/event/rommii-nightclub-near-me-discover-avalon-hollywood-2027-january-22-best-nigh | Thu 01-21 8:00 Rommii @ Hollywood Palladium https://www.ticketmaster.com/event/0900656B03F86875
 Thu 01-21 8:00 Rommii @ The Hollywood Palladium https://ticketmaster.evyy.net/c/253158/264167/4272 | Fri 01-22 10:00 Rommii @ Avalon Hollywood https://www.tixr.com/groups/avalonhollywood/events/rommii-213712
 Thu 01-21 8:00 Rommii @ Hollywood Palladium https://www.ticketmaster.com/event/0900656B03F86875 | Fri 01-22 10:00 Rommii @ Avalon Hollywood https://www.tixr.com/groups/avalonhollywood/events/rommii-213712
-Sat 01-23 8:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.iloveny.com/event/wicked%3a-part-one-in-concert/tm_g5dyz_3ntkx_l/ | Fri 01-22 7:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.msg.com/radio-city-music-hall?utm_source=facebook&utm_medium=organic&utm_content=profile
+Fri 01-22 7:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.msg.com/radio-city-music-hall?utm_source=facebook&utm_medium=organic&utm_content=profile | Sat 01-23 8:00 Wicked: Part One in Concert @ Radio City Music Hall https://www.iloveny.com/event/wicked%3a-part-one-in-concert/tm_g5dyz_3ntkx_l/
 Wed 02-10 7:30 Jeff Allen @ Desert Ridge Improv https://www.desertridgeimprov.com/shows/387297 | Thu 02-11 7:30 Jeff Allen @ Tempe Improv https://www.tempeimprov.com/shows/387298
-Fri 01-08 10:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-james-why/ | Fri 01-08 8:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112573?pl=valleybar
 Sun 01-10 7:00 Purple Rain @ Clinton Street Theater https://cstpdx.com/event/purple-rain/ | Fri 01-08 7:00 Purple Rain @ Mission Theater https://www.mcmenamins.com/events/281106-purple-rain
+Fri 01-08 10:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-james-why/ | Fri 01-08 8:00 130 Club: Hip Hop + R&B w/ DJ James Why @ Valley Bar https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112573?pl=valleybar
 Tue 01-05 8:00 Fault Line Trio @ Dawn Club https://www.dawnclub.com/music/fault-line-trio-2-6n78a-5ahn3-f9mtk-6j3g4-ffwlm-a44l6-82gjh-yj9t8-zea6k-w5ch2-t | Tue 01-05 6:00 Fault Line Trio @ Dawn Club https://yerbabuena.org/do/fault-line-trio
-Sun 01-03 3:00 Polar Play Days @ The Tech Interactive https://www.thetech.org/explore/upcoming-events/polar-play-days/ | Sun 01-03 5:00 Polar Play Days @ The Tech Interactive https://tickets.thetech.org/events/f4a8a127-14ee-4150-ca58-24df1287e87c
 Thu 01-21 7:00 2027 Vision Board Workshop @ Silver Branch Lagerhaus & Bierga https://2027visionboardworkshoprockville.eventbrite.com | Tue 01-19 7:00 2027 Vision Board Workshop @ Silver Branch Lagerhaus & Bierga https://www.silverbranchbrewing.com/event/2027-vision-board-workshop-silver-spring/
+Mon 01-18 5:00 Mlk/fbi @ 4EYE Film Center https://patron.4eyefilmcenter.org/ticketing/4eye/e07f737e-0bce-4f06-bd57-bce920e33410 | Sun 01-17 5:00 Mlk/fbi @ 4EYE Film Center https://4eyefilmcenter.org/events/mlk-fbi/
 Fri 01-29 8:00 Tokyo Drifter @ 4EYE Film Center https://patron.4eyefilmcenter.org/ticketing/4eye/c1d3e6c4-f322-4092-8538-d1e2fab8494c | Sun 01-31 8:00 Tokyo Drifter @ 4EYE Film Center https://4eyefilmcenter.org/events/tokyo-drifter/
 Sat 01-30 5:00 12 Angry Men @ 4EYE Film Center https://patron.4eyefilmcenter.org/ticketing/4eye/38ddc25a-54b5-4f6d-8a6b-0eb548a739c8 | Sun 01-31 5:00 12 Angry Men @ 4EYE Film Center https://4eyefilmcenter.org/events/12-angry-men/
 
 == titles beside two evenings: 0
 
-== nights of every week on a page nobody has touched for a year: 31
+== nights of every week on a page nobody has touched for a year: 16
 atlanta 2024-06 https://thelostdruid.com/ | Wed 7:00 Trivia
 atlanta 2015-09 https://www.barmargotatl.com/ | Fri 8:00 Live Music, Sat 8:00 Live Music
-atlanta 2013-12 https://www.imperialdecatur.com/story | Mon 8:00 Trivia Night, Tue 8:00 DJ Blaq Mozart's Trivia
-austin 2020-03 http://www.fouronthefloor.com/schedule | Thu 8:00 Swing Dancing, Wed 7:00 Swing Dancing
-chicago 2012-04 http://www.capitolclub.com?id=28&lang=en | Thu 9:00 SALSA
 columbus 2025-04 https://www.wcapbingo.org/ | Sat 6:00 Bingo, Thu 7:00 Bingo, Tue 7:00 Bingo
 dallas 2019-06 https://punchbowlsocial.com/location/dallas | Mon 6:00 Board game night
-denver 2017-03 https://www.cheluna.com/events/ | Mon 7:00 Trivia, Tue 5:45 Run club
 denver 2024-02 https://www.skylarklounge.com/schedule/tgzjbztj42j7zcl8zy4y9sfc9tec85 | Wed 8:00 Two-stepping
-detroit 2024-11 https://www.JaviersDowntown.com/ | Fri 9:00 Live DJ
 detroit 2014-12 https://www.hopcat.com/detroit/home | Wed 7:00 Trivia
-fort-worth 2019-06 http://www.woodhavenclub.com/ | Thu 6:00 Game Night
-indianapolis 2000-10 https://punkrocknight.com/ | Thu 7:30 The PRN Live Feed Show
 indianapolis 2025-11 https://www.ledanseballroom.com/ | Fri 7:45 Dance Party
-los-angeles 2020-01 https://cantinaixtapa.com/ | Tue 8:30 Salsa Lessons
-naples 2009-02 https://naplesflatbread.com/ | Wed 7:00 BINGO
-nashville 2011-06 https://www.theeastroomnashville.com/ | Tue 8:00 Open Mic
 new-york 2025-12 https://onderdonkhouse.org/events | Sat 7:30 Movie Night
 new-york 2023-10 https://theskillman.nyc/ | Thu 7:00 Trivia Night
 new-york 2025-09 https://www.clubroomnyc.com/ | Sun 7:30 Live jazz
 phoenix 2022-05 https://www.rosesbythestairsbrewing.com/ | Mon 6:30 DTPHX Run Club, Thu 7:00 Team Trivia
 phoenix 2024-11 https://www.thetheodore.beer/calendar/teddybookclub-november2024 | Sun 6:30 Teddy's Book Club
-portland 2013-07 https://punchbowlsocial.com/location/portland | Mon 6:00 Board game night
-portland 2025-04 https://www.roseandthistlepdx.com/events | Mon 7:00 Trivia night
 portland 2019-01 https://www.threshold.beer/ | Sat 2:00 Live music, Tue 5:45 Threshold Run Club
 san-diego 2018-06 https://punchbowlsocial.com/location/san-diego | Mon 6:00 Board game night
-seattle 2022-07 https://sparrowkirkland.com/ | Wed 6:00 Live music
 tucson 2023-07 https://espressoartcafe.com/espresso-art-cafe-nightlife-events/ | Wed 9:00 Karaoke
-washington 2024-10 https://hand.dance/events | Fri 6:30 Hand Dance Party
 washington 2023-04 https://www.cantinabambina.com/ | Wed 7:00 Concerts
-washington 2025-03 https://www.fireworkspizza.com/our-events-arlington | Mon 7:00 Trivia
